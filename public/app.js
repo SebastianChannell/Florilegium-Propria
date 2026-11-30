@@ -244,17 +244,17 @@ async function fetchMass(dateKey, rubricKey) {
   const year = dateKey.slice(0, 4);
   const paths = rubricKey === "1954"
     ? [
+        `/data/mass/pre-1955/${year}/${dateKey}.json?v=spanish-1`,
         `/api/mass/1954/${dateKey}`,
         `/api/mass/${dateKey}?rubrics=1954`,
-        `/data/mass/pre-1955/${year}/${dateKey}.json`,
       ]
     : [
+        `/data/mass/${year}/${dateKey}.json?v=spanish-1`,
         `/api/mass/${dateKey}`,
-        `/data/mass/${year}/${dateKey}.json`,
       ];
 
   for (const path of paths) {
-    const response = await fetch(path, { headers: { Accept: "application/json" } });
+    const response = await fetch(path, { cache: "no-cache", headers: { Accept: "application/json" } });
     if (response.ok) return response.json();
     if (response.status !== 404) throw new Error(`Mass request failed with ${response.status}`);
   }
