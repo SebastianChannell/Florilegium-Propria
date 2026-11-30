@@ -61,7 +61,7 @@ async function sourceMetadata(sourceDirectory) {
   };
 }
 
-async function generateDay({ date, rubric, sourceDirectory, source }) {
+async function generateLanguage({ date, rubric, sourceDirectory, source, language }) {
   const script = join(sourceDirectory, "web", "cgi-bin", "missa", "missa.pl");
   const { stdout, stderr } = await run(
     process.env.PERL ?? "perl",
@@ -71,7 +71,8 @@ async function generateDay({ date, rubric, sourceDirectory, source }) {
       "command=praySanctaMissa",
       `date=${divinumDate(date)}`,
       "lang1=Latin",
-      "lang2=English",
+      `lang2=${language}`,
+      "langfb=English",
       "Propers=1",
       "nofancychars=0",
     ],
@@ -88,6 +89,33 @@ async function generateDay({ date, rubric, sourceDirectory, source }) {
   }
 
   return parseDivinumMass(stdout, { date, rubricKey: rubric.key, source });
+}
+
+// Resolve both languages through the same calendar and pair by the Latin text,
+ // not by the translated heading or by row position.
+async function generateDay(options) {
+  const mass = await generateLanguage({ ...options, language: "English" });
+  try {
+    const spanish = await generateLanguage({ ...options, language: "Espanol" });
+    const translated = new Map(spanish.sections.map(section => [section.id, section]));
+    for (const section of mass.sections) {
+      const candidate = translated.get(section.id);
+      if (!candidate || candidate.latin.html !== section.latin.html) continue;
+      const html = candidate.english.html;
+      const label = candidate.english.label;
+      const rubricOnly = { "Said.": "Se dice.", "omit.": "Se omite." };
+      const plain = html.replace(/<[^>]+>/g, "").trim();
+      if (Object.hasOwn(rubricOnly, plain)) {
+        section.spanish = { label, html: '<span class="rubric"><em>' + rubricOnly[plain] + '</em></span>' };
+      } else if (html && html !== section.english.html && html !== section.latin.html) {
+        section.spanish = { label, html };
+      }
+    }
+    mass.languages = ["la", "en", "es"];
+  } catch (error) {
+    console.warn(options.date + " (" + options.rubric.key + "): Spanish unavailable: " + error.message);
+  }
+  return mass;
 }
 
 async function inParallel(items, concurrency, label, task) {
