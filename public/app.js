@@ -4,6 +4,8 @@ const elements = {
   dateInput: document.querySelector("#date-input"),
   edition: document.querySelector("#mass-edition"),
   languageRow: document.querySelector("#language-row"),
+  languageButtons: [...document.querySelectorAll("[data-language]")],
+  translationLabel: document.querySelector("#translation-label"),
   nextDay: document.querySelector("#next-day"),
   note: document.querySelector("#mass-note"),
   previousDay: document.querySelector("#previous-day"),
@@ -37,6 +39,7 @@ const REPEATED_BREAK_PATTERN = /(?:<br>\s*){2,}/gi;
 const state = {
   date: localDateKey(new Date()),
   mass: null,
+  language: "en",
   request: 0,
   rubrics: "1960",
   view: "readings",
@@ -81,6 +84,7 @@ function pageUrl() {
   url.searchParams.set("date", state.date);
   if (state.rubrics === "1954") url.searchParams.set("rubrics", "1954");
   if (state.view === "all") url.searchParams.set("view", "all");
+  if (state.language === "es") url.searchParams.set("lang", "es");
   return `${url.pathname}${url.search}`;
 }
 
@@ -107,6 +111,24 @@ function renderRubricContext(mass = null) {
   }
 }
 
+const SPANISH_LABELS = {
+  introit: "Introito", gloria: "Gloria", collect: "Colecta", lesson: "Lectura",
+  gradual: "Gradual", tract: "Tracto", alleluia: "Aleluya", sequence: "Secuencia",
+  gospel: "Evangelio", creed: "Credo", offertory: "Ofertorio", secret: "Secreta",
+  preface: "Prefacio", communion: "Comunión", postcommunion: "Poscomunión",
+};
+
+function setLanguage(value, { updateHistory = true } = {}) {
+  state.language = value === "es" ? "es" : "en";
+  for (const button of elements.languageButtons) {
+    button.setAttribute("aria-pressed", String(button.dataset.language === state.language));
+  }
+  elements.translationLabel.lang = state.language;
+  elements.translationLabel.textContent = state.language === "es" ? "Español" : "English";
+  if (state.mass) renderMass();
+  if (updateHistory) history.replaceState({}, "", pageUrl());
+}
+
 function makeSection(section) {
   const wrapper = document.createElement("section");
   wrapper.className = "proper-section";
@@ -121,8 +143,12 @@ function makeSection(section) {
   latinHeading.textContent = section.latin.label;
 
   const englishHeading = document.createElement("span");
-  englishHeading.lang = "en";
-  englishHeading.textContent = section.english.label;
+  const spanish = state.language === "es";
+  const translation = spanish ? section.spanish : section.english;
+  englishHeading.lang = state.language;
+  englishHeading.textContent = spanish
+    ? (SPANISH_LABELS[section.kind] || translation?.label || section.latin.label)
+    : section.english.label;
 
   const text = document.createElement("div");
   text.className = "proper-text";
@@ -134,8 +160,17 @@ function makeSection(section) {
 
   const english = document.createElement("div");
   english.className = "proper-column";
-  english.lang = "en";
-  english.innerHTML = normalizeProperHtml(section.english.html);
+  english.lang = translation ? state.language : "en";
+  if (translation) {
+    english.innerHTML = normalizeProperHtml(translation.html);
+  } else {
+    const notice = document.createElement("p");
+    notice.className = "rubric";
+    notice.lang = "es";
+    notice.textContent = "Traducción española no disponible; texto en inglés.";
+    english.innerHTML = normalizeProperHtml(section.english.html);
+    english.prepend(notice);
+  }
 
   heading.append(latinHeading, englishHeading);
   text.append(latin, english);
@@ -188,7 +223,7 @@ function showLoading() {
   elements.propers.replaceChildren();
   elements.status.hidden = false;
   elements.status.classList.remove("is-error");
-  elements.status.textContent = "Loading the Latin and English propers…";
+  elements.status.textContent = state.language === "es" ? "Loading the Latin and Spanish propers…" : "Loading the Latin and English propers…";
 }
 
 function showError() {
@@ -298,8 +333,13 @@ for (const button of elements.rubricButtons) {
   button.addEventListener("click", () => setRubrics(button.dataset.rubrics));
 }
 
+for (const button of elements.languageButtons) {
+  button.addEventListener("click", () => setLanguage(button.dataset.language));
+}
+
 window.addEventListener("popstate", () => {
   const params = new URLSearchParams(window.location.search);
+  setLanguage(params.get("lang"), { updateHistory: false });
   setView(params.get("view"), { updateHistory: false });
   setRubrics(params.get("rubrics"), { load: false, updateHistory: false });
   const date = params.get("date");
@@ -308,6 +348,7 @@ window.addEventListener("popstate", () => {
 
 const params = new URLSearchParams(window.location.search);
 const initialDate = isDateKey(params.get("date")) ? params.get("date") : state.date;
+setLanguage(params.get("lang"), { updateHistory: false });
 setView(params.get("view"), { updateHistory: false });
 setRubrics(params.get("rubrics"), { load: false, updateHistory: false });
 loadDate(initialDate, { historyMode: "replace" });
