@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Athanasii Episcopi Confessoris et Ecclesiæ Doctoris",
-  "rank": "III. classis",
-  "note": "Scriptura: Sabbato infra Hebdomadam III post Octavam Paschæ",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ecclus 15:5.</em></span><br>\nIn the midst of the assembly he opened his mouth; and the Lord filled him with the spirit of wisdom and understanding; He clothed him with a robe of glory, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nIt is good to give thanks to the Lord, to sing praise to Your name, Most High.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIn the midst of the assembly he opened his mouth; and the Lord filled him with the spirit of wisdom and understanding; He clothed him with a robe of glory, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Eccli 15:5</em></span><br>\nEn medio de la Iglesia le ha abierto su boca el Señor; lo ha llenado del espíritu de sabiduría y de entendimiento, y lo ha revestido de honor y de gloria, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nBueno es alabar al Señor, y cantar tu nombre, ¡oh Altísimo!<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEn medio de la Iglesia le ha abierto su boca el Señor; lo ha llenado del espíritu de sabiduría y de entendimiento, y lo ha revestido de honor y de gloria, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nHear, we beseech You, O Lord, our prayers which we offer You on the feast of blessed Athanasius, Your Bishop and Confessor, and absolve us from all our sins by the merits and prayers of him who had the grace to serve You worthily.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nEscucha, Señor, nuestras súplicas en la solemnidad de San Atanasio, obispo; y, por los méritos de este servidor fiel, concédenos el perdón de todos nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the second letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>2 Cor. 4:5-14</em></span><br>\nBrethren: We preach not ourselves, but Jesus Christ as Lord, and ourselves merely as your servants in Jesus. For God, Who commanded light to shine out of darkness, has shone in our hearts, to give enlightenment concerning the knowledge of the glory of God, shining on the face of Christ Jesus. But we carry this treasure in vessels of clay, to show that the abundance of the power is God’s and not ours. In all things we suffer tribulation, but we are not distressed; we are sore pressed, but we are not destitute; we endure persecution, but we are not forsaken; we are cast down, but we do not perish; always bearing about in our body the dying of Jesus, so that the life also of Jesus may be made manifest in our bodily frame. For we the living are constantly being handed over to death for Jesus’ sake, that the life also of Jesus may be made manifest in our mortal flesh. Thus death is at work in us, but life in you. But since we have the same spirit of faith, as shown in that which is written - I believed, and so I spoke - we also believed, wherefore we also speak. For we know that He Who raised up Jesus will raise up us also with Jesus, and will place us with you.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la segunda carta del Apóstol San Pablo a los Corintios<br>\n<span class=\"rubric\"><em>2 Cor 4:5-14</em></span><br>\nHermanos: No nos predicamos a nosotros sino a Jesucristo, Señor nuestro; nosotros no somos sino servidores vuestros por amor de Jesús. En efecto, el Dios que dijo: salga la luz del seno de las tinieblas, es quien ha hecho brillar su luz en nuestros corazones, para que brille el conocimiento de la gloria de Dios, que está en la faz de Jesucristo. Pero tenemos este tesoro en vasos de barro, para que este gran poder se vea que viene de Dios, y no de nosotros. Estamos oprimidos en todo, mas no aplastados; perplejos, mas no desesperados; perseguidos, mas no desamparados; abatidos, mas no anonadados; llevamos siempre en el cuerpo los sufrimientos de muerte de Jesús, para que también en él se manifieste la vida de Jesús. Pues aunque vivos, siempre estamos entregados a la muerte por Jesús, para que la vida de Jesús se manifieste en nuestra carne mortal. Y así, la muerte obra en nosotros, y en vosotros la vida. Mas, teniendo el mismo espíritu de fe, del que está escrito: Creí, y por esto hablé, también nosotros creemos, y por esto hablamos, ciertos de que el que resucitó al Señor Jesús, nos resucitará a nosotros con Jesús, y nos pondrá a su lado con vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Alleluia.",
         "html": "Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 109:4.</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> You are a priest forever, according to the order of Melchisedec. Alleluia.<br>\n<span class=\"rubric\"><em>Jas 1:12</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Blessed is the man who endures temptation; for when he has been tried, he will receive the crown of life. Alleluia."
+      },
+      "spanish": {
+        "label": "Aleluya.",
+        "html": "Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nTú eres sacerdote para siempre según el orden de Melquisedec. Aleluya.<br>\n<span class=\"rubric\"><em>Santiago 1:12</em></span><br>\nDichoso el hombre que sufre la tentación; porque, una vez probado, recibirá la corona de vida. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:23-28</em></span><br>\nAt that time, Jesus said to His disciples, When they persecute you in one town, flee to another. Amen I say to you, you will not have gone through the towns of Israel before the Son of Man comes. No disciple is above his teacher, nor is the servant above his master. It is enough for the disciple to be like his teacher, and for the servant to be like his master. If they have called the master of the house Beelzebub, how much more those of his household! Therefore do not be afraid of them. For there is nothing concealed that will not be disclosed, and nothing hidden that will not be made known. What I tell you in darkness, speak it in the light; and what you hear whispered, preach it on the housetops. And do not be afraid of those who kill the body but cannot kill the soul. But rather be afraid of Him, Who is able to destroy both soul and body in hell.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 10:23-28</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Cuando os persigan en una ciudad, huid a otra. En verdad os digo que no habréis acabado con las ciudades de Israel antes que venga el Hijo del hombre. No es el discípulo más que su maestro, ni el siervo más que su señor. Bástale al discípulo ser como su maestro, y al criado como su señor. Si al padre de familia le han llamado Belcebú, ¿cuánto más a los suyos? Así que no les temáis; porque nada está encubierto que no se haya de descubrir, ni oculto que no se haya de saber. Lo que os digo de noche, decidlo a la luz del día; y lo que oís al oído, pregonadlo desde los terrados. Nada temáis a los que matan el cuerpo, pero no pueden matar el alma; antes bien temed al que puede arrojar alma y cuerpo en el infierno.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nI have found David, My servant; with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nHe hallado a David, mi siervo, lo he ungido con mi óleo sagrado; mi mano le protegerá, y le fortalecerá mi brazo, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the annual festival of blessed Athanasius, Your Confessor and Bishop, we beseech You, O Lord, render us pleasing to Your loving kindness, so that this service of sacred propitiation may be a blessed recompense for him and secure for us the gifts of Your grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te suplicamos, Señor, que nos haga aceptos a tu majestad la solemnidad anual de tu santo Confesor y Obispo Atanasio, para que, por este culto de piadosa expiación, reciba él aumento de gloria y a nosotros nos concilie los dones de tu gracia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Easter</em></span><br>\nIt is truly meet and just, right and for our salvation, at all times to praise Thee, O Lord, but more gloriously especially in this season when Christ our Pasch was sacrificed. For He is the Lamb Who hath taken away the sins of the world: Who by dying hath destroyed our death: and by rising again hath restored us to life. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Pascua</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable, Señor, que os aclamemos glorioso en todo tiempo, pero especialmente en éste, en que fue sacrificado Cristo, nuestra pascua. Porque Él es el verdadero Cordero que ha borrado los pecados del mundo. Él es quien, muriendo, ha destruido nuestra muerte; y resucitando, nos ha devuelto la vida. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 10:27</em></span><br>\nWhat I tell you in darkness, speak it in the light, says the Lord; and what you hear whispered, preach it on the housetops. Alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 10:27</em></span><br>\nLo que os digo en tinieblas, decidlo a la luz; y lo que oís al oído, predicadlo sobre los terrados, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO God, Who rewards faithful souls, grant that, through the prayers of blessed Athanasius, Your Confessor and Bishop, whose hallowed feast we are keeping, we may obtain pardon for our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios, remunerador de las almas fieles: haz que consigamos el perdón de nuestros pecados por la intercesión de tu santo Confesor y Obispo Atanasio, cuya venerable festividad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

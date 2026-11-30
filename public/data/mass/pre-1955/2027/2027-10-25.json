@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Ss. Chrysanthi et Dariæ Martyrum",
-  "rank": "Simplex",
-  "note": "Scriptura: Feria Secunda infra Hebdomadam XXIII post Octavam Pentecostes IV. Octobris",
+  "rank": "",
+  "note": "Simplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 78:11; 78:12; 78:10</em></span><br>\nLet the prisoners’ sighing come before You, O Lord; repay our neighbors sevenfold into their bosoms; avenge the shedding of Your servants’ blood.<br>\n<span class=\"rubric\"><em>Ps 78:1</em></span><br>\nO God, the nations have come into Your inheritance; they have defiled Your holy temple, they have made Jerusalem as a place to keep fruit.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet the prisoners’ sighing come before You, O Lord; repay our neighbors sevenfold into their bosoms; avenge the shedding of Your servants’ blood."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 78:11-12; 78:10</em></span><br>\nLlegue a ti, Señor, el gemido de los cautivos; haz caer siete veces sobre nuestros convecinos el baldón que te han inferido; venga la sangre derramada de tus siervos.<br>\n<span class=\"rubric\"><em>Ps 78:1</em></span><br>\nLas gentes, ¡oh Dios!, han entrado en tu heredad, han profanado tu santo templo; han convertido a Jerusalén en un montón de ruinas.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLlegue a ti, Señor, el gemido de los cautivos; haz caer siete veces sobre nuestros convecinos el baldón que te han inferido; venga la sangre derramada de tus siervos."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nMay the prayer of Your blessed Martyrs, Chrysanthus and Daria, defend us, O Lord, that we may ever enjoy the loving help of those whom we honor by this celebration.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and feedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nMay the prayer of Your blessed Martyrs, Chrysanthus and Daria, defend us, O Lord, that we may ever enjoy the loving help of those whom we honor by this celebration.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, Señor, que nos ayuden con sus oraciones tus santos mártires Crisanto y Daría; a fin de que los que les damos culto experimentemos constantemente su misericordioso auxilio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nTe suplicamos ¡Oh Señor y Dios nuestro! concedas a los que somos tus siervos, que gocemos de perpetua salud en el alma y en el cuerpo; y que por la gloriosa intercesión de la bienaventurada siempre Virgen María, nos veamos libres de las tristezas de la vida presente, y disfrutemos de las alegrías de la eterna.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nEscucha con misericordia las oraciones de tu Iglesia, te rogamos, Señor, para que, superadas todas las adversidades y errores, te sirva con seguridad y libertad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -49,11 +61,15 @@
       "kind": "lesson",
       "latin": {
         "label": "Lectio",
-        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Sap 3:1-8</em></span><br>\nJustorum ánimæ in manu Dei sunt, et non tanget illos torméntum mortis. Visi sunt oculis insipiéntium mori: et æstimála est afflíctio exitus illórum: et quod a nobis est iter, extermínium: illi autem sunt in pace. Et si coram homínibus torménta passi sunt, spes illórum immortalitáte plena est. In paucis vexáti, in multis bene disponéntur: quóniam Deus tentávit eos, et invenit illos dignos se. Tamquam aurum in fornáce probávit illos, et quasi holocáusti hóstiam accépit illos, et in témpore erit respéctus illorum. Fulgébunt justi, et tamquam scintíllæ in arundinéto discúrrent. Judicábunt natiónes, et dominabúntur pópulis, et regnábit Dóminus illórum in perpétuum.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
+        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Sap 3:1-8</em></span><br>\nJustorum ánimæ in manu Dei sunt, et non tanget illos torméntum mortis. Visi sunt óculis insipiéntium mori: et æstimála est afflíctio éxitus illórum: et quod a nobis est iter, extermínium: illi autem sunt in pace. Et si coram homínibus torménta passi sunt, spes illórum immortalitáte plena est. In paucis vexáti, in multis bene disponéntur: quóniam Deus tentávit eos, et invénit illos dignos se. Tamquam aurum in fornáce probávit illos, et quasi holocáusti hóstiam accépit illos, et in témpore erit respéctus illórum. Fulgébunt justi, et tamquam scintíllæ in arundinéto discúrrent. Judicábunt natiónes, et dominabúntur pópulis, et regnábit Dóminus illórum in perpétuum.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
       },
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 3:1-8</em></span><br>\nThe souls of the just are in the hands of God, and no torment of death shall touch them. They seemed, in the view of the foolish, to be dead; and their passing away was judged an affliction, and their going forth from us, utter destruction. But they are in peace. For if before men, indeed, they be punished, yet is their hope full of immortality; chastised a little, they shall be greatly blessed, because God tried them and found them worthy of Himself. As gold in the furnace, He proved them, and as sacrificial offerings He took them to Himself. In the time of their visitation they shall shine, and shall dart about as sparks through stubble; they shall judge nations and rule over peoples, and the Lord shall be their King forever.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sab 3:1-8</em></span><br>\nLas almas de los justos están en las manos de Dios, y el tormento no los alcanzará. A los ojos de los necios parecen haber muerto, y su partida es reputada por desdicha; su salida de entre nosotros, por aniquilamiento. Pero gozan de paz. Pues, aunque a los ojos de los hombres fueran atormentados, su esperanza está llena de inmortalidad. Después de un ligero castigo serán colmados de bendiciones, porque Dios los probó y los halló dignos de sí. Como el oro en el crisol los probó y le fueron aceptos como sacrificio de holocausto. Al tiempo de su recompensa brillarán y discurrirán como centellas en cañaveral. Juzgarán a las naciones y dominarán sobre los pueblos, y su Señor reinará por los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Exo 15:11</em></span><br>\nGod is glorious in His Saints, wonderful in majesty, a worker of wonders.<br>\n<span class=\"rubric\"><em>Exo 15:6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Your right hand, O Lord, is magnificent in power; Your right hand has shattered the enemy. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Sir 44:14</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> The bodies of the Saints are buried in peace, but their name lives on and on. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ex 15:11</em></span><br>\nGrande es Dios en sus santos: obrador de prodigios en su soberana majestad.<br>\n<span class=\"rubric\"><em>Ex 15:6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Tu diestra, Señor, ha demostrado su fortaleza; tu diestra, Señor, ha destruído al enemigo. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Eccli 44:14</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Los cuerpos de los santos descansan en la paz del Señor, y sus nombres viven de generación en generación. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Luke.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 11:47-51</em></span><br>\nAt that time, Jesus said to the Scribes and Pharisees: Woe to you who build the monuments of the prophets: and your fathers killed them. Truly you bear witness that you consent to the doings of your fathers: for they indeed killed them, and you build their sepulchres. For this cause also the wisdom of God said: I will send to them prophets and apostles; and some of them they will kill and persecute. That the blood of all the prophets which was shed from the foundation of the world, may be required of this generation, from the blood of Abel unto the blood of Zacharias, who was slain between the altar and the temple: Yea I say to you, it shall be required of this generation.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 11:47-51</em></span><br>\nEn aquel tiempo, dijo Jesús a los escribas y fariseos: ¡Ay de vosotros, que levantáis mausoleos a los profetas, siendo vuestros padres quienes les dieron muerte! Servís, pues, de testigos y aprobáis las obras de vuestros antepasados, porque ellos los mataron y vosotros levantáis sus sepulcros. Por eso ha dicho la sabiduría de Dios: Les enviaré profetas y apóstoles. Matarán a los unos y expulsarán a los otros, para que sea demandada a esta generación la sangre de todos los profetas, vertida desde la creación del mundo, desde la sangre de Abel hasta la sangre de Zacarías, muerto entre el altar y el santuario. Sí, os lo digo, se pedirá cuenta a esta generación.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 67:36</em></span><br>\nGod is wonderful in His Saints; the God of Israel is He Who gives power and strength to His people. Blessed be God! Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 67:36</em></span><br>\nAdmirable es Dios en sus santos: El mismo Dios de Israel dará aliento y fortaleza a su pueblo; bendito sea Dios. Aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, may the offering which Your people sacrifice on the anniversary of the death of Your holy Martyrs, Chrysanthus and Daria, be pleasing to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nThrough thy mercy, O Lord, and the intercession of blessed Mary ever Virgin, may this oblation obtain for us prosperity and peace both now and forever.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nProtect us, O Lord, who celebrate thy mysteries, that holding fast to divine things, we may serve thee with body and soul.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, te sea grata la ofrenda de tu pueblo que solemnemente se inmola en el aniversario de tus santos mártires Crisanto y Daría.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nPor tu misericordia, Señor, y por la intercesión de la bienaventurada María, siempre Virgen, obtenga esta oblación para nosotros la prosperidad y la paz, ahora y por siempre.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nProtégenos, Señor, a quienes celebramos tus misterios, para que, apegados a las cosas divinas, te sirvamos en cuerpo y alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Wis 3:4-6</em></span><br>\nFor if before men they be punished, God tried them; as gold in the furnace, He proved them, and as sacrificial offerings He took them to Himself."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sab 3:4-6</em></span><br>\nSi a juicio de los hombres han sido castigados, es que Dios los ha sometido a prueba; los ha probado como al oro en el crisol y los ha aceptado como un holocausto."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nYou have filled us with spiritual joy and delight; grant, we beseech You, O Lord, that by the intercession of Your holy Martyrs, Chrysanthus and Daria, we may spiritually attain what now we ritually perform.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nGrant, O Lord, that we, who had partaken of the aids of salvation, may be everywhere protected by the patronage of blessed Mary ever Virgin, in whose honor we have offered these gifts of thy majesty.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nWe beseech thee, O Lord, our God, that thou permit not those, to whom thou hast given a participation of divine things to be subjected to human dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nColmados, Señor, de místicos votos y gozos, te rogamos nos concedas que, por la intercesión de tus santos mártires Crisanto y Daría, consigamos los efectos espirituales de lo que en el tiempo realizamos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nConcede, Señor, que quienes hemos participado de los auxilios de la salvación seamos protegidos en todas partes por el patrocinio de la bienaventurada María, siempre Virgen, en cuyo honor hemos ofrecido estos dones a tu majestad.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nTe rogamos, Señor, Dios nuestro, que no permitas que quienes han recibido la participación de las cosas divinas queden sometidos a peligros humanos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

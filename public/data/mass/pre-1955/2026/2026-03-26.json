@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Feria Quinta infra Hebdomadam Passionis",
-  "rank": "Feria major",
-  "note": "",
+  "rank": "",
+  "note": "Feria major",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Dan 3:31</em></span><br>\nAll that You have done to us, O Lord, You have done in true judgment: because we have sinned against You, and have not obeyed Your commandments: but give glory to Your Name, and deal with us according to the multitude of Your mercy.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\nAll that You have done to us, O Lord, You have done in true judgment: because we have sinned against You, and have not obeyed Your commandments: but give glory to Your Name, and deal with us according to the multitude of Your mercy."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Dan 3:31</em></span><br>\nTodo cuanto con nosotros has hecho, Señor, en verdadero juicio lo has hecho; porque pecamos contra ti y no obedecimos tus mandamientos; mas da gloria a tu nombre y haz con nosotros según la multitud de tu misericordia.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nBienaventurados los que caminan sin mancharse, los que siguen la ley del Señor.<br>\nTodo cuanto con nosotros has hecho, Señor, en verdadero juicio lo has hecho; porque pecamos contra ti y no obedecimos tus mandamientos; mas da gloria a tu nombre y haz con nosotros según la multitud de tu misericordia."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that the dignity of human nature, weakened by excessive self-indulgence, may be restored by the earnest practice of healing self-denial.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and feedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that the dignity of human nature, weakened by excessive self-indulgence, may be restored by the earnest practice of healing self-denial.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nHaz, te rogamos, Dios todopoderoso, que la dignidad de la naturaleza humana herida por el desorden, se restablezca con una saludable abstinencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nEscucha con misericordia las oraciones de tu Iglesia, te rogamos, Señor, para que, superadas todas las adversidades y errores, te sirva con seguridad y libertad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Prophecy of Daniel<br>\n<span class=\"rubric\"><em>Dan 3:25, 34-45.</em></span><br>\nIn those days, Azaria prayed to the Lord, saying: O Lord, our God, for Your Name’s sake, do not deliver us up forever, we beseech You, or make void Your covenant. Do not take away Your mercy from us, for the sake of Abraham, Your beloved, Isaac Your servant, and Israel Your holy one, to whom You promised to multiply their offspring like the stars of heaven, or the sand on the shore of the sea. For we are reduced, O Lord, beyond any other nation, brought low everywhere in the world this day because of our sins. We have in our day no prince, prophet, or leader, no holocaust, sacrifice, oblation, or incense, no place to offer first fruits, to find favor with You. But with contrite heart and humble spirit let us be received; as though it were holocausts of rams and bullocks, or thousands of fat lambs, so let our sacrifice be in Your presence today, that it may please You; for those who trust in You cannot be put to shame. And now we follow You with our whole heart, we fear You and we pray to You. Do not let us be put to shame, but deal with us in Your kindness and great mercy. Deliver us by Your wonders, and bring glory to Your Name, O Lord: let all those be routed who inflict evils on Your servants; let them be shamed and powerless, and their strength broken; let them know that You alone are the Lord God, glorious over the whole world, O Lord, our God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la profecía de Daniel<br>\n<span class=\"rubric\"><em>Dan 3:25, 34-45.</em></span><br>\nY Azarías oró al Señor, diciendo: Te rogamos, Señor, que por amor de tu Nombre no nos abandones para siempre, ni destruyas tu alianza: Ni apartes de nosotros tu misericordia, por amor de Abrahán, tu amado, y de Isaac, siervo tuyo, y de Israel, tu santo: a los cuales hablaste, prometiéndoles que multiplicarías su linaje como las estrellas del cielo y como la arena que está en la playa del mar. Porque nosotros, ¡oh Señor!, hemos venido a ser la más pequeña de todas las naciones, y estamos hoy día abatidos en todo el mundo por causa de nuestros pecados. Y no tenemos en este tiempo ni príncipe, ni caudillo, ni profeta, ni holocausto, ni sacrificio, ni ofrenda, ni incienso, ni lugar donde presentarte las primicias, a fin de poder alcanzar tu misericordia. Pero recíbenos tú, ¡oh Señor!, arrepentidos de corazón y con espíritu humillado. Como recibías el holocausto de los carneros y toros, y los sacrificios de millares de gordos corderos, así sea hoy agradable nuestro sacrificio en presencia tuya; puesto que jamás quedan confundidos aquellos que en ti confían. Y ahora te seguimos con todo el corazón, y te tememos, y buscamos tu rostro. No quieras, pues, confundirnos: haz, sí, con nosotros, según la mansedumbre tuya, y según tu grandísima misericordia. Y líbranos, con tus prodigios, y glorifica, ¡oh Señor!, tu Nombre. Y confundidos sean todos cuantos hacen sufrir tribulaciones a tus siervos, confundidos sean por medio de tu infinito poder, y aniquilada quede su fuerza. Y sepan que sólo tú eres el Señor Dios y el glorioso en toda la tierra.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 95:8-9</em></span><br>\nBring gifts and enter His courts; worship the Lord in His holy court.<br>\n<span class=\"rubric\"><em>Ps 28:9</em></span><br>\nThe Lord strips the forests, and in His temple all say, Glory!"
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 95:8-9</em></span><br>\nLlevad ofrendas y entrad en sus atrios; adorad al Señor en su santa morada.<br>\n<span class=\"rubric\"><em>Ps 28:9</em></span><br>\nEl Señor despojará las espesuras; y en su templo todos anunciarán su gloria."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 7:36-50</em></span><br>\nAt that time, one of the Pharisees asked Jesus to dine with him; so He went into the house of the Pharisee and reclined at table. And behold, a woman in the town who was a sinner, upon learning that He was at table in the Pharisee's house, brought an alabaster jar of ointment; and standing behind Him at His feet, she began to bathe His feet with her tears, and wiped them with the hair of her head, and kissed His feet, and anointed them with ointment. Now when the Pharisee, who had invited Him, saw it, he said to himself, “This man, were He a prophet, would surely know who and what manner of woman this is who is touching Him, for she is a sinner.” And Jesus answered and said to him, “Simon, I have something to say to you.” And he said, “Master, speak.” “A certain money-lender had two debtors; the one owed five hundred denarii, the other fifty. As they had no means of paying, he forgave them both. Which of them, therefore, will love him more?” Simon answered and said, “He, I suppose, to whom he forgave more.” And He said to him, “You have judged rightly.” And turning to the woman, He said to Simon, “Do you see this woman? I came into your house; you gave Me no water for My feet; but she has bathed My feet with her tears, and has wiped them with her hair. You gave Me no kiss; but she, from the moment she entered, has not ceased to kiss My feet. You did not anoint My head with oil; but she has anointed My feet with ointment. Wherefore I say to you, her sins, many as they are, shall be forgiven her, because she has loved much. But he to whom little is forgiven, loves little.” And He said to her, “Your sins are forgiven.” And they who were at table with Him began to say within themselves, “Who is this man, who even forgives sins?” But He said to the woman, “Your faith has saved you; go in peace.”<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del <span class=\"rubric-symbol\">+</span> santo Evangelio Según San Lucas.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Luc 7:36-50</em></span><br>\nEn aquel tiempo: Un fariseo rogaba a Jesús que fuese a comer con él. Y habiendo entrado en la casa del fariseo, se puso a la mesa. Y una mujer conocida en la ciudad como pecadora, cuando supo que había venido a comer a casa del fariseo, trajo un vaso de alabastro, lleno de ungüento, y arrimándose por detrás a sus pies, comenzó a regarlos con lágrimas; y los enjugaba con sus propios cabellos. y los besaba y derramaba sobre ellos el ungüento. Cuando esto vio el fariseo que le había convidado, dijo entre sí: Si este hombre fuera profeta, bien conocería quién y qué tal mujer es ésta que le toca; porque es pecadora. Y respondiendo Jesús, le dijo: Simón, quiero decirte una cosa. Él respondió: Maestro, dila. Un acreedor tenía dos deudores: el uno le debía quinientos denarios, y el otro cincuenta. Mas, no teniendo con qué pagarle, perdonó la deuda a entrambos. Pues ¿cuál de los dos le amará más? Respondió Simón: Opino que aquél a quien más perdonó. Jesús le dijo: Muy bien pensado. Y volviéndose a la mujer, dijo a Simón: ¿Ves esta mujer? Entré en tu casa, y no me diste agua para lavar los pies; más ésta, con sus lágrimas, ha bañado mis pies y los ha enjugado con sus cabellos. Tú no me diste el ósculo; pero ésta, desde que entró, no ha cesado de besar mis pies. Tú no ungiste mi cabeza con óleo; más ésta ha derramado sus perfumes sobre mis pies. Por lo cual te digo: Le son perdonados sus muchos pecados, porque ha amado mucho. Pues al que menos se perdona, menos ama. Luego dijo a la mujer: ¡Perdonados te son tus pecados! Y los convidados, comenzaron a decir interiormente: ¿Quién es éste, que también los pecados perdonan? Mas dijo a la mujer: ¡Tu fe te ha salvado; vete en paz!<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 136:1</em></span><br>\nBy the streams of Babylon we sat and wept when we remembered Sion."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 136:1</em></span><br>\nEn las márgenes de los ríos de Babilonia, allí nos sentábamos y nos poníamos a llorar, acordándonos de ti, Sion."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, our God, Who have especially commanded that these created things, which You have fashioned for the support of our weakness, should also be used as offerings dedicated to Your Name, grant we beseech You, that they may provide for us help in the present life and may be a pledge of life eternal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nProtect us, O Lord, who celebrate thy mysteries, that holding fast to divine things, we may serve thee with body and soul.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Señor, Dios nuestro, que te dignaste escoger como materia que había de consagrarse a tu nombre los mismos elementos precisamente que destinaste a ser alimento de nuestros débiles cuerpos, te rogamos que nos sirvan de ayuda en la vida presente y de sacramento para la eternidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nProtégenos, Señor, a quienes celebramos tus misterios, para que, apegados a las cosas divinas, te sirvamos en cuerpo y alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 118:49-50</em></span><br>\nRemember Your word to Your servant, O Lord, since You have given me hope. This is my comfort in my affliction."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 118:49-50</em></span><br>\nAcuérdate de la palabra dada a tu siervo, en la que me diste esperanza. Esto ha sido mi consuelo en la humillación."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay we receive with pure mind, O Lord, what we have taken by mouth, and as a gift in time, may it become for us a remedy for eternity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nWe beseech thee, O Lord, our God, that thou permit not those, to whom thou hast given a participation of divine things to be subjected to human dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nBe merciful to Your people, we beseech You, O Lord, that as they reject whatever displeases You, they may the more delight in Your commandments.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nLo que hemos recibido con la boca, Señor, recibámoslo con mente pura: y que este don temporal sea para nosotros remedio eterno.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nTe rogamos, Señor, Dios nuestro, que no permitas que quienes han recibido la participación de las cosas divinas queden sometidos a peligros humanos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nTe rogamos, Señor, seas propicio a tu pueblo; a fin de que, desechando lo que no le agrada, se deleite principalmente en la observancia de tus mandamientos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

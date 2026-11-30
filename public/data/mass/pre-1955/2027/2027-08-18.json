@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Quarta die infra Octavam S. Assumptionis",
-  "rank": "Semiduplex",
-  "note": "Commemoratio: S. Agapiti Martyris",
+  "rank": "",
+  "note": "Semiduplex Commemoratio: S. Agapiti Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Apoc 12:1</em></span><br>\nA great sign appeared in heaven: a woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars.<br>\n<span class=\"rubric\"><em>Ps 97:1</em></span><br>\nSing to the Lord a new song, for He has done wondrous deeds.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nA great sign appeared in heaven: a woman clothed with the sun, and the moon was under her feet, and upon her head a crown of twelve stars."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Apoc. 12:1</em></span><br>\nUna gran señal apareció en el cielo: Una mujer vestida de sol, la luna debajo de sus pies y en su cabeza una corona de doce estrellas.<br>\n<span class=\"rubric\"><em>Sal. 97:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Cantad al Señor un cántico nuevo, porque ha hecho maravillas.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nUna gran señal apareció en el cielo: Una mujer vestida de sol, la luna debajo de sus pies y en su cabeza una corona de doce estrellas."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, we beseech thee, forgive the transgressions of thy servants, and, forasmuch as by our own deeds we cannot please thee, may we find safety through the prayers of the Mother of thy Son and our Lord.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Agapitus, Martyr</em></span><br>\nMay Your Church rejoice, O God, trusting in the support of St. Agapitus, Your Martyr, and, by his glorious prayers, may she remain holy and fearlessly stand her ground.<br>\n<br>\n<span class=\"rubric\"><em>To the Holy Spirit</em></span><br>\nO God, unto Whom each heart is open, to Whom each desire speaks and from Whom no secret lies hidden, cleanse the thoughts of our hearts by the infusion of the Holy Spirit, that we may be found worthy to perfectly love and fittingly praise You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSuplicámoste, Señor, que perdones los pecados de tus siervos; y ya que no podemos agradarte con nuestras propias acciones, seamos salvos por la intercesión de la Madre de tu Hijo.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Agapito, Mártir</em></span><br>\nAlégrese tu Iglesia, oh Dios, confiada en los sufragios de tu santo Mártir Agapito y por sus gloriosas plegarias, permanezca devota y continúe segura.<br>\n<br>\n<span class=\"rubric\"><em>Al Espíritu Santo</em></span><br>\nOh Dios, ante quien todo corazón está abierto, a quien todo deseo habla y a quien ningún secreto se oculta, limpia los pensamientos de nuestros corazones con la infusión del Espíritu Santo, para que seamos hallados dignos de amarte perfectamente y de alabarte como es debido.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Judith<br>\n<span class=\"rubric\"><em>Judith 13:22-25; 13:15; 13:10</em></span><br>\nThe Lord has blessed you by His power, because by you He has brought our enemies to nought. Blessed are you, O daughter, by the Lord the Most High God, above all women upon the earth. Blessed be the Lord Who made heaven and earth, Who has directed you to the cutting off the head of the prince of our enemies, because He has so magnified your name this day, that your praise shall not depart out of the mouth of men, who shall be mindful of the power of the Lord forever; for you have not spared your life, by reason of the distress and tribulation of your people, but have prevented our ruin in the presence of our God. You are the glory of Jerusalem, you are the joy of Israel, you are the honor of our people.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de Judith<br>\n<span class=\"rubric\"><em>Judith 13:22-25; 13:15; 13:10</em></span><br>\nEl Señor, en su poder, te ha bendecido; pues, por ti ha aniquilado a nuestros enemigos. Bendita eres, hija mía, del Señor Dios excelso, sobre todas las mujeres de la tierra. Bendito sea el Señor, creador del cielo y de la tierra, que te ha guiado para herir la cabeza del jefe de nuestros enemigos. Él ha hecho tan célebre tu nombre, que no desaparecerá tu loor de labios de los hombres; recordarán por siempre el poder del Señor. No has temido exponer tu vida al ver las angustias y la tribulación de tu linaje, sino que nos has salvado de la ruina bajo la mirada de nuestro Dios. Tú eres la gloria de Jerusalén; tú el orgullo de nuestro pueblo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:11-12, 14</em></span><br>\nHear, O daughter, and see; turn your ear; for the King shall desire your beauty.<br>\n<span class=\"marker\"><em>℣.</em></span> All glorious is the King’s daughter as she enters; her raiment is threaded with spun gold. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> Mary is taken up into heaven: the choirs of the angels rejoice. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 44:11-12, 14</em></span><br>\nEscucha, hija; mira, presta oídos: porque el rey se ha prendado de tu hermosura.<br>\n<span class=\"marker\"><em>℣.</em></span> Revestida toda ella de gloria, penetra la hija del rey con su manto tejido en oro. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> María ha sido llevada al cielo; de ello se alegra el ejército de los ángeles. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 1:41-50</em></span><br>\nAt that time, Elizabeth was filled with the Holy Spirit, and cried out with a loud voice, saying, Blessed are you among women and blessed is the fruit of your womb! And how have I deserved that the Mother of my Lord should come to me? For behold, the moment that the sound of your greeting came to my ears, the babe in my womb leapt for joy. And blessed is she who has believed, because the things promised her by the Lord shall be accomplished. And Mary said, My soul magnifies the Lord, and my spirit rejoices in God my Saviour; because He has regarded the lowliness of His handmaid; for, behold, henceforth all generations shall call me blessed; because He Who is mighty has done great things for me, and holy is His name; and His mercy is from generation to generation on those who fear Him.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc. 1:41-50</em></span><br>\nEn aquel tiempo: Fue llena Isabel del Espíritu Santo y levantó la voz con gran clamor y dijo: Bendita tú entre las mujeres y bendito el fruto de tu vientre. ¿Y de dónde a mí este honor, que venga a mí la Madre de mi Señor? Porque he aquí que, al sonar la voz de tu salutación en mis oídos, ha dado el niño saltos de júbilo en mi seno. Dichosa tú que has creído en el cumplimiento de lo que se te ha dicho de parte del Señor. Y dijo María: Mi alma exalta al Señor y mi espíritu se regocija en Dios mi salvador, porque ha puesto sus ojos en la humildad de su sierva. He aquí que en adelante todas las generaciones me llamarán dichosa porque el Poderoso ha hecho en mi favor grandes cosas. Santo es su nombre y su misericordia se extiende sobre los que temen, de generación en generación.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Gen 3:15</em></span><br>\nI will put enmity between you and the Woman, between your seed and her seed."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Gen. 3:15</em></span><br>\nPondré enemistad entre ti y la mujer, y entre tu descendencia y su descendencia."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Subvéniat, Dómine, plebi tuæ Dei Genetrícis orátio: quam etsi pro conditióne carnis migrásse cognóscimus, in coelésti glória apud te pro nobis intercédere sentiámus.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Agapitus, Martyr</em></span><br>\nAccept, O Lord, the gifts we bring on his festival by whose spiritual protection we hope to be saved.<br>\n<br>\n<span class=\"rubric\"><em>To the Holy Spirit</em></span><br>\nSanctify the gifts offered unto You, O Lord, and cleanse our hearts by the illumination of the Holy Spirit.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "¡Oh Señor! Que la oración de la Madre de Dios, proteja a tu pueblo; y ya que salió de este mundo conforme a la condición de la carne mortal, haz que sintamos los efectos de su intercesión para contigo en la gloria celestial.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Agapito, Mártir</em></span><br>\nRecibe, Señor, los presentes que te traemos en la solemnidad de este santo, por cuyo patrocinio confiamos ser libertados.<br>\n<br>\n<span class=\"rubric\"><em>Al Espíritu Santo</em></span><br>\nSantifica los dones a Ti ofrecidos, Señor, y limpia nuestros corazones con la iluminación del Espíritu Santo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Blessed Virgin</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should praise and bless, and proclaim Thee, in the Feast of the Blessed Mary, ever-Virgin: Who also conceived Thine only-begotten Son by the overshadowing of the Holy Ghost, and the glory of her virginity still abiding, gave forth to the world the everlasting Light, Jesus Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Bienaventurada Virgen</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Y que os alabemos, bendigamos y aclamemos en la festividad de la bienaventurada siempre Virgen María. La cual concibió a vuestro Unigénito por obra del Espíritu Santo y, permaneciendo intacta la gloria de su virginidad, dio al mundo la luz eterna, Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 1:48-49</em></span><br>\nAll generations shall call me blessed; because He Who is mighty has done great things for me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc. 1:48-49</em></span><br>\nDichosa me llamarán todas las generaciones, porque ha hecho en mí grandes cosas el Poderoso."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMensæ coeléstis partícipes effécti, implorámus cleméntiam tuam, Dómine, Deus noster: ut, qui Assumptiónem Dei Genetrícis cólimus, a cunctis malis imminéntibus, ejus intercessióne, liberémur.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Agapitus, Martyr</em></span><br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by his intercession whose festival we celebrate.<br>\n<br>\n<span class=\"rubric\"><em>To the Holy Spirit</em></span><br>\nMay the infusion of the Holy Spirit cleanse our hearts, O Lord, and may He render them fruitful by sprinkling His dew deep within us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHabiendo participado de la Mesa celestial, imploramos tu bondad, oh Señor y Dios nuestro; a fin de que, al celebrar la Asunción de la Madre de Dios, por su intercesión, seamos libres de todos los males que nos amenazan.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Agapito, Mártir</em></span><br>\nSaciado has, Señor, a tu familia con los dones sagrados; te rogamos vigorices siempre nuestras fuerzas con la intercesión del santo que festejamos.<br>\n<br>\n<span class=\"rubric\"><em>Al Espíritu Santo</em></span><br>\nLimpie nuestros corazones, Señor, la infusión del Espíritu Santo, y fecúndelos rociando en lo íntimo su rocío.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

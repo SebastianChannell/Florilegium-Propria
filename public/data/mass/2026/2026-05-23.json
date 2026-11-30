@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Sabbato in Vigilia Pentecostes",
-  "rank": "I. classis",
-  "note": "",
+  "rank": "",
+  "note": "I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ez. 36:23-26.</em></span><br>\nWhen I prove My holiness through you, I will gather you from all the foreign lands; and I will sprinkle clean water upon you to cleanse you from all your impurities; and I will give you a new spirit, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 33:2.</em></span><br>\nI will bless the Lord at all times; His praise shall be ever in my mouth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nWhen I prove My holiness through you, I will gather you from all the foreign lands; and I will sprinkle clean water upon you to cleanse you from all your impurities; and I will give you a new spirit, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ez 36:23; 36:24; 36:25-26</em></span><br>\nCuando fuere santificado en vosotros, os recogeré de todos los países y derramaré sobre vosotros agua pura, y quedaréis purificados de todas vuestras inmundicias, y os daré un espíritu nuevo, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 33:2</em></span><br>\nAlabaré al Señor en todo tiempo; no cesarán mis labios de pronunciar sus alabanzas.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nCuando fuere santificado en vosotros, os recogeré de todos los países y derramaré sobre vosotros agua pura, y quedaréis purificados de todas vuestras inmundicias, y os daré un espíritu nuevo, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that the brightness of Your glory may shine upon us, and that the light of Your light may, through the enlightenment of the Holy Spirit, strengthen the minds of those who are reborn through Your grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, ¡oh Dios todopoderoso!, hagas que resplandezca sobre nosotros el fulgor de tu claridad; y que el brillo de tu luz confirme, con la infusión de tu Espíritu Santo, los corazones de los que, por tu gracia, han sido regenerados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -53,7 +65,11 @@
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 19:1-8.</em></span><br>\nIn those days, it was while Apollos was in Corinth that Paul, after passing through the upper districts, came to Ephesus and found certain disciples; and he said to them, Did you receive the Holy spirit when you became believers? But they said to him, We have not even heard that there is a Holy Spirit. And he said, How then were you baptized? They said, With John’s baptism. Then Paul said, John baptized the people with a baptism of repentance, telling them to believe in Him Who was to come after him, that is, in Jesus. On hearing this they were baptized in the name of the Lord Jesus; and when Paul laid his hands on them, the Holy Spirit came upon them, and they began to speak in tongues and to prophesy. There were about twelve men in all. Now for three months he used to go to the synagogue and speak confidently, holding discussions and trying to persuade them about the kingdom of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 19:1-8.</em></span><br>\nIn those days, it was while Apollos was in Corinth that Paul, after passing through the upper districts, came to Ephesus and found certain disciples; and he said to them, Did you receive the Holy Spirit when you became believers? But they said to him, We have not even heard that there is a Holy Spirit. And he said, How then were you baptized? They said, With John’s baptism. Then Paul said, John baptized the people with a baptism of repentance, telling them to believe in Him Who was to come after him, that is, in Jesus. On hearing this they were baptized in the name of the Lord Jesus; and when Paul laid his hands on them, the Holy Spirit came upon them, and they began to speak in tongues and to prophesy. There were about twelve men in all. Now for three months he used to go to the synagogue and speak confidently, holding discussions and trying to persuade them about the kingdom of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de los Hechos de los Apóstoles<br>\n<span class=\"rubric\"><em>Act 19:1-8</em></span><br>\nEn aquellos días: Estando Apolo en Corinto, pasó Pablo a Efeso, después de recorrer las provincias septentrionales de Asia. Y encontrando allí algunos discípulos, les preguntó: ¿Habéis recibido el Espíritu Santo al abrazar la fe? Ellos respondieron: Ni siquiera hemos oído si hay Espíritu Santo. Pues ¿con qué bautismo, les replicó, se os ha bautizado? Y ellos respondieron: Con el bautismo de Juan. Dijo entonces Pablo: Juan bautizó al pueblo con bautismo de penitencia, advirtiendo que creyesen en quien había de venir después de él, esto es, en Jesús. En oyendo esto, se bautizaron en el nombre del Señor Jesús. Y, habiéndoles impuesto Pablo las manos, bajó sobre ellos el Espíritu Santo, y hablaron varias lenguas y profetizaban. Eran entre todos como unos doce hombres. Pablo, entrando después en la sinagoga, predicó libremente por espacio de tres meses, disputando y convenciéndoles en lo tocante al reino de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "Alleluia.<br>\n<span class=\"rubric\"><em>Ps 106:1</em></span><br>\nGive thanks to the Lord, for He is good, for His kindness endures forever!<br>\n<span class=\"rubric\"><em>Ps. 116:1-2.</em></span><br>\nPraise the Lord, all you nations; glorify Him, all you peoples!<br>\n<span class=\"marker\"><em>℣.</em></span> For steadfast is His kindness toward us, and the fidelity of the Lord endures forever."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Aleluya.<br>\n<span class=\"rubric\"><em>Ps 106:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Alabad al Señor, porque es bueno; porque es eterna su misericordia.<br>\n<span class=\"rubric\"><em>Ps 116:1-2</em></span><br>\nAlabad al Señor todas las gentes; alabadle todos los pueblos.<br>\n<span class=\"marker\"><em>℣.</em></span> Porque se ha confirmado su misericordia sobre nosotros; y la fidelidad del Señor permanece eternamente."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 14:15-21.</em></span><br>\nAt that time, Jesus said to His disciples, If you love Me, keep My commandments. And I will ask the Father and He will give you another Advocate to dwell with you forever, the Spirit of truth Whom the world cannot receive, because it neither sees Him nor knows Him. But you shall know Him, because He will dwell with you, and be in you. I will not leave you orphans: I will come to you. Yet a little while and the world no longer sees Me. But you see Me, for I live and you shall live. In that day you will know that I am in My Father, and you in Me, and I in you. He who has My commandments and keeps them, he it is who loves Me. But he who loves Me will be loved by My Father, and I will love him and manifest Myself to him.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 14:15-21</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Si me amáis, observad mis mandamientos. Y yo rogaré al Padre, y os dará otro Defensor, para que esté con vosotros eternamente; es el Espíritu de verdad, a quien el mundo no puede recibir, porque no le ve, ni le conoce. Pero vosotros le conoceréis, porque morará con vosotros y estará dentro de vosotros. No os dejaré huérfanos; volveré a vosotros. Aún resta un poco de tiempo; después el mundo ya no me verá. Pero vosotros me veréis, porque yo vivo, y vosotros viviréis. Entonces conoceréis que estoy en mi Padre, y que vosotros estáis en mí, y yo en vosotros. Quien tiene mis mandamientos, y los observa, ése me ama. Y el que me ama, será amado de mi Padre; y yo también le amaré, y me manifestaré a él.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps. 103:30-31.</em></span><br>\nSend forth Your Spirit, and they shall be created, and You shall renew the face of the earth. May the glory of the Lord endure forever. Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 103:30-31</em></span><br>\nEnvía tu Espíritu, y serán creados, y renovarás la faz de la tierra. Sea gloria por siempre al Señor. Aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Hallow, we beseech You, O Lord, the gifts we offer, and cleanse our minds through the enlightenment of the Holy Spirit.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Santifica, Señor, te lo rogamos, los dones ofrecidos, y purifica nuestros corazones con la luz del Espíritu Santo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Spirit</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: through Christ our Lord. Who ascending above all in the heavens and sitting at Thy Right Hand, poured out the Holy Spirit upon the children of adoption. Wherefore the whole world doth rejoice with overflowing joy; and the heavenly Hosts also and the angelic Powers sing together the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Espíritu Santo</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo ylugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, por Cristo nuestro Señor. Quien, subiendo a los más alto de los cielos y sentándose a vuestra diestra, envió a los hijos de la adopción el Espíritu Santo que les había prometido. Por lo que los hombres, esparcidos por toda la redondez de la tierra, se regocijan con la más eterna efusión. Las Virtudes celestiales y las Potestades angélicas cantan el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 7:37-39.</em></span><br>\nOn the last day of the feast, Jesus said, He who believes in Me, from within him there shall flow rivers of living water. He said this, however, of the Spirit, Whom they who believed in Him were to receive, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 7:37-39</em></span><br>\nEn el último día de la fiesta decía Jesús: Del seno de quien crea en mí manarán ríos de agua viva. Esto lo dijo por el Espíritu, que habían de recibir los que creyesen en él, aleluya, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the inpouring of the Holy Spirit cleanse our hearts, O Lord, and make them fertile through the dew He sprinkles upon them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nPurifique nuestros corazones, ¡oh Señor!, la infusión del Espíritu Santo, y los fecunde penetrándolos con su divino rocío.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

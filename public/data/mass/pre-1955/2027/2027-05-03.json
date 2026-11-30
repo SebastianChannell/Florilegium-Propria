@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Inventione Sanctæ Crucis",
-  "rank": "Duplex II. classis",
-  "note": "Commemoratio ad Laudes & Matutinum: Feria Secunda in Rogationibus",
+  "rank": "",
+  "note": "Duplex II. classis Commemoratio ad Laudes & Matutinum: Feria Secunda in Rogationibus",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Gal 6:14</em></span><br>\nBut God forbid that I should glory, save in the cross of our Lord Jesus Christ; by whom the world is crucified to me, and I to the world, allelúja, allelúja.<br>\n<span class=\"rubric\"><em>Ps 66:2</em></span><br>\nMay God have mercy on us, and bless us: may he cause the light of his countenance to shine upon us, and may he have mercy on us.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBut God forbid that I should glory, save in the cross of our Lord Jesus Christ; by whom the world is crucified to me, and I to the world, allelúja, allelúja."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Gál. 6:14</em></span><br>\nA nosotros nos conviene gloriarnos en la Cruz de nuestro Señor Jesucristo, en quien está nuestra salud, vida y resurrección, por quien hemos sido salvados y liberados, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 66:2</em></span><br>\nDios se apiade de nosotros y nos bendiga; haga resplandecer sobre nosotros su rostro y nos mire compasivo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nA nosotros nos conviene gloriarnos en la Cruz de nuestro Señor Jesucristo, en quien está nuestra salud, vida y resurrección, por quien hemos sido salvados y liberados, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, Who didst cause that the Cross of our salvation should in most honourable wise be found again, and Who didst manifest thereby the marvellous efficacy of thy sufferings, mercifully grant that by the Ransom which Thou didst pay upon that tree of life we may finally attain unto life eternal .<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Rogation Monday</em></span><br>\nGrant, we beseech thee, O Almighty God, that we who in our tribulation are yet of good cheer because of thy loving-kindness, may find thee mighty to save from all dangers.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Alexander and Companions, Martyrs</em></span><br>\nGrant, we beseech You, almighty God, that we who commemorate the anniversary of the death of Your saints, Alexander, Eventius, Theodulus and Juvenal, may by their intercession be freed from all the evils that threaten us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO God, Who didst cause that the Cross of our salvation should in most honourable wise be found again, and Who didst manifest thereby the marvellous efficacy of thy sufferings, mercifully grant that by the Ransom which Thou didst pay upon that tree of life we may finally attain unto life eternal.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Rogation Monday</em></span><br>\nGrant, we beseech thee, O Almighty God, that we who in our tribulation are yet of good cheer because of thy loving-kindness, may find thee mighty to save from all dangers.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Alexander and Companions, Martyrs</em></span><br>\nGrant, we beseech You, almighty God, that we who commemorate the anniversary of the death of Your saints, Alexander, Eventius, Theodulus and Juvenal, may by their intercession be freed from all the evils that threaten us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que en la gloriosa Invención de la Cruz salvadora renovaste los prodigios de tu Pasión, concédenos alcanzar por el precio del madero de vida los sufragios de la vida eterna.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Lunes de Rogativas</em></span><br>\nTe suplicamos, oh Dios omnipotente, que los que en nuestra aflicción confiamos en tu misericordia, hallemos en tu protección defensa contra toda adversidad.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Alejandro I Papa, Evencio y Teódulo, Mártires, y Juvenal, Obispo Confesor</em></span><br>\nAl celebrar la entrada en la gloria de los santos Alejandro, Evencio, Teódulo y Juvenal, te pedimos, Dios todopoderoso por su intercesión, vernos libres de toda adversidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Philippians<br>\n<span class=\"rubric\"><em>Phil 2:5-11</em></span><br>\nBrothers: For let this mind be in you, which was also in Christ Jesus: Who being in the form of God, thought it not robbery to be equal with God: But emptied himself, taking the form of a servant, being made in the likeness of men, and in habit found as a man. He humbled himself, becoming obedient unto death, even to the death of the cross. For which cause God also hath exalted him, and hath given him a name which is above all names: That in the name of Jesus every knee should bow, of those that are in heaven, on earth, and under the earth: And that every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Filipenses<br>\n<span class=\"rubric\"><em>Fil 2:5-11</em></span><br>\nHermanos: Tened entre vosotros los mismos sentimientos que Cristo Jesús, el cual, siendo de condición divina, no retuvo como botín ser igual a Dios, sino que se despojó de sí mismo tomando condición de siervo, hecho semejante a los hombres, y en su porte hallado como hombre. Se humilló a sí mismo, hecho obediente hasta la muerte, y muerte de cruz. Por eso Dios lo exaltó y le otorgó un nombre sobre todo nombre, para que al nombre de Jesús toda rodilla se doble en el cielo, en la tierra y en el abismo, y toda lengua confiese que Jesucristo es Señor para gloria de Dios Padre.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -65,7 +81,7 @@
       },
       "english": {
         "label": "Alleluia.",
-        "html": "Allelúja, allelúja<br>\n<span class=\"rubric\"><em>Ps 95:10</em></span><br>\nSay ye among the Gentiles, the Lord hath reigned from the wood. Allelúja.<br>\n<span class=\"marker\"><em>℣.</em></span> Sweet woods, sweet nails, bearing a sweet weigth, which alone wast worthy to bear the King of heaven and the Lord. Allelúja."
+        "html": "Allelúja, allelúja<br>\n<span class=\"rubric\"><em>Ps 95:10</em></span><br>\nSay ye among the Gentiles, the Lord hath reigned from the wood. Allelúja.<br>\n<span class=\"marker\"><em>℣.</em></span> Sweet woods, sweet nails, bearing a sweet weight, which alone wast worthy to bear the King of heaven and the Lord. Allelúja."
       }
     },
     {
@@ -78,6 +94,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 3:1-15</em></span><br>\nIn that time: there was a man of the Pharisees, named Nicodemus, a ruler of the Jews. This man came to Jesus by night, and said to him: Rabbi, we know that thou art come a teacher from God; for no man can do these signs which thou dost, unless God be with him. Jesus answered, and said to him: Amen, amen I say to thee, unless a man be born again, he cannot see the kingdom of God. Nicodemus saith to him: How can a man be born when he is old? can he enter a second time into his mother's womb, and be born again? Jesus answered: Amen, amen I say to thee, unless a man be born again of water and the Holy Ghost, he cannot enter into the kingdom of God. That which is born of the flesh, is flesh; and that which is born of the Spirit, is spirit. Wonder not, that I said to thee, you must be born again. The Spirit breatheth where he will; and thou hearest his voice, but thou knowest not whence he cometh, and whither he goeth: so is every one that is born of the Spirit. Nicodemus answered, and said to him: How can these things be done? Jesus answered, and said to him: Art thou a master in Israel, and knowest not these things? Amen, amen I say to thee, that we speak what we know, and we testify what we have seen, and you receive not our testimony. If I have spoken to you earthly things, and you believe not; how will you believe, if I shall speak to you heavenly things? And no man hath ascended into heaven, but he that descended from heaven, the Son of man who is in heaven. And as Moses lifted up the serpent in the desert, so must the Son of man be lifted up: That whosoever believeth in him, may not perish; but may have life everlasting.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 3:1-15</em></span><br>\nEn aquel tiempo: Había entre los fariseos un hombre llamado Nicodemo, príncipe de los judíos. Este vino a Jesús de noche y le dijo: Rabí, sabemos que has venido de parte de Dios como maestro, porque nadie puede hacer estos signos que tú haces si Dios no está con él. Respondió Jesús y le dijo: En verdad, en verdad te digo, si uno no naciere de nuevo no puede ver el reino de Dios. Dícele Nicodemo: ¿Cómo puede un hombre nacer siendo viejo? ¿Acaso puede entrar de nuevo en el seno de su madre y renacer? Respondió Jesús: En verdad, en verdad te digo, si uno no naciere del agua y del Espíritu Santo no puede entrar en el reino de Dios. Lo nacido de la carne, carne es, y lo nacido del espíritu, espíritu es. No te admires de que te haya dicho: Es preciso que nazcáis de nuevo. El viento sopla donde quiere, y oyes su voz, mas no sabes de dónde viene ni adónde va; así es todo el que ha nacido del espíritu. Respondió Nicodemo y le dijo: ¿Cómo puede ser esto? Respondió Jesús y le dijo: Tú eres maestro en Israel, ¿e ignoras esto? En verdad, en verdad te digo que hablamos lo que sabemos y testificamos lo que hemos visto, y no recibís nuestro testimonio. Si os he hablado de cosas terrenas y no creéis, ¿cómo creeréis si os hablare de cosas celestiales? Y nadie subió al cielo sino el que bajó del cielo, el Hijo del hombre que está en el cielo. Y como Moisés levantó la serpiente en el desierto, así es preciso que sea levantado el Hijo del hombre, para que todo el que cree en Él no perezca sino que tenga vida eterna.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +110,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +126,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 117:16; 117:17</em></span><br>\nThe right hand of the Lord hath wrought strength: the right hand of the Lord hath exalted me: I shall not die, but live: and shall declare the works of the Lord, allelúja."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 117:16; 117:17</em></span><br>\nLa diestra del Señor hizo proezas, la diestra del Señor me exaltó; no moriré, sino que viviré y contaré las obras del Señor, aleluya."
       }
     },
     {
@@ -114,6 +142,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sacrifícium, Dómine, quod tibi immolámus, placátus inténde: ut ab omni nos éruat bellórum nequítia, et per vexíllum sanctæ Crucis Fílii tui, ad conteréndas potestátis advérsa? insídias, nos in tuæ protectiónis securitáte constítuat.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Rogation Monday</em></span><br>\nWe beseech thee, O Lord, that these offerings may both loosen the bonds of our wickedness and obtain for us the gift of mercy.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Alexander and Companions, Martyrs</em></span><br>\nMay a bountiful blessing, O Lord, descend upon these offerings and, through Your mercy, may it help to make us holy and to be joyful on the feast of the saints.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Mira propicio, Señor, el sacrificio que te inmolamos, para que nos libre de toda maldad de guerras y por el estandarte de la santa Cruz de tu Hijo nos establezca en la seguridad de tu protección para quebrantar las asechanzas del poder adverso.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Lunes de Rogativas</em></span><br>\nTe rogamos, Señor, que estos dones rompan los lazos de nuestras culpas, y nos alcancen la gracia de tu misericordia.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Alejandro I Papa, Evencio y Teódulo, Mártires, y Juvenal, Obispo Confesor</em></span><br>\nTe suplicamos, Señor, descienda sobre estas hostias una copiosa bendición que opere a la vez nuestra santificación por tu misericordia, y nos regocije con la solemnidad de tus santos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +158,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -137,7 +173,11 @@
       },
       "english": {
         "label": "Communio",
-        "html": "<br>\nBy the sign of cross deliver us from our enemies, O thou our God, allelúja."
+        "html": "<br>\nBy the sign of the cross deliver us from our enemies, O thou our God, allelúja."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<br>\nPor la señal de la Cruz líbranos de nuestros enemigos, Dios nuestro, aleluya."
       }
     },
     {
@@ -149,13 +189,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nRepléti alimónia coelésti et spiritáli poculo recreáti, quaesumus, omnípotens Deus: ut ab hoste malígno deféndas, quos per lignum sanctæ Crucis Fílii tui, arma justítiæ pro salúte mundi, triumpháre jussísti.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Rogation Monday</em></span><br>\nMercifully grant our prayers, we beseech thee, O Lord, that while we receive thy gifts in tribulation, we may be conforted, and so increase in thy love.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Alexander and Companions, Martyrs</em></span><br>\nWith our strength renewed from having shared in Your sacred gift, we beseech You, O Lord our God, that by the intercession of Your saints Alexander, Eventius, Theodulus, and Juvenal we may feel the benefit of the worship we are offering.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nRepléti alimónia coelésti et spiritáli poculo recreáti, quaesumus, omnípotens Deus: ut ab hoste malígno deféndas, quos per lignum sanctæ Crucis Fílii tui, arma justítiæ pro salúte mundi, triumpháre jussísti.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Rogation Monday</em></span><br>\nMercifully grant our prayers, we beseech thee, O Lord, that while we receive thy gifts in tribulation, we may be comforted, and so increase in thy love.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Alexander and Companions, Martyrs</em></span><br>\nWith our strength renewed from having shared in Your sacred gift, we beseech You, O Lord our God, that by the intercession of Your saints Alexander, Eventius, Theodulus, and Juvenal we may feel the benefit of the worship we are offering.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSaciados con el alimento celestial y recreados con el cáliz espiritual, te rogamos, Dios omnipotente, que defiendas del enemigo maligno a quienes mandaste triunfar por el madero de la santa Cruz de tu Hijo, armas de justicia para la salud del mundo.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Lunes de Rogativas</em></span><br>\nTe rogamos, Señor, acojas favorablemente nuestros votos, para que al recibir tus dones en la tribulación y vernos consolados, se acreciente en nosotros tu amor.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Alejandro I Papa, Evencio y Teódulo, Mártires, y Juvenal, Obispo Confesor</em></span><br>\nConfortados con la participación del don sagrado, te rogamos, Señor, Dios nuestro, que por la intercesión de tus santos Alejandro, Evencio, Teódulo y Juvenal, experimentemos todo el fruto de esta celebración.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

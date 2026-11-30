@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Praxedis Virginis",
-  "rank": "Simplex",
-  "note": "Scriptura: Feria tertia infra Hebdomadam VIII post Octavam Pentecostes",
+  "rank": "",
+  "note": "Simplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:46-47.</em></span><br>\nI will speak of Your decrees before kings without being ashamed. And I will delight in Your commands, which I love exceedingly.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI will speak of Your decrees before kings without being ashamed. And I will delight in Your commands, which I love exceedingly."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal 118:46-47,1</em></span><br>\nHablaré de tus prescripciones ante los reyes y no he de avergonzarme;<br>\npondré mis delicias en tus preceptos: yo los amo.<br>\n<span class=\"rubric\"><em>Sal 118:1</em></span><br>\nBienaventurados los que andan sin mancilla, los que caminan en la ley del señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nHablaré de tus prescripciones ante los reyes y no he de avergonzarme;<br>\npondré mis delicias en tus preceptos: yo los amo."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nHear us, O God, our Saviour, that as we are gladdened by the festival of blessed Praxedes thy virgin, so we may learn from it piety and devotion.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and gloriosus ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, who thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nHear us, O God, our Saviour, that as we are gladdened by the festival of blessed Praxedes thy virgin, so we may learn from it piety and devotion.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and glorious ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, whom thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nÓyenos, ¡oh Dios Salvador uestro, para que, así como nos alegra la festividad de tu santa virgen Práxedes, nos conquiste su santo y fervoroso amor.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nDefiéndenos de todos los peligros de alma y cuerpo, te rogamos, Señor, y por intercesión de la bienaventurada y gloriosa siempre Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, concédenos con bondad la salud y la paz, para que, superadas todas las adversidades y errores, tu Iglesia te sirva con seguridad y libertad.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa (o a voluntad)</em></span><br>\nOh Dios, pastor y guía de todos los fieles, mira con bondad a tu siervo León, a quien quisiste poner al frente de tu Iglesia como pastor supremo; concédele, te rogamos, aprovechar con la palabra y el ejemplo a quienes gobierna, para que junto con el rebaño a él encomendado alcance la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "A reading from the Epistle of blessed Paul the Apostle to the Corinthians.<br>\n<span class=\"rubric\"><em>1 Cor 7:25-34</em></span><br>\nBrethren: Now concerning virgins, I have no commandment of the Lord; but I give counsel, as having obtained mercy of the Lord, to be faithful. I think therefore that this is good for the present necessity, that it is good for a man so to be. Art thou bound to a wife? seek not to be loosed. Art thou loosed from a wife? seek not a wife. But if thou take a wife, thou hast not sinned. And if a virgin marry, she hath not sinned: nevertheless, such shall have tribulation of the flesh. But I spare you. This therefore I say, brethren; the time is short; it remaineth, that they also who have wives, be as if they had none; And they that weep, as though they wept not; and they that rejoice, as if they rejoiced not; and they that buy, as though they possessed not; And they that use this world, as if they used it not: for the fashion of this world passeth away. But I would have you to be without solicitude. He that is without a wife, is solicitous for the things that belong to the Lord, how he may please God. But he that is with a wife, is solicitous for the things of the world, how he may please his wife: and he is divided. And the unmarried woman and the virgin thinketh on the things of the Lord, that she may be holy both in body and in spirit: in Christ Jesus our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera Epístola del Apóstol San Pablo a los Corintios.<br>\n<span class=\"rubric\"><em>1 Cor 7:25-34</em></span><br>\nAcerca de las vírgenes, no tengo precepto del Señor; pero doy mi consejo, como quien, por la misericordia de Dios, es digno de confianza. Juzgo, pues, ser esto bueno por razón de las dificultades presentes; sí, es el estado que a todos conviene. ¿Estás ligado a una mujer? No busques ser desligado. ¿No estás ligado a una mujer? No busques mujer. Si, con todo, te casas, no pecas, y si una doncella se casa, tampoco peca. Pero estos tales sufrirán tribulación en su carne. Y yo desearía ahorrárosla. Os lo digo, hermanos: el tiempo es corto; y así, los que tienen mujer, vivan como si no la tuviesen; y los que lloran, como si no llorasen; y los que huelgan, como si no holgasen; y los que hacen compras, como si no poseyesen; y los que usan del mundo como si no usasen; porque pasa la figura de este mundo. Yo desearía veros libres de cuidados. El soltero, anda solícito de las cosas del Señor, de cómo le agradará. Pero el casado se afana en las cosas del mundo, y como agradará a la mujer; y así, está dividido. La mujer no casada, como la doncella, piensa en las cosas de Dios, trata de ser santa de cuerpo y alma, en Jesucristo Señor nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:8</em></span><br>\nYou love justice and hate wickedness.<br>\n<span class=\"marker\"><em>℣.</em></span> Therefore God, your God, has anointed you with the oil of gladness. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 44:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> In your splendor and your beauty ride on triumphant, and reign. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 44:8</em></span><br>\nHas amado la justicia y odiado la iniquidad.<br>\n<span class=\"marker\"><em>℣.</em></span> Dios, el Dios tuyo, te ha ungido con óleo de alegria. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 44:3</em></span><br>\nLa gracia ha sido derramada en tus labios; por eso te ha bendecido Dios para siempre. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 13:44-52.</em></span><br>\nAt that time, Jesus spoke this parable to His disciples: The kingdom of heaven is like a treasure hidden in a field; he who finds it hides it, and in his joy goes and sells all that he has and buys that field. Again, the kingdom of heaven is like a merchant in search of fine pearls. When he finds a single pearl of great price, he goes and sells all that he has and buys it. Again, the kingdom of heaven is like a net cast into the sea that gathered in fish of every kind. When it was filled, they hauled it out, and sitting down on the beach, they gathered the good fish into vessels, but threw away the bad. So will it be at the end of the world. The angels will go out and separate the wicked from among the just, and will cast them into the furnace of fire, where there will be the weeping, and the gnashing of teeth. Have you understood all these things? They said to Him, Yes. And He said to them, So then, every Scribe instructed in the kingdom of heaven is like a householder who brings forth from his storeroom things new and old.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 13:44-52</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos esta parábola: El reino de los cielos se parece a un tesoro escondido en el campo: el que lo encuentra, lo vuelve a esconder y, lleno de alegría, va a vender todo lo que tiene y compra el campo. El reino de los cielos se parece también a un comerciante de perlas finas, que al encontrar una de gran valor se va a vender todo lo que tiene y la compra. El reino de los cielos se parece también a la red que echan en el mar y recoge toda clase de peces: cuando está llena, la arrastran a la orilla, se sientan y reúnen los buenos en cestos y los malos los tiran. Lo mismo sucederá al final de los tiempos: saldrán los ángeles, separarán a los malos de los buenos y los echarán al horno de fuego. Allí será el llanto y el rechinar de dientes. ¿Habéis entendido todo esto?». Ellos le responden: «Sí». Él les dijo: «Pues bien, un escriba que se ha hecho discípulo del reino de los cielos es como un padre de familia que va sacando de su tesoro lo nuevo y lo antiguo».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:3</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever, and for ages of ages."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm 44:3</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the service of thy holy people be acceptable to Thee, O Lord, and honorable to thy saints, through whose merits we know that we have received help in trouble.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nHear us, O God, our salvation that through the power of this Sacrament thou mayest defend us from all enemies of soul and body and bestow upon us grace here and glory hereafter.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nLook down favorably, O Lord, we beseech thee, upon the gifts we have offered: and let thy constant protection direct thy servant Leo, whom thou hast chosen to be the chief pastor of the Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Séate acepta, Señor, la ofrenda que para honrar a tus santos te hace el pueblo fiel, a sabiendas de que debe a sus méritos el auxilio recibido en las pruebas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nEscúchanos, oh Dios, salvación nuestra, para que por la virtud de este Sacramento nos defiendas de todos los enemigos de alma y cuerpo, y nos otorgues la gracia en el presente y la gloria en el futuro.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa (o a voluntad)</em></span><br>\nMira con favor, Señor, te rogamos, los dones que te hemos ofrecido, y dirige con tu constante protección a tu siervo León, a quien elegiste como pastor supremo de la Iglesia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 13:45-46</em></span><br>\nThe kingdom of heaven is like a merchant in search of fine pearls. When he finds a single pearl of great price, he goes and sells all that he has and buys it."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Matt 13:45-46</em></span><br>\nSemejante es el reino de los cielos a un mercader que anda en busca de perlas finas; habiendo hallado una de gran valor, da todos sus bienes para comprarla."
       }
     },
     {
@@ -149,13 +193,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech theee: and may thy servant Leo, whom thou has chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech thee: and may thy servant Leo, whom thou hast chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nLímpienos y protéjanos, te rogamos, Señor, la ofrenda de este divino Sacramento, y por intercesión de la Santísima Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, nos purifique de todo pecado y nos libre de toda adversidad.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa (o a voluntad)</em></span><br>\nProtéjanos la recepción de este divino Sacramento, te rogamos, Señor, y que tu siervo León, a quien elegiste como pastor supremo de tu Iglesia, junto con el rebaño a él encomendado, obtenga siempre de él protección y ayuda.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

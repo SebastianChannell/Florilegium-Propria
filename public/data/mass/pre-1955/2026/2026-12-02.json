@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Bibianæ Virginis et Martyris",
-  "rank": "Semiduplex",
-  "note": "Commemoratio: Feria IV infra Hebdomadam I Adventus",
+  "rank": "",
+  "note": "Semiduplex Commemoratio: Feria IV infra Hebdomadam I Adventus",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:95-96.</em></span><br>\nSinners wait to destroy me, but I pay heed to Your decrees, O Lord. I see that all fulfillment has its limits; broad indeed is Your command.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nSinners wait to destroy me, but I pay heed to Your decrees, O Lord. I see that all fulfillment has its limits; broad indeed is Your command."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 118:95-96</em></span><br>\nMe acechan los pecadores para perderme; pero yo, Señor, estoy atento a tus preceptos; he visto lo limitado de toda perfección, mas es muy anchuroso tu mandato.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nDichosos los que, puros en sus sendas caminan en la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nMe acechan los pecadores para perderme; pero yo, Señor, estoy atento a tus preceptos; he visto lo limitado de toda perfección, mas es muy anchuroso tu mandato."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, giver of all good gifts, You Who in Your servant, Bibiana, joined the flower of virginity with the palm of martyrdom, by her intercession unite our hearts to You in charity so that, saved from all dangers we may obtain the rewards of eternal life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the First Week of Advent</em></span><br>\nPut forth Your power, O Lord, we beseech You, and come, that with You as our protector we may be rescued from the impending danger of our sins; and with You as our deliverer, may we obtain our salvation.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria Advent</em></span><br>\nO God, Who, by the message of an Angel, willed to take flesh in the womb of the Blessed Virgin Mary, grant that we, your suppliants, who believe her to be truly the Mother of God, may be helped by her intercession with You.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, dador de todo bien, que en tu santa virgen Bibiana juntaste la palma del martirio con la flor de la virginidad, por tu intercesión une a ti nuestras almas mediante la caridad, para que, apartados los peligros, consigamos el premio eterno.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Miércoles en la semana I de Adviento</em></span><br>\nDespierta, Señor, tu potencia y ven; para que con tu protección merezcamos ser libres de los peligros que nos amenazan por nuestros pecados, y ser salvos con tu gracia.<br>\n<br>\n<span class=\"rubric\"><em>De Santa María en Adviento</em></span><br>\nOh Dios, que por el mensaje de un Ángel quisiste tomar carne en el seno de la Santísima Virgen María, concede que nosotros, tus suplicantes, que creemos que ella es verdaderamente la Madre de Dios, seamos ayudados por su intercesión ante Ti.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 51:13-17.</em></span><br>\nO Lord, my God, You have exalted my dwelling place upon the earth, and I have prayed for death to pass away. I called upon the Lord, the Father of my Lord, that He would not abandon me in the day of my trouble, and in the time of the proud without help. I will ever praise Your name, and will praise it with thanksgiving; and my prayer was heard. And You saved me from destruction, and delivered me from the evil time. For this reason I thank You and I praise You, O Lord, our God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Del Libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Sir 51:13-17</em></span><br>\nSeñor Dios mío, tú me has levantado una morada sobre la tierra; yo te he suplicado cuando la muerte se aproximaba. He invocado al Señor, Padre de mi Señor, para que no me desamparase en el tiempo de la tribulación, sin ayuda en el tiempo de los soberbios. Celebraré sin cesar tu nombre y lo glorificaré en mis alabanzas; mi oración ha sido escuchada y me has salvado de la ruina y me has librado de los días malos. Por eso te glorificaré y cantaré alabanzas, Señor y Dios nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 45:6, 5</em></span><br>\nGod will help her with His countenance. God is in her midst; she shall not be disturbed.<br>\n<span class=\"marker\"><em>℣.</em></span> There is a stream whose runlets gladden the city of God; the Most High has sanctified His dwelling. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> This is a wise virgin, and one of the number of the prudent. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 45:6; 45:5</em></span><br>\nCon una mirada viene Dios en su ayuda; Dios está en ella y no podrá vacilar.<br>\n<span class=\"marker\"><em>℣.</em></span> Un río caudaloso alegra con sus aguas la ciudad de Dios; el santuario en que habita el Altísimo.<br>\nAleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Ésta es una virgen discreta; es una de las vírgenes prudentes. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 13:44-52.</em></span><br>\nAt that time, Jesus spoke this parable to His disciples: The kingdom of heaven is like a treasure hidden in a field; he who finds it hides it, and in his joy goes and sells all that he has and buys that field. Again, the kingdom of heaven is like a merchant in search of fine pearls. When he finds a single pearl of great price, he goes and sells all that he has and buys it. Again, the kingdom of heaven is like a net cast into the sea that gathered in fish of every kind. When it was filled, they hauled it out, and sitting down on the beach, they gathered the good fish into vessels, but threw away the bad. So will it be at the end of the world. The angels will go out and separate the wicked from among the just, and will cast them into the furnace of fire, where there will be the weeping, and the gnashing of teeth. Have you understood all these things? They said to Him, Yes. And He said to them, So then, every Scribe instructed in the kingdom of heaven is like a householder who brings forth from his storeroom things new and old.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 13:44-52</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos esta parábola: El reino de los cielos se parece a un tesoro escondido en el campo: el que lo encuentra, lo vuelve a esconder y, lleno de alegría, va a vender todo lo que tiene y compra el campo. El reino de los cielos se parece también a un comerciante de perlas finas, que al encontrar una de gran valor se va a vender todo lo que tiene y la compra. El reino de los cielos se parece también a la red que echan en el mar y recoge toda clase de peces: cuando está llena, la arrastran a la orilla, se sientan y reúnen los buenos en cestos y los malos los tiran. Lo mismo sucederá al final de los tiempos: saldrán los ángeles, separarán a los malos de los buenos y los echarán al horno de fuego. Allí será el llanto y el rechinar de dientes. ¿Habéis entendido todo esto?». Ellos le responden: «Sí». Él les dijo: «Pues bien, un escriba que se ha hecho discípulo del reino de los cielos es como un padre de familia que va sacando de su tesoro lo nuevo y lo antiguo».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:3</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever, and for ages of ages."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm 44:3</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre."
       }
     },
     {
@@ -113,7 +145,11 @@
       },
       "english": {
         "label": "Secreta",
-        "html": "Graciously accept the sacrificial gifts offered You, O Lord, through the merits of blessed Bibiana, Your Virgin and Martyr, and grant they may prove an unfailing aid for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the First Week of Advent</em></span><br>\nMay these offerings, O Lord, cleanse us by their mighty power and thus make us come purer before You Who are their author.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria Adveny</em></span><br>\nThrough Your mercy, O Lord, and by the intercession of blessed Mary, ever Virgin, the Mother of Your only-begotten Son, may this offering profit us for prosperity and peace, now and forevermore.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Graciously accept the sacrificial gifts offered You, O Lord, through the merits of blessed Bibiana, Your Virgin and Martyr, and grant they may prove an unfailing aid for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the First Week of Advent</em></span><br>\nMay these offerings, O Lord, cleanse us by their mighty power and thus make us come purer before You Who are their author.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria Advent</em></span><br>\nThrough Your mercy, O Lord, and by the intercession of blessed Mary, ever Virgin, the Mother of Your only-begotten Son, may this offering profit us for prosperity and peace, now and forevermore.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, benigno, este sacrificio consagrado por los méritos de tu santa virgen y mártir Bibiana, y concédenos nos ayude a conseguir la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Miércoles en la semana I de Adviento</em></span><br>\nQue estos sagrados misterios, a nosotros, purificados por poderosa virtud, nos hagan llegar más puros, Señor, a ti, que eres su principio.<br>\n<br>\n<span class=\"rubric\"><em>De Santa María en Adviento</em></span><br>\nPor tu misericordia, Señor, y por la intercesión de la bienaventurada María, siempre Virgen, Madre de tu Hijo unigénito, aproveche esta ofrenda para nuestra prosperidad y paz, ahora y por siempre.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -121,11 +157,15 @@
       "kind": "preface",
       "latin": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>de Adventu</em></span><br>\nVere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: per Christum Dóminum nostrum. Quem pérdito hóminum géneri Salvatórem miséricors et fidélis promisísti: cujus véritas instrúeret ínscios, sánctitas justificáret ímpios, virtus adiuváret infírmos. Dum ergo prope est ut véniat quem missúrus es, et dies affúlget liberatiónis nostræ, in hac promissiónum tuárum fide, piis gáudiis exsultámus. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus, cumque omni milítia cœléstis exércitus, hymnum glóriæ tuæ cánimus, sine fine dicéntes:"
+        "html": "<span class=\"rubric\"><em>Communis</em></span><br>\nVere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: per Christum, Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes ac beáta Séraphim sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti jubeas, deprecámur, súpplici confessione dicéntes:"
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Advent</em></span><br>\nIt is truly fitting and proper, right and profitable to salvation, that we should at all times and in all places give thanks to You, Lord, holy Father, Almighty and everlasting God, through Christ our Lord. For You have promised Him, O faithful and merciful One, as a Saviour for the lost human race; so that His truth might instruct the ignorant, His holiness might sanctify sinners, and His power might strengthen the weak. Since, therefore, the time of His coming is near, and the day of our liberation is dawning, we trust in Your promises and exult with joyous love. And, therefore, with Angels and Archangels, with Thrones and Dominations, and with the whole host of the heavenly army, we sing a hymn to Your glory, saying without ceasing:"
+        "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 118:121-122; 118:128</em></span><br>\nI have fulfilled just ordinances, O Lord; let not the proud oppress me. For in all Your precepts I go forward; every false way I hate."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Salm. 118:121,122,128</em></span><br>\nHe practicado la rectitud y la justicia; que no me opriman, Señor, los soberbios; he procedido según todos tus preceptos y aborrezco todo camino de maldad."
       }
     },
     {
@@ -149,13 +193,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nWe who have been refreshed by the richness of Your divine sacrament beseech You, O Lord our God, that through the intercession of blessed Bibiana, Your Virgin and Martyr, we may forevermore abide in its participation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the First Week of Advent</em></span><br>\nMay we receive Your mercy, O Lord, in the midst of Your temple, and thus prepare with due observance for the coming festal season of our redemption.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria Advent</em></span><br>\nMay this Communion, O Lord, cleanse us of sin, and by the intercession of the Blessed Virgin Mary, the Mother of God, may it make us sharers of heavenly healing.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nWe who have been refreshed by the richness of Your divine sacrament beseech You, O Lord our God, that through the intercession of blessed Bibiana, Your Virgin and Martyr, we may forevermore abide in its participation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the First Week of Advent</em></span><br>\nMay we receive Your mercy, O Lord, in the midst of Your temple, and thus prepare with due observance for the coming festal season of our redemption.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria Advent</em></span><br>\nPour forth, we beseech thee, O Lord, thy grace into our hearts: that as we have known the incarnation of thy Son Jesus Christ by the message of an Angel, so too by his Cross and passion may we be brought to the glory of his resurrection.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSaciados con la abundancia del don divino, te rogamos, ¡oh Señor Dios nuestro!, que por la intercesión de tu santa virgen y mártir Bibiana hallemos siempre la vida recibiéndolo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Miércoles en la semana I de Adviento</em></span><br>\nRecibamos, Señor, tu misericordia en medio de tu templo, para que preparemos con los debidos honores la solemnidad venidera de nuestra redención.<br>\n<br>\n<span class=\"rubric\"><em>De Santa María en Adviento</em></span><br>\nLímpienos de pecado esta Comunión, Señor, y por la intercesión de la Santísima Virgen María, Madre de Dios, háganos partícipes de la curación celestial.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

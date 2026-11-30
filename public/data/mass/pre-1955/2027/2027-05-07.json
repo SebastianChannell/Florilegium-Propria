@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Stanislai Episcopi et Martyris",
-  "rank": "Duplex",
-  "note": "Commemoratio: Feria VI infra Octavam Ascensionis",
+  "rank": "",
+  "note": "Duplex Commemoratio: Feria VI infra Octavam Ascensionis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 63:3</em></span><br>\nThou hast protected me from the assembly of the malignant, alleluia; from the multitude of the workers of iniquity, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 63:2</em></span><br>\nHear, O God, my prayer, when I make supplication to thee: deliver my soul from the fear of the enemy.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThou hast protected me from the assembly of the malignant, alleluia; from the multitude of the workers of iniquity, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 63:3</em></span><br>\nMe has librado, ¡oh Dios!, de la conspiración de los malvados, aleluya; de las maquinaciones de los que obran la iniquidad, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 63:2</em></span><br>\nEscucha, Dios mío, la voz de mi gemido; guarda mi vida del terror del enemigo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nMe has librado, ¡oh Dios!, de la conspiración de los malvados, aleluya; de las maquinaciones de los que obran la iniquidad, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, in defense of Whose honor Stanislaus, the glorious Bishop, died by the swords of wicked men, grant, we beseech You, that all who seek his help may obtain salvation as a result of his prayers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Friday within the Octave of the Ascension</em></span><br>\nGrant, we beseech thee, Almighty God, that like as we do believe thine Only-Begotten Son our Saviour to have this day ascended into the heavens, so we may also in heart and mind thither ascend, and with Him continually dwell.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, por cuyo honor el glorioso Pontífice Estanislao sucumbió bajo la espada de los impíos: te suplicamos que todos los que invocan su auxilio, consigan el saludable efecto de su plegaria.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Viernes dentro de la Octava de la Ascensión</em></span><br>\nConcédenos, te rogamos, oh Dios omnipotente, que, pues creemos que en este día subió al cielo tu Unigénito y Redentor nuestro, habitemos también nosotros en el cielo con Él en espíritu.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 5:1-5</em></span><br>\nThen shall the just stand with great constancy against those that have afflicted them, and taken away their labours. These seeing it, shall be troubled with terrible fear, and shall be amazed at the suddenness of their unexpected salvation. Saying within themselves, repenting, and groaning for anguish of spirit: These are they, whom we had some time in derision, and for a parable of reproach. We fools esteemed their life madness, and their end without honour. Behold how they are numbered among the children of God, and their lot is among the saints.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sap 5:1-5</em></span><br>\nEntonces los justos, con gran seguridad, se tendrán en pie frente a aquéllos que los han oprimido y han despreciado sus sufrimientos. Al verlos, se turbarán con terrible miedo, asombrados de su inesperada salud, desengañados y gimiendo por la angustia de su espíritu, se dirán entre ellos: Estos son los que en otro tiempo fueron el blanco de nuestros escarnios, a quienes ultrajamos con nuestros sarcasmos. ¡Insensatos! Creímos que su vida era una necedad, y su muerte una ignominia. ¿Cómo están ahora entre los hijos de Dios? ¿Cómo participan de la herencia de los santos?<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -78,6 +94,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 15:1-7</em></span><br>\nIn that time, Jesus said to his disciples: I am the true vine; and my Father is the husbandman. Every branch in me, that beareth not fruit, he will take away: and every one that beareth fruit, he will purge it, that it may bring forth more fruit. Now you are clean by reason of the word, which I have spoken to you. Abide in me, and I in you. As the branch cannot bear fruit of itself, unless it abide in the vine, so neither can you, unless you abide in me. I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing. If any one abide not in me, he shall be cast forth as a branch, and shall wither, and they shall gather him up, and cast him into the fire, and he burneth. If you abide in me, and my words abide in you, you shall ask whatever you will, and it shall be done unto you.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 15:1-7</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Yo soy la vid verdadera, y mi Padre es el labrador. Todo sarmiento que en mí no lleve fruto, lo corta; y todo el que da fruto, lo poda para que dé fruto más copioso. Ya vosotros estáis limpios, gracias a la palabra que os he anunciado. Permaneced en mí, como yo en vosotros. Como el sarmiento no puede de suyo producir fruto no estando adherido a la vid, así tampoco vosotros, si no permanecéis en mí. Yo soy la vid, vosotros los sarmientos; quien permanece en mí y yo en él, ése da mucho fruto, porque sin mí nada podéis hacer. El que no permanece en mí, es echado fuera como sarmiento y se seca, y lo cogen y lo arrojan al fuego, y arde. Si permanecéis en mí, y mis palabras permanecen en vosotros, pediréis lo que queráis y lo conseguiréis.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +110,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +126,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:6</em></span><br>\nThe heavens shall confess thy wonders, O Lord: and thy truth in the church of the saints, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:6</em></span><br>\nLos cielos, Señor, celebran tus maravillas y tu verdad la asamblea de los santos, aleluya, aleluya."
       }
     },
     {
@@ -114,6 +142,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sanctify the offerings dedicated to You, O Lord, and through the intercession of blessed Stanislaus, Your Martyr and Bishop, look upon us with mercy because of them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Friday within the Octave of the Ascension</em></span><br>\nReceive, O Lord, the gifts which we offer for the glorious Ascension of thy Son, and mercifully grant that we may be delivered from present dangers and attain eternal life.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Acoge, Señor, benignamente, los dones que gozosos te ofrecemos, y concédenos por intercesión del bienaventurado Estanislao, que tu Iglesia se regocije en la integridad de la fe, y goce siempre de tiempos bonancibles.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Viernes dentro de la Octava de la Ascensión</em></span><br>\nRecibe, Señor, los dones que te ofrecemos por la gloriosa Ascensión de tu Hijo; y concede propicio que seamos libres de los peligros presentes, y lleguemos a la vida eterna.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +158,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Ascension</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: through Christ our Lord. Who, after His Resurrection, appeared openly to all His disciples, and, while they looked on, was taken up into heaven, that He might grant unto us to be sharers in His own divinity. And therefore, with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Ascensión</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, por Cristo nuestro Señor. el cual, después de su resurrección, se apareció manifiestamente a todos sus discípulos, y subió al Cielo en su presencia, para concedernos ser partícipes de su Divinidad. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +174,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 63:11.</em></span><br>\nThe just shall rejoice in the Lord, and shall hope in him: and all the upright in heart shall be praised, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 63:11</em></span><br>\nEl justo pondrá su gozo y su confianza en el Señor; se alegrarán todos los rectos de corazón, aleluya, aleluya."
       }
     },
     {
@@ -150,12 +190,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay this Communion, O Lord, cleanse us of sin, and through the intercession of blessed Stanislaus, Your Martyr and Bishop, may it make us sharers of heavenly healing.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Friday within the Octave of the Ascension</em></span><br>\nGrant us, we beseech thee, almighty and merciful God, that what we have taken and received in visible mysteries, may profit us by its invisible effects.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nQue esta comunión, Señor, nos limpie de pecado, y, por la intercesión del bienaventurado Estanislao, Mártir tuyo y Pontífice, nos haga partícipes del celestial remedio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Viernes dentro de la Octava de la Ascensión</em></span><br>\nConcédenos, te rogamos, oh Dios omnipotente y misericordioso, experimentar el efecto invisible de los misterios visibles que acabamos de recibir.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

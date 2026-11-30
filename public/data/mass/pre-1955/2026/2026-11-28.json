@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Vigilia S. Andreæ Apostoli",
-  "rank": "Simplex",
-  "note": "Scriptura: Sabbato infra Hebdomadam XXIV post Octavam Pentecostes V. Novembris",
+  "rank": "",
+  "note": "Simplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Matt 4:18; 4:19</em></span><br>\nDóminus secus mare Galilǽæ vidit duos fratres, Petrum et Andréam, et vocávit eos: Veníte post me: fáciam vos fíeri piscatóres hóminum.<br>\n<span class=\"rubric\"><em>Ps 18:2.</em></span><br>\nCœli enárrant glóriam Dei: et ópera mánuum ejus annúntiat firmaméntum.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nDóminus secus mare Galilǽæ vidit duos fratres, Petrum et Andréam, et vocávit eos: Veníte post me: fáciam vos fíeri piscatóres hóminum."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Matt 4:18; 4:19</em></span><br>\nEl Señor, junto al mar de Galilea, vio a dos hermanos, Pedro y Andrés, y los llamó: Venid en pos de mí, y os haré pescadores de hombres.<br>\n<span class=\"rubric\"><em>Ps 18:2.</em></span><br>\nLos cielos narran la gloria de Dios, y el firmamento anuncia las obras de sus manos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor, junto al mar de Galilea, vio a dos hermanos, Pedro y Andrés, y los llamó: Venid en pos de mí, y os haré pescadores de hombres."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nGrant, we beseech thee, O Almighty God, that the worshipful Feast of thy blessed Apostle, Andrew on the eve whereof we now stand, may avail us to the increase both of godliness toward thee, and of health to our own souls.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and gloriosus ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria (or any other)</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nGrant, we beseech thee, O Almighty God, that the worshipful Feast of thy blessed Apostle, Andrew on the eve whereof we now stand, may avail us to the increase both of godliness toward thee, and of health to our own souls.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and glorious ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria (or any other)</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, omnipotente Dios, que el bienaventurado Apóstol Andrés, cuya festividad prevenimos, implore tu auxilio en favor nuestro, de suerte que, libres de nuestras culpas, también nos veamos exentos de todos los peligros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nDefiéndenos de todos los peligros de alma y cuerpo, te rogamos, Señor, y por intercesión de la bienaventurada y gloriosa siempre Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, concédenos con bondad la salud y la paz, para que, superadas todas las adversidades y errores, tu Iglesia te sirva con seguridad y libertad.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria (o a voluntad)</em></span><br>\nTe suplicamos ¡Oh Señor y Dios nuestro! concedas a los que somos tus siervos, que gocemos de perpetua salud en el alma y en el cuerpo; y que por la gloriosa intercesión de la bienaventurada siempre Virgen María, nos veamos libres de las tristezas de la vida presente, y disfrutemos de las alegrías de la eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 44:25-27; 45:2-4; 45:6-9</em></span><br>\nThe Lord gave him the blessing of all nations, and confirmed his covenant upon the head of Jacob. He acknowledged him in his blessings, and gave him an inheritance, and divided him his portion in twelve tribes. And he preserved for him men of mercy, that found grace in the eyes of all flesh. He made him like the saints in glory, and magnified him in the fear of his enemies, and with his words he made prodigies to cease. He glorified him in the sight of kings, and gave him commandments in the sight of his people, and shewed him his glory. He sanctified him in his faith, and meekness, and chose him out of all flesh. And he gave him commandments before his face, and a law of life and instruction, that he might teach Jacob his covenant, and Israel his judgments. He exalted Aaron his brother, and like to himself of the tribe of Levi: He made an everlasting covenant with him, and gave him the priesthood of the nation, and made him blessed in glory, And he girded him about with a glorious girdle, and clothed him with a robe of glory, and crowned him with majestic attire.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 44:25-27; 45:2-4; 45:6-9</em></span><br>\nLa bendición del Señor sobre la cabeza del justo. Por eso le dio el Señor la heredad, y le repartió su parte entre las doce tribus: y halló gracia ante toda carne. Y lo engrandeció con el temor de sus enemigos, y con sus palabras hizo cesar los prodigios. Lo glorificó en presencia de los reyes, le dio mandatos ante su pueblo, y le mostró su gloria. En su fe y mansedumbre lo santificó, y lo eligió de entre toda carne. Y le dio ante sí preceptos, y ley de vida y de doctrina, y lo exaltó. Cerró con él una alianza eterna, y lo ciñó con el cíngulo de la justicia: y el Señor lo coronó de gloria.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 138:17-18</em></span><br>\nThy friends, O God, are exceedingly honored: their dominion is exceedingly strengthened.<br>\n<span class=\"marker\"><em>℣.</em></span> I will number them, and they shall be multiplied upon the sand."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 138:17-18</em></span><br>\nSobremanera honrados son tus amigos, ¡oh Dios!; muy grande es tu poder.<br>\n<span class=\"marker\"><em>℣.</em></span> Son más, si los recuento, que la arena."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel According to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 1:35-51</em></span><br>\nAt that time: John stood, and two of his disciples. And looking at Jesus walking, he said: Behold the Lamb of God. And the two disciples heard him speak, and followed Jesus. And Jesus turned, and seeing them following him, said to them: What seek ye? And they said to him: Rabbi <span class=\"rubric\">which is to say, being interpreted, Teacher</span>, where dwellest thou? He saith unto them: Come and see. They came and saw where he abode, and abode with him that day: and it was about the tenth hour. Now Andrew, Simon Peter's brother, was one of the two which heard John, and followed him. He first findeth his own brother Simon, and saith unto him: We have found the Messiah <span class=\"rubric\">which is to say, being interpreted, Christ</span>. And he brought him to Jesus.  And Jesus looking at him said, Thou art Simon, the son of Jonah: thou shalt be called Cephas, which is by interpretation, Peter. The next day he would go forth into Galilee, and findeth Philip. And Jesus saith unto him, Follow me. Now Philip was of Bethsaida, the city of Andrew and Peter. Philip findeth Nathanael, and saith unto him, Of whom Moses in the law, and the prophets, wrote, Jesus the son of Joseph, of Nazareth. And Nathanael saith unto him, Can any good thing come out of Nazareth? Philip saith unto him, Come and see. Jesus saw Nathanael coming unto him, and saith of him, Behold an Israelite indeed, in whom is no guile. Nathanael saith unto him, Whence knowest thou me? Jesus answered and said unto him, Before Philip called thee, when thou wast under the fig tree, I saw thee.  Nathanael answered him and said, Rabbi, you are the Son of God, you are the King of Israel. Jesus answered and said to him, Because I said to you, I saw you under the fig tree, do you believe? You will see greater things than these. And he said to him, Truly, truly, I say to you, you will see heaven opened, and the angels of God ascending and descending on the Son of Man.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">+</span> del Santo Evangelio según san Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Joann 1:35-51</em></span><br>\nEn aquel tiempo: Estaba Juan con dos de sus discípulos. Y mirando a Jesús que pasaba, dijo: He aquí el Cordero de Dios. Y los dos discípulos le oyeron hablar, y siguieron a Jesús. Y Jesús, volviéndose y viendo que le seguían, les dijo: ¿Qué buscáis? Ellos le dijeron: Rabí <span class=\"rubric\">que quiere decir, Maestro</span>, ¿dónde habitas? Les dijo: Venid y ved. Fueron y vieron dónde moraba, y se quedaron con él aquel día; y era como la hora décima. Era Andrés, hermano de Simón Pedro, uno de los dos que habían oído a Juan y le habían seguido. Este halló primero a su hermano Simón, y le dijo: Hemos hallado al Mesías <span class=\"rubric\">que quiere decir, Cristo</span>. Y lo llevó a Jesús. Y mirándole Jesús, dijo: Tú eres Simón, hijo de Jonás; tú te llamarás Cefas, que significa Pedro. Al día siguiente quiso partir para Galilea, y halló a Felipe; y Jesús le dijo: Sígueme. Era Felipe de Betsaida, ciudad de Andrés y de Pedro. Halló Felipe a Natanael, y le dijo: A aquel de quien escribió Moisés en la ley, y los Profetas, hemos hallado: a Jesús, hijo de José, de Nazaret. Y Natanael le dijo: ¿De Nazaret puede salir algo bueno? Felipe le dijo: Ven y ve. Vio Jesús a Natanael que venía a él, y dijo de él: He aquí un verdadero israelita, en quien no hay dolo. Natanael le dijo: ¿De dónde me conoces? Jesús le respondió: Antes que Felipe te llamase, cuando estabas bajo la higuera, te vi. Natanael le respondió: Rabí, tú eres el Hijo de Dios, tú eres el Rey de Israel. Jesús le respondió: Porque te dije: Te vi bajo la higuera, ¿crees? Mayores cosas que éstas verás. Y le dijo: En verdad, en verdad os digo: veréis el cielo abierto, y a los ángeles de Dios subir y bajar sobre el Hijo del hombre.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 8:6-7</em></span><br>\nThou hast made him a little less than the angels, thou hast crowned him with glory and honour: and hast set him over the works of thy hands."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 8:6-7</em></span><br>\nLe has coronado de gloria y de esplendor, y le has constituido sobre las obras de tus manos, Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sacrándum tibi, Dómine, munus offérimus: quo beáti Andréæ Apóstoli sollémnia recoléntes, purificatiónem quoque nostris méntibus implorámus.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nHear us, O God, our salvation that through the power of this Sacrament thou mayest defend us from all enemies of soul and body and bestow upon us grace here and glory hereafter.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary (or any other)</em></span><br>\nThrough thy mercy, O Lord, and the intercession of blessed Mary ever Virgin, may this oblation obtain for us prosperity and peace both now and forever.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, este don para serte consagrado; y al celebrar la solemnidad del bienaventurado Andrés, tu Apóstol, imploramos también la purificación de nuestras almas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nEscúchanos, oh Dios, salvación nuestra, para que por la virtud de este Sacramento nos defiendas de todos los enemigos de alma y cuerpo, y nos otorgues la gracia en el presente y la gloria en el futuro.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María (o a voluntad)</em></span><br>\nPor tu misericordia, Señor, y por la intercesión de la bienaventurada María, siempre Virgen, obtenga esta oblación para nosotros la prosperidad y la paz, ahora y por siempre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Joann 1:41; 1:42</em></span><br>\nDicit Andréas Simóni fratri suo: Invénimus Messíam, qui dícitur Christus: et addúxit eum ad Jesum."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Joann 1:41; 1:42</em></span><br>\nDice Andrés a Simón, su hermano: Hemos hallado al Mesías, que se dice Cristo, y lo llevó a Jesús."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nPercéptis, Dómine, sacraméntis supplíciter exorámus: ut, intercedénte beáto Andréa Apostolo tuo, quæ pro illíus veneránda gérimus passióne, nobis profíciant ad medélam.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary (or any other)</em></span><br>\nGrant, O Lord, that we, who had partaken of the aids of salvation, may be everywhere protected by the patronage of blessed Mary ever Virgin, in whose honor we have offered these gifts of thy majesty.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRecibidos los sacramentos, Señor, te suplicamos rendidamente que, por la intercesión de tu bienaventurado Apóstol Andrés, cuanto hacemos en honor de su venerable pasión nos sirva de remedio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nLímpienos y protéjanos, te rogamos, Señor, la ofrenda de este divino Sacramento, y por intercesión de la Santísima Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, nos purifique de todo pecado y nos libre de toda adversidad.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María (o a voluntad)</em></span><br>\nConcede, Señor, que quienes hemos participado de los auxilios de la salvación seamos protegidos en todas partes por el patrocinio de la bienaventurada María, siempre Virgen, en cuyo honor hemos ofrecido estos dones a tu majestad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Ephræm Syri Confessoris et Ecclesiæ Doctoris",
-  "rank": "Duplex",
-  "note": "Commemoratio: Die VII infra Octavam SSmi Cordis Jesu",
+  "rank": "",
+  "note": "Duplex Commemoratio: Die VII infra Octavam SSmi Cordis Jesu",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sir 15:5</em></span><br>\nIn the midst of the assembly he opened his mouth; and the Lord filled him with the spirit of wisdom and understanding; He clothed him with a robe of glory.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nIt is good to give thanks to the Lord, to sing praise to Your name, Most High.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIn the midst of the assembly he opened his mouth; and the Lord filled him with the spirit of wisdom and understanding; He clothed him with a robe of glory."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Eccli 15:5</em></span><br>\nEl Señor le ha abierto la boca en medio de la asamblea; lo ha llenado del espíritu de sabiduría y de inteligencia, lo ha revestido de honor y de gloria.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nBueno es alabar al Señor; cantar tu nombre, oh Altísimo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor le ha abierto la boca en medio de la asamblea; lo ha llenado del  espíritu de sabiduría y de inteligencia, lo ha revestido de honor y de gloria."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who willed to enlighten Your Church by the wondrous learning and glorious merits of the life of blessed Ephrem, Your Confessor and Doctor, we humbly pray You, that, by his pleading, You will shield her with Your lasting power against the snares of error and evil.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Seventh Day of the Octave of the Sacred Heart</em></span><br>\nO God, Who in the Heart of Your Son, wounded by our sins, mercifully lavish upon us the infinite riches of love, grant, we beseech You, that as we offer Him the faithful service of our devotion, we may also show forth fitting reparation.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Mark and Marcellian, Martyrs</em></span><br>\nGrant, we beseech You, almighty God, that we who celebrate the anniversary of the death of Your holy Martyrs, Mark and Marcellianus, may by their intercession be delivered from all the evils that threaten us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, que has querido adornar a tu Iglesia con la ciencia admirable y los brillantes méritos de la vida de tu santo confesor y doctor Efrén, te suplicamos que por su intercesión y con tu constante ayuda, la defiendas contra las asechanzas del error y del mal.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Día VII de la Octava del Sagrado Corazón de Jesús</em></span><br>\nOh Dios que te dignaste otorgarnos bondadosamente los infinitos tesoros de tu amor, en el Corazón de tu Hijo, herido por nuestros pecados; concédenos, te suplicamos, que, al ofrecerle el devoto obsequio de nuestra piedad, le ofrezcamos también el obsequio de una digna reparación.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Marco y Marceliano, Mártires</em></span><br>\nConcédenos, Dios omnipotente, que quienes celebramos la entrada en el cielo de tus santos mártires Marcos y Marceliano, nos veamos libres de todos los males que nos amenazan.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -53,7 +65,11 @@
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the second letter of St Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>2 Tim 4:1-8</em></span><br>\nDearly beloved: I charge thee, before God and Jesus Christ, who shall judge the living and the dead, by his coming, and his kingdom: Preach the word: be instant in season, out of season: reprove, entreat, rebuke in all patience and doctrine. For there shall be a time, when they will not endure sound doctrine; but, according to their own desires, they will heap to themselves teachers, having itching ears: And will indeed turn away their hearing from the truth, but will be turned unto fables. But be thou vigilant, labour in all things, do the work of an evangelist, fulfil thy ministry. Be sober. For I am even now ready to be sacrificed: and the time of my dissolution is at hand. I have fought a good fight, I have finished my course, I have kept the faith. As to the rest, there is laid up for me a crown of justice, which the Lord the just judge will render to me in that day: and not only to me, but to them also that love his coming.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the second letter of St Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>2 Tim 4:1-8</em></span><br>\nDearly beloved: I charge thee, before God and Jesus Christ, who shall judge the living and the dead, by his coming, and his kingdom: Preach the word: be instant in season, out of season: reprove, entreat, rebuke in all patience and doctrine. For there shall be a time, when they will not endure sound doctrine; but, according to their own desires, they will heap to themselves teachers, having itching ears: And will indeed turn away their hearing from the truth, but will be turned unto fables. But be thou vigilant, labour in all things, do the work of an evangelist, fulfil thy ministry. Be sober. For I am even now ready to be sacrificed: and the time of my dissolution is at hand. I have fought the good fight, I have finished my course, I have kept the faith. As to the rest, there is laid up for me a crown of justice, which the Lord the just judge will render to me in that day: and not only to me, but to them also that love his coming.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la segunda carta del Apóstol San Pablo a Timoteo<br>\n<span class=\"rubric\"><em>2 Tim 4:1-8</em></span><br>\nCarísimo: Yo te conjuro delante de Dios y de Jesucristo, que ha de juzgar vivos y muertos, y por su aparición y su reino. Proclama la Palabra, insiste a tiempo y a destiempo; reprende, ruega, exhorta, con paciencia siempre y afán de enseñar. Porque vendrá tiempo en que no soportarán la sana doctrina, sino que en alas de sus pasiones y con la comezón en sus oídos, se elegirán maestros a granel y desviarán sus oídos de la verdad y se volverán hacia las fábulas. Tú, anda sobre ti en todo, soporta el sufrimiento; haz obra de predicador del Evangelio; cumple con tu ministerio. Sé sobrio. Pues yo estoy ya ofrecido en sacrificio y se acerca el tiempo de mi muerte.  He luchado la buena lucha; he concluido la carrera; he guardado la fidelidad. Ya no me queda sino recibir la corona de justicia que me dará el Señor en aquel día, el justo juez, y no sólo a mí, sino también a los que hayan esperado su manifestación con amor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nThe mouth of the just shall meditate wisdom and his tongue shall speak judgment.<br>\n<span class=\"marker\"><em>℣.</em></span> The law of his God is in his heart, and his steps shall not be supplanted. Allelúja, allelúja<br>\n<span class=\"rubric\"><em>Sir 45:9</em></span><br>\nAnd he girded him about with a glorious girdle, and clothed him with a robe of glory, Allelúja."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nLa boca del justo derrama sabiduría y su lengua habla justicia.<br>\n<span class=\"marker\"><em>℣.</em></span> Tiene en su corazón la ley de su Dios, y anda con firmes pasos.<br>\nAleluya, aleluya.<br>\n<span class=\"rubric\"><em>Eccli 45:9</em></span><br>\nEl Señor lo ha amado y lo ha ataviado de honor; lo ha vestido con vestidura de gloria. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 5:13-19</em></span><br>\nIn that time Jesus said to His disciples: You are the salt of the earth. But if the salt lose its savour, wherewith shall it be salted? It is good for nothing any more but to be cast out, and to be trodden on by men. You are the light of the world. A city seated on a mountain cannot be hid. Neither do men light a candle and put it under a bushel, but upon a candlestick, that it may shine to all that are in the house. So let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Do not think that I am come to destroy the law, or the prophets. I am not come to destroy, but to fulfill. For amen I say unto you, till heaven and earth pass, one jot, or one tittle shall not pass of the law, till all be fulfilled. He therefore that shall break one of these least commandments, and shall so teach men, shall be called the least in the kingdom of heaven. But he that shall do and teach, he shall be called great in the kingdom of heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 5:13-19</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discipulos: Vosotros sois la sal de la tierra. Si la sal se torna insípida, ¿con qué se la salará? Para nada vale ya, sino para que la tiren fuera y la pise la gente. Vosotros sois la luz del mundo. No se puede ocultar la ciudad edificada sobre un monte; ni se enciende una luz para ponerla debajo del celemín, sino sobre un candelero, y así alumbra a todos los de la casa. Brille así vuestra luz ante los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre, que está en los cielos. No creáis que he venido a abrogar la Ley ni los Profetas; no he venido a abrogar, síno a completar. Porque en verdad os digo: antes pasarán el cielo y la tierra, que pase una sola iota o una tilde de la Ley, sín que todo se verifique. Y así, el que viole uno de estos mandatos más pequeños y enseñe a los hombres a hacerlo, será declarado el más pequeño en el reino de los cielos, pero el que los guarde y enseñe, será declarado grande en el reino de los cielos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 91:13</em></span><br>\nThe just shall flourish like the palm tree: he shall grow up like the cedar of Libanus."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 91:13</em></span><br>\nEl justo crece como la palmera; se eleva como un cedro del Libano."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the pious prayer of holy Ephrem thy Confessor and illustrious Doctor be not wanting to us, O Lord, but make our offerings acceptable to thee and ever win for us thy mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Seventh Day of the Octave of the Sacred Heart</em></span><br>\nLook, we beseech You, O Lord, upon the Heart of Your beloved Son, with its boundless love, so that what we offer, may be an acceptable gift in Your sight and an atonement for our sins.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Mark and Marcellian, Martyrs</em></span><br>\nSanctify the offerings dedicated to You, O Lord, and through the intercession of blessed Mark and Marcellianus, Your Martyrs, look upon us with mercy because of them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "No nos falte, Señor, la piadosa intercesión de tu santo confesor, y doctor Efrén; para que te haga aceptos nuestros dones, y nos alcance siempre el perdón de nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Día VII de la Octava del Sagrado Corazón de Jesús</em></span><br>\nOs rogamos, Señor, que miréis al inefable amor del Corazón de vuestro amado Hijo; para que lo que os ofrecemos os sea así un obsequio agradable y expiación por nuestros pecados.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Marco y Marceliano, Mártires</em></span><br>\nSantifica, Señor, as ofrendas que te dedicamos, y, por ellas, y mediante la intercesión de los santos mártires Marcos y Marceliano, míranos con ojos aplacados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Sacred Heart</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst will that Thine only-begotten Son, while hanging on the cross, should be pierced by a soldier's spear, that the Heart thus opened, a shrine of divine bounty, should pour out on us streams of mercy and grace, and that what never ceased to burn with love for us, should be a resting-place to the devout, and open as a refuge of salvation to the penitent. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Sagrado Corazón</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno dios. Que quisisteis que vuestro Unigénito Hijo, pendiente de la Cruz, fuese traspasado con la lanza del soldado; para que el abierto Corazón, tesoro de la divina largueza, derramase sobre nosotros torrentes de misericordia y de gracia, y fuese este mismo Corazón, que nunca dejó de arder en amor por nosotros, reposo para los justos y asilo de salvación para los penitentes. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 12:42</em></span><br>\nThe faithful and prudent servant whom the master will set over his household to give them their ration of grain in due time."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 12:42</em></span><br>\nFue siervo fiel y prudente, puesto por su amo sobre su familia, para distribuir a  cada uno, a su tiempo, la ración de trigo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay blessed Ephrem thy Confessor and illustrious Doctor intercede for us, O Lord, that this thy sacrifice may obtain for us salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Seventh Day of the Octave of the Sacred Heart</em></span><br>\nMay Your sacrament, O Lord Jesus, give us holy zeal, so that, seeing the sweetness of Your most loving Heart, we may learn to despise the things of earth and love those of heaven.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Mark and Marcellian, Martyrs</em></span><br>\nRefreshed by the sacramental gift of Your salvation, we humbly beseech You, O Lord, through the intercession of blessed Mark and Marcellianus, Your Martyrs, that, enjoying its savor, we may be made new by its action.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nPara que tus sacrificios nos den la salvación, haz, Señor, te lo rogamos, que nos asista como intercesor nuestro tu santo confesor, y doctor Efrén.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Día VII de la Octava del Sagrado Corazón de Jesús</em></span><br>\nSeñor Jesús, infundan vuestros Misterios en nuestras almas un divino fervor, con el cual, gustada la suavidad de vuestro dulcísimo Corazón, aprendamos a despreciar lo terreno y amar lo celestial.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Marco y Marceliano, Mártires</em></span><br>\nSaciados, Señor, con el sacramento de tu salvación, te rogamos humildemente que, por la intercesión de tus santos mártires Marcos y Marceliano, se añada al gozo de la recepción la renovación que obra.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

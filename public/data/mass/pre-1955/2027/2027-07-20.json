@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Hieronymi Æmiliani Confessoris",
-  "rank": "Duplex",
-  "note": "Commemoratio: S. Margaritæ, Virg. et Mart.",
+  "rank": "",
+  "note": "Duplex Commemoratio: S. Margaritæ, Virg. et Mart.",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Lam 2:11</em></span><br>\nMy gall is poured out on the ground because of the downfall of the daughter of my people, as child and infant faint away in the open spaces of the town.<br>\n<span class=\"rubric\"><em>Ps 112:1</em></span><br>\nPraise the Lord, you children, praise the name of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nMy gall is poured out on the ground because of the downfall of the daughter of my people, as child and infant faint away in the open spaces of the town."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Lam. 2:11</em></span><br>\nMi hígado se desparrama por el suelo al ver el desastre de mi pueblo, cuando los pequeñuelos y niños de pecho desfallecen de hambre en las plazas de la ciudad.<br>\n<span class=\"rubric\"><em>Salm 112:1</em></span><br>\nAlabad, jóvenes, al Señor; alabad el nombre del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nMi hígado se desparrama por el suelo al ver el desastre de mi pueblo, cuando los pequeñuelos y niños de pecho desfallecen de hambre en las plazas de la ciudad."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, the Father of mercies, by the merits and intercession of St. Jerome, whom You willed to be the helper and father of orphans, grant that we may faithfully guard the spirit of adoption which makes us Your sons both in name and reality.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Margarita, Virgin and Martyr</em></span><br>\nMay blessed Margaret, Virgin and Martyr, who was ever pleasing to You by the merit of her chastity and by her trust in Your power, implore for us Your forgiveness, we beseech You, O Lord.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, Padre misericordioso, concédenos por los méritos e intercesión de san Jerónimo, a quien has establecido como amparo y padre de los huérfanos, que conservemos fielmente el espíritu de adopción, con que nos llamamos y somos hijos tuyos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Margarita, Virgen y Mártir</em></span><br>\nTe suplicamos, Señor, nos implore tu perdón la santa virgen y mártir Margarita, que siempre te fue grata, así por el mérito de su pureza, como por el testimonio que dio de tu poder.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Isaias<br>\n<span class=\"rubric\"><em>Isa 58:7-11</em></span><br>\nThus says the Lord: Share your bread with the hungry, shelter the oppressed and the homeless; clothe the naked when you see them, and do not turn your back on your own. Then your light shall break forth like the dawn, and your wound shall quickly be healed; your vindication shall go before you, and the glory of the Lord shall be your rear guard. Then you shall call, and the Lord will answer, you shall cry for help, and He will say: ‘Here I am! If you remove from your midst oppression, false accusation and malicious speech; if you bestow your bread on the hungry and satisfy the afflicted; then light shall rise for you in the darkness, and the gloom shall become for you like the midday; then the Lord will guide you always and give you plenty even on the parched land. He will renew your strength, and you shall be like a watered garden, like a spring whose water never fails.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Isaías<br>\n<span class=\"rubric\"><em>Is. 58:7-11</em></span><br>\nDice el Señor: Reparte tu pan con el hambriento y a los pobres vagabundos acógelos en tu casa; cuando veas a uno desnudo, vístelo y no huyas de tu propia carne. Entonces brillará tu luz como la aurora y presto llegará tu curación. Delante de ti caminará tu justicia y la gloria del Señor cerrará la marcha protegiéndote. Entonces llamarás al Señor y te responderá; pedirás auxilio y contestará: Aquí estoy. Cuando quites la opresión de entre los tuyos, el gesto amenazador y la conversación mala, cuando des tu pan al hambriento y sacies al alma humillada, tu luz se elevará en las tinieblas y las tinieblas se trocarán en mediodía. El Señor te conducirá de continuo, te saciará en los desiertos, fortalecerá tus huesos y serás como huerto bien regado y como manantial, de aguas cuyas linfas no han de faltar.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Prov 5:16</em></span><br>\nLet your water sources be dispersed abroad, and in the streets divide your waters.<br>\n<span class=\"rubric\"><em>Ps 111:5-6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Well for the man who is gracious and lends, who conducts his affairs with justice; he shall never be moved. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 111:9</em></span><br>\nLavishly he gives to the poor; his generosity shall endure forever. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Prov. 5:16</em></span><br>\nRebosen por fuera tus manantiales, y tus aguas por las plazas.<br>\n<span class=\"rubric\"><em>Salm. 111:5-6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dichoso el hombre que se compadece y presta, que lleva sus asuntos con justicia; jamás se verá perturbado. Aleluya, Aleluya.<br>\n<span class=\"rubric\"><em>Salm. 111:9</em></span><br>\nDerramó a manos llenas, dio a los pobres; su justicia dura eternamente. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 19:13-21</em></span><br>\nAt that time, little children were brought to Jesus, that He might lay His hands on them and pray; but the disciples rebuked them. But Jesus said to them, Let the little children be, and do not hinder them from coming to Me, for of such is the kingdom of heaven. And when He had laid His hands on them, He departed from that place. And behold, a certain man came to Him and said, Good Master, what good work shall I do to have eternal life? He said to him, Why do you ask Me about what is good? One there is Who is good, and He is God. But if you will enter into life, keep the commandments. He said to Him, Which? And Jesus said, You shall not kill. You shall not commit adultery. You shall not steal. You shall not bear false witness. Honor your father and mother. And, you shall love your neighbor as yourself. The young man said to Him, All these I have kept; what is yet wanting to me? Jesus said to him, If you will be perfect, go, sell what you have, and give to the poor, and you shall have treasure in heaven; and come, follow Me.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura del Santo <span class=\"rubric-symbol\">✠</span> Evangelio Según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 19:13-21</em></span><br>\nEn aquel tiempo, presentaron a Jesús unos niños, para que les impusiese las manos y orase; y los discípulos los reñían. Pero Jesús les dijo: Dejad a los niños, no les impidáis venir a mí, porque de los que son como ellos es el reino de los cielos. E imponiéndoles las manos, alejóse. Acercósele entonces uno y le dijo: Maestro bueno, ¿qué obras buenas debo hacer para conseguir la vida eterna? Díjole ¿Por qué me preguntas sobre lo que es bueno? Uno sólo es bueno, Dios. Mas, si quieres entrar en la vida, guarda los mandamientos. Díjole él: ¿Cuáles? Díjole Jesús: No matarás, no cometerás adulterio, no hurtarás, no levantarás falso testimonio, honra a tu padre y a tu madre, y ama a tu prójimo como a ti mismo. Dicele el joven: Todo eso lo he guardado desde mi juventud, ¡qué más me falta? Díjole Jesús: Si quieres ser perfecto, anda, vende cuanto tienes y dáselo a los pobres, y tendrás un tesoro en el cielo; luego, ven y sígueme.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Tob 12:12</em></span><br>\nWhen you prayed with tears, and buried the dead, and left your dinner, and hid the dead by day in your house, and buried them by night, I offered your prayer to the Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Tob 12:12</em></span><br>\nCuando orabas con lágrimas y enterrabas a los muertos y te levantabas de la mesa a medio comer y escondías de día los cadáveres en tu casa y los enterrabas de noche, yo presentaba al Señor tus oraciones."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O most merciful God, Who in blessed Jerome graciously destroyed the old to create in him a new man in Your likeness, grant by his merits, that we, in like manner reborn, may offer You this sacrifice of atonement as a most sweet fragrance.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Margarita, Virgin and Martyr</em></span><br>\nGraciously accept the sacrificial gifts offered You, O Lord, through the merits of blessed Margaret, Your Virgin and Martyr, and grant they may prove an unfailing aid for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios clementísimo,' que, muerto el hombre viejo, te has dignado crear en san Jerónimo uno nuevo, formado a tu imagen; haz que, por sus méritos, renovados también nosotros, te ofrezcamos esta hostia de expiación como suavísimo aroma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Margarita, Virgen y Mártir</em></span><br>\nRecibe, Señor, benigno, este sacrificio consagrado por los méritos de tu santa virgen y mártir Margarita, y concédenos nos ayude a conseguir la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>James 1:27</em></span><br>\nReligion pure and undefiled before God the Father, is this: to give aid to orphans and widows in their tribulation, and to keep oneself unspotted from this world."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sant. 1:27</em></span><br>\nLa religión pura y sin mancha a los ojos de Dios Padre hela aquí: es visitar a los huérfanos y a las viudas en sus tribulaciones, y preservarse incontaminado de la corrupción de este siglo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRefreshed with the bread of angels, we humbly pray You, O Lord, that we who joyfully celebrate the yearly feast of blessed Jerome, Your Confessor, may follow his example and be enabled to win a most abundant reward in Your kingdom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Margarita, Virgin and Martyr</em></span><br>\nWe who have been refreshed by the richness of Your divine sacrament beseech You, O Lord our God, that through the intercession of blessed Margaret, Your Virgin and Martyr, we may forevermore abide in its participation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAlimentados con el pan de los ángeles, te pedimos, Señor, humildemente, que, al gozarnos celebrando la memoria de tu santo confesor Jerónimo, no sólo imitemos su ejemplo, sino que merezcamos también alcanzar espléndida recompensa en tu reino.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Margarita, Virgen y Mártir</em></span><br>\nSaciados con la abundancia del don divino, te rogamos, ¡oh Señor Dios nuestro!, que por la intercesión de tu santa virgen y mártir Margarita hallemos siempre la vida recibiéndolo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

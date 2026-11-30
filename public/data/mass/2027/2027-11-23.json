@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Clementis Papæ et Martyris",
-  "rank": "III. classis",
-  "note": "Commemoratio ad Laudes tantum: S. Felicitatis Martyris",
+  "rank": "",
+  "note": "III. classis Commemoratio ad Laudes tantum: S. Felicitatis Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Isa 59:21; 56:7</em></span><br>\nThe Lord says, My words which I have put in your mouth, shall not depart out of your mouth; and your gifts shall be accepted upon My altar.<br>\n<span class=\"rubric\"><em>Ps 111:1</em></span><br>\nHappy the man who fears the Lord, who greatly delights in His commands.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord says, My words which I have put in your mouth, shall not depart out of your mouth; and your gifts shall be accepted upon My altar."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Is 59:21; 56:7</em></span><br>\nDice el Señor: Las palabras que he puesto en tu boca no se han de apartar de tus labios, y tus sacrificios serán aceptos sobre mi altar.<br>\n<span class=\"rubric\"><em>Ps 111:1</em></span><br>\nDichoso el que teme al Señor y mucho se complace en sus mandamientos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDice el Señor: Las palabras que he puesto en tu boca no se han de apartar de tus labios, y tus sacrificios serán aceptos sobre mi altar."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nLook forgivingly on thy flock, Eternal Shepherd, and keep it in thy constant protection, by the intercession of blessed Clement thy Martyr and Sovereign Pontiff, whom thou didst constitute Shepherd of the whole Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Felicity, Martyr</em></span><br>\nGrant, we beseech thee, O Almighty God, that in calling to mind the victory of thy blessed Martyr Felicity, we may find shelter both for her sake and in her prayers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nMira con benevolencia, ¡oh Pastor eterno!, a tu grey, y por la intercesión de tu bienaventurado mártir y sumo pontifice Clemente, a quien has constituido pastor de toda la Iglesia, guárdala por siempre bajo tu protección.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Felicidad, Mártir</em></span><br>\nConcédenos, Dios todopoderoso, al celebrar la fiesta de Santa Felicidad, mártir, la ayuda de sus méritos y oraciones.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Philippians<br>\n<span class=\"rubric\"><em>Phil 3:17-21; 4:1-3</em></span><br>\nBrethren: Be imitators of me, and mark those who walk after the pattern you have in us. For many walk, of whom I have told you often and now tell you even weeping, that they are enemies of the Cross of Christ. Their end is ruin, their god is the belly, their glory is in their shame, they mind the things of earth. But our citizenship is in heaven from which also we eagerly await a Saviour, our Lord Jesus Christ, Who will refashion the body of our lowliness, conforming it to the body of His glory by exerting the power by which he is able also to subject all things to Himself. So then, my brethren, beloved and longed for, my joy and my crown, stand fast thus in the Lord, beloved. I entreat Evodia and I exhort Syntyche to be of one mind in the Lord. And I beseech you also, my loyal comrade, help them, for they have toiled with me in the gospel, as have Clement and the rest of my fellow-workers whose names are in the book of life.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Filipenses<br>\n<span class=\"rubric\"><em>Fil 3:17-21; 4:1-3</em></span><br>\nHermanos: Seguid mi ejemplo y fijaos en los que andan según el modelo que tenéis en mí. Porque, como os decía muchas veces y ahora lo repito con lágrimas en los ojos, hay muchos que andan como enemigos de la Cruz de Cristo: su paradero es la perdición; su Dios, el vientre; su gloria, sus vergüenzas. Sólo aspiran a cosas terrenas. Nosotros, por el contrario, somos ciudadanos del cielo, de donde aguardamos un Salvador: el Señor Jesucristo. Él transformará nuestra condición humilde, según el modelo de su condición gloriosa, con esa energía que posee para sometérselo todo. Así, pues, hermanos míos queridos y añorados, mi alegría y mi corona, manteneos así, en el Señor, queridos. Ruego a Evodia y ruego a Síntique que se pongan de acuerdo en el Señor. Y a ti, leal compañero, te pido que ayudes a estas mujeres, que compartieron conmigo la lucha por el evangelio, junto con Clemente y los demás colaboradores míos, cuyos nombres están en el Libro de la Vida.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 106:32; 106:31</em></span><br>\nAnd let them exalt him in the church of the people: and praise him in the chair of the ancients.<br>\n<span class=\"marker\"><em>℣.</em></span> Let the mercies of the Lord give glory to him, and his wonderful works to the children of men. Allelúja, allelúja.<br>\n<span class=\"rubric\"><em>Matt 16:18</em></span><br>\nAnd I say to thee: That thou art Peter; and upon this rock I will build My Church. Allelúja."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 106:32; 106:31</em></span><br>\nEnsálcenlo en la asamblea el pueblo y glorifíquenle en el consistorio de los ancianos. Alaben a Dios por sus misericordias y por sus maravillas en favor de los hombres.<br>\nAleluya, aleluya.<br>\n<span class=\"rubric\"><em>Mt 16:18</em></span><br>\nTú eres Pedro y sobre esta piedra edificaré mi Iglesia. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 16:13-19</em></span><br>\nIn that time: Jesus came into the quarters of Caesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is? But they said: Some John the Baptist, and other some Elias, and others Jeremias, or one of the prophets. Jesus saith to them: But whom do you say that I am? Simon Peter answered and said: Thou art Christ, the Son of the living God. And Jesus answering, said to him: Blessed art thou, Simon Bar-Jona: because flesh and blood hath not revealed it to thee, but my Father who is in heaven. And I say to thee: That thou art Peter; and upon this rock I will build My Church, and the gates of hell shall not prevail against it. And I will give to thee the keys of the kingdom of heaven. And whatsoever thou shalt bind upon earth, it shall be bound also in heaven: and whatsoever thou shalt loose upon earth, it shall be loosed also in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 16:13-19</em></span><br>\nEn aquel tiempo, llegado Jesús a la región de Cesarea de Filipo, hizo esta pregunta a sus discípulos: «¿Quién dicen los hombres que es el Hijo del hombre?» Ellos dijeron: «Unos, que Juan el Bautista; otros, que Elías; otros, que Jeremías o uno de los profetas.» Les dice él: «Y vosotros ¿quién decís que soy yo?» Simón Pedro contestó: «Tú eres el Cristo, el Hijo de Dios vivo.» Replicando Jesús le dijo: «Bienaventurado eres Simón, hijo de Jonás, porque no te ha revelado esto la carne ni la sangre, sino mi Padre que está en los cielos. Y yo a mi vez te digo que tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y las puertas del Hades no prevalecerán contra ella. A ti te daré las llaves del Reino de los Cielos; y lo que ates en la tierra quedará atado en los cielos, y lo que desates en la tierra quedará desatado en los cielos.»<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Jer 1:9-10</em></span><br>\nBehold I have given my words in thy mouth: Lo, I have set thee over the nations, and over the kingdoms, to root up, and pull down, and to waste, and to destroy, and to build, and to plant."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Jer 1:9-10</em></span><br>\nHe aquí que pongo mis palabras en tu boca; hoy te constituyo sobre las naciones y los reinos, para arrancar y destruir, para edificar y plantar."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "By the offered gifts we beseech thee, O Lord, that thou kindly enlighten thy Church, so that thy flock may everywhere progress and prosper, and thy shepherds, under thy guidance may be pleasing to thy name.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Felicity, Martyr</em></span><br>\nBe merciful, O Lord, and look with favor upon the prayers of Your people, and make us rejoice in the patronage of her whose solemnity we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "En mérito de los dones ofrecidos, ilumina, Señor, benignamente a tu Iglesia; a fin de que en todas partes progrese la marcha de tu grey; y los pastores, gobernados por ti, se hagan gratos a tus ojos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Felicidad, Mártir</em></span><br>\nRecibe, Señor, benignamente los votos de tu pueblo, y haz que nos gocemos con los sufragios de la santa, cuya solemnidad nos concedes celebrar.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em> of Apostles</em></span><br>\nIt is truly meet and just, right and for our salvation, to entreat Thee humbly, O Lord, that Thou wouldst not desert Thy flock, O everlasting Shepherd, but, through Thy blessed Apostles, wouldst keep it under Thy constant protection; that it may be governed by those same rulers, whom as vicars of Thy work, Thou didst set over it to be its pastors. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em> de Apóstoles</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable: Rogaros, Señor, que no desamparéis, Pastor eterno, a vuestra grey, sino que por la intercesión de vuestros Santos Apóstoles, la guardéis con protección continua: Para que sea gobernada por los mismos a quienes como vicarios vuestros constituisteis sus Pastores. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 16:18</em></span><br>\nThou art Peter; and upon this rock I will build My Church, and the gates of hell shall not prevail against it."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 16:18</em></span><br>\nTú eres Pedro, y sobre esta piedra edificaré mi Iglesia."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nBeing appeased, O Lord, guide thy Church, which has been nourished by holy refreshment, that under thy direction and powerful rule it may receive increase of liberty and may continue in religious integrity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Felicity, Martyr</em></span><br>\nWe humbly beseech You, almighty God, that by the intercession of Your Saints, You will multiply Your gifts in us and direct the course of our lives.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, guíes con bondad a tu Iglesia, alimentada con los santos manjares, a fin de que, conducida bajo tu poderosa dirección, vea crecer su libertad y permanezca en la integridad de la fe.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Felicidad, Mártir</em></span><br>\nTe rogamos humildemente, oh Dios todopoderoso, que, por la intercesión de tus santos, multipliques en nosotros tus beneficios y regules el curso de nuestra vida según tu providencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

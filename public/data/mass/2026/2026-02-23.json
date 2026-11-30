@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Secunda infra Hebdomadam I in Quadragesima",
-  "rank": "III. classis",
-  "note": "Commemoratio : S. Petri Damiani Episcopi Confessoris et Ecclesiæ Doctoris",
+  "rank": "",
+  "note": "III. classis Commemoratio : S. Petri Damiani Episcopi Confessoris et Ecclesiæ Doctoris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 122:2</em></span><br>\nAs the eyes of servants are on the hands of their masters, so are our eyes on the Lord, our God, till He have pity on us. Have pity on us, O Lord, have pity on us.<br>\n<span class=\"rubric\"><em>Ps 122:1</em></span><br>\nTo You I lift up my eyes, Who are enthroned in heaven.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAs the eyes of servants are on the hands of their masters, so are our eyes on the Lord, our God, till He have pity on us. Have pity on us, O Lord, have pity on us."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 122:2</em></span><br>\nComo los ojos de los siervos están mirando siempre las manos de sus amos, así nuestros ojos están clavados en el Señor Dios nuestro, para moverle a que se apiade de nosotros. Misericordia, Señor, ten misericordia de nosotros.<br>\n<span class=\"rubric\"><em>Ps 122:1</em></span><br>\nA ti, Señor, que habitas en los cielos, levanté mis ojos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nComo los ojos de los siervos están mirando siempre las manos de sus amos, así nuestros ojos están clavados en el Señor Dios nuestro, para moverle a que se apiade de nosotros. Misericordia, Señor, ten misericordia de nosotros."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, our Saviour, direct our minds by Your heavenly teaching, so that the Lenten fast may profit us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Peter Damian, Confessor and Doctor of the Church</em></span><br>\nGrant us, we beseech You, almighty God, to follow the counsel and examples of St. Peter, Your Confessor and Bishop, so that by setting earthly goods at naught we may attain everlasting happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nConviértenos, oh Dios Salvador nuestro; y para que nos aproveche el ayuno cuaresmal, ilumina nuestras almas con las instrucciones celestiales.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Petri Damiani Confessoris</em></span><br>\nTe suplicamos, omnipotente Dios, que nos concedas seguir las enseñanzas y los ejemplos del bienaventurado Pedro, tu Confesor y Pontífice, a fin de que por el menosprecio de lo terreno consigamos los goces eternos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Prophecy of Ezechiel<br>\n<span class=\"rubric\"><em>Ezech 34:11-16</em></span><br>\nThus says the Lord God: I Myself will look after and tend My sheep. As a shepherd tends his flock when he finds himself among his scattered sheep, so will I tend My sheep. I will rescue them from every place where they were scattered when it was cloudy and dark. I will lead them out from among the peoples and gather them from the foreign lands; I will bring them back to their own country and pasture them upon the mountains of Israel in the land’s ravines and all its inhabited places. In good pastures will I pasture them, and on the mountain heights of Israel shall be their grazing ground. There they shall lie down on good grazing ground, and in rich pastures shall they be pastured on the mountains of Israel. I Myself will pasture My sheep; I Myself will give them rest, says the Lord God. The lost I will seek out, the strayed I will bring back, the injured I will bind up, the sick I will heal, but the sleek and the strong I will preserve, shepherding them rightly, says the Lord almighty.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Ezequiel<br>\n<span class=\"rubric\"><em>Ez 34:11-16</em></span><br>\nAsí dice el Señor Dios: «Yo mismo en persona buscaré a mis ovejas, siguiendo su rastro. Como sigue el pastor el rastro de su rebaño, cuando las ovejas se le dispersan, así seguiré yo el rastro de mis ovejas y las libraré, sacándolas de todos los lugares por donde se desperdigaron un día de oscuridad y nubarrones. Las sacaré de entre los pueblos, las congregaré de los países, las traeré a su tierra, las apacentaré en los montes de Israel, en las cañadas y en los poblados del país. Las apacentaré en ricos pastizales, tendrán sus dehesas en los montes más altos de Israel; se recostarán en fértiles dehesas y pastarán pastos jugosos en los montes de Israel. Yo mismo apacentaré mis ovejas, yo mismo las haré sestear —oráculo del Señor Dios—. Buscaré las ovejas perdidas, recogeré a las descarriadas; vendaré a las heridas; curaré a las enfermas; a las gordas y fuertes las guardaré y las apacentaré como es debido».<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 83:10, 9</em></span><br>\nBehold, O God, our Protector, and look upon Your servants.<br>\n<span class=\"marker\"><em>℣.</em></span> O Lord God of Hosts, hear the prayers of Your servants.<br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 83:10, 9</em></span><br>\nVuélvete a mirarnos, oh Dios protector nuestro, y pon los ojos en tus siervos.<br>\n<span class=\"marker\"><em>℣.</em></span> Señor Dios de las virtudes, oye las oraciones de tus siervos.<br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria. <span class=\"rubric\">aquí se dobla la rodilla</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ayudamos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 25:31-46</em></span><br>\nAt that time, Jesus said to His disciples: When the Son of Man shall come in His majesty, and all the angels with Him, then He will sit on the throne of His glory; and before Him will be gathered all the nations, and He will separate them one from another, as the shepherd separates the sheep from the goats; and He will set the sheep on His right hand, but the goats on the left. Then the king will say to those on his right hand, ‘Come, blessed of My Father, take possession of the kingdom prepared for you from the foundation of the world; for I was hungry and you gave Me to eat; I was thirsty and you gave Me to drink; I was a stranger and you took Me in; naked and you covered Me; sick and you visited Me; I was in prison and you came to Me.’ Then the just will answer Him, saying; ‘Lord, when did we see You hungry, and feed You; or thirsty, and give you to drink? And when did we see You a stranger, and take You in; or naked, and clothe You? Or when did we see You sick, or in prison, and come to You?’ And, answering, the king will say to them, ‘Amen I say to you, as long as you did it for one of these, the least of My brethren, you did it for Me.’ Then He will say to those on His left hand, ‘Depart from Me, accursed ones, into the everlasting fire which was prepared for the devil and his angels. For I was hungry, and you did not give Me to eat; I was thirsty and you gave Me no drink; I was a stranger and you did not take Me in; naked, and you did not clothe Me; sick, and in prison, and you did not visit Me.’ Then they also will and say, ‘Lord, when did we see You hungry, or thirsty, or a stranger, or naked, or sick, or in prison, and did not minister to You?’ Then He will answer them, saying, ‘Amen I say to you, as long as you did not do it for one of these least ones, you did not do it for Me.’ And these will go into everlasting punishment, but the just into everlasting life.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 25:31-46</em></span><br>\nEn aquel tiempo, Jesús dijo a sus discípulos: «Cuando venga el Hijo del hombre, rodeado de su gloria, acompañado de todos sus ángeles, se sentará en su trono de gloria. Entonces serán congregadas ante él todas las naciones, y él apartará a los unos d los otros, como aparta el pastor a las ovejas de los cabritos, y pondrá a las ovejas a su derecha y a los cabritos a su izquierda. Entonces dirá el rey a los de su derecha: “Vengan, benditos de mi Padre; tomen posesión del Reino preparado para ustedes desde la creación del mundo; porque estuve hambriento y me dieron de comer, sediento y me dieron de beber, era forastero y me hospedaron, estuve desnudo y me vistieron, enfermo y me visitaron, encarcelado y fueron a verme”. Los justos le contestarán entonces: “Señor, ¿cuándo te vimos hambriento y te dimos de comer, sediento y te dimos de beber? ¿Cuándo te vimos de forastero y te hospedamos, o desnudo y te vestimos? ¿Cuándo te vimos enfermo o encarcelado y te fuimos a ver?”. Y el rey les dirá: “Yo les aseguro que, cuando lo hicieron con el más insignificante de mis hermanos, conmigo lo hicieron”. Entonces dirá también a los de su izquierda: “Apártense de mí, malditos; vayan al fuego eterno, preparado para el diablo y sus ángeles; porque estuve hambriento y no me dieron de comer, sediento y no me dieron de beber, era forastero y no me hospedaron, estuve desnudo y no me vistieron, enfermo y encarcelado y no me visitaron”. Entonces ellos le responderán: “Señor, ¿cuándo te vimos hambriento o sediento, de forastero o desnudo, enfermo o encarcelado y no te asistimos?”. Y él les replicará: “Yo les aseguro que, cuando no lo hicieron con uno de aquellos más insignificantes, tampoco lo hicieron conmigo”. Entonces irán estos al castigo eterno y los justos a la vida eterna».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 118:18, 26, 73</em></span><br>\nI will lift up my eyes, that I may consider Your wonders, O Lord; teach me Your statutes; give me discernment that I may learn Your commands."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 118:18, 26, 73</em></span><br>\nLevantaré mis ojos, y consideraré tus obras maravillosas, Señor, para que me enseñes tus justicias; dame inteligencia, y aprenderé tus mandamientos."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sanctify the gifts offered unto You, O Lord, and cleanse us from the stains of our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Peter Damian, Confessor and Doctor of the Church</em></span><br>\nMay the pious prayer of holy Peter thy Bishop and illustrious Doctor be not wanting to us, O Lord, but make our offerings acceptable to thee and ever win for us thy mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Santifica, oh Señor, los dones ofrecidos, y purifícanos de las manchas de nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Petri Damiani Confessoris</em></span><br>\nNo nos faite, Señor, la benévola oración de tu santo obispo y doctor Pedro y ella te haga agradable nuestra ofrenda y nos obtenga siempre tu perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 25:40, 34</em></span><br>\nAmen I say to you: What you did for one of these, the least of My brethren, you did for Me: come, blessed of My Father, take possession of the kingdom prepared for you from the foundation of the world."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 25:40, 34</em></span><br>\nEn verdad os digo que siempre que lo hicisteis con alguno de estos mis más pequeños hermanos, conmigo lo hicisteis. Venid, benditos de mi Padre, a tomar posesión del reino que os esta preparado desde el principio del mundo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRefreshed by the sacramental gift of Your salvation, we humbly beseech You, O Lord, that, enjoying its savor, we may be made new by its action.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Peter Damian, Confessor and Doctor of the Church</em></span><br>\nMay blessed Peter thy Bishop and illustrious Doctor intercede for us, O Lord, that this thy sacrifice may obtain for us salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nLoose the bonds of our sins, we beseech You, O Lord, and mercifully turn aside whatever punishment we deserve for them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAlimentados, oh Señor, con tu don saludable, te suplicamos humildemente que nos renovemos por efecto del alimento que con su gusto nos deleita.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Petri Damiani Confessoris</em></span><br>\nA fin de que Tus ritos sacrificiales nos brinden la salvación; te rogamos, Señor, que el bienaventurado Pedro, obispo tuyo y maestro ilustre, venga a ser nuestro intercesor.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nTe suplicamos, Señor, que rompas las cadenas de nuestros pecados y que apartes propicio de nosotros el castigo que por ellos merecemos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

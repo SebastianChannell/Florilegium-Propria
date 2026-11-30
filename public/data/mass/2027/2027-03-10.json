@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Quarta infra Hebdomadam IV in Quadragesima",
-  "rank": "III. classis",
-  "note": "Commemoratio : Ss. Quadraginta Martyrum",
+  "rank": "",
+  "note": "III. classis Commemoratio : Ss. Quadraginta Martyrum",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ezechiel 36:23-26</em></span><br>\nWhen I shall be sanctified in you, I will gather you from every land: and I will pour upon you clean water, and you shall be cleansed from all your filthiness: and I will give you a new spirit.<br>\n<span class=\"rubric\"><em>Ps 33:2</em></span><br>\nI will bless the Lord at all times; His praise shall be ever in my mouth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nWhen I shall be sanctified in you, I will gather you from every land: and I will pour upon you clean water, and you shall be cleansed from all your filthiness: and I will give you a new spirit."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ezequiel 36:23-26</em></span><br>\nDespués de hacer patente en vosotros la santidad mía, os reuniré de todas las naciones; y derramare sobre vosotros agua pura, y quedareis purificados de todas las inmundicias; y pondré en medio de vosotros un nuevo espíritu.<br>\n<span class=\"rubric\"><em>Ps 33:2</em></span><br>\nBendeciré al Señor en todo tiempo; su alabanza estará siempre en mi boca.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDespués de hacer patente en vosotros la santidad mía, os reuniré de todas las naciones; y derramare sobre vosotros agua pura, y quedareis purificados de todas las inmundicias; y pondré en medio de vosotros un nuevo espíritu."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\n<span class=\"marker\"><em>℣.</em></span> Let us kneel.<br>\n<span class=\"marker\"><em>℟.</em></span> Arise.<br>\nO God, Who graciously grant to the righteous the rewards of their merits, and to sinners forgiveness through fasting, have mercy upon Your humble servants, so that, confessing our guilt, we may obtain pardon for our transgressions.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><strong><em>Lesson</em></strong></span><br>\nLesson from the Prophecy of Ezechiel<br>\n<span class=\"rubric\"><em>Ezech 36:23-28</em></span><br>\nThus says the Lord God: I will prove the holiness of My great Name, profaned among the nations, in whose midst you have profaned it. Thus the nations shall know that I am the Lord, when in their sight I prove My holiness through you. For I will take you away from among the nations, gather you from all the foreign lands, and bring you back to your own land. I will sprinkle clean water upon you to cleanse you from all your impurities, and from all your idols I will cleanse you. I will give you a new heart and place a new spirit within you, taking from your bodies your stony hearts and giving you natural hearts. I will put My spirit within you and make you live by My statutes, careful to observe My decrees. You shall live in the land I gave your fathers; you shall be My people, and I will be your God, says the Lord almighty.<br>\n<br>\n<span class=\"rubric\"><strong><em>Gradual</em></strong></span><br>\n<span class=\"rubric\"><em>Ps 33:12, 6</em></span><br>\nCome, children, hear Me, I will teach you the fear of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Look to Him that you may be radiant with joy, and your faces may not blush with shame.<br>\n<br>\n<span class=\"rubric\"><strong><em>Collect</em></strong></span><br>\n<span class=\"marker\"><em>℣.</em></span> The Lord be with you.<br>\n<span class=\"marker\"><em>℟.</em></span> And with thy spirit.<br>\nLet us pray.<br>\nGrant, we beseech You, almighty God, that we who are chastising the flesh by fasting, may rejoice in this holy practice, and thus, with earthly passions subdued, we may the more readily direct our thoughts to heavenly things.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Forty Holy Martyrs</em></span><br>\nGrant, we beseech You, almighty God, that we who know how courageously Your holy Martyrs have confessed the faith, may experience their goodness as they intercede for us with You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n<span class=\"marker\"><em>℣.</em></span> Doblad las rodillas.<br>\n<span class=\"marker\"><em>℟.</em></span> Levantaos.<br>\nOh Dios, que concedes a los justos el premio de los méritos, y a los pecadores el perdón por medio del ayuno, apiádate de los que suplicamos, a fin de que la confesión de nuestras culpas nos haga merecer el perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><strong><em>Lectura</em></strong></span><br>\nLectura de la profecía de Ezequiel<br>\n<span class=\"rubric\"><em>Ezeq 36:23-28</em></span><br>\nMostraré la santidad de mi nombre grande, profanado entre los gentiles, que vosotros habéis profanado en medio de ellos; y conocerán los gentiles que yo soy el Señor -oráculo del Señor-, cuando les haga ver mi santidad al castigaros. Os recogeré de entre las naciones, os reuniré de todos los países, y os llevaré a vuestra tierra. Derramaré sobre vosotros un agua pura que os purificará: de todas vuestras inmundicias e idolatrías os he de purificar. Y os daré un corazón nuevo, y os infundiré un espíritu nuevo; arrancaré de vuestra carne el corazón de piedra, y os daré un corazón de carne. Os infundiré mi espíritu, y haré que caminéis según mis preceptos, y que guardéis y cumpláis mis mandatos. Y habitaréis en la tierra que di a vuestros padres. Vosotros seréis mi pueblo, y yo seré vuestro Dios.<br>\n<br>\n<span class=\"rubric\"><strong><em>Gradual</em></strong></span><br>\n<span class=\"rubric\"><em>Ps 33:12, 6</em></span><br>\nVenid, hijos, escuchadme, que yo os enseñare el temor del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Acercaos vosotros a él y os iluminara, y no quedareis sonrojados.<br>\n<br>\n<span class=\"rubric\"><strong><em>Colecta</em></strong></span><br>\n<span class=\"marker\"><em>℣.</em></span> El Señor esté con vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Y con tu espíritu.<br>\nOremos.<br>\nTe suplicamos, Dios todopoderoso, nos concedas que alcancemos el santo gozo de la devoción, los que castigamos nuestra carne con los ayunos; para que refrenando los afectos terrenales, estemos más dispuestos a recibir los bienes celestiales.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Cuarenta Mártires</em></span><br>\nA los gloriosos mártires, cuya intrepidez en la confesión de su fe hemos conocido, sintámoslos también, Dios omnipotente, ardorosos en su intercesión por nosotros cerca de ti.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Prophecy of Isaias<br>\n<span class=\"rubric\"><em>Isa. 1:16-19</em></span><br>\nThus says the Lord God: Wash yourselves clean! Put away your misdeeds from before My eyes; cease doing evil; learn to do good. Make justice your aim: redress the wronged, hear the orphan’s plea, defend the widow. Come now, let us set things right, says the Lord: though your sins be like scarlet, they may become white as snow; though they be crimson red, they may become white as wool. If you are willing, and obey, you shall eat the good things of the land, says the Lord almighty.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la profecía de Isaías<br>\n<span class=\"rubric\"><em>Isa 1:16-19</em></span><br>\nLavaos, pues, purificaos, apartad de mis ojos la malignidad de vuestros pensamientos, cesad de obrar mal, aprended a hacer bien, buscad lo que es justo, socorred al oprimido, haced justicia al huérfano, amparad a la viuda. Y entonces venid y argüidme, dice el Señor: Aunque vuestros pecados os hayan teñido como la grana, quedarán vuestras almas blancas como la nieve; y aunque fuesen teñidas de encarnado como el rojo, se volverán del color de la lana más blanca. Como queráis, y me escuchéis, seréis alimentados de los frutos de vuestra tierra.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 32:12, 6</em></span><br>\nHappy the nation whose God is the Lord, the people whom He has chosen for His own inheritance.<br>\n<span class=\"marker\"><em>℣.</em></span> By the word of the Lord the heavens were made; by the breath of His mouth all their host.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 32:12, 6</em></span><br>\nFeliz la nación, cuyo Dios es el Señor, el pueblo a quien escogió por herencia propia suya.<br>\n<span class=\"marker\"><em>℣.</em></span> Por la palabra del Señor se fundaron los cielos, y por el espíritu de su boca se formó todo su concierto y belleza.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10, 78:8-9</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"marker\"><em>℣.</em></span> Señor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria. <span class=\"rubric\">Aquí se arrodilla</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios Salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 9:1-38</em></span><br>\nAt that time, Jesus, passing by, saw a man blind from birth. And His disciples asked Him, Rabbi, who has sinned, this man or his parents, that he should be born blind? Jesus answered, Neither has this man sinned, nor his parents, but the works of God were to be made manifest in him. I must do the works of Him Who sent Me while it is day; night is coming, when no one can work. As long as I am in the world I am the light of the world. When He had said these things, He spat on the ground and made clay with the spittle, and spread the clay over his eyes, and said to him, Go, wash in the pool of Siloe - which is interpreted ‘Sent’. - So he went away, and washed, and returned seeing. The neighbors therefore and they who were wont to see him before as a beggar, began saying, Is not this he who used to sit and beg? Some said, It is he. But others said, By no means, he only resembles him. Yet the man declared, I am he. They therefore said to him, How were your eyes opened? He answered, The man who is called Jesus made clay and anointed my eyes, and said to me, ‘Go to the pool of Siloe and wash.’ And I went and washed, and I see. And they said to him, Where is He? He said, I do not know. They took him who had been blind to the Pharisees. Now it was a Sabbath on which Jesus made the clay and opened his eyes. Again, therefore, the Pharisees asked him how he received his sight. But he said to them, He put clay upon my eyes, and I washed, and I see. Therefore some of the Pharisees said, This man is not from God, for He does not keep the Sabbath. But others said, How can a man who is a sinner work these signs? And there was a division among them. Again therefore they said to the blind man, What do you say of Him Who opened your eyes? But he said, He is a prophet. The Jews therefore did not believe of him that he had been blind and had got his sight, until they called the parents of the one who had gained his sight, and questioned them, saying, Is this your son, of whom you say that he was born blind? How then does he now see? His parents answered them and said, We know that this is our son, and that he was born blind; but how he now sees we do not know, or who opened his eyes we ourselves do not know. Ask him; he is of age, let him speak for himself. These things his parents said because they feared the Jews. For already the Jews had agreed that if anyone were to confess Him to be the Christ, he should be put out of the synagogue. This is why his parents said, He is of age; question him. They therefore called a second time the man who had been blind, and said to him, Give glory to God! We ourselves know that this man is a sinner. He therefore said, Whether He is a sinner, I do not know. One thing I do know, that whereas I was blind, now I see. They therefore said to him, What did He do to you? How did He open your eyes? He answered them, I have told you already, and you have heard. Why would you hear again? Would you also become His disciples? They heaped abuse on him therefore, and said, You are His disciple, but we are disciples of Moses. We know that God spoke to Moses; but as for this man, we do not know where He is from. In answer the man said to them, Why, herein is the marvel, that you do not know where He is from, and yet He opened my eyes. Now we know that God does not hear sinners; but if anyone is a worshipper of God, and does His will, him He hears. Not from the beginning of the world has it been heard that anyone opened the eyes of a man born blind. If this man were not from God, He could do nothing. They answered and said to him, You were altogether born in sins, and do you teach us? And they turned him out. Jesus heard that they had cast him out, and when He had found him, said to him, Do you believe in the Son of God? He answered and said, Who is He, Lord, that I may believe in Him? And Jesus said to him, You have both seen Him, and He it is Who speaks with you. And he said, I believe, Lord. <span class=\"rubric\">Kneel.</span> And falling down, he worshipped Him.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 9:1-38</em></span><br>\nAl pasar vio Jesús a un hombre ciego de nacimiento: Y sus díscipulos le preguntaron: Maestro, ¿qué pecados son la causa de que éste haya nacido ciego, los suyos, o los de sus padres? Respondió Jesús: No es por culpa de éste, ni de sus padres; sino para que las obras de Dios resplandezcan en él. Conviene que yo haga las obras de aquel que me ha enviado, mientras dura el día, viene la noche, cuando nadie puede trabajar. Mientras estoy en el mundo, yo soy la luz del mundo. Así que hubo dicho esto, escupió en tierra, y formó lodo con la saliva, y lo aplicó sobre los ojos del ciego, y le dijo: Anda, y lávate en la piscina de Siloé <span class=\"rubric\">palabra que significa el Enviado</span>. Se fue, pues, y se lavó allí, y volvió con vista. Por lo cual los vecinos, y los que antes le habían visto pedir limosna, decían: ¿No es éste aquel que sentado allá, pedía limosna? Este es, respondían algunos. Y otros decían: No es él, sino alguno que se le parece. Pero él decía: Sí, que soy yo.Le preguntaban, pues: ¿Cómo se te han abierto los ojos? Respondió: Aquel hombre que se llama Jesús, hizo un poquito de lodo, y lo aplicó a mis ojos, y me dijo: Ve a la piscina de Siloé, y lávate allí. Yo fui, me lavé, y veo. Le preguntaron: ¿Dónde está ése? Respondió: No lo sé. Llevaron, pues a los fariseos al que antes estaba ciego. Es de advertir que cuando Jesús formó el lodo y le abrió los ojos era día de sábado. Nuevamente, pues, los fariseos le preguntaban también cómo había logrado la vista. El les respondió: Puso lodo sobre mis ojos, me lavé, y veo. Sobre lo que decían algunos de los fariseos: No es enviado de Dios este hombre, pues no guarda el sábado. Otros, decían: ¿Cómo un hombre pecador puede hacer tales milagros? Y había desacuerdo entre ellos. Dicen, pues, otra vez al ciego: Y tú ¿qué dices del que te ha abierto los ojos? Respondió: Que es un profeta. Pero por lo mismo no creyeron los judíos que hubiese sido ciego, y recibido la vista, hasta que llamaron a sus padres; y les preguntaron: ¿Es éste vuestro hijo, de quien vosotros decís que nació ciego? Pues ¿cómo ve ahora? Sus padres les respondieron, diciendo: Sabemos que éste es hijo nuestro, y que nació ciego; pero cómo ahora ve, no lo sabemos; ni tampoco sabemos quién le ha abierto los ojos; preguntádselo a él, edad tiene, él dará razón de sí. Esto dijeron sus padres por temor de los judíos; porque ya éstos habían decretado echar de la sinagoga a cualquiera que reconociese a Jesús por el Cristo, o Mesías. Por eso sus padres dijeron: Edad tiene, preguntádselo a él. Llamaron, pues, otra vez al hombre que había sido ciego, y le dijeron: Da gloria a Dios; nosotros sabemos que ese hombre es un pecador. Mas él les respondió: Si es pecador, yo no lo sé; sólo sé que yo antes era ciego, y ahora veo. Le replicaron: ¿Qué hizo él contigo? ¿Cómo te abrió los ojos? Les respondió: Os lo he dicho ya, y lo habéis oído, ¿a qué fin queréis oírlo de nuevo? ¿Acaso será que también vosotros queréis haceros discípulos suyos? Entonces le llenaron de maldiciones, y por fin le dijeron: Tú seas su discípulo, que nosotros somos discípulos de Moisés. Nosotros sabemos que a Moisés le habló Dios; mas éste no sabemos de dónde es. Respondió aquel hombre, y les dijo: Aquí está la maravilla, que vosotros no sabéis de dónde es éste, y con todo ha abierto mis ojos, Lo que sabemos es que Dios no oye a los pecadores; sino que aquel que honra a Dios y hace su voluntad, éste es a quien Dios oye. Desde que el mundo es mundo no se ha oído jamás que alguno haya abierto los ojos de un ciego de nacimiento. Si este hombre no fuese enviado de Dios, no podría hacer nada de lo que hace. Le dijeron en respuesta: Saliste del vientre de tu madre envuelto en pecado, ¿y tú nos das lecciones? Y le arrojaron fuera. Oyó Jesús que le habían echado fuera; y encontrándose con él, le dijo: ¿Crees tú en el Hijo de Dios? Respondió él y dijo: ¿Quién es, Señor, para que yo crea en él? Le dijo Jesús: Le viste ya, y es el mismo que está hablando contigo. Entonces dijo él: Creo, Señor. Y postrándose a sus pies, le adoró.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 65:8-9, 20</em></span><br>\nBless the Lord our God, you peoples, loudly sound His praise; He has given life to my soul, and has not let my feet slip. Blessed be God, Who refused me not my prayer or His kindness."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 65:8-9, 20</em></span><br>\nBendecid, oh naciones, a nuestro Dios; y haced resonar las voces de su alabanza: Él ha vuelto a mi alma la vida, y no ha dejado resbalar mis pies: Bendito sea Dios, que no desecho mi oración ni retiro de mí su misericordia."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We humbly entreat You, almighty God, that these sacrificial gifts may cleanse us from sin, for in this way You grant us true health of soul and body.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Forty Holy Martyrs</em></span><br>\nLook with favor, O Lord, upon the prayers and offerings of Your faithful, that they may be pleasing to You for the feast of Your Saints and may bring us the help of Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Humildemente re rogamos, Oh Dios todopoderoso, que por medio de estos sacrificios sean perdonados nuestros pecados; para que así nos concedas verdades salud de alma y cuerpo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Cuarenta Mártires</em></span><br>\nMira, Señor, las preces y ofrendas de tus fieles, para que te sean gratas en la festividad de tus santos, y atraigan sobre nosotros los auxilios de tu misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Jn 9:11</em></span><br>\nThe Lord made clay of spittle, and anointed my eyes: and I went, and I washed, and I saw, and I have believed in God."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 9:11</em></span><br>\nEl Señor formó lodo con la saliva y lo aplicó sobre mis ojos, y fui, me lavé y vi, y creí a Dios."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the sacrament we have received, O Lord, both fill us with spiritual nourishment and sustain us with bodily aid.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Forty Holy Martyrs</em></span><br>\nBe appeased by the prayers of Your Saints, O Lord, and grant, we beseech You, that the rites we perform in this life may avail for our eternal salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nMay Your merciful ears be open, O Lord, to the prayers of those who humbly entreat You; grant that they may ask for what pleases You so that You may fulfill their desires.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, oh Señor nuestro, que estos sacramentos que acabamos de recibir nos sacien de alimento espiritual y nos defiendan con auxilios corporales.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Cuarenta Mártires</em></span><br>\nAplacado, Señor, por la intercesión de tus santos, haz que saquemos de la actual celebración frutos de salvación eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nPresta, Señor, oídos de misericordia a las oraciones de los que acuden a ti; y para que les concedas lo que desean, haz que solo pidan lo que te sea grato.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

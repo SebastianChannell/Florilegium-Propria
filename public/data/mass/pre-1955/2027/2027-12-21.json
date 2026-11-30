@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Thomæ Apostoli",
-  "rank": "Duplex II. classis",
-  "note": "Commemoratio: Feria III infra Hebdomadam IV Adventus",
+  "rank": "",
+  "note": "Duplex II. classis Commemoratio: Feria III infra Hebdomadam IV Adventus",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 138:17</em></span><br>\nTo me, Your friends, O God, are made exceedingly honorable; their principality is exceedingly strengthened.<br>\n<span class=\"rubric\"><em>Ps 138:1-2</em></span><br>\nO Lord, You have probed me and You know me; You know when I sit and when I stand.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nTo me, Your friends, O God, are made exceedingly honorable; their principality is exceedingly strengthened."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 138:17</em></span><br>\nVeo, Señor, que honras sobremanera a tus amigos, y que les das un poder inmenso.<br>\n<span class=\"rubric\"><em>Ps 138:1-2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor, tú me has probado y me conoces; tú lo sabes todo respecto de mí, la hora de mi muerte y la de mi resurrección.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nVeo, Señor, que honras sobremanera a tus amigos, y que les das un poder inmenso."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, grant us, we beseech You, to glory in the feast-day of blessed Thomas, Your Apostle, that we may be helped continually by his patronage and imitate his faith with a devotion like his.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Tuesday in the Fourth Week of Advent</em></span><br>\nPut forth Your power, O Lord, we beseech You, and delay not: and with Your great might come to our aid, so that what is hindered by our sins may be hastened by Your merciful goodness.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, Señor, nos concedas celebrar con júbilo la festividad de tu santo apóstol Tomás, para que continuamente hallemos apoyo en su patrocinio, e imitemos su fe con la conveniente devoción.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Martes en la semana IV de Adviento</em></span><br>\nMuestra, Señor, tu poder y ven, y socórrenos con tu gran fortaleza; para que tu misericordia, siempre propicia, se apresure a darnos graciosamente los auxilios que nuestros pecados nos retardan.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Ephesians<br>\n<span class=\"rubric\"><em>Eph 2:19-22</em></span><br>\nBrethren: You are now no longer strangers and foreigners, but you are citizens with the saints and members of God’s household: you are built upon the foundation of the apostles and prophets with Christ Jesus Himself as the chief cornerstone. In Him the whole structure is closely fitted together and grows into a temple holy in the Lord, in Him you too are being built together into a dwelling place for God in the Spirit.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del apóstol San Pablo a los Efesios<br>\n<span class=\"rubric\"><em>Ef 2:19-22</em></span><br>\nHermanos: Así pues, ya no sois extranjeros ni forasteros, sino conciudadanos de los santos, y miembros de la familia de Dios. Estáis edificados sobre el cimiento de los apóstoles y profetas, y el mismo Cristo Jesús es la piedra angular. Por él todo el edificio queda ensamblado, y se va levantando hasta formar un templo consagrado al Señor. Por él también vosotros entráis con ellos en la construcción, para ser morada de Dios, por el Espíritu.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 138:17-18</em></span><br>\nYour friends, O God, are made exceedingly honorable: their principality is exceedingly strengthened.<br>\n<span class=\"marker\"><em>℣.</em></span> Were I to recount them, they would outnumber the sands. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Exult, you just, in the Lord; praise from the upright is fitting. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 138:17-18</em></span><br>\nSobremanera honras, ¡oh Dios!, a tus amigos; cuán grande es el poder con que realzas su imperio.<br>\n<span class=\"marker\"><em>℣.</em></span> Son más, si los recuento, que la arena. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Gozaos, justes, en el Señor; a los justos corresponde su alabanza. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 20:24-29</em></span><br>\nAt that time, Thomas, one of the Twelve, called the Twin, was not with them when Jesus came. The other disciples therefore said to him, We have seen the Lord. But he said to them, Unless I see in His hands the print of the nails, and put my finger into the place of the nails, and put my hand into His side, I will not believe. And after eight days, His disciples were again inside, and Thomas with them. Jesus came, the doors being closed, and stood in their midst, and said, Peace be to you! Then He said to Thomas, Bring here your finger, and see My hands; and bring here your hand, and put it into My side; and be not unbelieving, but believing. Thomas answered and said to Him, ‘My Lord and my God! Jesus said to him, Because you have seen Me, Thomas, you have believed. Blessed are they who have not seen, and yet have believed.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 20:24-29</em></span><br>\nEn aquel tiempo: Tomás, uno de los Doce, llamado el Mellizo, no estaba con ellos cuando vino Jesús. Y los otros discípulos le decían: «Hemos visto al Señor». Pero él les contestó: «Si no veo en sus manos la señal de los clavos, si no meto el dedo en el agujero de los clavos y no meto la mano en su costado, no lo creo». A los ocho días, estaban otra vez dentro los discípulos y Tomás con ellos. Llegó Jesús, estando cerradas las puertas, se puso en medio y dijo: «Paz a vosotros». Luego dijo a Tomás: «Trae tu dedo, aquí tienes mis manos; trae tu mano y métela en mi costado; y no seas incrédulo, sino creyente». Contestó Tomás: «¡Señor mío y Dios mío!». Jesús le dijo: «¿Porque me has visto has creído? Bienaventurados los que crean sin haber visto».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 18:5</em></span><br>\nThrough all the earth their voice resounds, and to the ends of the world, their message."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm. 18:5</em></span><br>\nSu voz se difunde por toda la tierra; y sus palabras hasta en los confines del orbe."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, we who dutifully worship You humbly entreat You that, by the prayers of Your blessed Apostle Thomas, in honor of whose martyrdom we offer these sacrifices of praise, You safeguard Your gifts within us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Tuesday in the Fourth Week of Advent</em></span><br>\nLook with favor, O Lord, we beseech You, upon the offerings here present, that they may be profitable for our devotion and for our salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, el homenaje de nuestra servidumbre, rogándote que, por los ruegos del santo apóstol Tomás, protejas en nosotros tus dones, ya que, en el día de su venerable martirio, te inmolamos estas hostias de alabanza.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Martes en la semana IV de Adviento</em></span><br>\nTe rogamos, Señor, mires benigno a los presentes sacrificios, para que aprovechen a nuestra devoción y salud.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em> of Apostles</em></span><br>\nIt is truly meet and just, right and for our salvation, to entreat Thee humbly, O Lord, that Thou wouldst not desert Thy flock, O everlasting Shepherd, but, through Thy blessed Apostles, wouldst keep it under Thy constant protection; that it may be governed by those same rulers, whom as vicars of Thy work, Thou didst set over it to be its pastors. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em> de Apóstoles</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable: Rogaros, Señor, que no desamparéis, Pastor eterno, a vuestra grey, sino que por la intercesión de vuestros Santos Apóstoles, la guardéis con protección continua: Para que sea gobernada por los mismos a quienes como vicarios vuestros constituisteis sus Pastores. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 20:27</em></span><br>\nPut in your hand and know the place of the nails, and be not unbelieving, but believing."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 20:27</em></span><br>\nMete tu mano y reconoce el lugar de los clavos; y no seas incrédulo, sino creyente."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMerciful God, abide with us, and through the intercession of Your blessed Apostle Thomas, mercifully safeguard the gifts You have given us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Tuesday in the Fourth Week of Advent</em></span><br>\nHaving received Your gifts, we beseech You, O Lord, that each partaking of this sacrament may increase within us its saving effect.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAsístenos, ¡Oh Dios misericordioso! y, por la intercesión del apóstol santo Tomás, conserva propicio en nosotros tus dones.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Martes en la semana IV de Adviento</em></span><br>\nTe rogamos, Señor, recibidos estos dones, que la frecuencia del misterio, acreciente el efecto de nuestra salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

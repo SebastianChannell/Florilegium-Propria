@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Dominica XV Post Pentecosten II. Septembris",
-  "rank": "Semiduplex Dominica minor",
-  "note": "",
+  "rank": "",
+  "note": "Semiduplex Dominica minor",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 85:1-3</em></span><br>\nIncline Your ear, O Lord; answer me; save Your servant, O my God, who trusts in You. Have pity on me, O Lord, for to You I call all the day.<br>\n<span class=\"rubric\"><em>Ps 85:4</em></span><br>\nGladden the soul of Your servant, for to You, O Lord, I lift up my soul.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIncline Your ear, O Lord; answer me; save Your servant, O my God, who trusts in You. Have pity on me, O Lord, for to You I call all the day."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 85:1-3</em></span><br>\nInclina Señor, tus oídos hacia mis súplicas y escúchame: salva, Dios mío, a tu siervo, que espera en ti: Señor, ten piedad de mí, porque a ti he clamado todo el día.<br>\n<span class=\"rubric\"><em>Sal. 85:4</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Alegra el alma de tu siervo, porque a ti, Señor, tengo elevado mi espíritu.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nInclina Señor, tus oídos hacia mis súplicas y escúchame: salva, Dios mío, a tu siervo, que espera en ti: Señor, ten piedad de mí, porque a ti he clamado todo el día."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nMay Your abiding mercy, O Lord, cleanse and strengthen Your Church, and, since without You she cannot exist in safety, let her be ever guided by Your grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and gloriosus ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria (or any other)</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nMay Your abiding mercy, O Lord, cleanse and strengthen Your Church, and, since without You she cannot exist in safety, let her be ever guided by Your grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and glorious ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria (or any other)</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nPurifica, Señor, y fortalece a tu Iglesia con una continua misericordia: y ya que sin ti no puede subsistir, haz que sea siempre gobernada por tu gracia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nDefiéndenos de todos los peligros de alma y cuerpo, te rogamos, Señor, y por intercesión de la bienaventurada y gloriosa siempre Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, concédenos con bondad la salud y la paz, para que, superadas todas las adversidades y errores, tu Iglesia te sirva con seguridad y libertad.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria (o a voluntad)</em></span><br>\nTe suplicamos ¡Oh Señor y Dios nuestro! concedas a los que somos tus siervos, que gocemos de perpetua salud en el alma y en el cuerpo; y que por la gloriosa intercesión de la bienaventurada siempre Virgen María, nos veamos libres de las tristezas de la vida presente, y disfrutemos de las alegrías de la eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Galatians<br>\n<span class=\"rubric\"><em>Gal 5:25-26; 6:1-10</em></span><br>\nBrethren: If we live by the Spirit, by the Spirit let us also walk. Let us not become desirous of vainglory, provoking one another, envying one another. Brethren, even if a person is caught doing something wrong, you who are spiritual instruct such a one in a spirit of meekness, considering yourself, lest you also be tempted. Bear one another’s burdens, and so you will fulfill the law of Christ. For if anyone thinks himself to be something, whereas he is nothing, he deceives himself. But let everyone test his own work, and so he will have glory in himself only, and not in comparison with another. For each one will bear his own burden. And let him who is instructed in the word share all good things with his teacher. Be not deceived, God is not mocked. For what a man sows in the flesh, from the flesh also will reap corruption. But he who sows in the spirit, from the spirit will reap life everlasting. And in doing good let us not grow tired; for in due time we shall reap if we do not relax. Therefore, while we have time, let us do good to all men, but especially to those who are of the household of faith.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Gálatas<br>\n<span class=\"rubric\"><em>Gál. 5:25-26; 6:1-10</em></span><br>\nHermanos: Si vivimos por el Espíritu, dejémonos también guiar por el Espíritu. No seamos ávidos de vanagloria, mutuamente, envidiándonos los unos a otros. Hermanos, si alguno incurriere en un delito, vosotros que sois espirituales, amonestadle con espíritu de mansedumbre, y consideraos a vosotros mismos, no siendo que caigáis en la tentación. Sobrellevaos mutuamente y así cumpliréis la ley de Cristo. Porque si alguno cree ser algo, no siendo nada, él mismo se engaña. Mas, pruebe cada cual su obra, y así tendrá gloria no sólo en sí mismo, y no en otro. Porque cada cual llevará su propia carga. Y el que es enseñado en la palabra de Dios comunique en todos los bienes al que le enseña, No os engañéis. Dios no puede ser burlado. Porque lo que el hombre sembrare, eso también segará. Y así el que siembra en su carne, de la carne cosechará corrupción: mas el que siembra en el espíritu, del espíritu cosechará la vida eterna. No nos cansemos, pues, de hacer bien, porque a su tiempo cosecharemos, si no desfallecemos. Y así, mientras tenemos tiempo, hagamos bien a todos, y mayormente a aquellos que por la fe, son de nuestra misma familia.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 91:2-3</em></span><br>\nIt is good to give thanks to the Lord, to sing to Your name, Most High.<br>\n<span class=\"marker\"><em>℣.</em></span> To proclaim Your kindness at dawn and Your faithfulness throughout the night. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 94:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> For the Lord is a great God, and a great King over all the earth. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 91:2-3</em></span><br>\nBueno es alabar al Señor y cantar salmos a tu nombre, oh Altísimo.<br>\n<span class=\"marker\"><em>℣.</em></span> Celebrando por la mañana tu misericordia, y tu verdad por la noche. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sal. 94:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Porque el Señor es Dios grande y Rey grande sobre toda la tierra. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 7:11-16</em></span><br>\nAt that time, Jesus went to a town called Naim; and His disciples and a large crowd went with Him. And as He drew near the gate of the town, behold, a dead man was being carried out, the only son of his mother, and she was a widow; and a large gathering from the town was with her. And the Lord, seeing her, had compassion on her, and said to her, Do not weep. And He went up and touched the stretcher; and the bearers stood still. And He said, Young man, I say to you, arise. And he who was dead, sat up, and began to speak. And He gave him to his mother. But fear seized upon all, and they began to glorify God, saying, A great prophet has risen among us, and God has visited His people.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc. 7:11-16</em></span><br>\nEn aquel tiempo: Iba Jesús a una ciudad llamada Naím, e iban con El sus discípulos y una gran muchedumbre. Y cuando llegó cerca de la puerta de la ciudad, he aquí que sacaban a un difunto, hijo unico de su madre, la cual era viuda, e iba con ella gran acompañamiento de gente de la ciudad. Luego que la vio el Señor, movido de compasión por ella, le dijo: No llores. Y se sentó y tocó el féretro; Y los que lo llevaban se pararon. Dijo entonces: «Mancebo, a ti te digo, levántate». Y se sentó el que había estado muerto, y comenzó a hablar. Y le dió a su madre. Con esto tuvieron todos gran miedo, y glorificaban a Dios, diciendo: «Un gran profeta ha surgido entre nosotros, y Dios ha visitado a su pueblo».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 39:2-4</em></span><br>\nI have waited, waited for the Lord, and He stooped toward me, and heard my cry. And He put a new song into my mouth, a hymn to our God."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 39:2-4</em></span><br>\nCon ansias aguardé al Señor, y volvió a mí su mirada y oyó mi ruego, y puso en mi boca un nuevo cántico, una canción en loor de nuestro Dios."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May Your sacrament, O Lord, always keep us and guard us from the assaults of the devil.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nHear us, O God, our salvation that through the power of this Sacrament thou mayest defend us from all enemies of soul and body and bestow upon us grace here and glory hereafter.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary (or any other)</em></span><br>\nThrough thy mercy, O Lord, and the intercession of blessed Mary ever Virgin, may this oblation obtain for us prosperity and peace both now and forever.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "¡Señor! que tus sacramentos nos guarden y defiendan siempre de las asechanzas del demonio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nEscúchanos, oh Dios, salvación nuestra, para que por la virtud de este Sacramento nos defiendas de todos los enemigos de alma y cuerpo, y nos otorgues la gracia en el presente y la gloria en el futuro.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María (o a voluntad)</em></span><br>\nPor tu misericordia, Señor, y por la intercesión de la bienaventurada María, siempre Virgen, obtenga esta oblación para nosotros la prosperidad y la paz, ahora y por siempre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 6:52</em></span><br>\nThe bread that I will give is My Flesh for the life of the world."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn. 6:52</em></span><br>\nEl pan que yo daré, es mi carne por la vida del mundo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the working of the heavenly gift, O Lord, so possess us, mind and body, that the action of the sacrament, rather than our senses, may continually prevail in us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary (or any other)</em></span><br>\nGrant, O Lord, that we, who had partaken of the aids of salvation, may be everywhere protected by the patronage of blessed Mary ever Virgin, in whose honor we have offered these gifts of thy majesty.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que la virtud del don celestial, santifique nuestras almas y cuerpos: para que nuestros sentidos no manden en nosotros, antes nos dirija siempre el efecto de este Sacramento.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nLímpienos y protéjanos, te rogamos, Señor, la ofrenda de este divino Sacramento, y por intercesión de la Santísima Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, nos purifique de todo pecado y nos libre de toda adversidad.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María (o a voluntad)</em></span><br>\nConcede, Señor, que quienes hemos participado de los auxilios de la salvación seamos protegidos en todas partes por el patrocinio de la bienaventurada María, siempre Virgen, en cuyo honor hemos ofrecido estos dones a tu majestad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -4,20 +4,24 @@
   "rubricKey": "1960",
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
-  "title": "Diei IV infra Octavam Nativitatis",
-  "rank": "II. classis",
-  "note": "Commemoratio : Ss. Innocentium",
+  "title": "Ss. Innocentium",
+  "rank": "",
+  "note": "II. classis Commemoratio: Diei IV infra Octavam Nativitatis",
   "sections": [
     {
       "id": "introit",
       "kind": "introit",
       "latin": {
         "label": "Introitus",
-        "html": "In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cuius impérii nomen est in ætérnum<br>\n<span class=\"rubric\"><em>Ps 99:1</em></span><br>\nIubiláte Deo, omnis terra: servíte Dómino in lætítia.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nIn excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cuius impérii nomen est in ætérnum"
+        "html": "<span class=\"rubric\"><em>Ps 8:3</em></span><br>\nEx ore infántium, Deus, et lacténtium perfecísti laudem propter inimicos tuos.<br>\n<span class=\"rubric\"><em>Ps 8:2</em></span><br>\nDómine, Dóminus noster: quam admirábile est nomen tuum in univérsa terra!<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nEx ore infántium, Deus, et lacténtium perfecísti laudem propter inimicos tuos."
       },
       "english": {
         "label": "Introitus",
-        "html": "<br>\nUpon a high throne I saw a man sitting, Whom a multitude of angels adore, singing in unison: Behold Him, the name of Whose empire is forever.<br>\n<span class=\"rubric\"><em>Ps 99:1</em></span><br>\nSing joyfully to God, all you lands; serve the Lord with gladness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nUpon a high throne I saw a man sitting, Whom a multitude of angels adore, singing in unison: Behold Him, the name of Whose empire is forever."
+        "html": "<span class=\"rubric\"><em>Ps 8:3</em></span><br>\nOut of the mouths of babes and of sucklings, O God, You have fashioned praise because of Your foes.<br>\n<span class=\"rubric\"><em>Ps 8:2</em></span><br>\nO Lord, our Lord, how glorious is Your name over all the earth!<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nOut of the mouths of babes and of sucklings, O God, You have fashioned praise because of Your foes."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 8:3</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, para confusión de tus enemigos has puesto una perfecta alabanza en la boca de los niños y de los que maman.<br>\n<span class=\"rubric\"><em>Ps 8:2</em></span><br>\nSeñor, Señor nuestro, ¡Cuán admirable es tu nombre en toda la tierra!<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, para confusión de tus enemigos has puesto una perfecta alabanza en la boca de los niños y de los que maman."
       }
     },
     {
@@ -25,11 +29,15 @@
       "kind": "gloria",
       "latin": {
         "label": "Gloria",
-        "html": "<span class=\"rubric\"><em>omit.</em></span>"
+        "html": "<span class=\"rubric\"><em>Dicitur.</em></span>"
       },
       "english": {
         "label": "Gloria",
-        "html": "<span class=\"rubric\"><em>omit.</em></span>"
+        "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -37,11 +45,15 @@
       "kind": "collect",
       "latin": {
         "label": "Oratio",
-        "html": "Orémus.<br>\nOratio missing<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio Ss. Innocentium</em></span><br>\nDeus, cuius hodierna die præcónium Innocéntes Mártyres non loquéndo, sed moriéndo conféssi sunt: ómnia in nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nDeus, cuius hodierna die præcónium Innocéntes Mártyres non loquéndo, sed moriéndo conféssi sunt: ómnia in nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Pro Octava Nativitatis.</em></span><br>\nConcéde, quǽsumus, omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti iugo vetústa sérvitus tenet.<br>\nPer eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nOratio missing<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Holy Innocents</em></span><br>\nO God, Whose praise the Innocents, Your martyrs, this day proclaimed, not by speaking, but by dying, put to death in us all the wickedness of sin, so that Your faith which our tongue professes may be proclaimed also by our life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO God, Whose praise the Innocents, Your martyrs, this day proclaimed, not by speaking, but by dying, put to death in us all the wickedness of sin, so that Your faith which our tongue professes may be proclaimed also by our life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>For the Octave of the Nativity.</em></span><br>\nGrant, we beseech You, almighty God, that the new birth, in the flesh, of Your only-begotten Son may deliver us whom the bondage of old keeps under the yoke of sin.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios, cuya gloria proclaman en este día los santos mártires inocentes, no con palabras, sino con su propia muerte!; destruye en nosotros toda malicia de pecado, para que nuestra vida testimonie con hechos la fe que confesaron con los labios.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -49,11 +61,15 @@
       "kind": "lesson",
       "latin": {
         "label": "Lectio",
-        "html": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános.<br>\n<span class=\"rubric\"><em>Rom 12:1-5</em></span><br>\nFratres: Obsecro vos per misericórdiam Dei, ut exhibeátis córpora vestra hóstiam vivéntem, sanctam, Deo placéntem, rationábile obséquium vestrum. Et nolíte conformári huic sǽculo, sed reformámini in novitáte sensus vestri: ut probétis, quæ sit volúntas Dei bona, et benéplacens, et perfécta. Dico enim per grátiam, quæ data est mihi, ómnibus qui sunt inter vos: Non plus sápere, quam opórtet sápere, sed sápere ad sobrietátem: et unicuique sicut Deus divísit mensúram fídei. Sicut enim in uno córpore multa membra habémus, ómnia autem membra non eúndem actum habent: ita multi unum corpus sumus in Christo, sínguli autem alter alteríus membra: in Christo Iesu, Dómino nostro.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
+        "html": "Léctio libri Apocalýpsis beáti Ioánnis Apóstoli<br>\n<span class=\"rubric\"><em>Apoc 14:1-5</em></span><br>\nIn diébus illis: Vidi supra montem Sion Agnum stantem, et cum eo centum quadragínta quatuor mília, habéntes nomen eius, et nomen Patris eius scriptum in fróntibus suis. Et audívi vocem de cœlo, tamquam vocem aquárum multárum, et tamquam vocem tonítrui magni: et vocem, quam audívi, sicut citharœdórum citharizántium in cítharis suis. Et cantábant quasi cánticum novum ante sedem, et ante quátuor animália, et senióres: et nemo póterat dícere cánticum, nisi illa centum quadragínta quátuor mília, qui empti sunt de terra. Hi sunt, qui cum muliéribus non sunt coinquináti: vírgines enim sunt. Hi sequúntur Agnum, quocúmque íerit. Hi empti sunt ex homínibus primítiæ Deo, et Agno: et in ore eórum non est invéntum mendácium: sine mácula enim sunt ante thronum Dei.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
       },
       "english": {
         "label": "Lesson",
-        "html": "From the Epistle of St. Paul to the Romans<br>\n<span class=\"rubric\"><em>Rom 12:1-5</em></span><br>\nBrethren: I exhort you, by the mercy of God, to present your bodies as a sacrifice, living, holy, pleasing to God - your spiritual service. And be not conformed to this world, but be transformed in the newness of your mind, that you may discern what is the good and acceptable and perfect will of God. By the grace that has been given to me, I say to each one among you: let no one rate himself more than he ought, but let him rate himself according to moderation, and according as God has apportioned to each one the measure of faith. For just as in one body we have many members, yet all the members have not the same function, so we, the many, are one body in Christ, but severally members, one of another, in Christ Jesus, our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the book of Revelation<br>\n<span class=\"rubric\"><em>Apoc 14:1-5</em></span><br>\nIn those days, I saw the Lamb standing upon Mount Sion, and with Him a hundred and forty-four thousand having His name and the name of His Father written on their foreheads. And I heard a voice from heaven like a voice of many waters, and like a voice of loud thunder; and the voice that I heard was as of harpers playing on their harps. And they were singing as it were a new song before the throne, and before the four living creatures and the elders; and no one could learn the song except those hundred and forty-four thousand, who have been purchased from the earth. These are they who were not defiled with women; for they are virgins. These follow the Lamb wherever He goes. These were purchased from among men, first-fruits unto God and unto the Lamb, and in their mouth there was found no lie; they are without blemish before the throne of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del Apocalipsis del Apóstol San Juan<br>\n<span class=\"rubric\"><em>Apoc 14:1-5</em></span><br>\nEn aquellos días: Yo, Juan, vi sobre el monte de Sión al Cordero que estaba en pie, y con él a ciento cuarenta y cuatro mil, que tenían sellado sobre sus frentes el nombre de él y el de su Padre. Oí también un coro del cielo, semejante al ruido de muchas aguas, y al estampido de un trueno grande; y el coro que oí era como de citaristas que tañían sus cítaras. Y cantaban un cantar nuevo ante el trono, y delante de los cuatro animales y de los ancianos; y nadie podía cantar aquel cántico, sino aquellos ciento cuarenta y cuatro mil que fueron rescatados de la tierra. Estos son los que no se mancillaron con mujeres, porque son vírgenes. Éstos siguen al Cordero doquiera que vaya. Estos han sido rescatados de entre los hombres como primicias para Dios y para el Cordero, ni se ha hallado mentira en su boca, porque están sin mancha ante el trono de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -61,11 +77,15 @@
       "kind": "gradual",
       "latin": {
         "label": "Graduale",
-        "html": "<span class=\"rubric\"><em>Ps 71:18&nbsp;; 71:3</em></span><br>\nBenedíctus Dóminus, Deus Israël, qui facit mirabília magna solus a sǽculo.<br>\n<span class=\"marker\"><em>℣.</em></span> Suscípiant montes pacem pópulo tuo, et colles iustítiam. Allelúia, allelúia<br>\n<span class=\"rubric\"><em>Ps 99:1</em></span><br>\nIubiláte Deo, omnis terra: servíte Dómino in lætítia. Allelúia."
+        "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nAnima nostra, sicut passer, erépta est de láqueo venántium.<br>\n<span class=\"marker\"><em>℣.</em></span> Láqueus contrítus est, et nos liberáti sumus: adiutórium nostrum in nómine Dómini, qui fecit cœlum et terram.<br>\nAllelúia, allelúia.<br>\n<span class=\"rubric\"><em>Ps 112:1</em></span><br>\nLaudáte, púeri, Dóminum, laudáte nomen Dómini. Allelúia."
       },
       "english": {
         "label": "Gradual",
-        "html": "<span class=\"rubric\"><em>Ps 71:18, 3</em></span><br>\nBlessed be the Lord, the God of Israel, Who alone does wondrous deeds.<br>\n<span class=\"marker\"><em>℣.</em></span> The mountains shall yield peace for the people, and the hills justice. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 99:1</em></span><br>\nSing joyfully to God, all you lands; serve the Lord with gladness. Alleluia."
+        "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nWe were rescued like a bird from the fowlers’ snare.<br>\n<span class=\"marker\"><em>℣.</em></span> Broken was the snare, and we were freed. Our help is in the name of the Lord, Who made heaven and earth. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 112:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Praise the Lord, you children, praise the name of the Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nNuestra alma escapó, como pájaro, del lazo de los cazadores.<br>\n<span class=\"marker\"><em>℣.</em></span> Rompióse el lazo, y quedamos libres. Nuestra ayuda está en el nombre del Señor, que hizo cielos y tierra. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 112:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Alabad, niños, al Señor, alabad su santo nombre. Aleluya."
       }
     },
     {
@@ -73,11 +93,15 @@
       "kind": "gospel",
       "latin": {
         "label": "Evangelium",
-        "html": "Sequéntia <span class=\"rubric-symbol\">+</span> sancti Evangélii secúndum Lucam.<br>\n<span class=\"marker\"><em>℟.</em></span> Glória tibi, Dómine.<br>\n<span class=\"rubric\"><em>Luc 2:42-52</em></span><br>\nCum factus esset Iesus annórum duódecim, ascendéntibus illis Ierosólymam secúndum consuetúdinem diéi festi, consummatísque diébus, cum redírent, remánsit puer Iesus in Ierúsalem, et non cognovérunt paréntes eius. Existimántes autem illum esse in comitátu, venérunt iter diéi, et requirébant eum inter cognátos et notos. Et non inveniéntes, regréssi sunt in Ierúsalem, requiréntes eum. Et factum est, post tríduum invenérunt illum in templo sedéntem in médio doctórum, audiéntem illos et interrogántem eos. Stupébant autem omnes, qui eum audiébant, super prudéntia et respónsis eius. Et vidéntes admiráti sunt. Et dixit Mater eius ad illum: Fili, quid fecísti nobis sic? Ecce, pater tuus et ego doléntes quærebámus te. Et ait ad illos: Quid est, quod me quærebátis? Nesciebátis, quia in his, quæ Patris mei sunt, opórtet me esse? Et ipsi non intellexérunt verbum, quod locútus est ad eos. Et descéndit cum eis, et venit Názareth: et erat súbditus illis. Et Mater eius conservábat ómnia verba hæc in corde suo. Et Iesus proficiébat sapiéntia et ætáte et grátia apud Deum et hómines.<br>\n<span class=\"marker\"><em>℟.</em></span> Laus tibi, Christe.<br>\n<span class=\"rubric\"><em>S.</em></span> Per Evangélica dicta, deleántur nostra delícta."
+        "html": "Sequéntia <span class=\"rubric-symbol\">+</span> sancti Evangélii secundum Matthǽum<br>\n<span class=\"marker\"><em>℟.</em></span> Glória tibi, Dómine.<br>\n<span class=\"rubric\"><em>Matt 2:13-18</em></span><br>\nIn illo témpore: Angelus Dómini appáruit in somnis Ioseph, dicens: Surge, et áccipe Púerum et Matrem eius, et fuge in Ægýptum, et esto ibi, usque dum dicam tibi. Futúrum est enim, ut Heródes quærat Púerum ad perdéndum eum. Qui consúrgens accépit Púerum et Matrem eius nocte, et secéssit in Ægýptum: et erat ibi usque ad óbitum Heródis: ut adimplerétur quod dictum est a Dómino per Prophétam dicéntem: Ex Ægýpto vocávi Fílium meum. Tunc Heródes videns, quóniam illúsus esset a Magis, irátus est valde, et mittens occídit omnes púeros, qui erant in Béthlehem et in ómnibus fínibus eius, a bimátu et infra, secúndum tempus, quod exquisíerat a Magis. Tunc adimplétum est, quod dictum est per Ieremíam Prophetam dicéntem: Vox in Rama audíta est, plorátus et ululátus multus: Rachel plorans fílios suos, et nóluit consolári, quia non sunt.<br>\n<span class=\"marker\"><em>℟.</em></span> Laus tibi, Christe.<br>\n<span class=\"rubric\"><em>S.</em></span> Per Evangélica dicta, deleántur nostra delícta."
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 2:42-52</em></span><br>\nWhen Jesus was twelve years old, they went up to Jerusalem according to the custom of the feast. And after they had fulfilled the days, when there were returning, the Boy Jesus remained in Jerusalem, and His parents did not know it. But thinking that He was in the caravan, they had come a day’s journey before it occurred to them to look for Him among their relatives and acquaintances. And not finding Him, they returned to Jerusalem in search of Him. And it came to pass after three days, that they found Him in the temple, sitting in the midst of the teachers, listening to them and asking them questions. And all who were listening to Him were amazed at His understanding and His answers. And when they saw Him, they were astonished. And His Mother said to Him, Son, why have You done so to us? Behold, in sorrow Your father and I have been seeking You. And He said to them, How is it that you sought Me? Did you not know that I must be about My Father’s business? And they did not understand the word that He spoke to them. And He went down with them and came to Nazareth, and was subject to them; and His Mother kept all these things carefully in her heart. And Jesus advanced in wisdom and age and grace before God and men.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 2:13-18</em></span><br>\nAt that time, an angel of the Lord appeared in a dream to Joseph, saying, Arise, and take the Child and His mother, and flee into Egypt, and remain there until I tell you. For Herod will seek the Child to destroy Him. So he arose, and took the Child and His mother by night, and withdrew into Egypt, and remained there until the death of Herod; that what was spoken by the Lord through the prophet might be fulfilled, Out of Egypt I called My Son. Then Herod, seeing that he had been tricked by the Magi, was exceedingly angry; and he sent and slew all the boys in Bethlehem and all its neighborhood who were two years old or under, according to the time that he had carefully ascertained from the Magi. Then was fulfilled what was spoken through Jeremias the prophet. A voice was heard in Rama, weeping and loud lamentation; Rachel weeping for her children, and she would not be comforted, because they are no more.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 2:13-18</em></span><br>\nEn aquel tiempo: Apareció en sueños el ángel del Señor a José y le dijo: Levántate, toma al Niño y a su Madre, y huye a Egipto, y estate allí hasta que yo te avise. Porque ha de suceder que Herodes busque al Niño para matarlo. Levantándose él de noche, tomó al Niño y a su Madre, y se retiró a Egipto; y allí estuvo hasta la muerte de Herodes, para que se cumpliese lo que dijo el Señor por el Profeta: De Egipto llamé a mi Hijo. Herodes, viéndose burlado de los magos, se irritó sobremanera, y mandó matar a todos los niños que había en Belén, y en todas sus cercanías, de dos años abajo, conforme al tiempo de la aparición de la estrella, que había averiguado de los magos. Viose cumplido entonces lo que predijo el profeta Jeremías, diciendo: En Ramá se oyen voces y muchos lloros y alaridos. Es Raquel que llora a sus hijos, sin querer consolarse, porque ya no existen.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -97,11 +125,15 @@
       "kind": "offertory",
       "latin": {
         "label": "Offertorium",
-        "html": "<span class=\"rubric\"><em>Ps 99:1; 99:2</em></span><br>\nIubiláte Deo, omnis terra, servíte Dómino in lætítia: intráte in conspéctu eius in exsultatióne: quia Dóminus ipse est Deus."
+        "html": "<span class=\"rubric\"><em>Ps 123:7</em></span><br>\nAnima nostra, sicut passer, erépta est de láqueo venántium: láqueus contrítus est, et nos liberáti sumus."
       },
       "english": {
         "label": "Offertorium",
-        "html": "<span class=\"rubric\"><em>Ps 99:1-2</em></span><br>\nSing joyfully to God, all you lands; serve the Lord with gladness; come before Him with joyful song. Know that the Lord is God."
+        "html": "<span class=\"rubric\"><em>Ps 123:7</em></span><br>\nWe were rescued like a bird from the fowlers’ snare. Broken was the snare and we were freed."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 123:7</em></span><br>\nNuestra alma escapó, como pájaro, del lazo de los cazadores; rompióse el lazo, y quedamos libres."
       }
     },
     {
@@ -109,11 +141,15 @@
       "kind": "secret",
       "latin": {
         "label": "Secreta",
-        "html": "Oratio missing<br>\n<span class=\"rubric\"><em>Commemoratio Ss. Innocentium</em></span><br>\nSanctórum tuórum, Dómine, nobis pia non desit orátio: quæ et múnera nostra concíliet, et tuam nobis indulgéntiam semper obtíneat.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Sanctórum tuórum, Dómine, nobis pia non desit orátio: quæ et múnera nostra concíliet, et tuam nobis indulgéntiam semper obtíneat.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Pro Octava Nativitatis.</em></span><br>\nObláta, Dómine, múnera, nova Unigéniti tui Nativitáte sanctífica: nosque a peccatórum nostrórum máculis emúnda.<br>\nPer eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Secreta",
-        "html": "Oratio missing<br>\n<span class=\"rubric\"><em>Commemoration Holy Innocents</em></span><br>\nLet not the gracious prayer of Your saints fail us, O Lord, but may it make our offerings acceptable to You and obtain for us Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let not the gracious prayer of Your saints fail us, O Lord, but may it make our offerings acceptable to You and obtain for us Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>For the Octave of the Nativity.</em></span><br>\nMake holy the sacrificial gifts we offer, O Lord, and by the new birth of Your only-begotten Son cleanse us from the stains of our sins.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Que no nos falte, Señor, la piadosa oración de tus santos, la cual te haga gratos nuestros dones y nos consiga siempre tu perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -125,7 +161,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Throne and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Navidad</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, pues que por el misterio de la Encarnación del Verbo habéis iluminado los ojos de nuestras almas con un nuevo destello de vuestro resplandor, para que, conociendo a Dios visiblemente, seamos atraídos por él al amor de las cosas invisibles. Por tanto, con los Ángeles, Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -133,11 +173,15 @@
       "kind": "communion",
       "latin": {
         "label": "Communio",
-        "html": "<span class=\"rubric\"><em>Luc 2:48; 2:49</em></span><br>\nFili, quid fecísti nobis sic? ego et pater tuus doléntes quærebámus te. Et quid est, quod me quærebátis? nesciebátis, quia in his, quæ Patris mei sunt, opórtet me esse?"
+        "html": "<span class=\"rubric\"><em>Matt 2:18</em></span><br>\nVox in Rama audíta est, plorátus, et ululátus: Rachel plorans fílios suos, et nóluit consolári, quia non sunt."
       },
       "english": {
         "label": "Communio",
-        "html": "<span class=\"rubric\"><em>Luke 2:48-49</em></span><br>\nSon, why have You done so to us? In sorrow Your father and I have been seeking You. How is it that you sought Me? Did you not know that I must be about My Father’s business?"
+        "html": "<span class=\"rubric\"><em>Matt 2:18</em></span><br>\nA voice was heard in Rama, weeping and loud lamentation; Rachel weeping for her children, and she would not be comforted, because they are no more."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 2:18</em></span><br>\nEn Ramá se oyen voces y muchos lloros y alaridos. Es Raquel que llora a sus hijos, sin querer consolarse, porque ya no existen."
       }
     },
     {
@@ -145,17 +189,26 @@
       "kind": "postcommunion",
       "latin": {
         "label": "Postcommunio",
-        "html": "Orémus.<br>\nOratio missing<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio Ss. Innocentium</em></span><br>\nVotíva, Dómine, dona percépimus: quæ Sanctórum nobis précibus, et præséntis, quǽsumus, vitæ páriter et ætérnæ tríbue conférre subsídium.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nVotíva, Dómine, dona percépimus: quæ Sanctórum nobis précibus, et præséntis, quǽsumus, vitæ páriter et ætérnæ tríbue conférre subsídium.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Pro Octava Nativitatis.</em></span><br>\nPræsta, quǽsumus, omnípotens Deus: ut natus hódie Salvátor mundi, sicut divínæ nobis generatiónis est auctor; ita et immortalitátis sit ipse largítor:<br>\nQui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nOratio missing<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Holy Innocents</em></span><br>\nWe have partaken, O Lord, of the dedicated gifts: may they, we beseech You, help us through the intercession of Your saints both for this life and life eternal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nWe have partaken, O Lord, of the dedicated gifts: may they, we beseech You, help us through the intercession of Your saints both for this life and life eternal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>For the Octave of the Nativity.</em></span><br>\nGrant, we beseech You, almighty God, that the Saviour of the world, born this day, Who is the author of our birth in godliness, may bestow on us immortal life.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRecibidos los dones que te hemos ofrecido, haz, Señor, que, por intercesión de estos santos, nos confieran auxilios para la vida presente y la eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

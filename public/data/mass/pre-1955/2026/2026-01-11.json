@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Sanctæ Familiæ Jesu Mariæ Joseph",
-  "rank": "Duplex majus",
-  "note": "Commemoratio: Sexta die infra Octavam Epiphaniæ",
+  "rank": "",
+  "note": "Duplex majus Commemoratio: Sexta die infra Octavam Epiphaniæ",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Prov 23:24-25</em></span><br>\nThe father of the Just will exult with glee; let Your father and mother have joy; let her who bore You exult.<br>\n<span class=\"rubric\"><em>Ps 83:2-3</em></span><br>\nHow lovely is Your dwelling place, O Lord of Hosts! My soul yearns and pines for the courts of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe father of the Just will exult with glee; let Your father and mother have joy; let her who bore You exult."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Prov 23:24-25</em></span><br>\nSalte de júbilo el padre del justo, alégrense tu padre y tu madre, y regocíjese la que te dio a luz.<br>\n<span class=\"rubric\"><em>Ps 83:2-3</em></span><br>\n¡Cuán amables son tus moradas, Dios de los ejércitos! Suspira y desfallece mi alma por morar en los atrios del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nSalte de júbilo el padre del justo, alégrense tu padre y tu madre, y regocíjese la que te dio a luz."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord Jesus Christ, You Who while subject to Mary and Joseph, hallowed family life with virtues beyond description, grant us by their combined intercession, that, having been taught by the example of the Holy Family, we may attain unto their everlasting companionship.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sixth Day of the Octave of the Epiphany</em></span><br>\nO God, You Who by the guidance of a star this day revealed Your only-begotten Son to the Gentiles; mercifully grant that we who know You now by faith, may come to behold You in glory.<br>\n<span class=\"rubric\"><em>Commemoration St. Hyginus, Pope and Martyr</em></span><br>\nLook forgivingly on thy flock, Eternal Shepherd, and keep it in thy constant protection, by the intercession of blessed Hyginus thy Martyr and Sovereign Pontiff, whom thou didst constitute Shepherd of the whole Church.<br>\n<span class=\"rubric\"><em>Pro Dominica infra Octavam Epiphaniae</em></span><br>\nO Lord, we beseech You, in Your heavenly goodness, hear Your people who pray to You; that they may perceive what they ought to do, and have the strength to fulfill what they have seen.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSeñor nuestro Jesucristo, que sujeto a María y a José, consagraste la vida de familia con inefables virtudes; haz que, con el auxilio de ambos, nos instruyamos con los ejemplos de tu Sagrada Familia, y alcancemos su eterna compañía.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Día VI de la Octava de Epifanía</em></span><br>\nOh Dios, que en este día revelaste tu Unigénito a los gentiles por medio de una estrella, concede propicio que los que ya te conocemos por la fe, seamos conducidos hasta contemplar tu hermosura y tu grandeza.<br>\n<span class=\"rubric\"><em>Conmemoración San Higinio, Papa y Mártir</em></span><br>\nMira con benevolencia, ¡oh Pastor eterno!, a tu grey, y por la intercesión de tu bienaventurado mártir y sumo pontifice Higinio, a quien has constituido pastor de toda la Iglesia, guárdala por siempre bajo tu protección.<br>\n<span class=\"rubric\"><em>Por el Domingo infra octava de la Epifanía</em></span><br>\nOh Señor, te rogamos, en tu bondad divina, que escuches a Tu pueblo que ante ti ora, que les des a ver qué debe hacer y tenga la fortaleza de cumplir lo que hayan visto.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -49,11 +61,15 @@
       "kind": "lesson",
       "latin": {
         "label": "Lectio",
-        "html": "Léctio Epístolæ beáti Pauli Apóstoli ad Colossénses<br>\n<span class=\"rubric\"><em>Col 3:12-17</em></span><br>\nFratres: Indúite vos sicut elécti Dei, sancti et dilécti, víscera misericórdiæ, benignitátem, humilitátem, modéstiam, patiéntiam: supportántes ínvicem, et donántes vobismetípsis, si quis advérsus áliquem habet querélam: sicut et Dóminus donávit vobis, ita et vos. Super ómnia autem hæc caritátem habéte, quod est vínculum perfectiónis: et pax Christi exsúltet in córdibus vestris, in qua et vocáti estis in uno córpore: et grati estóte. Verbum Christi hábitet in vobis abundánter, in omni sapiéntia, docéntes et commonéntes vosmetípsos psalmis, hymnis et cánticis spirituálibus, in grátia cantántes in córdibus vestris Deo. Omne, quodcúmque fácitis in verbo aut in ópere, ómnia in nómine Dómini Jesu Christi, grátias agéntes Deo et Patri per ipsum.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
+        "html": "Léctio Epístolæ beáti Pauli Apóstoli ad Colossénses<br>\n<span class=\"rubric\"><em>Col 3:12-17</em></span><br>\nFratres: Indúite vos sicut elécti Dei, sancti et dilécti, víscera misericórdiæ, benignitátem, humilitátem, modéstiam, patiéntiam: supportántes ínvicem, et donántes vobismetípsis, si quis advérsus áliquem habet querélam: sicut et Dóminus donávit vobis, ita et vos. Super ómnia autem hæc caritátem habéte, quod est vínculum perfectiónis: et pax Christi exsúltet in córdibus vestris, in qua et vocáti estis in uno córpore: et grati estóte. Verbum Christi hábitet in vobis abundánter, in omni sapiéntia, docéntes et commonéntes vosmetípsos psalmis, hymnis et cánticis spirituálibus, in grátia cantántes in córdibus vestris Deo. Omne, quodcúmque fácitis in verbo aut in ópere, ómnia in nómine Dómini Jesu Christi, grátias agéntes Deo et Patri per Jesum Christum, Dóminum nostrum.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
       },
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Colossians<br>\n<span class=\"rubric\"><em>Col 3:12-17</em></span><br>\nBrethren: Put on, as God’s chosen ones, holy and beloved, a heart of mercy, kindness, humility, meekness, patience. Bear with one another and forgive one another, if anyone has a grievance against any other; even as the Lord has forgiven you, so also do you forgive. But above all these things have charity, which is the bond of perfection. And may the peace of Christ reign in your hearts; unto that peace, indeed, you were called in one body. Show yourselves thankful. Let the word of Christ dwell in you abundantly: in all wisdom teach and admonish one another by psalms, hymns and spiritual songs, singing in your hearts to God by His grace. Whatever you do in word or in work, do all in the name of the Lord Jesus Christ, giving thanks to God the Father through Jesus Christ our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pablo a los Colosenses<br>\n<span class=\"rubric\"><em>Col 3:12-17</em></span><br>\nHermanos: Como elegidos de Dios, santos y amados, revestíos de compasión entrañable, bondad, humildad, mansedumbre, paciencia. Sobrellevaos mutuamente y perdonaos cuando alguno tenga quejas contra otro. El Señor os ha perdonado: haced vosotros lo mismo. Y por encima de todo esto, el amor, que es el vínculo de la unidad perfecta. Que la paz de Cristo reine en vuestro corazón: a ella habéis sido convocados en un solo cuerpo. Sed también agradecidos. La Palabra de Cristo habite entre vosotros en toda su riqueza; enseñaos unos a otros con toda sabiduría; exhortaos mutuamente. Cantad a Dios, dando gracias de corazón, con salmos, himnos y cánticos inspirados. Y todo lo que de palabra o de obra realicéis, sea todo en nombre de Jesús, dando gracias a Dios Padre por medio de él.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 26:4</em></span><br>\nOne thing I ask of the Lord; this I seek: to dwell in the house of the Lord all the days of my life.<br>\n<span class=\"rubric\"><em>Ps 83:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Happy they who dwell in Your house. O Lord! continually they praise You. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Isa 45:15</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Truly You are a hidden God, the God of Israel, the Saviour. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 26:4</em></span><br>\nUna sola cosa pido al Señor y deseo ardientemente: morar en la casa del Señor toda mi vida.<br>\n<span class=\"rubric\"><em>Ps 83:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Felices, Señor, los que habitan en tu casa; por los siglos de los siglos te alabarán. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Is 45:15</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Verdaderamente eres un Dios escondido, el Dios de Israel, el Salvador. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to St. Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 2:42-52</em></span><br>\nWhen Jesus was twelve years old, they went up to Jerusalem according to the custom of the feast. And after they had fulfilled the days, when they were returning, the Boy Jesus remained in Jerusalem, and His parents did not know it. But thinking that He was in the caravan, they had come a day’s journey before it occurred to them to look for Him among their relatives and acquaintances. And not finding Him, they returned to Jerusalem in search of Him. And it came to pass after three days, that they found Him in the temple, sitting in the midst of the teachers, listening to them and asking them questions. And all who were listening to Him were amazed at His understanding and His answers. And when they saw Him, they were astonished. And His Mother said to Him, Son, why have You done so to us? Behold, in sorrow Your father and I have been seeking You. And He said to them, How is it that you sought Me? Did you not know that I must be about My Father’s business? And they did not understand the word that He spoke to them. And He went down with them and came to Nazareth, and was subject to them; and His Mother kept all these things carefully in her heart. And Jesus advanced in wisdom and age and grace before God and men.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 2:42-52</em></span><br>\nCuando cumplió doce años, subieron a la fiesta según la costumbre y, cuando terminó, se volvieron; pero el niño Jesús se quedó en Jerusalén, sin que lo supieran sus padres. Estos, creyendo que estaba en la caravana, anduvieron el camino de un día y se pusieron a buscarlo entre los parientes y conocidos; al no encontrarlo, se volvieron a Jerusalén buscándolo. Y sucedió que, a los tres días, lo encontraron en el templo, sentado en medio de los maestros, escuchándolos y haciéndoles preguntas. Todos los que le oían quedaban asombrados de su talento y de las respuestas que daba. Al verlo, se quedaron atónitos, y le dijo su madre: «Hijo, ¿por qué nos has tratado así? Tu padre y yo te buscábamos angustiados». Él les contestó: «¿Por qué me buscabais? ¿No sabíais que yo debía estar en las cosas de mi Padre?». Pero ellos no comprendieron lo que les dijo. Él bajó con ellos y fue a Nazaret y estaba sujeto a ellos. Su madre conservaba todo esto en su corazón. Y Jesús iba creciendo en sabiduría, en estatura y en gracia ante Dios y ante los hombres.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Luke 2:22</em></span><br>\nThe parents of Jesus took Him up to Jerusalem, to present Him to the Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Lc 2:22</em></span><br>\nSus padres llevaron a Jesús a Jerusalén, para presentarle al Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "In appeasement, O Lord, we offer You this sacrifice, humbly praying that through the intercession of the Virgin Mother of God, and that of St. Joseph, You will establish our households in Your peace and grace.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Sixth Day of the Octave of the Epiphany</em></span><br>\nO Lord, look favorably upon the gifts of Your Church, which are no longer gifts of gold, frankincense and myrrh, but, as these gifts signify, our offering is Jesus Christ Your Son, our Lord, Who is now sacrifice and food.<br>\n<span class=\"rubric\"><em>Commemoration St. Hyginus, Pope and Martyr</em></span><br>\nBy the offered gifts we beseech thee, O Lord, that thou kindly enlighten thy Church, so that thy flock may everywhere progress and prosper, and thy shepherds, under thy guidance may be pleasing to thy name.<br>\n<span class=\"rubric\"><em>Pro Dominica infra Octavam Epiphaniæ.</em></span><br>\nMay this sacrifice that we offer You, O Lord, ever give us new life and protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, la hostia de reconciliación, suplicándote humildemente que, por intercesión de la Virgen, Madre de Dios, y de san José, establezcas sólidamente nuestras familias en tu paz y gracia.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Día VI de la Octava de Epifanía</em></span><br>\nTe rogamos, Señor, mires propicio los dones de tu Iglesia, en los que ya no se ofrece oro, incienso, ni mirra, sino lo que con estos mismos dones se significa, se inmola y se recibe, Jesucristo, tu Hijo y Señor nuestro.<br>\n<span class=\"rubric\"><em>Conmemoración San Higinio, Papa y Mártir</em></span><br>\nEn mérito de los dones ofrecidos, ilumina, Señor, benignamente a tu Iglesia; a fin de que en todas partes progrese la marcha de tu grey; y los pastores, gobernados por ti, se hagan gratos a tus ojos.<br>\n<span class=\"rubric\"><em>Por el Domingo infra octava de la Epifanía</em></span><br>\nHaz, Señor, que este Sacrificio, a ti ofrecido, nos vivifique siempre, y nos defienda.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Epiphany</em></span><br>\nIt is truly meet and just, right and availing unto salvation, that we should in all times and in all places give thanks unto Thee, O holy Lord, Father almighty and everlasting God. For when Thine only begotten Son showed Himself in the substance of our mortal nature, He restored us by the new light of His own immortality. And therefore with angels and archangels, with thrones and dominions, and with all the heavenly hosts, we sing a hymn to Thy glory, saying without ceasing:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Epifanía</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno dios, porque al aparecer vuestro Unigénito Hijo revestido de nuestra carne mortal, nos ha recobrado el derecho a participar algún día de la luz y resplandor de su inmortalidad. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantemos el himno de vuestra gloria, diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 2:51</em></span><br>\nJesus went down with them, and came to Nazareth and was subject to them."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 2:51</em></span><br>\nBajó Jesús con ellos, y vino a Nazaret, y les estaba sujeto."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, Lord Jesus, that those whom You refresh with the heavenly sacrament may ever imitate the example of Your Holy Family, so that at the hour of our death, with the glorious Virgin Mary and St. Joseph welcoming us, we may be found worthy to be received into Your everlasting home.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sixth Day of the Octave of the Epiphany</em></span><br>\nGrant, we beseech You, almighty God, that, by the understanding of our minds made pure, we may grasp what we celebrate by these solemn rites.<br>\n<span class=\"rubric\"><em>Commemoration St. Hyginus, Pope and Martyr</em></span><br>\nBeing appeased, O Lord, guide thy Church, which has been nourished by holy refreshment, that under thy direction and powerful rule it may receive increase of liberty and may continue in religious integrity.<br>\n<span class=\"rubric\"><em>Pro Dominica infra Octavam Epiphaniæ.</em></span><br>\nO Almighty God, grant, we humbly beseech You, that those whom You refresh with Your sacrament may also worthily serve You in a way that is well pleasing to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz Señor Jesús, que aquellos a quienes has confortado con celestiales sacramentos, imiten continuamente los ejemplos de su santa Familia, para que en la hora de nuestra muerte, saliéndonos al encuentro la gloriosa Virgen, tu Madre, y san José, merezcamos ser recibidos en los eternos tabernáculos.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Día VI de la Octava de Epifanía</em></span><br>\nHaz, te rogamos, ¡oh Dios omnipotente!, que, purificado nuestro espíritu, comprenda el misterio que celebramos con estos solemnes oficios.<br>\n<span class=\"rubric\"><em>Conmemoración San Higinio, Papa y Mártir</em></span><br>\nTe suplicamos, Señor, guíes con bondad a tu Iglesia, alimentada con los santos manjares, a fin de que, conducida bajo tu poderosa dirección, vea crecer su libertad y permanezca en la integridad de la fe.<br>\n<span class=\"rubric\"><em>Por el Domingo infra octava de la Epifanía</em></span><br>\nOh Dios todopoderoso, te rogamos devotamente que a cuantos alimentas con tus sacramentos les otorgues también servirte dignamente.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

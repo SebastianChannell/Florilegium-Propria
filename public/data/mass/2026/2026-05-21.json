@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria V infra Hebdomadam post Ascensionem",
-  "rank": "IV. classis",
-  "note": "",
+  "rank": "",
+  "note": "IV. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Acts 1:11</em></span><br>\nYe men of Galilee, why stand you looking up to heaven? alleluia: This Jesus who is taken up from you into heaven, shall so come, as you have seen him going into heaven, alleluia, allleuia, alleluia<br>\n<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nO clap your hands, all ye nations: shout unto God with the voice of joy,<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nYe men of Galilee, why stand you looking up to heaven? alleluia: This Jesus who is taken up from you into heaven, shall so come, as you have seen him going into heaven, alleluia, allleuia, alleluia"
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Acta 1:11</em></span><br>\nVarones de Galilea, ¿por qué estáis mirando al cielo? aleluya; como le habéis visto subir al cielo, así volverá, aleluya, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nAplaudid todos los pueblos; cantad a Dios con voces de regocijo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nVarones de Galilea, ¿por qué estáis mirando al cielo? aleluya; como le habéis visto subir al cielo, así volverá, aleluya, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech thee, Almighty God, that like as we do believe thine Only-Begotten Son our Saviour to have this day ascended into the heavens, so we may also in heart and mind thither ascend, and with Him continually dwell.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nConcédenos, te rogamos, oh Dios omnipotente, que, pues creemos que en este día subió al cielo tu Unigénito y Redentor nuestro, habitemos también nosotros en el cielo con Él en espíritu.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 1:1-11</em></span><br>\nThe former treatise I made, O Theophilus, of all things which Jesus began to do and to teach, until the day on which, giving commandments by the Holy Ghost to the Apostles whom he had chosen, he was taken up: To whom also He shewed Himself alive after His Passion by many proofs, for forty days appearing to them, and speaking of the Kingdom of God. And eating together with them, he commanded them, that they should not depart from Jerusalem, but should wait for the promise of the Father, which you have heard - saith he - by My mouth; For John indeed baptized with water, but you shall be baptized with the Holy Ghost not many days hence. They therefore who were come together asked him, saying: Lord, wilt Thou at this time restore again the kingdom to Israel? But He said to them: It is not for you to know the times or moments which the Father hath put in his own power: but you shall receive the power of the Holy Ghost coming upon you, and you shall be witnesses unto Me in Jerusalem, and in all Judea, and Samaria, and even to the uttermost part of the earth. And when He had said these things, while they looked on, He was raised up: and a cloud received Him out of their sight. And while they were beholding him going up to heaven, behold two men stood by them in white garments, who also said: Ye men of Galilee, why stand you looking up to heaven? This Jesus, who is taken up from you into heaven, shall so come, as you have seen him going into heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de los Hechos de los Apóstoles<br>\n<span class=\"rubric\"><em>Act 1:1-11</em></span><br>\nHe tratado en mi primer libro de todas las cosas que obró y enseñó Jesús, hasta el día en que, después de haber instruido por el Espíritu Santo a los apóstoles que Él había escogido, se subió a los cielos. Mostróse también vivo a sus discípulos, después de su pasión, con muchas pruebas, apareciéndoseles durante cuarenta días y hablándoles del reino de Dios. Y, comiendo con ellos, mandóles no saliesen de Jerusalén, sino que esperasen la promesa del Padre, la cual, dijo, habéis oído de mi boca. Porque Juan ha bautizado en agua, mas vosotros seréis bautizados en el Espíritu Santo, dentro de pocos días. Entonces le preguntaron sus discípulos allí reunidos: Señor, ¿restaurarás en este tiempo el reino de Israel? Y les dijo: No toca a vosotros saber los tiempos o los momentos que tiene el Padre reservados a su propio poder; mas recibiréis la virtud del Espíritu Santo que vendrá sobre vosotros, y me seréis testigos en Jerusalén, y en toda la Judea y Samaría, y hasta los confines de la tierra. Y al decir esto, viéndole ellos, se fue elevando por los aires, hasta que le ocultó una nube a sus ojos. Y estando atentos, mirando cómo iba subiéndose al cielo, he aquí que aparecieron cerca de ellos dos personajes con vestiduras blancas, los cuales les dijeron: Varones de Galilea, ¿por qué estáis mirando al cielo? Este Jesús, que de entre vosotros se ha subido al cielo, así volverá, como le habéis visto irse al cielo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "Allelúja, allelúja.<br>\n<span class=\"rubric\"><em>Ps 46:6</em></span><br>\nGod is ascended with jubilee, and the Lord with the sound of trumpet. Allelúja.<br>\n<span class=\"rubric\"><em>Ps 67:18-19</em></span><br>\nThe Lord is in Sinai, in the holy place. Thou hast ascended on high, thou hast led captivity captive. Allelúja."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 46:6</em></span><br>\nSubió Dios en medio de voces de júbilo, y el Señor al son de trompeta. Aleluya.<br>\n<span class=\"rubric\"><em>Ps 67:18-19</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> El Señor viene del Sinaí al santuario, y subiendo a lo alto, lleva cautiva a la cautividad. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Mark<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Mark 16:14-20</em></span><br>\nAt length he appeared to the eleven as they were at table: and he upbraided them with their incredulity and hardness of heart, because they did not believe them who had seen him after he was risen again. And he said to them: Go ye into the whole world, and preach the gospel to every creature. He that believeth and is baptized, shall be saved: but he that believeth not shall be condemned. And these signs shall follow them that believe: In my name they shall cast out devils; they shall speak with new tongues; they shall take up serpents; and if they shall drink any deadly thing, it shall not hurt them; they shall lay their hands upon the sick, and they shall recover. And the Lord Jesus, after he had spoken to them, was taken up into heaven and sitteth on the right hand of God. But they going forth preached everywhere, the Lord working withal, and confirming the word with signs that followed.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Marcos<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Marc 16:14-20</em></span><br>\nEn aquel tiempo: Estando sentados a la mesa los once discípulos, aparecióseles Jesús, y les dio en rostro con su incredulidad y dureza de corazón, por no haber creído a los que le habían visto resucitado. Y les dijo: Id por todo el mundo, y predicad el Evangelio a toda criatura. El que crea y se bautice, se salvará; mas el que no crea, se condenará. Y estas señales seguirán a los que creyeren: Lanzarán demonios en mi nombre; hablarán nuevas lenguas; cogerán serpientes; y si beben algún veneno, no les dañará; pondrán las manos sobre los enfermos, y los sanarán. Y el Señor Jesús, después de hablarles, subióse al cielo, y está sentado a la diestra de Dios. Mas ellos salieron, y predicaron en todas partes con la ayuda del Señor, que confirmaba su doctrina con los milagros que la acompañaban.<br>\n<span class=\"rubric\"><em>Dicto Evangelio exstinguitur Cereus paschalis.</em></span><br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -101,7 +129,11 @@
       },
       "english": {
         "label": "Offertorium",
-        "html": "<span class=\"rubric\"><em>Ps 46:6</em></span><br>\nGod is ascended with jubilee, and the Lord with the sound of trumpet, allelúja."
+        "html": "<span class=\"rubric\"><em>Ps 46:6</em></span><br>\nGod is ascended with jubilee, and the Lord with the sound of trumpet, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 46:6</em></span><br>\nSubió Dios en medio de voces de júbilo, y el Señor al son de trompeta, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Receive, O Lord, the gifts which we offer for the glorious Ascension of thy Son, and mercifully grant that we may be delivered from present dangers and attain eternal life.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, los dones que te ofrecemos por la gloriosa Ascensión de tu Hijo; y concede propicio que seamos libres de los peligros presentes, y lleguemos a la vida eterna.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Ascension</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: through Christ our Lord. Who, after His Resurrection, appeared openly to all His disciples, and, while they looked on, was taken up into heaven, that He might grant unto us to be sharers in His own divinity. And therefore, with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Ascensión</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, por Cristo nuestro Señor. el cual, después de su resurrección, se apareció manifiestamente a todos sus discípulos, y subió al Cielo en su presencia, para concedernos ser partícipes de su Divinidad. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 67:33-34</em></span><br>\nSing ye to the Lord, who mounteth above the heaven of heavens to the East, alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 67:33-34</em></span><br>\nCantad salmos al Señor, que sube a lo más encumbrado de los cielos, hacia el Oriente, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant us, we beseech thee, almighty and merciful God, that what we have taken and received in visible mysteries, may profit us by its invisible effects.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nConcédenos, te rogamos, oh Dios omnipotente y misericordioso, experimentar el efecto invisible de los misterios visibles que acabamos de recibir.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

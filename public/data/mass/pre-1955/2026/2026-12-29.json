@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Thomæ Cantuariensis Episcopi et Martyris",
-  "rank": "Duplex",
-  "note": "Commemoratio: Die V infra Octavam Nativitatis",
+  "rank": "",
+  "note": "Duplex Commemoratio: Die V infra Octavam Nativitatis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<br>\nLet us all rejoice in the Lord, celebrating a festival day in honor of blessed Thomas the Martyr: at whose martyrdom the angels rejoice, and praise the Son of God.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nExult, you just, in the Lord; praise from the upright is fitting.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet us all rejoice in the Lord, celebrating a festival day in honor of blessed Thomas the Martyr: at whose martyrdom the angels rejoice, and praise the Son of God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "Regocijémonos todos en el Señor al celebrar la fiesta en honor del bienaventurado mártir Tomás; por cuyo martirio se alegran los ángeles y alaban al Hijo de Dios.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nAlegraos, justos, en el Señor; a los rectos conviene la alabanza.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nRegocijémonos todos en el Señor al celebrar la fiesta en honor del bienaventurado mártir Tomás; por cuyo martirio se alegran los ángeles y alaban al Hijo de Dios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, for whose Church Bishop Thomas, now in glory, fell by the swords of wicked men, grant, we beseech You, that the prayers of all who implore his assistance may be effective and may lead to salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Fifth Day of the Octave of Christmas</em></span><br>\nGrant, we beseech You, almighty God, that the new birth, in the flesh, of Your only-begotten Son may deliver us whom the bondage of old keeps under the yoke of sin.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, por cuya Iglesia murió el glorioso Pontífice Tomás al filo de las espadas de los impíos; te rogamos nos concedas que todos cuantos imploramos su auxilio, consigamos el saludable efecto de su intervención.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Día V de la Octava de Navidad</em></span><br>\nConcédenos, te rogamos, Dios todopoderoso, que el nuevo nacimiento en la carne de tu Unigénito nos libere, a quienes la antigua servidumbre mantiene bajo el yugo del pecado.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -53,7 +65,11 @@
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the letter of St. Paul the Apostle to the Hebrews<br>\n<span class=\"rubric\"><em>Heb 5:1-6.</em></span><br>\nBrethren: For every high priest taken from among men is appointed for me in the things pertaining to God, that he may offer gifts and sacrifices for sins. He is able to have compassion on the ignorant and erring, because he himself also is beset with weakness, and by reason thereof is obliged to offer for sins, as on behalf of the people, so also for himself. And no man takes the honor to himself; he takes it who is called by God, as Aaron was. So also Christ did not glorify Himself with the high priesthood, but He Who spoke to Him, Thou art My Son, I this day have begotten Thee. As He says also in another place, Thou art a priest forever, according to the order of Melchisedec.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the letter of St. Paul the Apostle to the Hebrews<br>\n<span class=\"rubric\"><em>Heb 5:1-6.</em></span><br>\nBrethren: For every high priest taken from among men is appointed for men in the things pertaining to God, that he may offer gifts and sacrifices for sins. He is able to have compassion on the ignorant and erring, because he himself also is beset with weakness, and by reason thereof is obliged to offer for sins, as on behalf of the people, so also for himself. And no man takes the honor to himself; he takes it who is called by God, as Aaron was. So also Christ did not glorify Himself with the high priesthood, but He Who spoke to Him, Thou art My Son, I this day have begotten Thee. As He says also in another place, Thou art a priest forever, according to the order of Melchisedec.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Hebreos<br>\n<span class=\"rubric\"><em>Heb 5:1-6</em></span><br>\nHermanos: Todo pontífice, tomado de entre los hombres, es constituido a favor de los hombres en lo que a Dios toca, para que ofrezca presentes y sacrificios por los pecados. Él puede mostrarse indulgente con aquéllos que ignoran y yerran, como quien se halla igualmente rodeado de miserias. Por eso, debe ofrecer sacrificios por sus propios pecados y por los del pueblo. Y nadie toma para sí este honor, sino el que es llamado de Dios como Aarón. Así también, Cristo no se atribuyó a sí mismo la gloria de hacerse pontífice, sino que se la dio el que le dijo: Tú eres mi Hijo, yo te engendro hoy. Como también dice en otro lugar: Tú eres sacerdote eternamente, según el orden de Melquisedec.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ecclus 44:16, 20</em></span><br>\nBehold a great priest, who in his days pleased God.<br>\n<span class=\"marker\"><em>℣.</em></span> There was not found the like to him, who kept the law of the Most High. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>John 10:14</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> I am the Good Shepherd: and I know My sheep, and Mine know Me. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Eccli 44:16, 20</em></span><br>\nHe aquí al gran sacerdote que en sus días agradó a Dios.<br>\n<span class=\"marker\"><em>℣.</em></span> No hubo semejante a él en la observancia de la ley del Altísimo. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Jn 10:14</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Yo soy el buen Pastor, y conozco mis ovejas, y las mías me conocen a mí. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 10:11-16.</em></span><br>\nAt that time, Jesus said to the Pharisees: I am the Good Shepherd. The good shepherd lays down his life for his sheep. But the hireling, who is not a shepherd, whose own the sheep are not, sees the wolf coming and leaves the sheep and flees. And the wolf snatches and scatters the sheep; but the hireling flees because he is a hireling, and has no concern for the sheep. I am the Good Shepherd, and I know Mine and Mine know Me, even as the Father knows Me and I know the Father; and I lay down My life for My sheep. And other sheep I have that are not of this fold. Them also I must bring, and they shall hear My voice, and there shall be one fold and one Shepherd.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 10:11-16</em></span><br>\nEn aquel tiempo: Dijo Jesús a los fariseos: Yo soy el buen Pastor. El buen Pastor da su vida por sus ovejas. Pero el mercenario, el que no es pastor propio, como no son suyas las ovejas, en viendo venir al lobo, desampara las ovejas y huye, y el lobo las arrebata y dispersa el rebaño; el mercenario huye, porque es asalariado y no tiene interés en las ovejas. Yo soy el buen Pastor, y conozco mis ovejas, y las mías me conocen a mí, así como me conoce a mí mi Padre y yo conozco a mi Padre. Yo doy mi vida por mis ovejas. Tengo también otras ovejas que no son de este aprisco, las cuales debo recoger; y oirán mi voz, y se hará un solo rebaño y un solo pastor.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 20:4-5.</em></span><br>\nYou placed on his head, O Lord, a crown of pure gold. He asked life of You and You gave it to him. Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 20:4-5</em></span><br>\nPusístele sobre su cabeza una corona de piedras preciosas; te pidió vida, y se la concediste, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sanctify the offerings dedicated to You, O Lord, and through the intercession of blessed Thomas, Your Martyr and Bishop, look upon us with mercy because of them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Fifth Day of the Octave of Christmas</em></span><br>\nMake holy the sacrificial gifts we offer, O Lord, and by the new birth of Your only-begotten Son cleanse us from the stains of our sins.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Acoge, Señor, benignamente, los dones que gozosos te ofrecemos, y concédenos por intercesión del bienaventurado Tomás, que tu Iglesia se regocije en la integridad de la fe, y goce siempre de tiempos bonancibles.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Día V de la Octava de Navidad</em></span><br>\nSantifica, Señor, los dones ofrecidos por la nueva natividad de tu Unigénito, y límpianos de las manchas de nuestros pecados.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -125,7 +161,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Throne and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Navidad</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, pues que por el misterio de la Encarnación del Verbo habéis iluminado los ojos de nuestras almas con un nuevo destello de vuestro resplandor, para que, conociendo a Dios visiblemente, seamos atraídos por él al amor de las cosas invisibles. Por tanto, con los Ángeles, Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 10:14</em></span><br>\nI am the Good Shepherd: and I know My sheep, and Mine know Me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 10:14</em></span><br>\nYo soy el buen Pastor y conozco mis ovejas, y las mías me conocen a mí."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay this Communion, O Lord, cleanse us of sin, and through the intercession of blessed Thomas, Your Martyr and Bishop, may it make us sharers of heavenly healing.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Fifth Day of the Octave of Christmas</em></span><br>\nGrant, we beseech You, almighty God, that the Saviour of the world, born this day, Who is the author of our birth in godliness, may bestow on us immortal life.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nQue esta comunión, Señor, nos limpie de pecado, y, por la intercesión del bienaventurado Tomás, Mártir tuyo y Pontífice, nos haga partícipes del celestial remedio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Día V de la Octava de Navidad</em></span><br>\nConcede, te rogamos, oh Dios omnipotente, que, nacido hoy el Salvador del, mundo, así como es para nosotros el autor de la generación divina, sea él también el dador de la inmortalidad.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Ignatii Confessoris",
-  "rank": "Duplex majus",
-  "note": "Scriptura: Feria sexta infra Hebdomadam IX post Octavam Pentecostes",
+  "rank": "",
+  "note": "Duplex majus",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Phil. 2:10-11</em></span><br>\nAt the name of Jesus every knee should bend of those in heaven, on earth and under the earth, and every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.<br>\n<span class=\"rubric\"><em>Ps 5:12-13</em></span><br>\nAll who love Your name shall glory in You, for You bless the just man.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAt the name of Jesus every knee should bend of those in heaven, on earth and under the earth, and every tongue should confess that the Lord Jesus Christ is in the glory of God the Father."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Fil. 2:10-11</em></span><br>\nDóblese al nombre de Jesus toda rodilla en el cielo, en la tierra y en los infiernos; y confiese toda lengua que nuestro Señor Jesucristo está en la gloria con Dios Padre.<br>\n<span class=\"rubric\"><em>Salm 5:12-13</em></span><br>\nSalten alborozados, los que alaban tu nombre, porque tú bendices al justo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDóblese al nombre de Jesus toda rodilla en el cielo, en la tierra y en los infiernos; y confiese toda lengua que nuestro Señor Jesucristo está en la gloria con Dios Padre."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who, to spread abroad the greater glory of Your name through St. Ignatius, strengthened the Church militant with new power; grant that we who are struggling on earth may, by his help and after his example, be found worthy to be crowned with him in heaven.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que, para irradiar más cada día la gloria de tu nombre, has fortalecido a tu Iglesia militante con nuevos refuerzos por medio de san Ignacio; concédenos que,peleando en la tierra con su ayuda y a imitación suya, merezcamos ser coronados con él, en el cielo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the second letter of St Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>2 Tim. 2:8-10; 3:10-12.</em></span><br>\nBeloved: Remember that Jesus Christ rose from the dead and was descended from David; this is my Gospel, in which I suffer even to bonds, as a criminal. But the word of God is not bound. This is why I bear all things for the sake of the elect, that they also may obtain the salvation that is in Christ Jesus, with heavenly glory. But you have closely followed my doctrine, my conduct, my purpose, my faith, my long-suffering, my love, my patience, my persecutions, my afflictions; such as befell me at Antioch, Iconium and Lystra - such persecutions as I suffered, and out of them all the Lord delivered me. And all who want to live piously in Christ Jesus will suffer persecution.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a Timoteo.<br>\n<span class=\"rubric\"><em>Timoteo 2:8-10; 3:10-12</em></span><br>\nCarísimo: Acuérdate del Señor Jesucristo, del linaje de David, resucitado de entre los muertos, según el Evangelio. Por él trabajo hasta verme entre cadenas como malhechor. Pero la palabra de Dios no está encadenada. Por eso lo sufro todo, por los escogidos, para que también consigan la salvación, que está en Jesucristo, y la gloria terna. Tú, por tu parte, me has seguido en mi doctrina, mi conducta, mis designios, mi fe, mi longanimidad, mi caridad, mi paciencia, en las persecuciones y sufrimientos que me han contenido en Antioquía, en Iconio y en Listras. ¿Qué persecuciones no he tenido que sufrir? Y de todas ellas me ha salvado el Señor. Y también todos los que quieren vivir piadosamente en Jesucristo, padecerán persecución.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 91:13; 91:14</em></span><br>\nThe just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow in the house of the Lord.<br>\n<span class=\"rubric\"><em>Ps 91:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> To proclaim Your kindness at dawn and Your faithfulness throughout the night. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Jas 1:12</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Blessed is the man who endures temptation; for when he has been tried, he will receive the crown of life. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 91:13-14</em></span><br>\nEl justo crece como la palma, y cual cedro del Libano se eleva en la casa del Señor.<br>\n<span class=\"rubric\"><em>Ps 91:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Para anunciar desde por la mañana tu misericordia, y tu lealtad hasta por la noche. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Santiago 1:12</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dichoso el hombre que soporta la prueba, porque, una vez probado, recibirá la corona de vida. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 10:1-9</em></span><br>\nAt that time, the Lord appointed seventy-two others, and sent them forth two by two before Him into every town and place where He Himself was about to come. And He said to them, The harvest indeed is great, but the laborers are few. Pray therefore the Lord of the harvest to send forth laborers into His harvest. Go. Behold, I send you forth as lambs in the midst of wolves. Carry neither purse, nor wallet, nor sandals, and greet no one on the way. Whatever house you enter, first say, ‘Peace to this house!’ And if a son of peace be there, your peace will rest upon him; but if not, it will return to you. And remain in the same house, eating and drinking what they have; for the laborer deserves his wages. Do not go from house to house. And whatever town you enter, and they receive you, eat what is set before you, and cure the sick who are there, and say to them, ‘The kingdom of God is at hand for you.’<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 10:1-9</em></span><br>\nEn aquel tiempo: Designó también el Señor a otros setenta y dos discípulos y los envió dos a dos delante de sí a todas las ciudades y localidades a donde él había de ir. Y les decía: La mies es abundante, y los obreros, pocos; rogad, pues, al señor de la mies que mande obreros a su mies. Id, mirad que os envío como corderos en medio de los lobos. No llevéis bolsa, ni alforja, ni zapatos, ni saludéis a nadie en el camino. En cualquier casa en que entréis, decid primero: «Paz a esta casa»; y si allí hubiere un hijo de la paz, 1 sobre él reposará la paz vuestra; si no, a vosotros se tornará. Quedaos en la misma casa, comiendo y bebiendo lo que allí hubiere, porque el obrero tiene derecho a su salario. No andéis de casa en casa. Y en cualquier ciudad donde entréis y os reciban, comed lo que os pusieren, y curad los enfermos que en ella hubiere, y decid a las gentes: el reino de Dios está cerca de vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMy faithfulness and My kindness shall be with him, and through My name shall his horn be exalted."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMi lealtad y mi gracia son con el justo; y en mi nombre se hará grande su poderío."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the prayers of St. Ignatius be present with our offerings, O Lord God, that the most holy sacrament in which you placed the source of all holiness, may also make us holy in Your truth.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Acompañen, oh, Dios, y Señor, a nuestras ofrendas las benévolas oraciones de san Ignacio; a fin de que los sacrosantos misterios, en que pusiste el origen de toda santidad, nos santifiquen también realmente a nosotros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 12:49</em></span><br>\nI have come to cast fire upon the earth, and what will I but that it be kindled?"
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Luc 12:49</em></span><br>\nHe venido a traer fuego a la tierra; y ¿qué he de querer, sino que arda?"
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the sacrifice of praise, O Lord, offered in thanksgiving in honor of St. Ignatius bring us, by his intercession, to the everlasting praise of Your majesty.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, Señor, que el sacrificio de alabanza que en acción de gracias te ofrecemos en honor de san Ignacio, nos conduzca, por su intercesión, a la alabanza eterna de tu majestad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Dominica XXIV et ultima Post Pentecosten V. Novembris",
-  "rank": "II. classis",
-  "note": "",
+  "rank": "",
+  "note": "II. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Jer 29:11-12; 29:14</em></span><br>\nThe Lord says: “I think thoughts of peace, and not of affliction. You shall call upon Me, and I will hear you; and I will bring back your captivity from all places.”<br>\n<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nYou have favored, O Lord, Your land; You have restored the well-being of Jacob.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord says: “I think thoughts of peace, and not of affliction. You shall call upon Me, and I will hear you; and I will bring back your captivity from all places.”"
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Jer 29:11-12; 29:14</em></span><br>\nDice el Señor: Yo tengo designios de paz sobre vosotros, y no de aflicción; me invocaréis y Yo os escucharé; os haré volver del cautiverio y os reuniré de todos los lugares adonde os había desterrado.<br>\n<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nHabéis bendecido, Señor, vuestra tierra; habéis acabado con el cautiverio de Jacob.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDice el Señor: Yo tengo designios de paz sobre vosotros, y no de aflicción; me invocaréis y Yo os escucharé; os haré volver del cautiverio y os reuniré de todos los lugares adonde os había desterrado."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, we beseech You, arouse the wills of Your faithful people that, by a more earnest search for the fruit of Your divine work, they may receive more abundantly of the healing effects of Your goodness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nMueve, Señor, los corazones de tus fieles, para que, ejecutando con más fervor el fruto de tu divina obra, alcancen mayores auxilios de tu piedad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Colossians<br>\n<span class=\"rubric\"><em>Col 1:9-14</em></span><br>\nBrethren: We have been praying for you unceasingly, asking that you may be filled with knowledge of God’s will, in all spiritual wisdom and understanding. May you walk worthily of God and please Him in all things, bearing fruit in every good work and growing in the knowledge of God. May you be completely strengthened through His glorious power unto perfect patience and long-suffering; joyfully rendering thanks to God the Father, Who has made us worthy to share the lot of the saints in light. He has rescued us from the power of darkness and transferred us into the kingdom of His beloved Son, in Whom we have our redemption, through His Blood, the remission of our sins.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol san Pablo a los Colosenses.<br>\n<span class=\"rubric\"><em>Col 1:9-14</em></span><br>\nHermanos: No dejamos de orar por vosotros y de pedir que consigáis un conocimiento perfecto de su voluntad con toda sabiduría e inteligencia espiritual. De esa manera vuestra conducta será digna del Señor, agradándole en todo; fructificando en toda obra buena, y creciendo en el conocimiento de Dios, fortalecidos plenamente según el poder de su gloria para soportar todo con paciencia y magnanimidad, con alegría, dando gracias a Dios Padre, que os ha hecho capaces de compartir la herencia del pueblo santo en la luz. Él nos ha sacado del dominio de las tinieblas, y nos ha trasladado al reino del Hijo de su amor, por cuya sangre hemos recibido la redención, el perdón de los pecados.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 43:8-9</em></span><br>\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.<br>\n<span class=\"marker\"><em>℣.</em></span> In God we gloried day by day; Your name we praised always. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.<br>\nAlleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 43:8-9</em></span><br>\nNos salvaste, Señor, de nuestros enemigos, humillaste a los que nos aborrecen. Todos los días nos gloriamos en el Señor, siempre damos gracias a tu nombre. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nDesde lo hondo a ti grito, Señor; Señor, escucha mi voz. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 24:15-35</em></span><br>\nAt that time, Jesus said to His disciples: When you see the abomination of desolation, which was spoken of by Daniel the prophet, standing in the holy place - let him who reads understand - then let those who are in Judea flee to the mountains; and let him who is on the housetop not go down to take anything from his house; and let him who is in the field not turn back to take his cloak. But woe to those who are with child, or have infants at the breast in those days! But pray that your flight may not be in the winter, or on the Sabbath. For then there will be great tribulation, such as has not been from the beginning of the world until now, nor will be. And unless those days had been shortened, no living creature would be saved. But for the sake of the elect those days will be shortened. Then if anyone say to you, ‘Behold, here is the Christ,’ or ‘There He is,’ do not believe it. For false christs and false prophets will arise, and will show great signs and wonders, so as to lead astray, if possible, even the elect. Behold, I have told it to you beforehand. If therefore they say to you, ‘Behold, He is in the desert,’ do not go forth; ‘Behold, He is in the inner chambers,’ do not believe it. For as the lightning comes forth from the east and shines even to the west, so also will the coming of the Son of Man be. Wherever the body is, there will the eagles be gathered together. But immediately after the tribulation of those days, the sun will be darkened, and the moon will not give her light, and the stars will fall from heaven, and the powers of heaven will be shaken. And then will appear the sign of the Son of Man in heaven; and then will all tribes of the earth mourn, and they will see the Son of Man coming upon the clouds of heaven with great power and majesty. And He will send forth His angels with a trumpet and a great sound, and they will gather His elect from the four winds, from one end of the heavens to the other. Now from the fig tree learn this parable. When its branch is now tender, and the leaves break forth, you know that summer is near. Even so, when you see all these things, know that it is near, even at the door. Amen I say to you, this generation will not pass away till all these things have been accomplished. Heaven and earth will pass away, but my words will not pass away.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 24:15-35</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Cuando veáis la abominación de la desolación, anunciada por el profeta Daniel, erigida en el lugar santo <span class=\"rubric\">el que lee que entienda</span>, entonces los que vivan en Judea huyan a los montes, el que esté en la azotea no baje a recoger nada en casa y el que esté en el campo no vuelva a recoger el manto. ¡Ay de las que estén encintas o criando en aquellos días! Orad para que la huida no suceda en invierno o en sábado. Porque habrá una gran tribulación como jamás ha sucedido desde el principio del mundo hasta hoy, ni la volverá a haber. Y si no se acortan aquellos días, nadie podrá salvarse. Pero en atención a los elegidos se abreviarán aquellos días. Y si alguno entonces os dice: “El Mesías está aquí o allí”, no le creáis, porque surgirán falsos mesías y falsos profetas, y harán signos y portentos para engañar, si fuera posible, incluso a los elegidos. Os he prevenido. Si os dicen: “Está en el desierto”, no salgáis; “En los aposentos”, no les creáis. Pues como el relámpago aparece en el oriente y brilla hasta el occidente, así será la venida del Hijo del hombre. Donde está el cadáver, allí se reunirán los buitres. Inmediatamente después de la angustia de aquellos días, el sol se oscurecerá, la luna perderá su resplandor, las estrellas caerán del cielo y los astros se tambalearán. Entonces aparecerá en el cielo el signo del Hijo del hombre. Todas las razas del mundo harán duelo y verán venir al Hijo del hombre sobre las nubes del cielo con gran poder y gloria. Enviará a sus ángeles con un gran toque de trompeta y reunirán a sus elegidos de los cuatro vientos, de un extremo al otro del cielo. Aprended de esta parábola de la higuera: cuando las ramas se ponen tiernas y brotan las yemas, deducís que el verano está cerca; pues cuando veáis todas estas cosas, sabed que él está cerca, a la puerta. En verdad os digo que no pasará esta generación sin que todo suceda. El cielo y la tierra pasarán, pero mis palabras no pasarán.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nOut of the depths I cry to You, O Lord; Lord, hear my prayer! Out of the depths I cry to You, O Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nDesde lo más íntimo de mi corazón clamé a ti, oh Señor; oye benignamente mis oraciones, Dios mío; porque a ti llamé desde lo más íntimo, Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Be merciful, O Lord, to our humble requests and accept the offerings and prayers of Your people: turn the hearts of all of us to You, that, freed from earthly cravings, we may pass over to heavenly yearnings.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Muéstrate propicio, Señor, a nuestras plegarias; y después de recibir las ofrendas y oraciones de tu pueblo, conduce a ti los corazones de todos, para que, libre de deseos terrenos, amemos lo celestial.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Mark 11:24</em></span><br>\nAmen I say to you, all things whatever you ask for in prayer, believe that you shall receive, and it shall be done to you."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mc 11:24</em></span><br>\nEn verdad os aseguro que cuantas cosas pidiereis en la oración, tened viva fe de conseguirlas y se os concederán."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant us, we beseech You, O Lord, that all the evil in our hearts may be cured by the healing power of the sacrament we have received.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nConcede, Señor, te suplicamos, que con lo que acabamos de tomar por estos Sacramentos, quede curado en su medicinal virtud todo mal.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

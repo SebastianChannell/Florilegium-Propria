@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Dominica VII Post Pentecosten",
-  "rank": "Semiduplex Dominica minor",
-  "note": "Commemoratio: S. Joannis Gualberti Abbatis",
+  "rank": "",
+  "note": "Semiduplex Dominica minor Commemoratio: S. Joannis Gualberti Abbatis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nAll you peoples clap your hands, shout to God with cries of gladness.<br>\n<span class=\"rubric\"><em>Ps 46:3</em></span><br>\nFor the Lord, the Most High, the awesome, is the great King over all the earth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAll you peoples clap your hands, shout to God with cries of gladness."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nBatid palmas todas las gentes; vitoread a Dios con voces de júbilo.<br>\n<span class=\"rubric\"><em>Ps 46:3</em></span><br>\nPorque el Señor es el Altísimo, el terrible; es el rey grande de toda la tierra.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nBatid palmas todas las gentes; vitoread a Dios con voces de júbilo."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Whose providence never fails to set things in order, we humbly beseech You to remove from us whatever is harmful and grant whatever is for our benefit.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. John Gualbert, Abbot</em></span><br>\nO God, Who gladden us with the annual feast of blessed John, Your Confessor, mercifully grant that, while honoring the anniversary of his death, we may also imitate his deeds.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Nabor and Felix Martyrs</em></span><br>\nGrant we beseech You, O Lord, that as we never fail to celebrate the anniversary of the death of Your holy Martyrs, Nabor and Felix, so may we always be accompanied by their prayers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, cuya providencia no se engaña en sus disposiciones; te suplicamos apartes de nosotros todo lo dañoso, y nos concedas todo lo saludable.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Gualberto, Abad</em></span><br>\nOh, ¡Dios!, que nos alegras con la festividad anual de tu confesor Juan, concédenos, propicio, imitar la vida de aquel cuyo nacimiento al cielo celebramos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Nábor y Félix, Mártires</em></span><br>\nConcédenos, Señor, que, así como nunca dejamos de celebrar el tránsito de tus santos mártires Nabor y Félix, así también nos acompañen siempre sus sufragios.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Romans<br>\n<span class=\"rubric\"><em>Rom 6:19-23</em></span><br>\nBrethren: I speak in a human way because of the weakness of your flesh; for as you yielded your members as slaves of uncleanness and iniquity unto iniquity, so now yield your members as slaves of justice unto sanctification. For when you were slaves of sin, you were free as regards justice. But what fruit had you then from those things of which you are now ashamed? For the end of these things is death. But now set free from sin and become slaves to God, you have your fruit unto sanctification, and as your end, life everlasting. For the wages of sin is death, but the gift of God is life everlasting in Christ Jesus our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol san Pablo a los Romanos<br>\n<span class=\"rubric\"><em>Rom 6:19-23</em></span><br>\nHermanos: Hablo al modo humano, adaptándome a vuestra debilidad natural: lo mismo que antes ofrecisteis vuestros miembros a la impureza y a la maldad, como esclavos suyos, para que obrasen la maldad, ofreced ahora vuestros miembros a la justicia, como esclavos suyos, para vuestra santificación. Pues cuando erais esclavos del pecado, erais libres en lo que toca a la justicia. ¿Y qué fruto obteníais entonces? Cosas de las que ahora os avergonzáis, porque conducen a la muerte. Ahora, en cambio, liberados del pecado y hechos esclavos de Dios, dais frutos para la santidad que conducen a la vida eterna. Porque la paga del pecado es la muerte, mientras que el don de Dios es la vida eterna en Cristo Jesús, Señor nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 33:12, 6</em></span><br>\nCome, children, hear me; I will teach you the fear of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Look to Him that you may be radiant with joy, and your faces may not blush with shame. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 46:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> All you peoples, clap your hands, shout to God with cries of gladness. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 33:12, 6</em></span><br>\nVenid, hijos, y oídme; os enseñaré el temor del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Acercaos a él y seréis iluminados, y vuestros rostros no serán confundidos. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 46:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Batid palmas todas las gentes; vitoread a Dios con voces de júbilo. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 7:15-21</em></span><br>\nAt that time, Jesus said to His disciples: Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravenous wolves. By their fruits you will know them. Do men gather grapes from thorns, or figs from thistles? Even so, every good tree bears good fruit, but the bad tree bears bad fruit. A good tree cannot bear bad fruit, nor can a bad tree bear good fruit. Every tree that does not bear good fruit is cut down and thrown into the fire. Therefore, by their fruits you will know them. Not everyone who says to Me, ‘Lord, Lord,’ shall enter the kingdom of heaven; but he who does the will of My Father in heaven shall enter the kingdom of heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 7:15-21</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Cuidado con los profetas falsos; se acercan con piel de oveja, pero por dentro son lobos rapaces. Por sus frutos los conoceréis. ¿Acaso se cosechan uvas de las zarzas o higos de los cardos? Así, todo árbol sano da frutos buenos; pero el árbol dañado da frutos malos. Un árbol sano no puede dar frutos malos, ni un árbol dañado dar frutos buenos. El árbol que no da fruto bueno se tala y se echa al fuego. Es decir, que por sus frutos los conoceréis. No todo el que me dice “Señor, Señor” entrará en el reino de los cielos, sino el que hace la voluntad de mi Padre que está en los cielos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Dan 3:40</em></span><br>\nAs though it were holocausts of rams and bullocks, or thousands of fat lambs, so let our sacrifice be in Your presence today, that it may please You; for those who trust in You cannot be put to shame, O Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Dan 3:40</em></span><br>\nComo el holocausto de carneros y de toros, y los sacrificios de millares de corderos gordales, así sea hoy grato nuestro sacrificio en tu acatamiento, pues no son confundidos los que en ti confían, Señor."
       }
     },
     {
@@ -109,11 +141,15 @@
       "kind": "secret",
       "latin": {
         "label": "Secreta",
-        "html": "Deus, qui legálium differéntiam hostiárum unius sacrifícii perfectione sanxísti: accipe sacrifícium a devótis tibi fámulis, et pari benedictióne, sicut múnera Abel, sanctífica; ut, quod sínguli obtulérunt ad majestátis tuæ honórem, cunctis profíciat ad salútem.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio S. Joannis Gualberti Abbatis</em></span><br>\nLaudis tibi, Dómine, hóstias immolámus in tuórum commemoratióne Sanctórum: quibus nos et præséntibus éxui malis confídimus et futúris.<br>\n<span class=\"rubric\"><em>Commemoratio Ss. Naboris et Felicis Martyrum</em></span><br>\nMúnera plebis tuæ, quǽsumus, Dómine, sanetórum Mártyrum tuórum Nabóris et Felícis fiant grata suffrágiis: et, quorum triúmphis tuo nómini offeruntur, ipsorum digna perficiantur et méritis.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Deus, qui legálium differéntiam hostiárum unius sacrifícii perfectione sanxísti: accipe sacrifícium a devótis tibi fámulis, et pari benedictióne, sicut múnera Abel, sanctífica; ut, quod sínguli obtulérunt ad majestátis tuæ honórem, cunctis profíciat ad salútem.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio S. Joannis Gualberti Abbatis</em></span><br>\nLaudis tibi, Dómine, hóstias immolámus in tuórum commemoratióne Sanctórum: quibus nos et præséntibus éxui malis confídimus et futúris.<br>\n<span class=\"rubric\"><em>Commemoratio Ss. Naboris et Felicis Martyrum</em></span><br>\nMúnera plebis tuæ, quǽsumus, Dómine, sanctórum Mártyrum tuórum Nabóris et Felícis fiant grata suffrágiis: et, quorum triúmphis tuo nómini offeruntur, ipsorum digna perficiantur et méritis.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Secreta",
         "html": "O God, You Who have given us in one perfect sacrifice the fulfillment of the various sacrifices made under the Old Law, accept these sacrificial gifts offered You by Your devoted servants, and make them holy as You did the gifts of Abel, so that what each one of us has offered in praise of Your majesty may profit for the salvation of all.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. John Gualbert, Abbot</em></span><br>\nWe offer You sacrifices of praise, O Lord, in memory of Your Saints; trusting that by them we may be delivered from both present and future evils.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Nabor and Felix Martyrs</em></span><br>\nMay the gifts of Your people, we beseech You, O Lord, by the prayers of Your holy Martyrs, Nabor and Felix, be made pleasing to You, and may they be made worthy by the merits of those in honor of whose victories they are offered to Your name.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios, que quisiste reemplazar las diferentes hostias de la antigua ley por un solo perfecto sacrificio; recibe el que te ofrecen tus devotos siervos y santifícalo con la misma bendición con que bendijiste el de Abel; y lo que cada cual ha ofrecido en honor de tu majestad, aproveche a todos para su salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Gualberto, Abad</em></span><br>\nTe ofrecemos, Señor, este sacrificio de alabanza en memoria de tus santos, por cuya intercesión confiamos vernos libres de los males presentes y futuros.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Nábor y Félix, Mártires</em></span><br>\nTe suplicamos, Señor, que por la intercesión de tus santos mártires Nabor y Félix, te sean agradables las ofrendas de tu pueblo y se hagan dignos de ti por los méritos de aquéllos por cuyo triunfo se ofrecen a tu nombre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 30:3</em></span><br>\nIncline Your ear to me, make haste to deliver me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 30:3</em></span><br>\nInclina a mí tu oído; apresúrate a salvarme."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay Your healing action, O Lord, mercifully rid us of our evil inclinations and lead us to do good.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. John Gualbert, Abbot</em></span><br>\nRefreshed with heavenly food and drink, we humbly pray You, our God, that we also may be helped by his prayers in memory of whom we have partaken of these gifts.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Nabor and Felix Martyrs</em></span><br>\nOn the anniversary of the death of Your Saints, we beseech You, O Lord, that, being strengthened by the gift of the sacrament, we may enjoy forever the good things with which, through Your grace, we are now comforted.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que tu acción curativa nos libre de nuestras perversas tendencias y nos guíe a obrar lo que es recto.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Gualberto, Abad</em></span><br>\nSaciados de alimento y bebida celestial, humildes te rogamos, Señor nuestro, que nos asistan las oraciones de aquélla en cuya memoria hemos recibido Tu sacramento.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Nábor y Félix, Mártires</em></span><br>\nTe rogamos, Señor, en el aniversario de la entrada en el cielo de tus santos mártires, que, fortalecidos con el don sagrado, gocemos eternamente de los bienes que ahora por tu gracia nos sostienen.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Vigilia Epiphaniæ",
-  "rank": "Semiduplex Vigilia II. classis",
-  "note": "Commemoratio: S. Telesphori Papæ et Martyris",
+  "rank": "",
+  "note": "Semiduplex Vigilia II. classis Commemoratio: S. Telesphori Papæ et Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Wis 18:14-15.</em></span><br>\n<span class=\"rubric\"><em>Wis 18:14-15</em></span><br>\nWhen a profound stillness compassed everything and the night in its swift course was half spent, Your all-powerful Word, O Lord, bounded from heaven’s royal throne.<br>\n<span class=\"rubric\"><em>Ps 92:1</em></span><br>\nThe Lord is King, in splendor robed; robed is the Lord and girt about with strength.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nWhen a profound stillness compassed everything and the night in its swift course was half spent, Your all-powerful Word, O Lord, bounded from heaven’s royal throne."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sab 18:14-15</em></span><br>\n<span class=\"rubric\"><em>Sab 18:14-15</em></span><br>\nCuando un profundo silencio envolvía todos los seres, y la noche alcanzaba en su curso la mitad de su camino, tu omnipotente palabra, Señor, vino del cielo, desde el real trono.<br>\n<span class=\"rubric\"><em>Ps 92:1</em></span><br>\nReina el Señor, vestido de majestad; se vistió el Señor de fortaleza, y se ciñó de poder.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nCuando un profundo silencio envolvía todos los seres, y la noche alcanzaba en su curso la mitad de su camino, tu omnipotente palabra, Señor, vino del cielo, desde el real trono."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Almighty and everlasting God, do Thou order all our actions in conformity with thy good pleasure, that through the name of thy well-beloved Son, we may worthily abound in all good works.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Telesphorus, Pope and Martyr</em></span><br>\nLook forgivingly on thy flock, Eternal Shepherd, and keep it in thy constant protection, by the intercession of blessed Telesphorus thy Martyr and Sovereign Pontiff, whom thou didst constitute Shepherd of the whole Church.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nO God, Who by the fruitful virginity of blessed Mary, have bestowed upon mankind the reward of eternal salvation, grant, we beseech You, that we may enjoy the intercession of her through whom we have been found worthy to receive among us the author of life, our Lord Jesus Christ, Your Son,<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOmnipotente y sempiterno Dios, dirige nuestras acciones según tu beneplácito, para que, en el nombre de tu amado Hijo, merezcamos abundar en buenas obras.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Telesforo, Papa y Mártir</em></span><br>\nMira con benevolencia, ¡oh Pastor eterno!, a tu grey, y por la intercesión de tu bienaventurado mártir y sumo pontifice Telesforo, a quien has constituido pastor de toda la Iglesia, guárdala por siempre bajo tu protección.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nOh Dios, que por la fecunda virginidad de la bienaventurada María, disteis al mundo el premio de la salud eterna: concedednos, os rogamos, que experimentemos a favor nuestro la intercesión de Aquella por quien merecimos recibir al Autor de la vida, Jesucristo nuestro Señor:<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Galatians<br>\n<span class=\"rubric\"><em>Gal 4:1-7</em></span><br>\nBrethren: As long as the heir is a child, he differs in no way from a slave, though he is the master of all; but he is under guardians and stewards until the time set by his father. So we too, when we were children, were enslaved under the elements of the world. But when the fullness of time came, God sent His Son, born of a woman, born under the Law, that He might redeem those who were under the Law, that we might receive the adoption of sons. And because you are sons, God has sent the Spirit of His Son into our hearts, crying, Abba, Father. So that He is no longer a slave, but a son; and if a son, an heir also through God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Gálatas<br>\n<span class=\"rubric\"><em>Gal 4:1-7</em></span><br>\nHermanos: Mientras el heredero es menor de edad, en nada se diferencia de un esclavo siendo como es dueño de todo, sino que está bajo tutores y administradores hasta la fecha fijada por su padre. Lo mismo nosotros, cuando éramos menores de edad, estábamos esclavizados bajo los elementos del mundo. Mas cuando llegó la plenitud del tiempo, envió Dios a su Hijo, nacido de mujer, nacido bajo la ley, para rescatar a los que estaban bajo la ley, para que recibiéramos la adopción filial. Como sois hijos, Dios envió a nuestros corazones el Espíritu de su Hijo, que clama: «¡Abba, Padre!». Así que ya no eres esclavo, sino hijo; y si eres hijo, eres también heredero por voluntad de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:3, 2</em></span><br>\nFairer in beauty are You than the sons of men; grace is poured out upon Your lips.<br>\n<span class=\"marker\"><em>℣.</em></span> My heart overflows with a goodly theme; as I sing my ode to the King, my tongue is nimble as the pen of a skillful scribe. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 92:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> The Lord is King, in splendor robed; robed is the Lord and girt about with strength. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 44:3, 2</em></span><br>\nEres el más hermoso de los hijos de los hombres; la gracia está derramada en tus labios.<br>\n<span class=\"marker\"><em>℣.</em></span> Bullendo está en mi corazón un bello canto, que al rey voy a cantar. Sea mi lengua como el cálamo de veloz escriba. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 92:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Reina el Señor, vestido de majestad; vistió se el Señor de fortaleza y se ciñó de poder. Aleluya."
       }
     },
     {
@@ -77,7 +97,11 @@
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 2:19-23.</em></span><br>\nBut when Herod was dead, behold; an angel of the Lord appeared in sleep to Joseph in Egypt, saying: Arise, and take the child and his mother, and go into the land of Israel. For they are dead that sought the life of the child. Who arose, and took the child and his mother, and came into the land of Israel. But hearing that Archelaus reigned in Judea in the room of Herod his father, he was afraid to go thither: and being warned in sleep retired into the quarters of Galilee. And coming he dwelt in a city called Nazareth: that it might be fulfilled which was said by prophets: That he shall be called a Nazarene.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 2:19-23.</em></span><br>\nBut when Herod was dead, behold; an angel of the Lord appeared in sleep to Joseph in Egypt, saying: Arise, and take the child and his mother, and go into the land of Israel. For they are dead that sought the life of the child. Who arose, and took the child and his mother, and came into the land of Israel. But hearing that Archelaus reigned in Judea in the room of Herod his father, he was afraid to go thither: and being warned in sleep retired into the quarters of Galilee. And coming he dwelt in a city called Nazareth: that it might be fulfilled which was said by the prophets: That he shall be called a Nazarene.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 2:19-23</em></span><br>\nEn aquel tiempo: Muerto Herodes, he aquí que un Ángel del Señor se apareció en sueños a José en Egipto, diciendo: Levántate, toma al Niño y a su Madre y vete a la tierra de Israel, porque han muerto los que buscaban la vida del Niño. Levantándose, tomó al Niño y a su Madre y vino a la tierra de Israel. Mas al oír que Arquelao reinaba en Judea en lugar de su padre Herodes, temió ir allá; y avisado en sueños, se retiró a la región de Galilea. Y viniendo, habitó en la ciudad llamada Nazaret, para que se cumpliese lo dicho por los Profetas: Será llamado Nazareno.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 92:1-2</em></span><br>\nGod has made the world firm, not to be moved. Your throne, O God, stands firm from of old; from everlasting You are."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 92:1-2</em></span><br>\nDios asentó el mundo y no vacilará. Tu trono, ¡oh Dios!, está preparada desde la eternidad; desde todos los siglos existes tú."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Grant, we beseech Thee, almighty God, that the offering made in the sight of Thy Majesty may obtain for us the grace of loving devotion, and the reward of a blessed eternity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Telesphorus, Pope and Martyr</em></span><br>\nBy the offered gifts we beseech thee, O Lord, that thou kindly enlighten thy Church, so that thy flock may everywhere progress and prosper, and thy shepherds, under thy guidance may be pleasing to thy name.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nThrough Your mercy, O Lord, and by the intercession of blessed Mary, ever Virgin, the Mother of Your only-begotten Son, may this offering profit us for prosperity and peace, now and forevermore.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Concédenos, te rogamos, Dios omnipotente, que la ofrenda hecha ante tu majestad nos obtenga la gracia de la piadosa devoción y el premio de la bienaventurada eternidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Telesforo, Papa y Mártir</em></span><br>\nEn mérito de los dones ofrecidos, ilumina, Señor, benignamente a tu Iglesia; a fin de que en todas partes progrese la marcha de tu grey; y los pastores, gobernados por ti, se hagan gratos a tus ojos.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nAprovéchenos, Señor, esta oblación, para que por vuestra gracia y por la intercesión de la bienaventurada siempre Virgen María logremos la dicha y la paz así en esta vida, como en la eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -125,7 +161,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Throne and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Navidad</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, pues que por el misterio de la Encarnación del Verbo habéis iluminado los ojos de nuestras almas con un nuevo destello de vuestro resplandor, para que, conociendo a Dios visiblemente, seamos atraídos por él al amor de las cosas invisibles. Por tanto, con los Ángeles, Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 2:20</em></span><br>\nTake the Child and His mother, and go into the land of Israel, for those who sought the Child’s life are dead."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 2:20</em></span><br>\nToma el Niño y su madre y vete a tierra de Israel, porque han muerto los que buscaban la muerte del Niño."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nBy the working of this Mystery, O Lord, may our vices be removed, and our just desires fulfilled.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Telesphorus, Pope and Martyr</em></span><br>\nBeing appeased, O Lord, guide thy Church, which has been nourished by holy refreshment, that under thy direction and powerful rule it may receive increase of liberty and may continue in religious integrity.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nMay this Communion, O Lord, cleanse us from sin and, through the intercession of the Blessed Virgin Mary, Mother of God, make us sharers of Your heavenly healing.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nPor la eficacia de este Misterio, Señor, sean purgados nuestros vicios y cumplidos nuestros justos deseos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Telesforo, Papa y Mártir</em></span><br>\nTe suplicamos, Señor, guíes con bondad a tu Iglesia, alimentada con los santos manjares, a fin de que, conducida bajo tu poderosa dirección, vea crecer su libertad y permanezca en la integridad de la fe.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nLímpienos de pecado esta Comunión, Señor, y por intercesión de la Santísima Virgen María, Madre de Dios, háganos partícipes de tu curación celestial.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

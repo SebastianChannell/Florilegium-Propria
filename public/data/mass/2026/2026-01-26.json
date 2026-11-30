@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Polycarpi Episcopi et Martyris",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria II infra Hebdomadam III post Epiphaniam",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Dan 3:84, 87</em></span><br>\nPriests of the Lord, bless the Lord; holy men of humble heart, praise God.<br>\n<span class=\"rubric\"><em>Dan 3:57</em></span><br>\nBless the Lord, all you works of the Lord, praise and exalt Him above all forever.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nPriests of the Lord, bless the Lord; holy men of humble heart, praise God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Dan 3:84,87</em></span><br>\nSacerdotes de Dios, bendecid al Señor; santos y humildes de corazón, bendecid al Señor.<br>\n<span class=\"rubric\"><em>Dan 3:57</em></span><br>\n<span class=\"rubric\"><em>S.</em></span> Obras del Señor, bendecid todas al Señor; alabadle y engrandecedle por siempre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nSacerdotes de Dios, bendecid al Señor; santos y humildes de corazón, bendecid al Señor."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, who year by year dost gladden us by the solemn feast day of thy Blessed Martyr and Bishop Polycarp, mercifully grant that we who keep his birthday, may ever feel the joyful effects of his protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh ¡Dios!, que cada año nos alegras con la solemnidad de tu santo obispo y mártir Policarpo; concédenos propicio gozar de la protección de aquel cuya entrada en el cielo celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St John the Apostle<br>\n<span class=\"rubric\"><em>1 John 3:10-16</em></span><br>\nMost dearly beloved, whosoever is not just, is not of God, nor he that loveth not his brother. For this is the declaration, which you have heard from the beginning, that you should love one another. Not as Cain, who was of the wicked one, and killed his brother. And wherefore did he kill him? Because his own works were wicked, and his brother’s just. Wonder not, brethren, if the world hates you. We know that we have passed from death to life: because we love the brethren. He that loveth not, abideth in death. Whosoever hateth his brother is a murderer. And you know that no murderer hath eternal life abiding in himself. In this we have known the charity of God, because He hath laid down His life for us; and we ought to lay down our lives for the brethren.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera Epístola de San Juan<br>\n<span class=\"rubric\"><em>1 Jn 3:10-16</em></span><br>\nCarísimos: Todo el que no practica la justicia y el que no ama a su hermano, no es de Dios; porque ésta es la doctrina que aprendisteis desde el principio: que os améis unos a otros. No seamos como Caín, el cual era del maligno, y mató a su hermano. ¿Y por qué lo mató? Porque sus obras eran malas, y las de su hermano, buenas. No os extrañéis, hermanos, si el mundo os odia. Nosotros sabemos que hemos pasado de la muerte a la vida, porque amamos a nuestros hermanos. El que no ama, permanece en la muerte. Todo el que odia a su hermano, es homicida. Y ya sabéis que ningún homicida tiene en sí mismo la vida eterna. En esto hemos conocido la caridad de Dios, en que dio su vida por nosotros; y así, nosotros debemos dar la vida por nuestros hermanos.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 8:6-7</em></span><br>\nThou hast crowned him with glory and honor.<br>\n<span class=\"marker\"><em>℣.</em></span> And hast set him over the works of Thy hands, O Lord. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> This is the priest whom the Lord hath crowned. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 8:6-7</em></span><br>\nLe has coronado de gloria y honor.<br>\n<span class=\"marker\"><em>℣.</em></span> Y le has dado el mando sobre las obras de tus manos. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Este es el sacerdote a quien coronó el Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:26-32</em></span><br>\nAt that time, Jesus said to His disciples: Nothing is covered that shall not be revealed; nor hid, that shall not be known. That which I tell you in the dark, speak ye in the light; and that which you hear in the ear, preach ye upon the housetops. And fear ye not them that kill the body, and are not able to kill the soul; but rather fear him that can destroy both soul and body in hell. Are not two sparrows sold for a farthing, and not one of them shall fall on the ground without your Father; but the very hairs of your head are all numbered. Fear not, therefore; better are you than many sparrows. Every one therefore that shall confess Me before men, I will also confess him before My Father who is in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 10:26-32</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Nada está encubierto que no se haya de descubrir, ni oculto que no se haya de saber. Lo que os digo de noche, decidlo a la luz del día; y lo que oís al oído, pregonadlo desde los terrados. Nada temáis a los que matan el cuerpo, pero no pueden matar el alma; antes bien temed al que puede arrojar alma y cuerpo en el infierno. ¿No se venden dos pajarillos por un as? Y sin embargo ni uno de ellos cae a tierra sin permiso de vuestro Padre. En cuanto a vosotros, aun los cabellos de vuestra cabeza están todos contados. No temáis, pues; valéis más que muchos pajarillos. A todo el que me confiese delante de los hombres, yo también lo confesaré delante de mi Padre que está en los cielos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nI have found David My servant, with My holy oil I have anointed him; for My hand shall help him, and My arm shall strengthen him."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nHe hallado a David, mi siervo, lo he ungido con mi óleo sagrado; mi mano le protegerá, y le fortalecerá mi brazo."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sanctify the offerings dedicated to You, O Lord, and through the intercession of blessed Polycarp, Your Martyr and Bishop, look upon us with mercy because of them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Acoge, Señor, benignamente, los dones que gozosos te ofrecemos, y concédenos por intercesión del bienaventurado Policarpo, que tu Iglesia se regocije en la integridad de la fe, y goce siempre de tiempos bonancibles.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nThou hast set on his head, O Lord, a crown of precious stones."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nPusiste, Señor, sobre su cabeza una corona de piedras preciosas."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRefreshed by partaking of the sacred gift, we beseech You, O Lord our God, that we may enjoy the benefits of the rite we perform through the intercession of blessed Polycarp, Your Martyr and Bishop.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nFortalecidos con la participación de los dones sagrados, te suplicamos, Señor Dios nuestro, nos hagas sentir el efecto de la intercesión de tu santo obispo y martir Policarpo, cuyo culto celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

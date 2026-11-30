@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Sexta Quattuor Temporum Septembris",
-  "rank": "II. classis",
-  "note": "",
+  "rank": "",
+  "note": "II. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 104:3-4</em></span><br>\nRejoice, O hearts that seek the Lord! Look to the Lord, and be strengthened; seek His face evermore.<br>\n<span class=\"rubric\"><em>Ps 104:1</em></span><br>\nGive thanks to the Lord, invoke His name; make known among the nations His deeds.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nRejoice, O hearts that seek the Lord! Look to the Lord, and be strengthened; seek His face evermore."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 104:3-4</em></span><br>\nAlégrese en corazón de los que van en busca del Señor: buscad al Señor, y permaneced firmes, buscad incesantemente.<br>\n<span class=\"rubric\"><em>Ps 104:1</em></span><br>\nDad gracias al Señor, invocad Su nombre; predicad entre las naciones sus admirables obras.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nAlégrese en corazón de los que van en busca del Señor: buscad al Señor, y permaneced firmes, buscad incesantemente."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that we who devoutly keep the sacred observances year by year may be pleasing unto You both in body and soul.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nHaz, te suplicamos, oh Dios todopoderoso, que practicando devotamente todos los años las observancias sagradas, te agrademos en cuerpo y en espíritu.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Osee the Prophet<br>\n<span class=\"rubric\"><em>Osee 14:2-10</em></span><br>\nThus says the Lord God: “Return, O Israel, to the Lord your God; for you have fallen down by your iniquity. Take with you words, and return to the Lord, and say to Him: Take away all iniquity, and receive the good, and we will render the calves of our lips. Assyria shall not save us, we will not ride upon horses, neither will we say anymore: The works of our hands are our gods; for You will have mercy on the fatherless that is in You. I will heal their breaches, I will love them freely; for My wrath is turned away from them. I will be as the dew: Israel shall spring as the lily, and his root shall shoot forth as that of Lebanon. His branches shall spread, and his glory shall be as the olive tree, and his smell as that of Lebanon. They shall be converted that sit under his shadow, they shall live upon wheat, and they shall blossom as a vine: his memorial shall be as the wine of Lebanon. Ephraim shall say: What have I to do any more with idols? I will hear him, and will make him flourish like a green fig-tree: from Me is your fruit found. Who is wise, and he shall understand these things; prudent, and he shall know these things? For the ways of the Lord are right, and the just shall walk in them, but the transgressors shall fall in them.”<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del profeta Oseas<br>\n<span class=\"rubric\"><em>Os 14:2-10</em></span><br>\nEsto dice el Señor Dios: Vuelve, Israel, al Señor tu Dios, porque tropezaste por tu falta. Tomad con vosotros estas palabras, y volved al Señor. Decidle: Quita toda iniquidad, acepta el bien, y te pagaremos con los becerros de nuestros labios. Asiria no nos salvará, no volveremos a montar a caballo, y no llamaremos ya “nuestro Dios” a la obra de nuestras manos. En ti el huérfano encuentra compasión». «Curaré su deslealtad, los amaré generosamente, porque mi ira se apartó de ellos. Seré para Israel como el rocío, florecerá como el lirio, echará sus raíces como los cedros del Líbano. Brotarán sus retoños y será su esplendor como el olivo, y su perfume como el del Líbano. Regresarán los que habitaban a su sombra, revivirán como el trigo, florecerán como la viña, será su renombre como el del vino del Líbano. Efraín, ¿qué tengo que ver con los ídolos? Yo soy quien le responde y lo vigila. Yo soy como un abeto siempre verde, de mí procede tu fruto». ¿Quién será sabio, para comprender estas cosas, inteligente, para conocerlas? Porque los caminos del Señor son rectos: los justos los transitan, pero los traidores tropiezan en ellos.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 89:13, 1</em></span><br>\nReturn, O Lord! How long? Have pity on Your servants!<br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, You have been our refuge through all generations."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 89:13, 1</em></span><br>\n¡Vuélvete, Señor! ¿Hasta cuándo? Ten piedad de tus siervos.<br>\n<span class=\"marker\"><em>℣.</em></span> Señor, tú has sido refugio para nosotros de generación en generación."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 7:36-50</em></span><br>\nAt that time, one of the Pharisees asked Jesus to dine with him; so He went into the house of the Pharisee and reclined at table. And behold, a woman in the town who was a sinner, upon learning that He was at table in the Pharisee’s house, brought an alabaster jar of ointment; and standing behind Him at His feet, she began to bathe His feet with her tears, and wiped them with the hair of her head, and kissed His feet, and anointed them with ointment. Now when the Pharisee, who had invited Him, saw it, he said to himself, This Man, were He a prophet, would surely know who and what manner of woman this is who is touching Him, for she is a sinner. And Jesus answered and said to him, Simon, I have something to say to you. And he said, Master, speak. A certain money-lender had two debtors; the one owed five hundred denarii, the other fifty. As they had no means of paying, he forgave them both. Which of them, therefore, will love him more? Simon answered and said, He, I suppose, to whom he forgave more. And He said to him, You have judged rightly. And turning to the woman, He said to Simon, Do you see this woman? I came into your house; you gave Me no water for My feet; but she has bathed My feet with tears, and has wiped them with her hair. You gave Me no kiss; but she, from the moment she entered, has not ceased to kiss My feet. You did not anoint My head with oil; but she has anointed My feet with ointment. Wherefore I say to you, her sins, many as they are, shall be forgiven her, because she has loved much. But he to whom little is forgiven, loves little. And He said to her: Your sins are forgiven you. And they who were at table with Him began to say within themselves, Who is this Man, Who even forgives sins? But He said to the woman, Your faith has saved you, go in peace.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del <span class=\"rubric-symbol\">+</span> santo Evangelio Según San Lucas.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Luc 7:36-50</em></span><br>\nEn aquel tiempo: Un fariseo rogaba a Jesús que fuese a comer con él. Y habiendo entrado en la casa del fariseo, se puso a la mesa. Y una mujer conocida en la ciudad como pecadora, cuando supo que había venido a comer a casa del fariseo, trajo un vaso de alabastro, lleno de ungüento, y arrimándose por detrás a sus pies, comenzó a regarlos con lágrimas; y los enjugaba con sus propios cabellos. y los besaba y derramaba sobre ellos el ungüento. Cuando esto vio el fariseo que le había convidado, dijo entre sí: Si este hombre fuera profeta, bien conocería quién y qué tal mujer es ésta que le toca; porque es pecadora. Y respondiendo Jesús, le dijo: Simón, quiero decirte una cosa. Él respondió: Maestro, dila. Un acreedor tenía dos deudores: el uno le debía quinientos denarios, y el otro cincuenta. Mas, no teniendo con qué pagarle, perdonó la deuda a entrambos. Pues ¿cuál de los dos le amará más? Respondió Simón: Opino que aquél a quien más perdonó. Jesús le dijo: Muy bien pensado. Y volviéndose a la mujer, dijo a Simón: ¿Ves esta mujer? Entré en tu casa, y no me diste agua para lavar los pies; más ésta, con sus lágrimas, ha bañado mis pies y los ha enjugado con sus cabellos. Tú no me diste el ósculo; pero ésta, desde que entró, no ha cesado de besar mis pies. Tú no ungiste mi cabeza con óleo; más ésta ha derramado sus perfumes sobre mis pies. Por lo cual te digo: Le son perdonados sus muchos pecados, porque ha amado mucho. Pues al que menos se perdona, menos ama. Luego dijo a la mujer: ¡Perdonados te son tus pecados! Y los convidados, comenzaron a decir interiormente: ¿Quién es éste, que también los pecados perdonan? Mas dijo a la mujer: ¡Tu fe te ha salvado; vete en paz!<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 102:2, 5</em></span><br>\nBless the Lord, O my soul, and forget not all His benefits; and your youth shall be renewed like the eagle’s."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 102:2; 102:5</em></span><br>\nBendice al Señor, alma mía, y guárdate de olvidar ninguno de sus beneficios: renuévese tu juventud como la del águila."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the gift of our fasting, we beseech You, O Lord, be acceptable to You, and by its purifying power make us worthy of Your grace and bring us to the eternal bliss You have promised us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Que te sean aceptos, oh Señor, como te pedimos, estos ayunos que te ofrecemos; y que, al expiarnos, nos hagan dignos con tu gracia y nos conduzcan a las promesas eternas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 118:22, 24</em></span><br>\nTake away from me reproach and contempt, for I observe Your decrees, O Lord. Your decrees are my delight."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 118:22; 118:24</em></span><br>\nAparta de mí el oprobio y el desprecio; porque he guardado tus mandamientos, oh Señor, y tus testimonios son mi meditación."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe beseech You, O almighty God, that, showing gratitude for the gifts we have received, we may obtain yet greater benefits.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Dios todopoderoso, que al darte gracias por los dones recibidos, recibamos aun mayores beneficios.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Monicæ Viduæ",
-  "rank": "Duplex",
-  "note": "Scriptura: Feria Tertia in Rogationibus",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:75; 118:120</em></span><br>\nI know, O Lord, that Your ordinances are just, and in Your faithfulness You have afflicted me. Pierce my flesh with Your fear; I fear Your ordinances. Alleluja, alleluja.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI know, O Lord, that Your ordinances are just, and in Your faithfulness You have afflicted me. Pierce my flesh with Your fear; I fear Your ordinances. Alleluja, alleluja."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Salm. 118:75; 118:120</em></span><br>\nReconozco, Señor, que tus juicios son justos, que me has afligido con razón; tiembla de terror ante ti mi carne; temo tus juicios. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Salm 118:1</em></span><br>\nBienaventurados los que, puros en sus sendas, caminan en la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nReconozco, Señor, que tus juicios son justos, que me has afligido con razón; tiembla de terror ante ti mi carne; temo tus juicios. Aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, the consoler of those Who mourn and the safety of those who put their trust in You; Who mercifully accepted the holy tears of blessed Monica for the conversion of Augustine, her son; grant us through the intercession of both to bewail our sins and to obtain the grace of Your forgiveness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, consolador de los afligidos y salud de los que en ti esperan, que aceptaste las piadosas lágrimas de la bienaventurada Mónica por la conversión de su hijo Agustín, haz, por la intercesión de entrambos, que lloremos nuestros pecados y consigamos el perdón con tu gracia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>1 Tim. 5:3-10.</em></span><br>\nDearly beloved: Honor widows, that are widows indeed. But if any widow have children or grandchildren, let her learn first to govern her own house, and to make a return of duty to her parents: for this is acceptable before God. But she that is a widow indeed and desolate, let her trust in God, and continue in prayers and supplications night and day. For she that liveth in pleasures, is dead while she is living. And this give in charge, that they may be blameless. But if any man have not care of his own, and especially of those of his house, he hath denied the faith, and is worse than an infidel. Let a widow be chosen of no less than threescore years of age, who hath been the wife of one husband, having testimony for her good words, if she have brought up children, if she have received to harbor, if she have washed the saints’ feet, if she have ministered to them that suffer tribulation, if she have diligently followed every good work.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "De la primera Epístola del Apóstol San Pablo a Timoteo<br>\n<span class=\"rubric\"><em>1 Tim 5:3-10</em></span><br>\nCarísimo: Honra a las viudas que en verdad lo sean. Si una viuda tiene hijos o nietos, aprenda primero a gobernar su propia casa y a corresponder a sus padres, porque esto es acepto delante de Dios. La que es verdaderamente viuda y desamparada, espere en Dios e insista en las súplicas y oraciones noche y día. La que vive en deleites, viviendo está muerta. Y manda esto, para que sean irreprensibles. Si alguno no tiene cuidado de los suyos, y mayormente de los de su casa, ha negado la fe y es peor que un infiel. Sea elegida viuda no menor de sesenta años, que haya sido mujer de un solo marido, teniendo testimonio en buenas obras, si educó hijos, si hospedó, si lavó los pies de los santos, si socorrió a los atribulados, si siguió toda obra buena.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -78,6 +94,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 7:11-16</em></span><br>\nAt that time, Jesus went into a city called Naim; and His disciples and a large crowd went with Him. And as He drew near the gate of the town, behold, a dead man was being carried out, the only son of his mother, and she was a widow; and a large gathering from the town was with her. And the Lord, seeing her, had compassion on her, and said to her, Do not weep. And He went up and touched the stretcher; and the bearers stood still. And He said, Young man, I say to you, arise. And he who was dead, sat up, and began to speak. And He gave him to his mother. But fear seized upon all, and they began to glorify God, saying, A great prophet has risen among us, and God has visited His people.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del santo Evangelio según san Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 7:11-16</em></span><br>\nSucedió después que iba Jesús camino de la ciudad llamada Naím, y con él iban sus discípulos y mucho gentío. Y cuando estaba cerca de la puerta de la ciudad, he aquí que sacaban a enterrar a un difunto, hijo único de su madre, la cual era viuda; e iba con ella gran acompañamiento de personas de la ciudad. Así que la vio el Señor, movido a compasión, le dijo: No llores. Y se arrimó y tocó el féretro. <span class=\"rubric\">Y los que lo llevaban, se pararon</span>. Dijo entonces: Mancebo, yo te lo mando, levántate. Y luego se incorporó el difunto, y comenzó a hablar. Y Jesús lo entregó a su madre. Con esto quedaron todos penetrados de temor, y glorificaban a Dios, diciendo: Un gran profeta ha aparecido entre nosotros, y Dios ha visitado a su pueblo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +110,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +126,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:3</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever, and for ages of ages. Alleluja."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm 44:3</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre. Aleluya."
       }
     },
     {
@@ -114,6 +142,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the service of thy holy people be acceptable to Thee, O Lord, and honorable to thy saints, through whose merits we know that we have received help in trouble.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Séate acepta, Señor, la ofrenda que para honrar a tus santos te hace el pueblo fiel, a sabiendas de que debe a sus méritos el auxilio recibido en las pruebas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +158,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Easter</em></span><br>\nIt is truly meet and just, right and for our salvation, at all times to praise Thee, O Lord, but more gloriously especially in this season when Christ our Pasch was sacrificed. For He is the Lamb Who hath taken away the sins of the world: Who by dying hath destroyed our death: and by rising again hath restored us to life. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Pascua</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable, Señor, que os aclamemos glorioso en todo tiempo, pero especialmente en éste, en que fue sacrificado Cristo, nuestra pascua. Porque Él es el verdadero Cordero que ha borrado los pecados del mundo. Él es quien, muriendo, ha destruido nuestra muerte; y resucitando, nos ha devuelto la vida. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +174,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 44:8</em></span><br>\nYou love justice and hate wickedness; therefore God, your God, has anointed you with the oil of gladness above your fellows. Alleluja."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Salm 44:8</em></span><br>\nAmaste la justicia y aborreciste la iniquidad; por eso te ungió, ¡oh Dios!, el Dios tuyo con óleo de alegría, con preferencia a tus compañeros. Aleluya."
       }
     },
     {
@@ -150,12 +190,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

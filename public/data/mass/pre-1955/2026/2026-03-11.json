@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Feria Quarta infra Hebdomadam III in Quadragesima",
-  "rank": "Feria major",
-  "note": "",
+  "rank": "",
+  "note": "Feria major",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 30:7-8</em></span><br>\nMy trust is in the Lord. I will rejoice and be glad of your kindness, when You have seen my affliction.<br>\n<span class=\"rubric\"><em>Ps 30:2</em></span><br>\nIn You, O Lord, I take refuge; let me never be put to shame. In your justice rescue me.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nMy trust is in the Lord. I will rejoice and be glad of your kindness, when You have seen my affliction."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 30:7-8</em></span><br>\nYo tengo puesta en el Señor mi esperanza; en tu misericordia me regocijaré y saltaré de gozo; porque te dignaste volver los ojos a mi abatimiento.<br>\n<span class=\"rubric\"><em>Ps 30:2</em></span><br>\nOh Señor, en ti tengo puesta mi esperanza; no quedé yo para siempre confundido; sálvame, pues eres justo, y líbrame.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nYo tengo puesta en el Señor mi esperanza; en tu misericordia me regocijaré y saltaré de gozo; porque te dignaste volver los ojos a mi abatimiento."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nGrant, we beseech You, O Lord, that, improved by wholesome fasting, and thus abstaining from harmful sin, we may the more readily receive Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and gloriosus ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>pro vivis et mortuos</em></span><br>\nAlmighty and eternal God, who has dominion over both the living and the dead, and has mercy upon all whom You foreknow will be Yours by faith and good works; we humbly beseech You that all for whom we have resolved to make supplication, whether the present world home still holds them in the flesh or the world to come holds them out of the body, may, through the intercession of Your saints, obtain of Your goodness and clemency pardon for all their sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nGrant, we beseech You, O Lord, that, improved by wholesome fasting, and thus abstaining from harmful sin, we may the more readily receive Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and glorious ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>Pro vivis et mortuis</em></span><br>\nAlmighty and eternal God, who has dominion over both the living and the dead, and has mercy upon all whom You foreknow will be Yours by faith and good works; we humbly beseech You that all for whom we have resolved to make supplication, whether the present world home still holds them in the flesh or the world to come holds them out of the body, may, through the intercession of Your saints, obtain of Your goodness and clemency pardon for all their sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, nos concedas que, instruidos con los ayunos saludables y absteniéndonos también de los vicios que dañan el alma, consigamos más fácilmente tu perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nDefiéndenos de todos los peligros de alma y cuerpo, te rogamos, Señor, y por intercesión de la bienaventurada y gloriosa siempre Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, concédenos con bondad la salud y la paz, para que, superadas todas las adversidades y errores, tu Iglesia te sirva con seguridad y libertad.<br>\n<br>\n<span class=\"rubric\"><em>Por vivos y difuntos</em></span><br>\nDios omnipotente y eterno, que tienes dominio sobre vivos y muertos y te apiadas de todos los que de antemano sabes que serán tuyos por la fe y las buenas obras; te rogamos humildemente que todos aquellos por quienes hemos resuelto suplicar, ya los retenga aún el mundo presente en la carne, ya los haya recibido el mundo futuro fuera del cuerpo, obtengan por intercesión de tus santos, de tu bondad y clemencia, el perdón de todos sus pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Exodus<br>\n<span class=\"rubric\"><em>Ex 20:12-24</em></span><br>\nThus says the Lord God: Honor your father and your mother, that you may have a long life in the land which the Lord, your God, is giving you. You shall not kill. You shall not commit adultery. You shall not steal. You shall not bear false witness against your neighbor. You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, nor his male or female slave, not his ox or ass, nor anything else that belongs to him. When the people witnessed the thunder and lightning, the trumpet blast and the mountain smoking, they all feared and trembled. So they took up a position much farther away and said to Moses, You speak to us, and we will listen; but let not the Lord speak to us, or we shall die. Moses answered the people, Do not be afraid, for God has come to you only to test you and put His fear upon you, lest you should sin. Still the people remained at a distance, while Moses approached the cloud where God was. The Lord told Moses, Thus shall you speak to the Israelites: You have seen for yourselves that I have spoken to you from heaven. Do not make anything to rank with Me; neither gods of silver nor gods of gold shall you make for yourselves. An altar of earth you shall make for Me, and upon it you shall sacrifice your holocausts and peace offerings, your sheep and your oxen, in whatever place I choose for the remembrance of My name.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del libro del Éxodo<br>\n<span class=\"rubric\"><em>Ex 20:12-24</em></span><br>\nEsto dice el Señor Dios: Honra a tu padre y a tu madre, para que se prolonguen tus días en la tierra, que el Señor, tu Dios, te va a dar. No matarás. No cometerás adulterio. No robarás. No darás falso testimonio contra tu prójimo. No codiciarás los bienes de tu prójimo. No codiciarás la mujer de tu prójimo, ni su esclavo, ni su esclava, ni su buey, ni su asno, ni nada que sea de tu prójimo». Todo el pueblo percibía los truenos y relámpagos, el sonido de la trompeta y la montaña humeante. El pueblo estaba aterrorizado, y se mantenía a distancia Entonces dijeron a Moisés: «Háblanos tú y te escucharemos; pero que no nos hable Dios, no sea que muramos». Moisés respondió al pueblo: «No temáis, pues Dios ha venido para probaros, para que tengáis presente su temor, y no pequéis». El pueblo se quedó a distancia y Moisés se acercó hasta la nube donde estaba Dios. El Señor habló a Moisés: «Así dirás a los hijos de Israel: “Vosotros mismos habéis visto que os he hablado desde el cielo. No pongáis junto a mí dioses de plata ni dioses de oro; no os los fabriquéis”. Constrúyeme un altar de tierra y ofrece en él tus holocaustos y tus sacrificios de comunión, tus ovejas y tus bueyes, en cualquier lugar donde yo haga memorable mi nombre.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 6:3-4</em></span><br>\nHave pity on me, O Lord, for I am languishing; heal me, O Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> For my body is in terror; my soul, too, is utterly terrified.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nO Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 6:3-4</em></span><br>\nTen, Señor, misericordia de mí, que estoy enfermo; sáname, oh Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Mis huesos se han estremecido; y mi alma está sumamente perturbada.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nSeñor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria. <span class=\"rubric\">Aquí se arrodilla.</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 15:1-20</em></span><br>\nAt that time, the Scribes and Pharisees from Jerusalem came to Jesus, saying, Why do Your disciples transgress the tradition of the ancients? For they do not wash their hands when they take food. But He answered and said to them, And why do you transgress the commandment of God because of your tradition? For God said, ‘Honor your father and your mother’; and, ‘Let him who curses father or mother be put to death.’ But you say, ‘Whoever shall say to his father or mother, Any support you might have had from me is dedicated to God, does not have to honor his father or his mother.’ So you have made void the commandment of God by your tradition. Hypocrites, well did Isaiah prophesy of you, saying, ‘This people honors me with their lips, but their heart is far from Me; and in vain do they worship Me, teaching as doctrine the precepts of men.’ Then He called the crowd to Him, and said to them, Hear, and understand. What goes into the mouth does not defile a man; but it is what comes out of the mouth that defiles a man. Then His disciples came up and said to Him, Do You know that the Pharisees have taken offense at hearing this saying? But He answered and said, Every plant that My heavenly Father has not planted will be rooted up. Let them alone; they are blind guides of blind men. But if a blind man guide a blind man, both fall into a pit. But Peter spoke to Him, saying, Explain to us this parable. And He said, Are you also even yet without understanding? Do you not realize that whatever enters the mouth passes into the belly and is cast out into the drain? But the things that proceed out of the mouth come from the heart, and it is they that defile a man. For out of the heart come evil thoughts, murders, adulteries, immorality, thefts, false witness, blasphemies. These are the things that defile a man; but to eat with unwashed hands does not defile a man.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 15:1-20</em></span><br>\nEn aquel tiempo, se acercaron a Jesús unos fariseos y escribas de Jerusalén y le preguntaron: «¿Por qué tus discípulos quebrantan la tradición de nuestros mayores y no se lavan las manos antes de comer?». Él les respondió: «¿Por qué quebrantáis vosotros el mandato de Dios en nombre de vuestra tradición? Pues Dios dijo: “Honra al padre y a la madre” y “El que maldiga al padre o a la madre es reo de muerte”. Pero vosotros decís: “Si uno dice al padre o a la madre: ‘Los bienes con que podría ayudarte son ofrenda sagrada’, ya no tiene que honrar a su padre o a su madre”. Y así invalidáis el mandato de Dios en nombre de vuestra tradición. Bien profetizó Isaías de vosotros, hipócritas, diciendo: “Este pueblo me honra con los labios, pero su corazón está lejos de mí. El culto que me dan está vacío, porque la doctrina que enseñan son preceptos humanos”». Y, llamando a la gente, les dijo: «Escuchad y entended: no mancha al hombre lo que entra por la boca, sino lo que sale de la boca, eso es lo que mancha al hombre». Se acercaron los discípulos y le dijeron: «¿Sabes que los fariseos se han escandalizado al oírte?». Respondió él: «La planta que no haya plantado mi Padre celestial, será arrancada de raíz. Dejadlos, son ciegos, guías de ciegos. Y si un ciego guía a otro ciego, los dos caerán en el hoyo». Pedro le dijo: «Explícanos esta parábola». Él les dijo: «¿También vosotros seguís sin entender? ¿No comprendéis que todo lo que entra por la boca pasa al vientre y se expulsa en la letrina?, pero lo que sale de la boca brota del corazón; y esto es lo que hace impuro al hombre, porque del corazón salen pensamientos perversos, homicidios, adulterios, fornicaciones, robos, difamaciones, blasfemias. Estas cosas son las que hacen impuro al hombre. Pero el comer sin lavarse las manos no hace impuro al hombre».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 108:21</em></span><br>\nO Lord, deal kindly with me for Your Name’s sake; because your kindness is generous."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 108:21</em></span><br>\nSeñor, obra misericordiosamente conmigo por amor de tu nombre; porque suave es tu misericordia."
       }
     },
     {
@@ -113,7 +145,11 @@
       },
       "english": {
         "label": "Secreta",
-        "html": "O Lord, receive, we beseech You, the prayers of Your people with offerings of sacrifices, and defend us, who celebrate Your mysteries, from all dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nHear us, O God, our salvation that through the power of this Sacrament thou mayest defend us from all enemies of soul and body and bestow upon us grace here and glory hereafter.<br>\n<br>\n<span class=\"rubric\"><em>pro vivis et mortuos</em></span><br>\nO God who alone knowest the number of the elect to be admitted into heaven, grant, we beseech Thee, that through the intercession of all the saints, the names of all who have been recommended to our prayers and of all the faithful, may be inscribed in the book of blessed predestination.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "O Lord, receive, we beseech You, the prayers of Your people with offerings of sacrifices, and defend us, who celebrate Your mysteries, from all dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nHear us, O God, our salvation that through the power of this Sacrament thou mayest defend us from all enemies of soul and body and bestow upon us grace here and glory hereafter.<br>\n<br>\n<span class=\"rubric\"><em>Pro vivis et mortuis</em></span><br>\nO God who alone knowest the number of the elect to be admitted into heaven, grant, we beseech Thee, that through the intercession of all the saints, the names of all who have been recommended to our prayers and of all the faithful, may be inscribed in the book of blessed predestination.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te pedimos, Señor, que recibas las oraciones de tu pueblo con la oblación de estas hostias y que, al celebrar tus misterios, nos defiendas de todos los peligros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nEscúchanos, oh Dios, salvación nuestra, para que por la virtud de este Sacramento nos defiendas de todos los enemigos de alma y cuerpo, y nos otorgues la gracia en el presente y la gloria en el futuro.<br>\n<br>\n<span class=\"rubric\"><em>Por vivos y difuntos</em></span><br>\nOh Dios, que solo conoces el número de los elegidos que han de ocupar un lugar en el cielo, concede, te rogamos, que por intercesión de todos los santos los nombres de todos los encomendados a nuestras oraciones y de todos los fieles queden inscritos en el libro de la bienaventurada predestinación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 15:11</em></span><br>\nYou will show me the path to life, You will fill me with fullness of joys in Your presence, O Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 15:11</em></span><br>\nMi hiciste conocer las sendas de la vida: me colmarás de gozo con la vista de tu divino rostro, Señor."
       }
     },
     {
@@ -149,13 +193,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nMay the heavenly banquet with which we have been nourished, make us holy, O Lord; may it be an atonement for all our sins, and make us worthy of the heavenly promises.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>pro vivis et mortuos</em></span><br>\nMay the Sacraments which we have received purify us, we beseech Thee, O almighty and merciful Lord; and through the intercession of all the saints, grant that this Thy Sacrament may not be unto us a condemnation, but a salutory intercession for pardon; may it be the washing away of sin, the strength of the weak, a protection against all dangers of the world, and a remission of all the sins of the faithful, whether living or dead.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nGrant, almighty God, we beseech You, that we who seek the grace of Your protection, delivered from all evils, may serve You with untroubled minds.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nMay the heavenly banquet with which we have been nourished, make us holy, O Lord; may it be an atonement for all our sins, and make us worthy of the heavenly promises.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>Pro vivis et mortuis</em></span><br>\nMay the Sacraments which we have received purify us, we beseech Thee, O almighty and merciful Lord; and through the intercession of all the saints, grant that this Thy Sacrament may not be unto us a condemnation, but a salutory intercession for pardon; may it be the washing away of sin, the strength of the weak, a protection against all dangers of the world, and a remission of all the sins of the faithful, whether living or dead.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nGrant, almighty God, we beseech You, that we who seek the grace of Your protection, delivered from all evils, may serve You with untroubled minds.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSantifíquenos, oh Señor, esta mesa celestial, de la que acabamos de participar; para que libres de todos los errores, nos haga dignos de las promesas eternas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nLímpienos y protéjanos, te rogamos, Señor, la ofrenda de este divino Sacramento, y por intercesión de la Santísima Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, nos purifique de todo pecado y nos libre de toda adversidad.<br>\n<br>\n<span class=\"rubric\"><em>Por vivos y difuntos</em></span><br>\nPurifíquennos, te rogamos, Señor omnipotente y misericordioso, los Sacramentos que hemos recibido; y por intercesión de todos los santos, concede que este Sacramento tuyo no sea para nosotros motivo de condenación, sino intercesión saludable para el perdón; sea lavacro del pecado, fortaleza de los débiles, protección contra todos los peligros del mundo y remisión de todos los pecados de los fieles, vivos y difuntos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nTe suplicamos, oh Dios todopoderoso, nos concedas que quienes buscamos la gracia de tu protección, libres de todo mal, podamos servirte con apacible espíritu.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

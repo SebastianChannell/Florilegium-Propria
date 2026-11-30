@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Timothei Episcopi et Martyris",
-  "rank": "Duplex",
-  "note": "Scriptura: Sabbato infra Hebdomadam II post Epiphaniam",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever.<br>\n<span class=\"rubric\"><em>Ps. 131:1</em></span><br>\nRemember, O Lord, David and all his meekness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos.<br>\n<span class=\"rubric\"><em>Ps 131:1</em></span><br>\nAcuérdate, Señor, de David y de su gran mansedumbre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nBe mindful of our weakness, almighty God, and because the burden of our sins weighs heavily upon us, may the glorious intercession of blessed Timothy, Your Martyr and Bishop, sustain us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nDios todopoderoso, mira nuestra debilidad, y, pues nos agobia el peso de tantos pecados, que la intercesión gloriosa de San Timoteo, mártir y obispo, nos ayude y nos proteja.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>1 Tim. 6:11-16</em></span><br>\nBeloved: Pursue justice, godliness, faith, charity, patience, mildness. Fight the good fight of the faith, lay hold on the life eternal, to which you have been called, and have made the good confession before many witnesses. I charge you in the sight of God, Who gives life to all things, and in the sight of Christ Jesus, Who bore witness before Pontius Pilate to the good confession, that you keep the commandment without stain, blameless until the coming of our Lord Jesus Christ. This coming He in His own time will make manifest, Who is the Blessed and only Sovereign, the King of kings and Lord of lords; Who alone has immortality and dwells in light inaccessible, Whom no man has seen or can see, to Whom be honor and everlasting dominion. Amen.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la Epístola del Apóstol San Pablo a Timoteo<br>\n<span class=\"rubric\"><em>1 Tim 6:11-16</em></span><br>\nCarísimo: Busca la justicia, la piedad, la fe, la caridad, la constancia, la mansedumbre. Pelea el buen combate de la fe, conquista la vida eterna, a la que fuiste llamado y para la que hiciste una bella profesión ante muchos testigos. Te ordeno en presencia de Dios, que da vida a todas las cosas, y de Jesucristo, que ante Poncio Pilato dio hermoso testimonio, que guardes el mandato sin mácula e irreprensible, hasta la manifestación de nuestro Señor Jesucristo, la cual mostrará a su tiempo el bienaventurado y solo poderoso, Rey de reyes y Señor de los señores, el único que posee la inmortalidad, que habita en una luz inaccesible, a quien ningún hombre ha visto ni puede ver; a quien sea el honor y el imperio sempiterno. Amén.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 88:21-23</em></span><br>\nI have found David, My servant, with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong.<br>\n<span class=\"marker\"><em>℣.</em></span> No enemy shall deceive him, nor shall the wicked afflict him. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> You are a priest forever, according to the order of Melchisedec. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 88:21-23</em></span><br>\nHe hallado a David, mi siervo, lo he ungido con mi oleo santo, mi mano le protegerá y le fortalecerá mi brazo.<br>\n<span class=\"marker\"><em>℣.</em></span> No le podrá sorprender el enemigo, ni el hombre perverso le podrá oprimir. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nEl Señor lo ha jurado y no le pesará: Tu eres sacerdote para siempre a la manera de Melquisedec. Aleluya, aleluya"
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 14:26-33.</em></span><br>\nAt that time, Jesus said to the crowds, If anyone comes to Me and does not hate his father and mother, and wife and children, and brothers and sisters, yes, and even his own life, he cannot be My disciple. And he who does not carry his cross and follow Me, cannot be My disciple. For which of you, wishing to build a tower, does not sit down first and calculate the outlays that are necessary, whether he has the means to complete it? Lest, after he has laid the foundation and is not able to finish, all who behold begin to mock him, saying, ‘This man began to build and was not able to finish!’ Or what king setting out to engage in battle with another king, does not sit down first and consider whether he is able with ten thousand men to meet him who with twenty thousand is coming against him? Or else, whilst the other is yet at a distance, he sends a delegation and asks the terms of peace. So, therefore, every one of you who does not renounce all that he possesses, cannot be My disciple.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 14:26-33</em></span><br>\nEn aquel tiempo: Dijo Jesús a las turbas: Si alguien viene a mí, y no aborrece a su padre y a su madre, a su mujer y a sus hijos, a sus hermanos y hermanas, y aun su propia vida, no puede ser mi discípulo. Quien no carga con su cruz, y me sigue, no puede ser mi discípulo. Porque ¿quién de vosotros, queriendo edificar una torre, no se sienta primero a calcular los gastos y ver si tiene con qué acabarla. No sea que, después de echar los cimientos, y no pudiendo concluirla, todos los que lo vean comiencen a burlarse de él, diciendo: Ved ahí un hombre que ha comenzado a edificar y no ha podido rematar. O ¿qué rey, saliendo a guerrear con otro rey, no se sienta primero para examinar si será capaz con diez mil hombres de hacer frente al que con veinte mil viene contra él? Y si no, mientras él está lejos todavía, despacha una embajada para negociar la paz. Así, pues, el que de vosotros no renuncia a todo lo que posee, no puede ser mi discípulo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMy faithfulness and My kindness shall be with him, and through My name shall his horn be exalted."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMi lealtad y mi gracia son con el justo; y en mi nombre se hará grande su poderío."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, graciously accept, through the merits of Your blessed Martyr and Bishop Timothy, the sacrificial gifts dedicated to You, and grant they may prove to be for us a lasting help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor con benignidad las hostias que te ofrecemos por los méritos de tu bienaventurado Mártir y Pontífice Timoteo, y concédenos llegar al descanso sempiterno.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 88:36-38</em></span><br>\nOnce, by My holiness, have I sworn; his posterity shall continue forever; and his throne shall be like the sun before Me; like the moon, which remains forever, a faithful witness in the sky."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 88:36; 88:37-38</em></span><br>\nHe jurado por mi santidad: eternamente durará su descendencia, su trono será en mi presencia como el sol, como la luna establecida para siempre, como el cielo, por siempre inmutable."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRefreshed by partaking of the sacred gift, we beseech You, O Lord our God, that we may enjoy the benefits of the rite we perform through the intercession of blessed Timothy, Your Martyr and Bishop.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nFortalecidos con la participación de los dones sagrados, te suplicamos, Señor Dios nuestro, nos hagas sentir el efecto de la intercesión de tu santo obispo y martir Timoteo, cuyo culto celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

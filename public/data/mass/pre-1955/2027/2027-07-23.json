@@ -5,19 +5,23 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Apollinaris Episcopi et Martyris",
-  "rank": "Duplex",
-  "note": "Commemoratio: S. Liborii Episcopi et Confessoris",
+  "rank": "",
+  "note": "Duplex Commemoratio: S. Liborii Episcopi et Confessoris",
   "sections": [
     {
       "id": "introit",
       "kind": "introit",
       "latin": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Ps 63:11</em></span><br>\nLætábitur justus in Dómino, et sperábit in eo: et laudabúntur omnes recti corde.<br>\n<span class=\"rubric\"><em>Ps 63:2</em></span><br>\nExáudi, Deus, oratiónem meam cum déprecor: a timóre inimíci éripe ánimam meam.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nLætábitur justus in Dómino, et sperábit in eo: et laudabúntur omnes recti corde."
+        "html": "<span class=\"rubric\"><em>Dan 3:84; 3:87</em></span><br>\nSacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum.<br>\n<span class=\"rubric\"><em>Dan 3:57</em></span><br>\nBenedícite, ómnia ópera Dómini, Dómino: laudáte et superexaltáte eum in sǽcula.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nSacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum."
       },
       "english": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Ps 63:11</em></span><br>\nThe just man is glad in the Lord and takes refuge in Him; all the upright of heart shall be praised.<br>\n<span class=\"rubric\"><em>Ps 63:2</em></span><br>\nHear, O God, my voice in my lament; from the dread enemy preserve my life.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe just man is glad in the Lord and takes refuge in Him; all the upright of heart shall be praised."
+        "html": "<span class=\"rubric\"><em>Dan 3:84, 87</em></span><br>\nPriests of the Lord, bless the Lord; holy men of humble heart, praise God.<br>\n<span class=\"rubric\"><em>Dan 3:57</em></span><br>\nBless the Lord, all you works of the Lord, praise and exalt Him above all forever.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nPriests of the Lord, bless the Lord; holy men of humble heart, praise God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Dan 3:84,87</em></span><br>\nSacerdotes de Dios, bendecid al Señor; santos y humildes de corazón, bendecid al Señor.<br>\n<span class=\"rubric\"><em>Dan 3:57</em></span><br>\n<span class=\"rubric\"><em>S.</em></span> Obras del Señor, bendecid todas al Señor; alabadle y engrandecedle por siempre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nSacerdotes de Dios, bendecid al Señor; santos y humildes de corazón, bendecid al Señor."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -37,11 +45,15 @@
       "kind": "collect",
       "latin": {
         "label": "Oratio",
-        "html": "Orémus.<br>\nDeus, fidélium remunerátor animárum, qui hunc diem beáti Apollináris Sacerdótis tui martýrio consecrásti: tríbue nobis, quǽsumus, fámulis tuis; ut, cujus venerándam celebrámus festivitátem, précibus ejus indulgéntiam consequámur.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio S. Liborii Episcopi et Confessoris</em></span><br>\nv. Da, quǽsumus, omnípotens Deus: ut beáti Libórii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nDeus, fidélium remunerátor animárum, qui hunc diem beáti Apollináris Sacerdótis tui martýrio consecrásti: tríbue nobis, quǽsumus, fámulis tuis; ut, cujus venerándam celebrámus festivitátem, précibus ejus indulgéntiam consequámur.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio S. Liborii Episcopi et Confessoris</em></span><br>\nDa, quǽsumus, omnípotens Deus: ut beáti Libórii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, the rewarder of faithful souls, grant that we may obtain pardon through the prayers of blessed Apollinaris, Your Martyr and Bishop, whose feast we are celebrating.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Liborius, Bishop and Confessor</em></span><br>\nv. Grant, we beseech thee, almighty God, that the venerable feast of Liborius thy blessed Confessor and Bishop may increase our devotion and promote our salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO God, the rewarder of faithful souls, grant that we may obtain pardon through the prayers of blessed Apollinaris, Your Martyr and Bishop, whose feast we are celebrating.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Liborius, Bishop and Confessor</em></span><br>\nGrant, we beseech thee, almighty God, that the venerable feast of Liborius thy blessed Confessor and Bishop may increase our devotion and promote our salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que premias las almas fieles, y que has consagrado este día con el martirio de tu santo sacerdote Apolinar; haz que por las oraciones de aquél cuya gloriosa festividad celebramos consigamos tus siervos el perdón de los pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Liborio, Obispo y Confesor</em></span><br>\nTe pedimos, Dios todopoderoso, que al celebrar la fiesta de San Liborio, obispo, aumente nuestro celo por servirte, y crezca en nosotros tu obra de salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Peter the Apostle<br>\n<span class=\"rubric\"><em>1 Pet. 5:1-11</em></span><br>\nBeloved: I exhort the presbyters among you - I, your fellow-presbyter and witness of the sufferings of Christ, the partaker also of the glory that is to be revealed in time to come - tend the flock of God which is among you, governing not under constraint, but willingly, according to God; nor yet for the sake of base gain, but eagerly; nor yet as lording it over your charges, but becoming from the heart a pattern to the flock. And when the Prince of the shepherds appears, you will receive the unfading crown of glory. Likewise, you who are younger, be subject to the presbyters. And all of you practice humility toward one another; for, “God, resists the proud, but gives grace to the humble.” Humble yourselves, therefore, under the mighty hand of God, that He may exalt you in the time of visitation; cast all your anxiety upon Him, because He cares for you. Be sober, be watchful! For your adversary the devil, as a roaring lion, goes about seeking someone to devour. Resist him, steadfast in the faith, knowing that the same suffering befalls your brethren all over the world. But the God of all grace, Who has called us unto His eternal glory in Christ Jesus, will Himself, after we have suffered a little while, perfect, strengthen and establish us. To Him is the dominion forever and ever. Amen.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera carta del Apóstol San Pedro<br>\n<span class=\"rubric\"><em>1 Pedro 5:1-11</em></span><br>\nCarísimos: A los ancianos de entre vosotros y yo anciano como ellos, testigo de la Pasión de Cristo y participe de la gloria que un día ha de manifestarse, suplico: Apacentad la grey de Dios que se os ha confiado, no por fuerza sino de grado, según el espíritu de Dios; no por vil interés, sino con abnegación. No hagáis pesada vuestra autoridad sobre los que os han cabido en suerte, sino sed modelos de la grey. Y cuando aparezca el supremo Pastor, recibiréis la corona inmarcesible de la gloria. Asimismo, los jóvenes, sometéos a los ancianos. Revestíos todos de recíproca humildad, porque “Dios resiste a los soberbios y da su gracia a los humildes”. Humillaos, pues, bajo la mano poderosa de Dios, para que a su tiempo os exalte. Descargad sobre él toda preocupación, que él cuida de vosotros. Sed sobrios, velad. Vuestro adversario, el diablo, como león rugiente, gira en torno buscando a quien devorar. Resistidle firmes en la fe, sabiendo que todos vuestros hermanos esparcidos por el mundo soportan los mismos sufrimientos. Y después de una corta prueba, el Dios de toda gracia que nos llamó en Cristo a su eterna gloria, él mismo rematará su obra, os confirmará, os fortalecerá, os hará inconmovibles. A él la gloria y el poder por los siglos de los siglos. Amén.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 88:21-23</em></span><br>\nI have found David, My servant, with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong.<br>\n<span class=\"marker\"><em>℣.</em></span> No enemy shall deceive him, nor shall the wicked afflict him. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> You are a priest forever, according to the order of Melchisedec. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 88:21-23</em></span><br>\nHe hallado a David, mi siervo, lo he ungido con mi oleo santo, mi mano le protegerá y le fortalecerá mi brazo.<br>\n<span class=\"marker\"><em>℣.</em></span> No le podrá sorprender el enemigo, ni el hombre perverso le podrá oprimir. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nEl Señor lo ha jurado y no le pesará: Tu eres sacerdote para siempre a la manera de Melquisedec. Aleluya, aleluya"
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 22:24-30</em></span><br>\nAt that time, there arose a dispute among the disciples, which of them was reputed to be the greatest. But Jesus said to them, The kings of the Gentiles lord it over them, and they who exercise authority over them are called Benefactors. But not so with you. On the contrary, let him who is greatest among you become as the youngest, and him who is the chief as the servant. For which is the greater, he who reclines at table, or he who serves? Is it not he who reclines? But I am in your midst as he who serves. But you are they who have continued with Me in My trials. And I appoint to you a kingdom, even as My Father has appointed to Me, that you may eat and drink at My table in My kingdom; and you shall sit upon thrones, judging the twelve tribes of Israel.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Secuencia del <span class=\"rubric-symbol\">+</span> santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Luc 22:24-30</em></span><br>\nEn aquel tiempo, surgió entre los discípulos una porfía: quién de ellos sería tenido como el mayor. Dijoles Jesús: Los reyes de los paganos, les hacen sentir su dominio y los que los gobiernan se llaman bienhechores. Vosotros no habéis de ser así, antes el mayor entre vosotros pórtese como si fuese el menor, y el que gobierna, como el que sirve. Porque ¿quién es mayor, el que está en la mesa o el que le sirve? ¿No es mayor el que está en la mesa? No obstante, yo estoy en medio de vosotros como quien sirve. Vosotros sois los que me habéis sido fieles en mis pruebas; por eso, os voy a preparar un reino, como mi Padre me lo ha preparado, para que comáis y bebáis a mi mesa en mi reino, y os sentéis sobre tronos para juzgar a las doce tribus de Israel.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMy faithfulness and My kindness shall be with him, and through My name shall his horn be exalted."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMi lealtad y mi gracia son con el justo; y en mi nombre se hará grande su poderío."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, graciously look down upon these gifts which we bring in commemoration of Your blessed Priest and Martyr Apollinaris and offer up for our offenses.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Liborius, Bishop and Confessor</em></span><br>\nMay Your Saints, we beseech You, O Lord, everywhere make us joyful: so that, while we reflect upon their merits, we may enjoy their help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Mira, Señor, propicio estas ofrendas, que, en la conmemoración de tu santo sacerdote y mártir Apolinar, presentamos, y en expiación por nuestros pecados te dedicamos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Liborio, Obispo y Confesor</em></span><br>\nTe rogamos, Señor, que en todas partes nos alegren tus santos, para que celebrando sus méritos sintamos su patrocinio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 25:20-21</em></span><br>\nMaster, you handed over to me five talents; behold, I have gained five others in addition. Well done, good and faithful servant; because you have been faithful over a few things, I will set you over many, enter into the joy of your master."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mat 25:20-21</em></span><br>\nCinco talentos me habías entregado, Señor; he aquí otros cinco más que he ganado. Muy bien, siervo bueno y fiel; has sido fiel en lo poco, yo te confiaré cosas mayores; entra en el gozo de tu Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nReceiving Your holy sacrament, we beseech You, O Lord, that the lasting protection of St. Apollinaris may support us; for You do not cease to look favorably upon those to whom You have given such helps.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Liborius, Bishop and Confessor</em></span><br>\nGrant, we beseech You, almighty God, that as we thank You for the favors we have received, we may, by the intercession of blessed Liborius, Your Confessor and Bishop, obtain still greater blessings.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRecibidos tus santos misterios, te suplicamos, Señor, que nos favorezca la protección constante de san Apolinar; pues no dejas de mirar con agrado a los que concedes tan poderosas ayudas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Liborio, Obispo y Confesor</em></span><br>\nTe rogamos, ¡oh Dios todopoderoso!, que, dándote gracias por los dones recibidos, obtengamos por la intercesión de tu santo obispo y confesor Liborio, beneficios aún mayores.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

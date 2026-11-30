@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Secunda infra Hebdomadam III in Quadragesima",
-  "rank": "III. classis",
-  "note": "",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 55:5</em></span><br>\nIn God, in Whose promise I glory, in the Lord Whose word I praise, in God I trust without fear; what can flesh do against me?<br>\n<span class=\"rubric\"><em>Ps 55:2</em></span><br>\nHave pity on me, O God, for men trample upon me; all the day they press their attack against me.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIn God, in Whose promise I glory, in the Lord Whose word I praise, in God I trust without fear; what can flesh do against me?"
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 55:5</em></span><br>\nEn Dios alabaré la palabra; en el Señor alabaré su promesa; en Dios tengo mi esperanza; no temo lo que pueda hacerme el hombre.<br>\n<span class=\"rubric\"><em>Ps 55:2</em></span><br>\nTen piedad de mí, oh Dios, que el hombre me atropelló; combatiéndome todo el día, me tiene atribulado.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEn Dios alabaré la palabra; en el Señor alabaré su promesa; en Dios tengo mi esperanza; no temo lo que pueda hacerme el hombre."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, we beseech You, in Your mercy, pour forth Your grace into our hearts, that, as we abstain from material food, so may we restrain our senses from sin.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que infundas benigno tu gracia en nuestros corazones; a fin de que, así como nos abstenemos de comer carnes, así también preservemos a nuestros sentidos de todo exceso dañoso.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Kings<br>\n<span class=\"rubric\"><em>4 Kings, 5:1-15</em></span><br>\nIn those days, Naaman, general of the army of the king of Syria, was a great man with his master, and honorable - for by him the Lord gave deliverance to Syria - and he was a valiant man and rich, but a leper. Now there had gone out robbers from Syria, and had led away captive out of the land of Israel a little maid, and she waited upon Naaman’s wife, and she said to her mistress, I wish my master had been with the prophet who is in Samaria; he would certainly have healed him of the leprosy which he has. Then Naaman went in to his lord, and told him, saying, Thus and thus said the girl from the land of Israel. And the king of Syria said to him, Go, and I will send a letter to the king of Israel. And he departed, and took with him ten talents of silver, and six thousand pieces of gold, and ten changes of raiment and brought the letter to the king of Israel, in these words, When you shall receive this letter, know that I have sent to you Naaman my servant, that you may heal him of his leprosy. And when the king of Israel had read the letter, he rent his garments and said, Am I God, to be able to kill and give life, that this man has sent to me to heal a man of his leprosy? Mark, and see how he seeks occasions against me. And when Eliseus the man of God had heard this, to wit, that the king of Israel had rent his garments, he sent to him, saying, Why have you rent your garments? Let him come in to me, and let him know that there is a prophet in Israel. So Naaman came with his horses and chariots, and stood at the door of the house of Eliseus: and Eliseus sent a messenger to him, saying, Go, and wash seven times in the Jordan, and your flesh shall recover health and you shall be clean. Naaman was angry and went away, saying, I thought he would have come out to me, and standing would have invoked the name of the Lord his God, and touched with his hand the place of the leprosy, and healed me. Are not the Abana and the Pharphar, rivers of Damascus, better than all the waters of Israel, that I may wash in them, and be made clean? So as he turned, and was going away with indignation, his servants came to him, and said to him, Father, if the prophet had bid you to do some great thing, surely you should have done it; how much rather what he now has said to you, ‘Wash, and you shall be clean’? Then he went down, and washed in the Jordan seven times, according to the word of the man of God, and his flesh was restored, like the flesh of a little child, and he was made clean. And returning to the man of God with all his train, he came, and stood before him, and said, In truth I know, there is no other God in all the earth, but only in Israel.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del libro de los Reyes<br>\n<span class=\"rubric\"><em>4 Reyes 5:1-15</em></span><br>\nNaamán, general de los ejércitos del rey de Siria, era un hombre de gran consideración y estima para con su amo; pues por su medio había el Señor salvado la Siria; y era un varón forzado y rico, pero leproso. Habían salido de Siria guerrillas, y cautivado en tierra de Israel a una doncellita, que entró después a servir a la mujer de Naamán, la cual dijo a su señora: ¡Ah si mi amo fuera a verse con el profeta que está en Samaria! Sin duda se curaría de la lepra. Oído que hubo esto Naamán, entró a ver a su señor, y le dio parte, diciendo: Esto ha dicho una doncella de tierra de Israel. El rey de Siria le respondió: Anda en hora buena; que yo escribiré al rey de Israel. Partió, pues, llevando consigo diez talentos de plata, con seis mil monedas de oro y diez mudas de vestidos; y entregó la carta al rey de Israel, escrita en estos términos: Por esta carta que recibirás sabrás que te he enviado a Naamán, mi criado, para que lo cures de su lepra. Leído que hubo la carta el rey de Israel, rasgó sus vestidos, y dijo: ¿Soy yo por ventura Dios, que pueda quitar y dar la vida, para que éste me envíe a decir que yo cure a un hombre de la lepra? Reparad, y veréis cómo anda buscando pretextos contra mí. Lo que habiendo llegado a noticia de Eliseo, varón de Dios, esto es, que había el rey de Israel rasgado sus vestidos, envió a decirle: ¿Por qué has rasgado tus vestidos? Que venga ese hombre a mí, y sabrá que hay profeta en Israel. Llegó, pues, Naamán con sus caballos y carrozas, y se paró a la puerta de la casa de Eliseo. Y le envió a decir Eliseo por tercera persona: Anda, y lávate siete veces en el Jordán, y tu carne recobrará la sanidad, y quedarás limpio. Indignado Naamán, se retiraba diciendo: Yo pensaba que él habría salido luego a recibirme, y que, puesto en pie, invocaría el nombre del Señor Dios suyo, y tocaría con su mano el lugar de la lepra, y me curaría. Pues, ¿no son mejores el Abana y el Farfar, ríos de Damasco, que todas las aguas de Israel, para lavarme en ellos y limpiarme? Como volviese, pues, las espaldas, y se retirase enojado, se llegaron a él sus criados, y le dijeron: Padre, aun cuando el profeta te hubiese ordenado una cosa dificultosa, claro está que deberías hacerla; ¿pues cuánto más ahora que te ha dicho: Lávate, y quedarás limpio? Fue, pues, y se lavó siete veces en el Jordán conforme a la orden del varón de Dios, y se volvió su carne como la carne de un niño tierno, y quedó limpio. Volviendo en seguida con toda su comitiva al varón de Dios, se presentó delante de él, diciendo: Verdaderamente conozco que no hay otro Dios en el universo, sino sólo el de Israel. Te ruego, pues, que admitas este presente de tu siervo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 55:9, 2</em></span><br>\nO God, my wanderings You have counted; my tears are recorded in Your sight.<br>\n<span class=\"marker\"><em>℣.</em></span> Have pity on me, O Lord, for men trample upon me; all the day they press their attack against me.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nO Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 55:9, 2</em></span><br>\nOh Dios, te he expuesto cuál es la situación de mi vida; tú tienes presentes ante tus ojos mis lágrimas.<br>\n<span class=\"marker\"><em>℣.</em></span> Apiádate de mí. Oh Dios mío, porque el hombre me está atropellando indignamente; me tiene angustiado, combatiendo todo el día contra mí.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nSeñor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria <span class=\"rubric\">Aquí se arrodilla</span>.<br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 4:23-30</em></span><br>\nAt that time, Jesus said to the Pharisees: You will surely quote me this proverb, ‘Physician, cure Yourself! Whatever things we have heard of as done in Capharnaum, do here also in Your own country!’ But He said, Amen I say to you, no prophet is acceptable in his own country. In truth I say to you, there were many widows in Israel in the days of Elias, when heaven was shut up for three years and six months, and a great famine came over all the land; and to none of them was Elias sent, but rather to a widowed woman in Sarepta of Sidon. And there were many lepers in Israel in the time of Eliseus the prophet; and not one of them was cleansed, but only Naaman the Syrian. And all in the synagogue, as they heard these things, were filled with wrath. And they rose up and put Him forth out of the town, and led Him to the brow of the hill, on which their town was built, that they might throw Him down headlong. But He, passing through their midst, went His way.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según san Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 4:23-30</em></span><br>\nÉl les dijo: «Seguramente me vais a decir el refrán: Médico, cúrate a ti mismo. Todo lo que hemos oído que ha sucedido en Cafarnaún, hazlo también aquí en tu patria.» Y añadió: «En verdad os digo que ningún profeta es bien recibido en su patria.» «Os digo de verdad: Muchas viudas había en Israel en los días de Elías, cuando se cerró el cielo por tres años y seis meses y hubo gran hambre en todo el país; y a ninguna de ellas fue enviado Elías, sino a una mujer viuda de Sarepta de Sidón. Y muchos leprosos había en Israel en tiempos del profeta Eliseo, y ninguno de ellos fue purificado sino Naamán, el sirio.» Al oír estas cosas, todos los de la sinagoga se llenaron de ira  y, levantándose, le arrojaron fuera de la ciudad y le llevaron a una altura escarpada del monte sobre el cual estaba edificada su ciudad para despeñarle. Pero él, pasando por medio de ellos, se marchó.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 54:2-3</em></span><br>\nHearken, O God, to my prayer; turn not away from my pleading; give heed to me, and answer me."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 54:2-3</em></span><br>\nOye benigno, oh Dios, mi oración y no desprecies mi humilde suplica; atiende a mi ruego y escúchame."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, make for us a sacrament of salvation the gift of homage which we offer to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Convierte, Señor, para nosotros en sacramento de redención los dones que te ofrecemos como señal de servidumbre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 13:7</em></span><br>\nOh, that out of Sion would come the salvation of Israel! When the Lord restores the well being of His people, then shall Jacob exult and Israel be glad."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 13:7</em></span><br>\n¿Quién enviará de Sion la salud de Israel? Cuando el Señor pusiere fin a la cautividad de su pueblo, saltará de gozo Jacob y se regocijará Israel."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty and merciful God, that what we take into our mouth, we may eat with a pure heart.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nLet Your mercy come to our help, O Lord, that under Your protection we may be found worthy to be snatched from the threatening dangers of our sins, and saved by Your deliverance.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, oh Dios omnipotente y misericordioso, que recibamos con alma pura el alimento que han entrado en nuestra boca.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nVenga sobre nosotros, Señor, tu misericordia, para que merezcamos ser libres con tu protección y salvarnos por tu poder de todos los peligros a que nos exponen nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

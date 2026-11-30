@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Ss. Nerei, Achillei et Domitillæ Virg. atque Pancratii Martyrum",
-  "rank": "Semiduplex",
-  "note": "Scriptura: Feria Tertia in Rogationibus",
+  "rank": "",
+  "note": "Semiduplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps. 32:18-20.</em></span><br>\nBut see, the eyes of the Lord are upon those who fear Him, upon those who hope in His kindness, alleluia: to deliver them from death; for He is our help and our shield, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nExult, you just, in the Lord; praise from the upright is fitting.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBut see, the eyes of the Lord are upon those who fear Him, upon those who hope in His kindness, alleluia: to deliver them from death; for He is our help and our shield, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps. 32:18-20.</em></span><br>\nLos ojos del Señor están sobre los que le temen y esperan en su misericordia, aleluya; para librar sus aimas de la muerte, porque él es nuestro auxilio y nuestro escudo, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nGozaos, justos, en el Señor; a los rectos corresponde la alabanza.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLos ojos del Señor están sobre los que le temen y esperan en su misericordia, aleluya; para librar sus aimas de la muerte, porque él es nuestro auxilio y nuestro escudo, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nMay the holy feast of Your Martyrs, Nereus, Achilleus, Domitilla and Pancras, ever comfort us, we beseech You, O Lord, and make us worthy to serve You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and feedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nMay the holy feast of Your Martyrs, Nereus, Achilleus, Domitilla and Pancras, ever comfort us, we beseech You, O Lord, and make us worthy to serve You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe pedimos, Señor, que nos proteja siempre la gloriosa solemnidad de tus martires Nereo, Aquileo, Domitila y Pancracio, y que nos haga dignos de tu servicio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nTe suplicamos ¡Oh Señor y Dios nuestro! concedas a los que somos tus siervos, que gocemos de perpetua salud en el alma y en el cuerpo; y que por la gloriosa intercesión de la bienaventurada siempre Virgen María, nos veamos libres de las tristezas de la vida presente, y disfrutemos de las alegrías de la eterna.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nEscucha con misericordia las oraciones de tu Iglesia, te rogamos, Señor, para que, superadas todas las adversidades y errores, te sirva con seguridad y libertad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 5:1-5.</em></span><br>\nThe just shall stand with great assurance before their oppressors who set at nought their labors. Seeing this, these shall be shaken with dreadful fear, and amazed at the suddenness of the unlooked-for salvation. They shall say among themselves, rueful and groaning through anguish of spirit: These are they whom once we held as a laughingstock and as a type for mockery, fools that we were! Their life we deemed madness, and their death dishonored. See how they are accounted among the sons of God; how their lot is with the Saints!<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sab 5:1-5.</em></span><br>\nEntonces estarán los justos con gran seguridad ante aquéllos que los oprimieron y descalificaron sus obras. Viéndolos se turbarán con un temor tremendo, maravillados de su inesperada salvación. Arrepentidos y gimiendo en sus aimas angustiadas, dirán entre sí: Éstos son los que en otro tiempo tuvimos como objeto de irrisión y como prototipo de abyección. ¡Necios!, hemos calificado su vida de locura y de infamia su muerte. ¿Cómo han sido contados entre los hijos de Dios? ¿Cómo participan de la suerte de los santos?<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -78,6 +94,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 4:46-53.</em></span><br>\nAt that time, there was a certain royal official whose son was lying sick at Capharnaum. When he heard that Jesus had come from Judea into Galilee, he went to him and besought Him to come down and heal his son, for he was at the point of death. Jesus therefore said to him, Unless you see signs and wonders, you do not believe. The royal official said to Him, Sir, come down before my child dies. Jesus said to him, Go your way, your son lives. The man believed the word that Jesus spoke to him, and departed. But even as he was now going down, his servants met him and brought word saying that his son lived. He asked of them therefore the hour in which he had got better. And they told him, Yesterday, at the seventh hour, the fever left him. The father knew then that it was at that very hour in which Jesus had said to him, Your son lives. And he himself believed, and his whole household.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 4:46-53</em></span><br>\nEn aquel tiempo había un funcionario real que tenía un hijo enfermo en Cafarnaún. Oyendo que Jesús había llegado de Judea a Galilea, fue a verle, y le pedía que bajase a curar a su hijo, que estaba muriéndose. Jesús le dijo: Como no veáis signos y prodigios, no creéis. El funcionario insiste: Señor, baja antes de que se muera mi niño. Jesús le contesta: Anda, tu hijo está curado. El hombre creyó en la palabra de Jesús y se puso en camino. Iba ya bajando, cuando sus criados vinieron a su encuentro, diciéndole que su hijo estaba curado. Él les preguntó a qué hora había empezado la mejoría, y le contestaron: Hoy a la una lo dejó la fiebre. El padre cayó en la cuenta de que ésa era la hora cuando Jesús le había dicho: Tu hijo está curado. Y creyó él con toda su familia.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +110,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +126,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps. 88:6</em></span><br>\nThe heavens proclaim Your wonders, O Lord, and Your faithfulness, in the assembly of the holy ones, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps. 88:6</em></span><br>\nLos cielos celebran tus maravillas, Señor, y tu fidelidad la asamblea de los santos, aleluya, aleluya."
       }
     },
     {
@@ -114,6 +142,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the witnessing to the faith made by Your holy Martyrs, Nereus, Achilleus, Domitilla and Pancras, be pleasing to You, O Lord, both to commend our offerings to You and to assure us of Your everlasting mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nThrough thy mercy, O Lord, and the intercession of blessed Mary ever Virgin, may this oblation obtain for us prosperity and peace both now and forever.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nProtect us, O Lord, who celebrate thy mysteries, that holding fast to divine things, we may serve thee with body and soul.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te pedimos, Señor, que te sea grato el testimonio dado por tus mártires Nereo, Aquileo, Domitila y Pancracio, que por él adquieran valor nuestras ofrendas y que por él alcancemos siempre tu misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nPor tu misericordia, Señor, y por la intercesión de la bienaventurada María, siempre Virgen, obtenga esta oblación para nosotros la prosperidad y la paz, ahora y por siempre.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nProtégenos, Señor, a quienes celebramos tus misterios, para que, apegados a las cosas divinas, te sirvamos en cuerpo y alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +158,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Easter</em></span><br>\nIt is truly meet and just, right and for our salvation, at all times to praise Thee, O Lord, but more gloriously especially in this season when Christ our Pasch was sacrificed. For He is the Lamb Who hath taken away the sins of the world: Who by dying hath destroyed our death: and by rising again hath restored us to life. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Pascua</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable, Señor, que os aclamemos glorioso en todo tiempo, pero especialmente en éste, en que fue sacrificado Cristo, nuestra pascua. Porque Él es el verdadero Cordero que ha borrado los pecados del mundo. Él es quien, muriendo, ha destruido nuestra muerte; y resucitando, nos ha devuelto la vida. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +174,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps. 32:1</em></span><br>\nExult, you just, in the Lord, alleluia: praise from the upright is fitting, alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps. 32:1</em></span><br>\nGozaos, justos, en el Señor, aleluya; a los rectos de corazón corresponde la alabanza, aleluya."
       }
     },
     {
@@ -150,12 +190,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, we beseech You, that the holy sacrament we have received may, by the pleadings of Your blessed Martyrs, Nereus, Achilleus, Domitilla and Pancras, grant us always more of Your forgiveness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nGrant, O Lord, that we, who had partaken of the aids of salvation, may be everywhere protected by the patronage of blessed Mary ever Virgin, in whose honor we have offered these gifts of thy majesty.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nWe beseech thee, O Lord, our God, that thou permit not those, to whom thou hast given a participation of divine things to be subjected to human dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe rogamos, Señor, que, por las súplicas de tus santos mártires Nereo, Aquileo, Domitila y Pancracio, nos sirva el sacramento que acabamos de recibir, para obtener un perdón más amplio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nConcede, Señor, que quienes hemos participado de los auxilios de la salvación seamos protegidos en todas partes por el patrocinio de la bienaventurada María, siempre Virgen, en cuyo honor hemos ofrecido estos dones a tu majestad.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nTe rogamos, Señor, Dios nuestro, que no permitas que quienes han recibido la participación de las cosas divinas queden sometidos a peligros humanos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

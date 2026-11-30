@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Septem Dolorum Beatæ Mariæ Virginis",
-  "rank": "Duplex majus",
-  "note": "Commemoratio: S. Joannis Damasceni Confessoris et Ecclesiæ Doctoris",
+  "rank": "",
+  "note": "Duplex majus Commemoratio: S. Joannis Damasceni Confessoris et Ecclesiæ Doctoris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Jn 19:25</em></span><br>\nThere were standing by the Cross of Jesus His Mother, and His Mother’s sister, Mary of Cleophas, and Salome, and Mary Magdalene.<br>\n<span class=\"rubric\"><em>John 19:26-27</em></span><br>\nWoman, behold your son, said Jesus; and to the disciple, Behold your mother.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThere were standing by the Cross of Jesus His Mother, and His Mother’s sister, Mary of Cleophas, and Salome, and Mary Magdalene."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Jn 19:25</em></span><br>\nEstaban junto a la cruz de Jesús, su Madre, y la hermana de su Madre María de Cleofás y Salomé y la María Magdalena.<br>\n<span class=\"rubric\"><em>Jn 19:26-27</em></span><br>\nMujer, ahí tienes a tu hijo&nbsp;; dijo Jesús, y al discípulo: Ahí tienes a tu Madre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEstaban junto a la cruz de Jesús, su Madre, y la hermana de su Madre María de Cleofás y Salomé y la María Magdalena."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, in Whose Passion the sword, according to the prophecy of blessed Simeon, pierced through the soul of Mary, the glorious Virgin and Mother, mercifully grant that we, who reverently commemorate her piercing through and her suffering, may, by the interceding glorious merits of all the saints faithfully standing by the Cross, obtain the abundant fruit of Your passion.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. John Damascene, Confessor</em></span><br>\nAlmighty, eternal God, Who to defend the honor paid to sacred images, filled blessed John with heavenly learning and wondrous strength of soul, grant that, by his intercession and example, we may imitate the virtues of those whose images we honor and may enjoy the help of their patronage.<br>\n<span class=\"rubric\"><em>For the Feria</em></span><br>\nGraciously pour forth Your grace into our hearts, we beseech You, O Lord, that, keeping our sinful inclinations under control by self-denial, we may suffer for a brief while rather than be condemned to everlasting punishment.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, en cuya pasión fue traspasada de dolor el alma dulcísima de la gloriosa Virgen y Madre María, según se lo había profetizado ya Simeón; concédenos propicio, que cuantos venerando sus Dolores, recordamos su transfixión y Pasión, consigamos el feliz efecto de tu Pasión por los gloriosos méritos y oraciones de todos los Santos que fielmente estuvieron junto a la Cruz.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Damasceno, Confesor y Doctor de la Iglesia</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios todopoderoso y eterno!, que para defensa del culto de las sagradas imágenes has infundido en san Juan una celestial sabiduría y una admirable fortaleza de espíritu; danos, por su intercesión y ejemplo, imitar las virtudes de aquéllos cuyas imágenes veneramos y sentir su valimiento.<br>\n<span class=\"rubric\"><em>Del día</em></span><br>\nTe suplicamos, Señor, que infundas benignamente tu gracia en nuestros corazones; a fin de que, refrenando nuestros pecados con asperezas voluntarias, prefiramos mortificarnos en esta vida para librarnos de los eternos castigos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Judith<br>\n<span class=\"rubric\"><em>Judith 13:22, 25</em></span><br>\nThe Lord has blessed you by His power, Who by you has brought our enemies to nought. Blessed are you, O daughter, by the Lord the Most High God, above all women upon the earth. Blessed be the Lord Who made heaven and earth, because He has so magnified your name this day, that your praise shall not depart out of the mouth of men, who shall be mindful of the power of the Lord forever: for you have not spared your life by reason of the distress and tribulation of your people, but have prevented our ruin in the presence of our God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de Judit<br>\n<span class=\"rubric\"><em>Judith 13:22, 25</em></span><br>\n¡Bendito seas, Dios nuestro, que has aniquilado el día de hoy a los enemigos de tu pueblo! ¡Bendita seas, hija del Dios Altísimo más que todas las mujeres de la tierra! Y bendito sea Dios, el Señor, Creador del cielo y de la tierra, que ha engrandecido tu nombre, y tu alabanza no faltará en la boca de los hombres, que recordarán la fuerza de Dios eternamente, porque no vacilaste en exponer tu vida a causa de la humillación de nuestra raza, al hacer cesar nuestra ruina ante nuestro Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "Sorrowful and tearful are you, O Virgin Mary, standing by the Cross of the Lord Jesus, your Son and Redeemer.<br>\n<span class=\"marker\"><em>℣.</em></span> O Virgin Mother of God, He Whom the whole earth contains not, the Author of life, made man, bears this anguish of the Cross.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\nHoly Mary, Queen of heaven and Mistress of the world, filled with sorrow, stood by the Cross of Our Lord Jesus Christ.<br>\n<span class=\"rubric\"><em>Lam. 1:12</em></span><br>\nO all you that pass by the way, attend and see if there be any sorrow like to my sorrow.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nAt the Cross her station keeping,<br>\nStood the mournful Mother weeping,<br>\nClose to Jesus to the last.<br>\n<br>\nThrough her heart, His sorrow sharing,<br>\nAll His bitter anguish bearing<br>\nNow at length the sword had passed.<br>\n<br>\nOh, how sad and sore distressed<br>\nWas that Mother highly blessed<br>\nOf the sole begotten One!<br>\n<br>\nChrist above in torment hangs,<br>\nShe beneath beholds the pangs<br>\nOf her dying, glorious Son.<br>\n<br>\nIs there one who would not weep<br>\n‘Whelmed in miseries so deep<br>\nChrist’s dear Mother’s pain untold.<br>\n<br>\nCan the human heart refrain<br>\nFrom partaking in her pain,<br>\nIn that Mother’s pain untold?<br>\n<br>\nBruised, derided, cursed, defiled,<br>\nShe beheld her tender Child,<br>\nAll with bloody scourges rent.<br>\n<br>\nFor the sins of His own nation<br>\nSaw Him hang in desolation<br>\nTill His spirit forth He sent.<br>\n<br>\nO sweet Mother! fount of love,<br>\nTouch my spirit from above,<br>\nMake my heart with yours accord.<br>\n<br>\nMake me feel as you have felt;<br>\nMake my soul to glow and melt<br>\nWith the love of Christ, my Lord.<br>\n<br>\nHoly Mother, pierce me through,<br>\nIn my heart each wound renew<br>\nOf my Saviour crucified.<br>\n<br>\nLet me share with you His pain,<br>\nWho for all our sins was slain,<br>\nWho for me in torments died.<br>\n<br>\nMix’d with yours let my tears be,<br>\nMourning Him Who mourned for me,<br>\nAll the days that I may live.<br>\n<br>\nBy the Cross with you to stay,<br>\nThere with you to weep and pray,<br>\nIs all I ask of you to give.<br>\n<br>\nVirgin of all virgins blest!<br>\nListen to my fond request:<br>\nLet me share that grief of yours.<br>\n<br>\nLet me, to my latest breath,<br>\nIn my body bear the death<br>\nOf that dying Son of yours.<br>\n<br>\nWounded with His every wound,<br>\nSteep my soul till it has swooned<br>\nIn His very Blood away.<br>\n<br>\nBe to me, O Virgin, nigh,<br>\nLest in flames I burn and die,<br>\nIn this awful judgment day.<br>\n<br>\nChrist, when You shall call me hence,<br>\nBe Your Mother my defense,<br>\nBe Your Cross my victory.<br>\n<br>\nWhile my body here decays,<br>\nMay my soul Your goodness praise,<br>\nSafe in heaven eternally.<br>\nAmen."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Dolorosa y llorosa, oh Virgen María, estás al pie de la cruz del Señor Jesús tu Hijo, el Redentor.<br>\n<span class=\"marker\"><em>℣.</em></span> ¡Oh Virgen Madre de Dios! Aquel a quien el mundo entero no puede contener, el Autor de la vida hecho hombre, sufre este suplicio de la cruz.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\nEstaba Santa María, Reina del cielo y Señora del mundo, dolorosa junto a la cruz de nuestro Señor Jesucristo.<br>\n<span class=\"rubric\"><em>Lam 1:12</em></span><br>\nOh todos vosotros que pasáis por el camino, mirar y ved, si hay dolor como mi dolor.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nEstaba la Madre de dolores<br>\njunto a la Cruz llorando<br>\nmientras su Hijo de ella pendía.<br>\n<br>\nSu alma gimiendo,<br>\ntriste y dolorida<br>\nfue traspasada por una espada.<br>\n<br>\nOh qué triste y aflijida<br>\nestuvo aquella bendita<br>\nMadre del Unigénito<br>\n<br>\nLa cual estaba triste y dolorosa<br>\ncomo madre piadosa al ver<br>\nlas penas de su divino Hijo.<br>\n<br>\n¿Qué hombre no lloraría<br>\nal ver a la Madre de Cristo<br>\nen tan atroz suplicio?<br>\n<br>\n¿Quién no se contristaría<br>\nal contemplar a la Madre de Cristo<br>\ndolerse con su Hijo?<br>\n<br>\nPor los pecados de su pueblo<br>\nvio a Jesús en los tormentos<br>\ny sometido a los azotes.<br>\n<br>\nVio a su dulce Hijo<br>\nmorir abandonado<br>\ncuando entregó su espíritu.<br>\n<br>\nEa, pues, Madre, fuente de amor,<br>\nHaz que sienta yo la fuerza de tu dolor<br>\npara que contigo llore.<br>\n<br>\nHaz que arda mi corazón<br>\nen amor de Cristo mi Dios<br>\npara que así le agrade.<br>\n<br>\n¡Oh santa Madre! Haz esto:<br>\ngraba las llagas del Crucificado<br>\nen mi corazón hondamente.<br>\n<br>\nDe tu Hijo lleno de heridas<br>\nque se dignó padecer tanto por mí,<br>\nreparte conmigo las penas.<br>\n<br>\nHaz que contigo llore con piedad,<br>\ny que me conduela del Crucificado<br>\nmientras yo viva.<br>\n<br>\nEstar contigo junto a la cruz<br>\ny asociarme contigo en el llanto,<br>\neso es lo que deseo.<br>\n<br>\nOh Virgen la más ilustre de todas las vírgenes,<br>\nno seas ya dura para mí;<br>\nhaz que contigo llore.<br>\n<br>\nHaz que lleve la muerte de Cristo;<br>\nhazme socio de su Pasión<br>\ny que venere sus llagas.<br>\n<br>\nHaz que, herido con sus heridas<br>\nsea yo embriagado con la Cruz<br>\ny con la Sangre de tu Hijo.<br>\n<br>\nPara que no me queme y arda en llamas,<br>\npor ti, oh Virgen sea defendido<br>\nen el día de juicio.<br>\n<br>\nOh Cristo, cuando haya de salir de aquí,<br>\nhaz que por tu Madre<br>\nllegue a la palma de la victoria.<br>\n<br>\nCuando este cuerpo muera,<br>\nhaz que al alma se le dé<br>\nla gloria del Paraíso.<br>\nAmén."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 19:25-27</em></span><br>\nAt that time, there were standing by the Cross of Jesus His Mother and His Mother’s sister, Mary of Cleophas, and Mary Magdalene. When Jesus, therefore, saw His Mother and the disciple standing by, whom He loved, He said to His Mother, Woman, behold your son. Then He said to the disciple, Behold your Mother. And from that hour the disciple took her into his home.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 19:25-27</em></span><br>\nEn aquel tiempo; Estaban junto a la cruz de Jesús su madre y la hermana de su madre, María, mujer de Cleofás, y María la Magdalena. Viendo, pues, Jesús, a su Madre, y junto a ella al discípulo amado, dice a su madre: Mujer, he ahí a tu hijo. Luego dice al discípulo: He ahí a tu madre. Y desde aquella hora la recibió el discípulo en su casa.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Jer 18:20</em></span><br>\nRemember, O Virgin Mother, to speak good things before God’s face in our behalf, so that He may turn away His wrath from us."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Jer 18:20</em></span><br>\nAcuérdate, Virgen Madre de Dios, cuando te halles en presencia del Señor e intercede por nosotros, para que aparte su indignación."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord Jesus Christ, we offer You prayers and sacrificial gifts, humbly beseeching You that, as we prayerfully recall the piercing of the most sweet soul of Your blessed Mother Mary, so through the merits of Your death and the manifold intercession of her and her holy friends at the foot of the Cross, we may have our reward with the blessed.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<span class=\"rubric\"><em>Commemoration St. John Damascene, Confessor</em></span><br>\nO Lord, may the holy intercession of blessed John be united with that of Your Saints whose images, through his efforts, we venerate in our churches, and thus may the gifts we offer You be found worthy in Your sight.<br>\n<span class=\"rubric\"><em>For FERIA</em></span><br>\nGrant us, O merciful God, that we may ever have the grace to serve Your altars worthily, and may we be saved by constantly partaking of the sacrifice.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor nuestro Jesucristo, estas hostias y oraciones, suplicándote humildemente que los que en nuestras oraciones recordamos la transfixión del dulcísimo espíritu de tu Santa Madre María, consigamos la recompensa de los bienaventurados, por los méritos de tu muerte y por piadosísima y múltiple intercesión de tu Madre y la de todos santos que al pie de la cruz le acompañaron.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Damasceno, Confesor y Doctor de la Iglesia</em></span><br>\nPara que los dones que te ofrecemos sean, Señor, dignos de tu acatamiento, auxíliennos los piadosos sufragios de san Juan y de los santos, que por él veneramos en los templos.<br>\n<span class=\"rubric\"><em>Del día</em></span><br>\nConcédenos, oh Dios misericordioso, que merezcamos servir siempre dignamente a tus altares y salvarnos con la continua participación en el sacrificio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<br>\nHappy the Heart of the Blessed Virgin Mary, which without dying earned the palm of martyrdom beneath the Cross of our Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "Felices los sentidos de la Santísima Virgen María que sin morir merecieron la palma del martirio bajo la cruz del Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord Jesus Christ, may the sacrifices of which we have partaken, while devoutly celebrating the piercing of Your Virgin Mother’s soul, obtain for us, through Your kindness, the good effect of salvation.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. John Damascene, Confessor</em></span><br>\nWe beseech You, O Lord, that the gifts we have eaten may be as heavenly weapons to guard us; and may we be protected by the patronage of blessed John, reinforced by the united prayers of the Saints, the veneration of whose images by the Church, he gloriously vindicated.<br>\n<span class=\"rubric\"><em>For FERIA</em></span><br>\nMay the abiding protection of the sacrament we have received, O Lord, never forsake us, and always keep us from all things harmful.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, Señor, que los sacramentos que acabamos de recibir celebrando devotamente la transfixión de tu Madre la Virgen María, nos alcancen de tu bondad todo linaje de saludable efectos.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Damasceno, Confesor y Doctor de la Iglesia</em></span><br>\nTe rogamos, Señor, que nos sirvan los dones recibidos de celestial armadura; y que nos rodee la protección de san Juan, reforzada con el unánime sufragio de los Santos cuyas imágenes él demostró debían ser veneradas en la Iglesia.<br>\n<span class=\"rubric\"><em>Del día</em></span><br>\nNo nos abandone, oh Señor, la continua protección del sacrificio recibido, y aparte siempre de nosotros todos los males.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Teresiæ Virginis",
-  "rank": "Duplex",
-  "note": "Scriptura: Feria Sexta infra Hebdomadam XXI post Octavam Pentecostes II. Octobris",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 44:8</em></span><br>\nThou hast loved justice, and hated iniquity: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nMy heart hath uttered a good word I speak my works to the king.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThou hast loved justice, and hated iniquity: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 44:8</em></span><br>\nHas amado la justicia y odiado la iniquidad; por eso te ha consagrado el Señor, tu Dios, con el óleo de alegría, sobre tus compañeras.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nHirviendo está el pecho mío en sublimes pensamientos: al Rey consagro esta mi obra.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nHas amado la justicia y odiado la iniquidad; por eso te ha consagrado el Señor, tu Dios, con el óleo de alegría, sobre tus compañeras."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nHear us, O God, our Savior, that as we rejoice in the feast of Blessed Teresa, Your Virgin, so we may be fed with the food of her heavenly teaching and be instructed in the affection of pious devotion.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nÓyenos, oh Dios, Salvador nuestro; para que, así como nos gozamos en la festividad de tu santa Virgen Teresa, así también seamos alimentados con el pan celestial de su doctrina e instruidos con los afectos de su tierna devoción.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the second letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>2 Cor 10:17-18; 11:1-2</em></span><br>\nBrothers: He that glorieth, let him glory in the Lord. For not he who commendeth himself, is approved, but he, whom God commendeth. Would to God you could bear with some little of my folly: but do bear with me. For I am jealous of you with the jealousy of God. For I have espoused you to one husband that I may present you as a chaste virgin to Christ.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la segunda carta del Apóstol San Pablo a los Corintios.<br>\n<span class=\"rubric\"><em>2 Cor 10:17-18; 11:1-2</em></span><br>\nHermanos: El que se gloría, gloríese en el Señor. No es hombre de valor probado el que así mismo se recomienda, sino aquél a quién Dios recomienda. ¡Ojalá me sufrierais un poco en mi desatino! Mas sí, sufridme. Celoso estoy de vosotros con celos de Dios, porque os he desposado con un solo varón, para presentaros como casta virgen a Cristo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:5</em></span><br>\nWith thy comeliness and thy beauty set out, proceed prosperously, and reign.<br>\n<span class=\"marker\"><em>℣.</em></span> Because of truth and meekness and justice: and thy right hand shall conduct thee wonderfully. Alleluja, alleluja.<br>\n<span class=\"rubric\"><em>Ps 44:15-16</em></span><br>\nAfter her shall virgins be brought to the king: They shall be brought with gladness and rejoicing. Alleluja."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 44:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Con tu gallardía y hermosura camina, avanza prósperamente, y reina.<br>\n<span class=\"marker\"><em>℣.</em></span> Que tu diestra se distinga en favor de la justicia y de la verdad con brillantes acciones. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 44:15-16</em></span><br>\nEs conducida al rey, con el cortejo de vírgenes, sus compañeras; con alegría son conducidas; hacen su entrada en el palacio del rey su Señor."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 25:1-13.</em></span><br>\nAt that time Jesus spoke this parable to His disciples: “Then will the kingdom of heaven be like ten virgins who took their lamps and went forth to meet the bridegroom and the bride. Five of them were foolish and five wise. But the five foolish, when they took their lamps, took no oil with them, while the wise did take oil in their vessels with the lamps. Then as the bridegroom was long in coming, they all became drowsy and slept. And at midnight a cry arose, 'Behold, the bridegroom is coming, go forth to meet him!' Then all those virgins arose and trimmed their lamps. And the foolish said to the wise, 'Give us some of your oil, for our lamps are going out.' The wise answered, saying, 'Lest there may not be enough for us and for you, go rather to those who sell it, and buy some for yourselves.' Now while they were gone to buy it, the bridegroom came; and those who were ready went in with him to the marriage feast, and the door was shut. Finally there came also the other virgins, who said, 'Sir, sir, open the door for us!' But he answered and said, 'Amen I say to you, I do not know you.' Watch therefore, for you know neither the day nor the hour.”<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 25:1-13</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos esta parábola: Semejante será el reino de los cielos a diez vírgenes que, tomando sus lámparas, salieron al encuentro del esposo y de la esposa. De ellas, cinco eran necias, y cinco prudentes. Las cinco necias, al coger sus lámparas, no llevaron aceite consigo; más las prudentes, con las lámparas, tomaron aceite en sus vasos. Como tardase en venir el esposo, se adormecieron todas y se durmieron. A la media noche sonó un grito: He aquí el esposo que llega. Salidle al encuentro. Despertaron entonces todas aquellas vírgenes, y aderezaron sus lámparas. Las necias dijeron a las prudentes: Dadnos de vuestro aceite, pues se apagan nuestras lámparas. Respondieron las prudentes: No sea que no nos baste para nosotras y para vosotras; mejor es que vayáis a los que lo venden, y compréis el que os falta. Mientras iban éstas a comprarlo, vino el esposo, y las que estaban preparadas, entraron con él a las bodas, y se cerró la puerta. Al fin vinieron también las otras vírgenes, diciendo: ¡Señor, ¡Señor, ábrenos! Pero él respondió: En verdad os digo, no os conozco. Velad, pues, ya que no sabéis el día ni la hora.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:10</em></span><br>\nThe daughters of kings have delighted thee in thy glory. The queen stood on thy right hand, in gilded clothing; surrounded with variety."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm. 44:10</em></span><br>\nHijas de reyes vienen a tu encuentro; a tu diestra está la reina ataviada de brocados y tejidos rozagantes. ."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the service of thy holy people be acceptable to Thee, O Lord, and honorable to thy saints, through whose merits we know that we have received help in trouble.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Séate acepta, Señor, la ofrenda que para honrar a tus santos te hace el pueblo fiel, a sabiendas de que debe a sus méritos el auxilio recibido en las pruebas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 25:4; 25:6</em></span><br>\nThe five wise virgins took oil in their vessels with the lamps. And at midnight there was a cry made: Behold the bridegroom cometh, go ye forth to meet Christ the Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 25:4-6</em></span><br>\nCinco vírgenes prudentes tomaron, con las lámparas, aceite en sus vasos; a media noche se oyó este clamor: He aquí que viene el esposo; salid al encuentro de Cristo Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

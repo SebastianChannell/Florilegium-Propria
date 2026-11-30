@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Ss. Eustachii et Sociorum Martyrum",
-  "rank": "Duplex",
-  "note": "Commemoratio: In Vigilia S. Matthæi Ap.",
+  "rank": "",
+  "note": "Duplex Commemoratio: In Vigilia S. Matthæi Ap.",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sir 44:15; 44:14</em></span><br>\nLet the people shew forth their wisdom, and the church declare their praise. Their name liveth unto generation and generation.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nRejoice in the Lord, O ye just: praise becometh the upright.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet the people shew forth their wisdom, and the church declare their praise. Their name liveth unto generation and generation."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Eccli 44:15; 44:14</em></span><br>\nLos pueblos publican la sabiduría de los santos y la Iglesia repite su elogio; su nombre vivirá por siempre.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nRegocijaos, justos, en el Señor; a los rectos de corazón conviene la alabanza.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLos pueblos publican la sabiduría de los santos y la Iglesia repite su elogio; su nombre vivirá por siempre."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who permits us to celebrate the anniversary of the death of Your holy Martyrs, Eustache and his companions, grant that we may enjoy their companionship in everlasting happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration In Vigilia S. Matthew Apostle</em></span><br>\nGrant, we beseech thee, O Almighty God, that the worshipful feast of thy blessed Apostle and Evangelist, Matthew on the eve whereof we now stand, may avail us to the increase both of godliness toward thee, and of health to our own souls.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios!, que nos concedes celebrar el nacimiento para el cielo de tus santos mártires Eustaquio y sus compañeros; haz que en la bienaventuranza eterna gocemos de su compañía.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Vigilia de S. Mateo, Apóstol</em></span><br>\nConcédenos, te rogamos, omnipotente Dios, que la venerable solemnidad de tu bienaventurado Apóstol y Evangelista Mateo, para la cual nos preparamos, aumente nuestra devoción y salud.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 5:16-20</em></span><br>\nBut the just shall live for evermore: and their reward is with the Lord, and the care of them with the most High. Therefore shall they receive a kingdom of glory, and a crown of beauty at the hand of the Lord: for with his right hand he will cover them, and with his holy arm he will defend them. And his zeal will take armour, and he will arm the creature for the revenge of his enemies. He will put on justice as a breastplate, and will take true judgment instead of a helmet. He will take equity for an invincible shield:<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sap 5:16-20</em></span><br>\nLos justos viven eternamente, y su galardón está en el Señor, y el Altísimo se cuida de ellos. Por eso recibirán de mano del Señor la corona real de la gloria y la diadema de la belleza, porque los protegerá con su diestra, y con su santo brazo los defenderá. Tomará por armadura su celo, y armará también a la creación para vengarse de sus enemigos. Tomará la justicia por coraza, y ceñirá por yelmo el juicio leal; embrazará por escudo su invencible santidad.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -65,7 +81,11 @@
       },
       "english": {
         "label": "Gradual",
-        "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nOur soul hath been delivered as a sparrow out of the snare of the followers. The snare is broken, and we are delivered. Our help is in the name of the Lord, who made heaven and earth. Alleluja, alleluja.<br>\n<span class=\"rubric\"><em>Ps 67:4</em></span><br>\nAnd let the just feast, and rejoice before God: and be delighted with gladness. Alleluja."
+        "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nOur soul hath been delivered as a sparrow out of the snare of the fowlers. The snare is broken, and we are delivered. Our help is in the name of the Lord, who made heaven and earth. Alleluja, alleluja.<br>\n<span class=\"rubric\"><em>Ps 67:4</em></span><br>\nAnd let the just feast, and rejoice before God: and be delighted with gladness. Alleluja."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nNuestra alma ha escapado, cual pájaro, del lazo de los cazadores.<br>\n<span class=\"marker\"><em>℣.</em></span> Se ha roto el lazo, y nos hemos escapado. Nuestro socorro viene del nombre del Señor, que hizo cielos y tierra. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 67:4</em></span><br>\nAlégrense los justos y exulten en la presencia de Dios; regocíjense de alegría. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 6:17-23</em></span><br>\nAnd coming down with them, he stood in a plain place, and the company of his disciples, and a very great multitude of people from all Judea and Jerusalem, and the sea coast both of Tyre and Sidon, Who were come to hear him, and to be healed of their diseases. And they that were troubled with unclean spirits, were cured. And all the multitude sought to touch him, for virtue went out from him, and healed all. And he, lifting up his eyes on his disciples, said: Blessed are ye poor, for yours is the kingdom of God. Blessed are ye that hunger now: for you shall be filled. Blessed are ye that weep now: for you shall laugh. Blessed shall you be when men shall hate you, and when they shall separate you, and shall reproach you, and cast out your name as evil, for the Son of man's sake. Be glad in that day and rejoice; for behold, your reward is great in heaven. For according to these things did their fathers to the prophets.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 6:17-23</em></span><br>\nEn aquel tiempo: Bajando Jesús del monte, detúvose en el llano, y con él numeroso grupo de sus discípulos, y gran tropel de gentes de toda la Judea, de Jerusalén, y del litoral de Tiro y de Sidón, venidas para oírle y ser curadas de sus dolencias. También se curaban los que eran vejados de espíritus inmundos. Y toda la turba procuraba tocarle, porque salía de él una virtud que sanaba a todos. Levantando él, entonces, los ojos hacia sus discípulos, dijo: Bienaventurados los pobres, porque vuestro es el reino de Dios. Bienaventurados los que ahora tenéis hambre, porque seréis saciados. Bienaventurados los que ahora lloráis, porque reiréis. Bienaventurados seréis cuando os odien los hombres y decreten vuestra expulsión y os insulten y proscriban vuestro nombre como infame por causa del Hijo del hombre. Alegraos en ese día, y saltad de gozo, porque vuestro premio será grande en el cielo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 149:5-6</em></span><br>\nThe saints shall rejoice in glory: they shall be joyful in their beds. The high praise of God shall be in their mouth, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 149:5-6</em></span><br>\nSe regocijarán los santos en la gloria, se alegrarán en sus lechos. Las alabanzas de Dios estarán en su boca, aleluya."
       }
     },
     {
@@ -109,11 +141,15 @@
       "kind": "secret",
       "latin": {
         "label": "Secreta",
-        "html": "Múnera tibi, Dómine, nostra devotiónis offérimus: quæ et pro tuórum tibi grata sint honóre Justórum, et nobis salutária, te miseránte, reddántur.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio In Vigilia S. Matthæi Ap.</em></span><br>\nApostólici reveréntia cúlminis offeréntes tibi sacra mystéria, Dómine, quae; sumus: ut beáti Matthǽi Apóstoli tui et Evangelístæ suffrágiis, cujus natalícia prævenímus; plebs tua semper et sua vota deprómat, et desideráta percípiat.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Múnera tibi, Dómine, nostra devotiónis offérimus: quæ et pro tuórum tibi grata sint honóre Justórum, et nobis salutária, te miseránte, reddántur.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio In Vigilia S. Matthæi Ap.</em></span><br>\nApostólici reveréntia cúlminis offeréntes tibi sacra mystéria, Dómine, quæ; sumus: ut beáti Matthǽi Apóstoli tui et Evangelístæ suffrágiis, cujus natalícia prævenímus; plebs tua semper et sua vota deprómat, et desideráta percípiat.<br>\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Secreta",
         "html": "We offer You, O Lord, the gifts of our service; may they be pleasing to You for the honor of Your just ones and, through Your mercy, bring us salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration In Vigilia S. Matthew Apostle</em></span><br>\nOffering to thee these holy mysteries with reverence for the high dignity of the Apostle and Evangelistship, we beseech thee, O Lord that through the prayers of blessed Matthew, thy Apostle, to whose feast we look forward, thy people ever may set forth their desires before thee and gain what they seek.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, los dones de nuestra devoción; que ellos te sean gratos por el honor que a tus santos tributan y a nosotros nos sean provechosos, por tu misericordia, para nuestra salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Vigilia de S. Mateo, Apóstol</em></span><br>\nOfreciéndote estos sagrados misterios con reverencia de la alta dignidad del Apostolado, te rogamos, Señor, que por las oraciones del bienaventurado Mateo, tu Apóstol y Evangelista, cuya fiesta prevenimos, pueda tu pueblo exponerte sus deseos y lograr lo que busca.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 12:4</em></span><br>\nAnd I say to you, my friends: Be not afraid of them who kill the body."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 12:4</em></span><br>\nOs digo, amigos míos: Nada temáis de los que os persiguen."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, O almighty and merciful God, that through the intercession of Your holy Martyrs, Eustache and his companions what we take into our mouths we may eat with pure heart.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration In Vigilia S. Matthew Apostle</em></span><br>\nBe appeased, we beseech thee, O Lord, by the prayers of thy holy Apostle and Evangelist, Matthew, and grant us pardon and unfailing remedies.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, por la intercesión de tus santos mártires Eustaquio y sus compañeros, que recibamos con alma pura el divino manjar que nuestros labios han tomado.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Vigilia de S. Mateo, Apóstol</em></span><br>\nTe suplicamos, Señor, que por la intervención del apóstol san Mateo, los misterios celebrados hoy en honor suyo nos aprovechen para remedio de nuestros males.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

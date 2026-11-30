@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Joannis Cantii Confessoris",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria Quarta infra Hebdomadam XXII post Octavam Pentecostes III. Octobris",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sir 18:12-13</em></span><br>\nMan may be merciful to his fellow man, but God’s mercy reaches all flesh. He has mercy, teaches and guides, as a shepherd does his flock.<br>\n<span class=\"rubric\"><em>Ps 1:1</em></span><br>\nHappy the man who follows not the counsel of the wicked nor walks in the way of sinners, nor sits in the company of the insolent.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nMan may be merciful to his fellow man, but God’s mercy reaches all flesh. He has mercy, teaches and guides, as a shepherd does his flock."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Eclo 18:12-13</em></span><br>\nLa compasión del hombre se ejerce en su prójimo; mas la misericordia de Dios se extiende a toda carne. Lleno de misericordia, instruye a los hombres y los guía al redil como un pastor su rebaño.<br>\n<span class=\"rubric\"><em>Ps 1:1</em></span><br>\nFeliz quien no se deja guiar por consejo de impíos, ni se detiene en el camino de los pecadores, ni frecuenta la sociedad de los incrédulos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLa compasión del hombre se ejerce en su prójimo; mas la misericordia de Dios se extiende a toda carne. Lleno de misericordia, instruye a los hombres y los guía al redil como un pastor su rebaño."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that by following the example of blessed John, Your Confessor, we may advance in a knowledge of holiness and, by showing pity for others, obtain Your forgiveness through his merits<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nConcédenos, Dios todopoderoso, progresar en la ciencia de los santos, y practicar la caridad a ejemplo de San Juan Cancio, para alcanzar, por sus méritos, la gracia de tu perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St James the Apostle<br>\n<span class=\"rubric\"><em>James 2:12-17</em></span><br>\nDearly beloved: So speak and so act as men about to be judged by the law of liberty. For judgment is without mercy to him who has not shown mercy; but mercy triumphs over judgment. What will it profit, my brethren, if a man says he has faith, but does not have works? Can the faith save him? And if a brother or a sister be naked and in want of daily food, and one of you say to them, Go in peace, be warmed and filled, yet you do not give them what is necessary for the body, what does it profit? So faith too, unless it has works, is dead in itself.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol Santiago<br>\n<span class=\"rubric\"><em>Sant 2:12-17</em></span><br>\nHablad y obrad como si hubierais de ser al punto juzgados por la ley de la libertad. Porque aguarda un juicio sin misericordia al que no haya mostrado misericordia; pero la misericordia se ríe del juicio. ¿De qué sirve, hermanos míos, el que uno diga tener fe, si carece de obras? ¿Puede acaso salvarle la fe? Si un hermano o hermana están desnudos y necesitados del alimento diario, ¿de qué les servirá que alguno de vosotros les diga: Id en paz, calentaos y saciaos, si no les dais lo necesario para el cuerpo? Así también ocurre con la fe; si no va acompañada de obras, está completamente muerta.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 106:8-9</em></span><br>\nLet them give thanks to the Lord for His kindness and His wondrous deeds to the children of men.<br>\n<span class=\"marker\"><em>℣.</em></span> Because He satisfied the longing soul and filled the hungry soul with good things. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Prov 31:20</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> He extends his arms to the needy, and reaches out his hands to the poor. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 106:8-9</em></span><br>\nAlaben al Señor su bondad y sus maravillas en favor de los hijos de los hombres.<br>\n<span class=\"marker\"><em>℣.</em></span> Porque ha quitado la sed al alma sedienta y al alma hambrienta la ha colmado de bienes. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 31:20</em></span><br>\nHa abierto sus brazos al desgraciado y ha tendido sus manos al indigente. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 12:35-40</em></span><br>\nAt that time, Jesus said to His disciples, Let your loins be girt about and your lamps burning, and you yourselves like men waiting for their master’s return from the wedding; so that when he comes and knocks, they may straight-way open to him. Blessed are those servants whom the master, on his return, shall find watching. Amen I say to you, he will gird himself, and will make them recline at table, and will come and serve them. And if he comes in the second watch, and if in the third, and finds them so, blessed are those servants! But of this be assured, that if the householder had known at what hour the thief was coming, he would certainly have watched, and not have let his house be broken into. You also must be ready, because at an hour that you do not expect, the Son of Man is coming.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 12:35-40</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Tened ceñidos vuestros lomos y encendidas vuestras lámparas. Sed como los hombres que aguardan a su amo, a su regreso de las bodas, para abrirle prontamente cuando llegue y llame a la puerta. Dichosos los siervos a quienes el amo, a su llegada, encuentre velando; en verdad os digo que se ceñirá, y los hará sentar a la mesa, y, pasando del uno al otro, les servirá. Que viene en la segunda vigilia, o que viene en la tercera y halla así las cosas, dichosos los siervos aquéllos. Sabed que si el padre de familia hubiera sabido a qué hora iba a venir el ladrón, no hubiera dejado que le socavasen su casa. Así, vosotros estad siempre prevenidos, porque a la hora que no pensáis vendrá el Hijo del hombre.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Job 29:14-16</em></span><br>\nI wore my honesty like a garment; justice was my robe and my turban. I was eyes to the blind, and feet to the lame was I; I was a father to the needy."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Job 29:14-16</em></span><br>\nMe he revestido de justicia como de un vestido; la equidad era mi manto y mi tiara. Ojo era para el ciego y pie para el cojo; era el padre de los pobres."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Graciously accept these sacrificial gifts, we beseech You, O Lord, through the merits of blessed John, Your Confessor, and grant that, loving You above all things and all mankind because of You, we may be pleasing to You in heart and in deed.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, benignamente estas ofrendas por los méritos de san Juan, tu confesor; y concédenos que, amándote a ti sobre todas las cosas y a todos los hombres por ti, te agrademos con el corazón y con las obras.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 6:38</em></span><br>\nGive, and it shall be given to you; good measure, pressed down, shaken together, running over, shall they pour into your lap."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 6:38</em></span><br>\nDad, y se os dará, y se os echará en el pliegue de vuestro seno una medida buena, apretada, sacudida y rebosante."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nFilled with the good food of Your precious Body and Blood, we humbly implore Your clemency, O Lord, that by the merits and example of blessed John, Your Confessor, we may imitate his charity and share in his glory.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAlimentados, Señor, con las delicias de tu cuerpo y sangre preciosos, suplicamos humildemente a tu clemencia que, por los méritos y ejemplos de tu confesor san Juan, imitemos su propia caridad y seamos también compañeros de su gloria.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

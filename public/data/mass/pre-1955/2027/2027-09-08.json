@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Nativitate Beatæ Mariæ Virginis",
-  "rank": "Duplex II. classis",
-  "note": "Commemoratio ad Laudes & Matutinum: S. Hadriani Martyris",
+  "rank": "",
+  "note": "Duplex II. classis Commemoratio ad Laudes & Matutinum: S. Hadriani Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sedulius</em></span><br>\nHail, holy Mother, who in childbirth brought forth the King Who rules heaven and earth world without end.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nMy heart overflows with a goodly theme; as I sing my ode to the King.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nHail, holy Mother, who in childbirth brought forth the King Who rules heaven and earth world without end."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sedulio</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dios te salve, Santa Madre, que engendraste al Rey que gobierna cielos y tierra por toda la eternidad.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nHirviendo está el pecho mío en sublimes pensamientos: al Rey consagro esta mi obra.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\n<span class=\"marker\"><em>℣.</em></span> Dios te salve, Santa Madre, que engendraste al Rey que gobierna cielos y tierra por toda la eternidad."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nBestow upon Your servants, we beseech You, O Lord, the gift of heavenly grace, that, as the child-bearing of the Blessed Virgin stood for the beginning of our salvation, so may the solemn feast of her Nativity bring about an increase of peace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Adrian, Martyr</em></span><br>\nGrant, we beseech thee, almighty God, that we who celebrate the martyrdom of blessed Adrian, through his intercession be strengthened in your love.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSuplicámoste, Señor, concedas a tus siervos el don de la gracia celestial, a fin de que la fiesta de la Natividad de la Sma. Virgen María, de aumento de paz a aquellos para quienes su parto fué el principio de la salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Adrián, Mártir</em></span><br>\nOh Dios, gloria de tus sacerdotes, haz que experimentemos la asistencia de tu santo mártir y obispo Adrián, cuya fiesta celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Proverbs<br>\n<span class=\"rubric\"><em>Prov 8:22-35</em></span><br>\nThe Lord begot me, the firstborn of His ways, the forerunner of His prodigies of long ago; from of old I was poured forth, at the first, before the earth. When there were not depths I was brought forth, when there were not fountains or springs of water; before the mountains were settled into place, before the hills, I was brought forth; while as yet the earth and the fields were not made, nor the first clods of the world. When He established the heavens I was there, when He marked out the vault over the face of the deep; when He made firm the skies above, and poised the fountains of waters; when He set for the sea its limit, so that the waters should not transgress His command; when He fixed fast the foundations of the earth, then was I beside Him as His craftsman, and I was His delight day by day, playing before Him all the while, playing on the surface of His earth and I found delight in the sons of men. So now, O children, listen to me; happy those who keep my ways. Hear instruction, and be wise, and refuse it not. Happy the man who obeys me, watching daily at my gates, waiting at my doorsteps; for he who finds me finds life, and wins favor from the Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de los Proverbios<br>\n<span class=\"rubric\"><em>Prov. 8:22-35</em></span><br>\nEl Señor me poseyó desde el principio de sus obras desde el comienzo antes que criase cosa alguna. Desde la eternidad tengo el principado de todas las cosas y desde antiguo antes que la tierra fuese hecha. Aún no existían los abismos, y yo estaba ya concebida: aún no habían brotado las fuentes de las aguas: aún no estaban asentados los montes sobre su pesada masa: aún no había collados, cuando yo había ya nacido: aún no había hecho Él la tierra, ni los ríos, ni los polos de la redonda tierra. Cuando Él preparaba los cielos, estaba yo presente: cuando con ley cierta amurallaba los abismos dentro de sus riberas: cuando afirmaba en lo alto la región etérea, y domaba a las fuentes de las aguas: cuando circunscribía al mar en su término, y ponía ley a las aguas para que no pasasen sus límites: cuando asentaba los cimientos de la tierra, con Él estaba yo concertándolo todo: y me deleitaba cada día regocijándome en su presencia en todo tiempo; holgándome en el globo de la tierra, y mis delicias eran estar con los hijos de los hombres. Ahora, pues, hijos, oídme: Dichoso el hombre que me oye y que vela a mis puertas cada día, y está de acecho en los postigos de mi puerta. Quien me hallare, hallará la vida y alcanzará del Señor la salvación.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "Blessed and venerable are you, O Virgin Mary, who, without spot to your maidenhood, were made the Mother of the Saviour.<br>\n<span class=\"marker\"><em>℣.</em></span> O Virgin, Mother of God, He Whom the whole world cannot contain, enclosed Himself in your womb, becoming Man. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> Happy are you, O Holy Virgin Mary, and most worthy of all high praise; for out of you has risen the sun of justice, Christ our God. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Bendita y venerable eres, Virgen María; que sin menoscabo de tu virginidad, eres Madre del Salvador.<br>\n<span class=\"marker\"><em>℣.</em></span> Virgen Madre de Dios, el que no cabe en todo el orbe, se ha encerrado haciéndose hombre en tu seno. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Feliz y digan de toda alabanza eres tú, Virgen Sagrada María, pues de ti nació el sol de justicia, Cristo, Dios nuestro. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 1:1-16</em></span><br>\nThe book of the origins of Jesus Christ, the Son of David, the son of Abraham. Abraham begot Isaac, Isaac begot Jacob, Jacob begot Judas and his brethren. Judas begot Phares and Zara of Thamar, Phares begot Esron, Esron begot Aram. And Aram begot Aminadab, Aminadab begot Naasson, Naasson begot Salmon. Salmon begot Booz of Rahab. Booz begot Obed of Ruth, Obed begot Jesse, Jesse begot David the king. And David the king begot Solomon of the former wife of Urias. Solomon begot Roboam, Roboam begot Abia, Abia begot Asa. And Asa begot Josaphat, Josaphat begot Joram, Joram begot Ozias. And Ozias begot Joatham, Joatham begot Achaz, Achaz begot Ezechias. And Ezechias begot Manasses, Manasses begot Amon, Amon begot Josias. And Josias begot Jechonias and his brethren at the time of the carrying away to Babylon. And after the carrying away to Babylon Jechonias begot Salathiel, Salathiel begot Zorobabel. And Zorobabel begot Abiud, Abiud begot Eliachim, Eliachim begot Azor. And Azor begot Sadoc, Sadoc begot Achim, Achim, begot Eliud. And Eliud begot Eleazar, Eleazar begot Matthan, Matthan begot Jacob. And Jacob begot Joseph, the husband of Mary, and of her was born Jesus Who is called Christ.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt. 1:1-16</em></span><br>\nGenealogía de Jesucristo, hijo de David, hijo de Abrahán, Abrahán engendró a Isaac. Isaac engendró a Jacob, Jacob engendró a Judas y a sus hermanos. Judas engendró de Tamar a Fares y a Zaran. Fares engendró a Esrón. Esrón engendró a Arán. Arán engendró a Aminadab. Aminadab engendró a Naasón. Naasón engendró a Salmón. Salmón engendró de Raaab a Booz. Booz engendró de Rut a Obed. Obed engendró a Jesé. Jesé engendró al rey David. El rey David engendró a Salomón, de la que fué mujer de Urías. Salomón engendró a Roboán, Roboán engendró a Abías. Abías engendró a Asá. Asá engendró a Josafat. Josafat engendró a Jorán. Jorán engendró a Ozías, Ozías engendró a Joatán. Joatán engendró a Acaz. Acaz engendró a Ezequías. Ezequías engendró a Manasés, Manasés engendró a Amón, Amón engendró a Josías. Josías engendró a Jeconías y a sus hermanos cuando la deportación de los judíos a Babilonia. Y después de la deportación a Babilonia, Jeconías engendró a Salatiel. Salatiel engendró a Zorobabel. Zorobabel engendró a Abiud. Abiud engendró a Eliaquín, Eliaquín engendró a Azor. Azor engendró a Sadoc. Sadoc engendró a Aquín. Aquín engendró a Eliud. Eliud engendró a Eleazar. Eleazar engendró a Matán. Matán engendró a Jacob. Jacob engendró a José el esposo de María, de la cual nació Jesús, a quien llamamos el Cristo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -101,7 +129,11 @@
       },
       "english": {
         "label": "Offertorium",
-        "html": "Blessed art thou, O Virgin Mary, who didst bear the Creator of all things, thou didst bring forth who made thee, and remainest a virgin forever."
+        "html": "Blessed art thou, O Virgin Mary, who didst bear the Creator of all things, thou didst bring forth Him who made thee, and remainest a virgin forever."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "Santa eres tú, Virgen María, que llevaste en tu seno al Creador: engendraste a la que te creó y permaneces Virgen para siempre."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the humanity of Your only-begotten Son help us, O Lord, as He, Who, born of a virgin did not lessen but consecrated the purity of His mother, so, on the festival of her Nativity may Jesus Christ, our Lord, free us from our sins and render our sacrifice acceptable to You.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<span class=\"rubric\"><em>Commemoration St. Adrian, Martyr</em></span><br>\nAs thou hast received our gifts and prayers, O Lord, cleanse us, we ask by thy heavenly mysteries, and graciously hear us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Socórranos, Señor, la humanidad de tu Unigénito, a fin de que, ya que nacido de una Virgen no mermó la integridad de su Madre, sino que la hizo más santa; purificándonos de nuestras culpas en la solemnidad de su Natividad, hágate aceptable nuestra oblación Jesucristo nuestro Señor.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Adrián, Mártir</em></span><br>\nOs suplicamos, Señor por nuestras ofrendas y preces, nos purifiquéis con los celestiales misterios y nos oigas benignamente.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Blessed Virgin</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should praise and bless, and proclaim Thee, in the Feast of the Blessed Mary, ever-Virgin: Who also conceived Thine only-begotten Son by the overshadowing of the Holy Ghost, and the glory of her virginity still abiding, gave forth to the world the everlasting Light, Jesus Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Bienaventurada Virgen</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Y que os alabemos, bendigamos y aclamemos en la Nativitate de la bienaventurada siempre Virgen María. La cual concibió a vuestro Unigénito por obra del Espíritu Santo y, permaneciendo intacta la gloria de su virginidad, dio al mundo la luz eterna, Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "Blessed is the womb of the Virgin Mary, which bore the Son of the eternal Father."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "Bienaventuradas sean para siempre las entrañas de la Virgen María, que llevaron al Hijo del Eterno Padre."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, in celebration of this yearly feast, we have partaken of the sacrament: grant, we beseech You, that it may give us help for life on earth and for life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Adrian, Martyr</em></span><br>\nGrant, we beseech thee, O our God, that we who in time render joyful service in memory of thy saints, may be gladdened by their company in eternity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHabiendo recibido, los sacramentos en la celebración de esta solemnidad anual; haz, Señor, que sean remedio para vida presente y futura.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Adrián, Mártir</em></span><br>\nTe rogamos, Señor, y Dios nuestro, que, así como nos congratulamos en la conmemoración de los santos en el tiempo, así nos alegremos al verlos en la eternidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

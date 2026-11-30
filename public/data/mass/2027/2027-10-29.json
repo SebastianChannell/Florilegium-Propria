@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Sexta infra Hebdomadam XXIII post Octavam Pentecostes IV. Octobris",
-  "rank": "IV. classis",
-  "note": "",
+  "rank": "",
+  "note": "IV. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Jer 29:11-12; 29:14</em></span><br>\nThe Lord says: “I think thoughts of peace, and not of affliction. You shall call upon Me, and I will hear you; and I will bring back your captivity from all places.”<br>\n<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nYou have favored, O Lord, Your land; You have restored the well-being of Jacob.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord says: “I think thoughts of peace, and not of affliction. You shall call upon Me, and I will hear you; and I will bring back your captivity from all places.”"
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Jer 29:11-12; 29:14</em></span><br>\nDice el Señor: Yo tengo designios de paz sobre vosotros, y no de aflicción; me invocaréis y Yo os escucharé; os haré volver del cautiverio y os reuniré de todos los lugares adonde os había desterrado.<br>\n<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nHabéis bendecido, Señor, vuestra tierra; habéis acabado con el cautiverio de Jacob.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDice el Señor: Yo tengo designios de paz sobre vosotros, y no de aflicción; me invocaréis y Yo os escucharé; os haré volver del cautiverio y os reuniré de todos los lugares adonde os había desterrado."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nForgive, we beseech You, O Lord, the sins of Your faithful people, so that by Your goodness we may be released from the net of sin in which we have been caught by our weakness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nPerdona, Señor, los pecados de vuestro pueblo, para que, por tu bondad, seamos libres de los pecados, que habíamos contraído por nuestra fragilidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Philippians<br>\n<span class=\"rubric\"><em>Phil 3:17-21; 4:1-3</em></span><br>\nBrethren: Be imitators of me, and mark those who walk after the pattern you have in us. For many walk, of whom I have told you often and now tell you even weeping, that they are enemies of the Cross of Christ. Their end is ruin, their god is the belly, their glory is in their shame, they mind the things of earth. But our citizenship is in heaven from which also we eagerly await a Saviour, our Lord Jesus Christ, Who will refashion the body of our lowliness, conforming it to the body of His glory by exerting the power by which He is able also to subject all things to Himself. So then, my brethren, beloved and longed for, my joy and my crown, stand fast thus in the Lord, beloved. I entreat Evodia and I exhort Syntyche to be of one mind in the Lord. And I beseech you also, my loyal comrade, help them, for they have toiled with me in the gospel, as have Clement and the rest of my fellow-workers whose names are in the book of life.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Filipenses<br>\n<span class=\"rubric\"><em>Fil 3:17-21; 4:1-3</em></span><br>\nHermanos: Seguid mi ejemplo y fijaos en los que andan según el modelo que tenéis en mí. Porque, como os decía muchas veces y ahora lo repito con lágrimas en los ojos, hay muchos que andan como enemigos de la Cruz de Cristo: su paradero es la perdición; su Dios, el vientre; su gloria, sus vergüenzas. Sólo aspiran a cosas terrenas. Nosotros, por el contrario, somos ciudadanos del cielo, de donde aguardamos un Salvador: el Señor Jesucristo. Él transformará nuestra condición humilde, según el modelo de su condición gloriosa, con esa energía que posee para sometérselo todo. Así, pues, hermanos míos queridos y añorados, mi alegría y mi corona, manteneos así, en el Señor, queridos. Ruego a Evodia y ruego a Síntique que se pongan de acuerdo en el Señor. Y a ti, leal compañero, te pido que ayudes a estas mujeres, que compartieron conmigo la lucha por el evangelio, junto con Clemente y los demás colaboradores míos, cuyos nombres están en el Libro de la Vida.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 43:8-9</em></span><br>\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.<br>\n<span class=\"marker\"><em>℣.</em></span> In God we gloried day by day; Your name we praised always. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.<br>\nAlleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 43:8-9</em></span><br>\nNos salvaste, Señor, de nuestros enemigos, humillaste a los que nos aborrecen. Todos los días nos gloriamos en el Señor, siempre damos gracias a tu nombre. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nDesde lo hondo a ti grito, Señor; Señor, escucha mi voz. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 9:18-26</em></span><br>\nAt that time, as Jesus was speaking to the crowds, behold, a ruler came up and worshipped Him, saying, “Lord, my daughter has just now died; but come and lay Your hand upon her, and she will return to life.” And Jesus arose and followed him, and so did His disciples. Now a woman who for twelve years had been suffering from hemorrhage, came up behind him and touched the tassel of His cloak saying to herself, “If I touch but His cloak I shall be saved.” But Jesus, turning and seeing her, said, “Take courage, daughter; your faith has saved you.” And the woman was restored to health from that moment. And when Jesus came to the ruler's house, and saw the flute players and the crowd making a din, He said, “Begone, the girl is asleep, not dead.” And they laughed Him to scorn. But when the crowd had been put out, He went in and took her by the hand; and the girl arose. And the report of this spread throughout all that district.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 9:18-26</em></span><br>\nEn aquel tiempo, mientras Jesús hablaba a la gente, se acercó un personaje que se postró ante y le dijo; Mi hija acaba de morir. Pero ven, pon tu mano sobre ella, y vivirá. Jesús se levantó y lo acompañaba con sus discípulos. Entonces una mujer que sufría flujos de sangre desde hacía doce años, se le acercó por detrás y le tocó el borde del manto. Porque se decía: Con sólo tocar su manto, me curaré. Jesús se volvió, y al verla le dijo: ¡Ánimo, hija! Tu fe te ha curado. Y desde aquel momento quedó curada la mujer. Jesús llegó a casa del personaje y cuando vio a los flautistas y el alboroto de la gente, dijo; ¡Fuera! La niña no está muerta, sino dormida. Y se reían de Él. Cuando echaron a la gente, entró Él, tomó la niña de la mano, y ella se levantó. Y se divulgó la noticia por toda aquella región.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nOut of the depths I cry to You, O Lord; Lord, hear my prayer! Out of the depths I cry to You, O Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 129:1-2</em></span><br>\nDesde lo más íntimo de mi corazón clamé a ti, oh Señor; oye benignamente mis oraciones, Dios mío; porque a ti llamé desde lo más íntimo, Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We offer You O Lord, the sacrifice of praise that we may serve You even better, so that You may graciously complete what You have given us, Your undeserving servants.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, este sacrificio de alabanza, para que aumentes nuestros deseos de obsequiarte y acabes de perfeccionar lo que has empezado sin mérito alguno nuestro.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Mark 11:24</em></span><br>\nAmen I say to you, all things whatever you ask for in prayer, believe that you shall receive, and it shall be done to you."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mc 11:24</em></span><br>\nEn verdad os aseguro que cuantas cosas pidiereis en la oración, tened viva fe de conseguirlas y se os concederán."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe beseech You, almighty God, let not human dangers overcome us to whom You grant joyful participation in things divine.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, oh Dios omnipotente, que a los que alegras con tus misterios, no permitas sean víctimas de humanos peligros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Pretiosissimi Sanguinis Domini Nostri Jesu Christi",
-  "rank": "Duplex I. classis",
-  "note": "Commemoratio ad Laudes tantum: In Octava S. Joannis Baptistæ",
+  "rank": "",
+  "note": "Duplex I. classis Commemoratio ad Laudes tantum: In Octava S. Joannis Baptistæ",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Apoc 5:9-10</em></span><br>\nYou have redeemed us, O Lord, with Your Blood, out of every tribe and tongue and people and nation, and have made us for our God a kingdom.<br>\n<span class=\"rubric\"><em>Ps 88:2</em></span><br>\nThe favors of the Lord I will sing forever; through all generations my mouth shall proclaim Your faithfulness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nYou have redeemed us, O Lord, with Your Blood, out of every tribe and tongue and people and nation, and have made us for our God a kingdom."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Apoc. 5:9-10</em></span><br>\nNos has rescatado, Señor, con tu sangre, de toda tribu, lengua, pueblo y nación; y has hecho de nosotros un reino para nuestro Dios. <span class=\"rubric\">T. P. Aleluya, aleluya</span>.<br>\n<span class=\"rubric\"><em>Salm. 88:2</em></span><br>\nCantare perpetuamente las bondades del Señor; de generación en generación anunciaré con mi boca tu lealtad.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nNos has rescatado, Señor, con tu sangre, de toda tribu, lengua, pueblo y nación; y has hecho de nosotros un reino para nuestro Dios. <span class=\"rubric\">T. P. Aleluya, aleluya</span>."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nAlmighty, eternal God, Who made Your only-begotten Son the Redeemer of the world, and willed to be reconciled by His Blood, grant us, we beseech You, so to worship in this sacred rite the price of our salvation, and to be so protected by its power against the evils of the present life on earth, that we may enjoy its everlasting fruit in heaven.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Octave of the Nativity of St. John the Baptist</em></span><br>\nO God, Who made this a day most worthy of our celebration because of blessed John; grant Your people the grace of spiritual joys and direct the minds of all the faithful into the path of eternal salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOmnipotente y sempiterno Dios, que has establecido a tu unigénito Hijo Redentor del mundo y has querido aplacarte con su sangre; haz que de tal modo veneremos el precio de nuestra salvación con solemne culto, y nos veamos por su virtud preservados en la tierra de los males de la vida presente, que gocemos en el cielo del fruto sempiterno.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Octava de S. Juan Bautista</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios! Que nos haces honrar este día con el nacimiento de san Juan; concede a tus pueblos la gracia de los goces espirituales, y guía las almas de todos los fieles por el camino de la salvación eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Reading from the letter of St. Paul to the Hebrews<br>\n<span class=\"rubric\"><em>Heb 9:11-15.</em></span><br>\nBrethren: When Christ appeared as high priest of the good things to come, He entered once for all through the greater and more perfect tabernacle, not made by hands - that is, not of this creation, - nor again by virtue of blood of goats and calves, but by virtue of His own blood, into the Holies, having obtained eternal redemption. For if the blood of goats and bulls and the sprinkled ashes of a heifer sanctify the unclean unto the cleansing of the flesh, how much more will the Blood of Christ, Who through the Holy Spirit offered Himself unblemished unto God, cleanse your conscience from dead works to serve the living God? And this is why He is mediator of a new covenant, that whereas a death has taken place for redemption from the transgressions committed under the former covenant, they who have been called may receive eternal inheritance according to the promise, in Christ Jesus our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pablo a los Hebreos<br>\n<span class=\"rubric\"><em>Heb 9:11-15.</em></span><br>\nHermanos: Cristo ha venido como sumo sacerdote de los bienes definitivos. Su tienda es más grande y más perfecta: no hecha por manos de hombre, es decir, no de este mundo creado. No lleva sangre de machos cabríos, ni de becerros, sino la suya propia; y así ha entrado en el santuario una vez para siempre, consiguiendo la liberación eterna. Si la sangre de machos cabríos y de toros, y la ceniza de una becerra, santifican con su aspersión a los profanos, devolviéndoles la pureza externa, ¡cuánto más la sangre de Cristo, que, en virtud del Espíritu eterno, se ha ofrecido a Dios como sacrificio sin mancha, podrá purificar nuestra conciencia de las obras muertas, para que demos culto al Dios vivo! Por esa razón, es mediador de una alianza nueva: en ella ha habido una muerte que ha redimido de los pecados cometidos durante la primera alianza; y así los llamados pueden recibir la promesa de la herencia eterna: en Cristo Jesús, Señor nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>1 John 5:6-8</em></span><br>\nThis is He Who came in water and in blood, Jesus Christ; not in the water only, but in the water and in the blood.<br>\n<span class=\"marker\"><em>℣.</em></span> There are three that bear witness in heaven: the Father, the Word, and the Holy Spirit; and these three are one. And there are three that bear witness on earth: the Spirit, the water, and the blood; and these three are one. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>1 John 5:9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> If we receive the testimony of men, the testimony of God is greater. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>1 Juan 5:6-8</em></span><br>\nEste mismo Jesucristo es el que ha venido por agua y sangre; no sólo con el agua, sino con el agua y con la sangre.<br>\n<span class=\"marker\"><em>℣.</em></span> Tres son los que dan testimonio en el cielo: el Padre, el Verbo y el Espíritu Santo: y estos tres son una misma cosa. Y tres son los que dan testimonio en la tierra: el Espirito, el agua y la sangre; y estos tres coinciden. Alelúia, Alelúia.<br>\n<span class=\"rubric\"><em>1 Juan 5:9</em></span><br>\nSi admitimos el testimonio de los hombres, más pesa el testimonio de Dios. Alelúia."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 19:30-35</em></span><br>\nAt that time, when Jesus had taken the wine, He said, It is consummated! And bowing His head, He gave up His spirit. The Jews therefore, since it was the Preparation Day, in order that the bodies might not remain upon the cross on the Sabbath, for that Sabbath was a solemn day, besought Pilate that their legs might be broken, and that they might be taken away. The soldiers therefore came and broke the legs of the first, and of the other, who had been crucified with Him. But when they came to Jesus, and saw that He was already dead, they did not break His legs; but one of the soldiers opened His side with a lance, and immediately there came out Blood and water. And he who saw it has borne witness, and his witness is true.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "<span class=\"rubric\"><strong><em>!</em></strong></span>Jn 19:30-35<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\nEn aquel tiempo, cuando hubo tomado Jesús el vinagre, dijo: ¡Todo está cumplido! e, inclinando la cabeza, entregó su espíritu. Mas, como era la Preparación, y por no dejar los cuerpos en la cruz el sábado <span class=\"rubric\">pues era aquél un sábado muy solemne</span>, suplicaron los judíos a Pilatos que se les quebrasen las piernas a los crucificados, y los quitasen de allí. Vinieron, pues, los soldados, y rompieron las piernas del primero y del otro que había sido crucificado con él. Al llegar a Jesús, viéndolo ya muerto, no le quebraron las piernas, más uno de los soldados le abrió con la lanza el costado, y al punto salió sangre y agua. Y el que ha visto, lo testifica, y su testimonio es verdadero.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>1 Cor. 10:16</em></span><br>\nThe Cup of blessing that we bless, is it not the sharing of the Blood of Christ? And the Bread that we break, is it not the partaking of the Body of the Lord?"
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>1 Cor 10:16</em></span><br>\nEl cáliz de bendición que bendecimos, ¿no es acaso comunión con la sangre de Cristo? Y el pan que partimos, ¿no es la participación del cuerpo del Señor?"
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Through this divine rite, we beseech You, may we draw near to Jesus, the mediator of the new covenant, and renew upon Your altar, O Lord of hosts, the sprinkling of blood more eloquent than that of Abel.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Octave of the Nativity of St. John the Baptist</em></span><br>\nWe heap Your altar with gifts, O Lord, celebrating the birth of him who announced the coming of the Saviour of the world, our Lord Jesus Christ, Your Son, and made His presence known.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te pedimos por medio de estos divinos misterios, tengamos acceso a Jesús, mediador de la nueva alianza; y que renovemos, oh Señor de los ejércitos, sobre tus altares la aspersión de una sangre que clama más fuerte que la de Abel.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Octava de S. Juan Bautista</em></span><br>\nCubrimos, oh Señor, de ofrendas tus altares, para solemnizar con el honor debido la natividad de aquél que nos predijo la venida y nos mostró la presencia del Salvador del mundo, Jesucristo nuestro Señor, tu hijo.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Heb 9:28</em></span><br>\nChrist was offered once to take away the sins of many; the second time with no part in sin He will appear unto the salvation of those who await Him."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Heb 9:28</em></span><br>\nCristo se ha ofrecido una sola vez para quitar los pecados de la multitud; y por segunda vez se manifestará, sin intervención de pecado, para salvación de los que le esperan. <span class=\"rubric\">T. P. Aleluya</span>."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nAdmitted to the sacred banquet, O Lord, we have drawn water in joy from the Saviour’s fountain; may His Blood, we beseech You, become for us a fountain of water springing up unto life everlasting.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Octave of the Nativity of St. John the Baptist</em></span><br>\nMay Your Church, O God, rejoice at the birth of blessed John the Baptist, through whom she knew the author of her own rebirth, Your Son, our Lord Jesus Christ.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAdmitidos, Señor, a la sagrada mesa, hemos bebido gozosos las aguas de las fuentes del Salvador; que su sangre sea para nosotros una fuente de agua que brote hasta la vida eterna: El cual vive y reina contigo.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Octava de S. Juan Bautista</em></span><br>\nRegocíjese tu Iglesia, Señor, con el nacimiento de san Juan Bautista, por quien ella misma conoció al autor de su propio nacimiento a la vida sobrenatural, a Jesucristo nuestro Señor, Hijo tuyo,<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -4,20 +4,24 @@
   "rubricKey": "1960",
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
-  "title": "Beatæ Mariæ Virginis de Mercede",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria Quinta infra Hebdomadam XVII post Octavam Pentecostes III. Septembris",
+  "title": "Feria Quinta infra Hebdomadam XVII post Octavam Pentecostes III. Septembris",
+  "rank": "",
+  "note": "IV. classis Commemoratio : Beatæ Mariæ Virginis de Mercede",
   "sections": [
     {
       "id": "introit",
       "kind": "introit",
       "latin": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Sedulius</em></span><br>\nSalve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nEructávit cor meum verbum bonum: dico ego ópera mea Regi.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nSalve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+        "html": "<span class=\"rubric\"><em>Ps 118:137; 118:124</em></span><br>\nIustus es, Dómine, et rectum iudícium tuum: fac cum servo tuo secúndum misericórdiam tuam.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nBeáti immaculáti in via: qui ámbulant in lege Dómini.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nIustus es, Dómine, et rectum iudicium tuum: fac cum servo tuo secúndum misericórdiam tuam."
       },
       "english": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Sedulius</em></span><br>\nHail, holy Mother, who in childbirth brought forth the King Who rules heaven and earth world without end.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nMy heart overflows with a goodly theme; as I sing my ode to the King.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nHail, holy Mother, who in childbirth brought forth the King Who rules heaven and earth world without end."
+        "html": "<span class=\"rubric\"><em>Ps 118:137; 118:124</em></span><br>\nYou are just, O Lord, and Your ordinance is right. Deal with Your servant according to Your kindness.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nYou are just, O Lord, and Your ordinance is right. Deal with Your servant according to Your kindness."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 118:137 118:124</em></span><br>\nJusto eres, Señor, y rectos son tus juicios: obra en tu siervo según tu misericordia.<br>\n<span class=\"rubric\"><em>Sal. 118:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dichosos los que viven sin mancilla: los que andan según la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nJusto eres, Señor, y rectos son tus juicios: obra en tu siervo según tu misericordia."
       }
     },
     {
@@ -25,11 +29,15 @@
       "kind": "gloria",
       "latin": {
         "label": "Gloria",
-        "html": "<span class=\"rubric\"><em>Dicitur.</em></span>"
+        "html": "<span class=\"rubric\"><em>omit.</em></span>"
       },
       "english": {
         "label": "Gloria",
-        "html": "<span class=\"rubric\"><em>Said.</em></span>"
+        "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -37,11 +45,15 @@
       "kind": "collect",
       "latin": {
         "label": "Oratio",
-        "html": "Orémus.<br>\nDeus, qui per gloriosíssimam Fílii tui Matrem, ad liberandos Christi fidéles a potestáte paganórum, nova Ecclésiam tuam prole amplificáre dignátus es: præsta, quǽsumus; ut, quam pie venerámur tanti óperis institutrícem, eius páriter méritis et intercessióne, a peccátis ómnibus et captivitáte dæmonis liberémur.<br>\nPer eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nDa, quǽsumus, Dómine, pópulo tuo diabólica vitáre contágia: et te solum Deum pura mente sectári.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio Beatæ Mariæ Virginis de Mercede</em></span><br>\nDeus, qui per gloriosíssimam Fílii tui Matrem, ad liberandos Christi fidéles a potestáte paganórum, nova Ecclésiam tuam prole amplificáre dignátus es: præsta, quǽsumus; ut, quam pie venerámur tanti óperis institutrícem, eius páriter méritis et intercessióne, a peccátis ómnibus et captivitáte dæmonis liberémur.<br>\nPer eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, Who for the deliverance of Christians from the power of the pagans, graciously willed to enrich Your Church by a new religious offspring through the most glorious Mother of Your Son; grant, we beseech You, that by the merits and intercession of her whom we piously venerate as the founder of so great a work, we may be delivered from all our sins and from the captivity of the devil.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nGrant, we beseech You, O Lord, that Your people may avoid the temptations of the devil, and with pure minds follow You, the only God.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Our Lady of Ransom</em></span><br>\nO God, Who for the deliverance of Christians from the power of the pagans, graciously willed to enrich Your Church by a new religious offspring through the most glorious Mother of Your Son; grant, we beseech You, that by the merits and intercession of her whom we piously venerate as the founder of so great a work, we may be delivered from all our sins and from the captivity of the devil.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nRogámoste, Señor, concedas a tu pueblo, que evitando las asechanzas del diablo, y que a ti único te siga, con corazón puro.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Nuestra Señora de la Merced</em></span><br>\nOh Dios, que por medio de la gloriosísima Madre de tu Hijo te dignaste dotar a tu Iglesia con una nueva familia que librase a los fieles cristianos del poder de los sarracenos; suplicámoste nos concedas que nos libremos de todos los pecados y de la cautividad del demonio, por los méritos e intercesión de aquella a la que devotamente veneramos como a una fundadora de tan grande Obra.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -49,11 +61,15 @@
       "kind": "lesson",
       "latin": {
         "label": "Lectio",
-        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Eccli 24:14-16</em></span><br>\nAb inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi. Et sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Ierúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei heréditas illíus, et in plenitúdine sanctórum deténtio mea.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
+        "html": "Léctio Epístolæ beáti Pauli Apóstoli ad Ephésios<br>\n<span class=\"rubric\"><em>Ephes 4:1-6</em></span><br>\nFratres: Obsecro vos ego vinctus in Dómino, ut digne ambulétis vocatióne, qua vocáti estis, cum omni humilitáte et mansuetúdine, cum patiéntia, supportántes ínvicem in caritáte, sollíciti serváre unitátem spíritus in vínculo pacis. Unum corpus et unus spíritus, sicut vocáti estis in una spe vocatiónis vestræ. Unus Dóminus, una fides, unum baptísma. Unus Deus et Pater ómnium, qui est super omnes et per ómnia et in ómnibus nobis. Qui est benedíctus in sǽcula sæculórum. Amen.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Ecclus 24:14-16</em></span><br>\nBefore all ages, in the beginning, He created me, and through all ages I shall not cease to be. In the holy Tent I ministered before Him, and in Sion I fixed my abode. Thus in the chosen city He has given me rest, in Jerusalem is my domain. I have struck root among the glorious people, in the portion of my God, His heritage, and my abode is in the full assembly of Saints.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the letter of St. Paul the Apostle to the Ephesians<br>\n<span class=\"rubric\"><em>Eph 4:1-6</em></span><br>\nBrethren: I, the prisoner in the Lord, exhort you to walk in a manner worthy of the calling with which you were called, with all humility and meekness, with patience, bearing with one another in love, careful to preserve the unity of the Spirit in the bond of peace: one body and one Spirit, even as you were called in one hope of your calling; one Lord, one faith, one Baptism, one God and Father of all, Who is above all, and throughout all, and in us all, Who is blessed forever and ever. Amen.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Efesios<br>\n<span class=\"rubric\"><em>Ef. 4:1-6</em></span><br>\nHermanos: Ruégoos yo, prisionero en el Señor, que andéis cual conviene a la vocación a que habéis sido llamados, con toda humildad y mansedumbre, con paciencia, sobrellevándoos unos a otros en caridad, esforzándoos en guardar la unidad del espíritu con el vínculo de la paz. Solo hay un cuerpo y un espíritu, como también fuisteis llamados a una sola esperanza de vuestra vocación. Hay un solo Señor, una sola fe, un solo bautismo. Un Dios y Padre de todos, que está sobre todos, y por todas las cosas, y en todos nosotros. El cual sea bendito por los siglos de los siglos. Amén.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -61,11 +77,15 @@
       "kind": "gradual",
       "latin": {
         "label": "Graduale",
-        "html": "Benedícta et venerábilis es, Virgo María: quæ sine tactu pudóris invénta es Mater Salvatóris.<br>\n<span class=\"marker\"><em>℣.</em></span> Virgo, Dei Génetrix, quem totus non capit orbis, in tua se clausit víscera factus homo. Allelúia, allelúia.<br>\n<span class=\"marker\"><em>℣.</em></span> Post partum, Virgo, invioláta permansísti: Dei Génetrix, intercéde pro nobis. Allelúia."
+        "html": "<span class=\"rubric\"><em>Ps 32:12; 32:6</em></span><br>\nBeáta gens, cuius est Dóminus Deus eórum: pópulus, quem elégit Dóminus in hereditátem sibi.<br>\n<span class=\"marker\"><em>℣.</em></span> Verbo Dómini cœli firmáti sunt: et spíritu oris eius omnis virtus eórum. Allelúia, allelúia<br>\n<span class=\"rubric\"><em>Ps 101:2</em></span><br>\nDómine, exáudi oratiónem meam, et clamor meus ad te pervéniat. Allelúia."
       },
       "english": {
         "label": "Gradual",
-        "html": "Blessed and venerable are you, O Virgin Mary, who, with unsullied virginity, were found to be the Mother of the Saviour.<br>\n<span class=\"marker\"><em>℣.</em></span> O Virgin, Mother of God, He Whom the whole world does not contain, becoming man, shut Himself in your womb. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> After childbirth you remained a pure virgin, O Mother of God, intercede for us. Alleluia."
+        "html": "<span class=\"rubric\"><em>Ps 32:12; 32:6</em></span><br>\nHappy the nation whose God is the Lord, the people the Lord has chosen for His own inheritance.<br>\n<span class=\"marker\"><em>℣.</em></span> By the word of the Lord the heavens were made; by the breath of His mouth all their host. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 101:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, hear my prayer, and let my cry come to You. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 32:12 32:6</em></span><br>\nFeliz el pueblo, que tiene al Señor por su Dios: el pueblo a quien escogió para su heredad.<br>\n<span class=\"marker\"><em>℣.</em></span> La palabra del Señor creó los cielos: y por el espíritu de su boca a todos los astros. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sal. 101:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor, escucha mi oración y llegue a ti mi clamor. Aleluya."
       }
     },
     {
@@ -73,11 +93,15 @@
       "kind": "gospel",
       "latin": {
         "label": "Evangelium",
-        "html": "Sequéntia <span class=\"rubric-symbol\">+</span> sancti Evangélii secúndum Lucam<br>\n<span class=\"marker\"><em>℟.</em></span> Glória tibi, Dómine.<br>\n<span class=\"rubric\"><em>Luc 11:27-28</em></span><br>\nIn illo témpore: Loquénte Iesu ad turbas, extóllens vocem quædam múlier de turba, dixit illi: Beátus venter, qui te portávit, et úbera, quæ suxísti. At ille dixit: Quinímmo beáti, qui áudiunt verbum Dei, et custódiunt illud.<br>\n<span class=\"marker\"><em>℟.</em></span> Laus tibi, Christe.<br>\n<span class=\"rubric\"><em>S.</em></span> Per Evangélica dicta, deleántur nostra delícta."
+        "html": "Sequéntia <span class=\"rubric-symbol\">+</span> sancti Evangélii secúndum Matthǽum<br>\n<span class=\"marker\"><em>℟.</em></span> Glória tibi, Dómine.<br>\n<span class=\"rubric\"><em>Matt 22:34-46</em></span><br>\nIn illo témpore: Accessérunt ad Iesum pharisǽi: et interrogávit eum unus ex eis legis doctor, tentans eum: Magíster, quod est mandátum magnum in lege? Ait illi Iesus: Díliges Dóminum, Deum tuum, ex toto corde tuo et in tota ánima tua et in tota mente tua. Hoc est máximum et primum mandátum. Secúndum autem símile est huic: Díliges próximum tuum sicut teípsum. In his duóbus mandátis univérsa lex pendet et prophétæ. Congregátis autem pharisǽis, interrogávit eos Iesus, dicens: Quid vobis vidétur de Christo? cuius fílius est? Dicunt ei: David. Ait illis: Quómodo ergo David in spíritu vocat eum Dóminum, dicens: Dixit Dóminus Dómino meo, sede a dextris meis, donec ponam inimícos tuos scabéllum pedum tuórum? Si ergo David vocat eum Dóminum, quómodo fílius eius est? Et nemo poterat ei respóndere verbum: neque ausus fuit quisquam ex illa die eum ámplius interrogáre.<br>\n<span class=\"marker\"><em>℟.</em></span> Laus tibi, Christe.<br>\n<span class=\"rubric\"><em>S.</em></span> Per Evangélica dicta, deleántur nostra delícta."
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 11:27-28</em></span><br>\nAt that time, as Jesus was speaking to the multitudes, a certain woman from the crowd lifted up her voice and said to Him, Blessed is the womb that bore You, and the breasts that nursed You. But He said, Rather, blessed are they who hear the word of God and keep it.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 22:34-46</em></span><br>\nAt that time, the Pharisees came to Jesus and one of them, a doctor of the Law, putting Him to the test, asked Him, Master, which is the great commandment in the Law? Jesus said to him, ‘You shall love the Lord your God with your whole heart, and with your whole soul, and with your whole mind.’ This is the greatest and first commandment. And the second is like it, ‘You shall love your neighbor as yourself.’ On these two commandments depend the whole Law and the Prophets. Now while the Pharisees were gathered together, Jesus questioned them, saying, What do you think of the Christ? Whose son is He? They said to Him, David’s. He said to them, How then does David in the spirit call Him Lord, saying, The Lord said to my Lord: Sit at My right hand, till I make Your enemies Your footstool?’ If David, therefore, calls Him ‘Lord,’ how is He his son? And no one could answer Him a word; neither did anyone dare from that day forth to ask Him any more questions.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt. 22:34-46</em></span><br>\nEn aquel tiempo: Llegáronse a Jesús los Fariseos, y le preguntó uno de ellos que era doctor de la Ley, tentándole: «Maestro, ¿cuál es el mandamiento más grande de la ley?». Jesús le dijo: «“Amarás al Señor tu Dios, de todo tu corazón, y de toda tu alma, y de todo tu entendimiento”. Este mandamiento es el mayor, y el primer mandamiento. El segundo semejante a éste: “Amarás a tu prójimo como a ti mismo”. De estos dos mandamientos depende toda la Ley y los Profetas». Y en otra ocasión, reunidos los Fariseos, preguntóles Jesús: «¿Qué pensáis del Cristo? ¿De quién es hijo?». Dícenle: «de David». Replicóles: «Pues ¿cómo David, en espíritu, le llama Señor, diciendo: “Dijo el Señor a mi Señor, siéntate a mi derecha, hasta que ponga tus enemigos por peana de tus pies”? Pues si David le llama Señor, ¿cómo es su hijo?». Y ninguno le pudo responder palabra: ni nadie desde aquel día se atrevió a hacerle más preguntas.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -85,11 +109,15 @@
       "kind": "creed",
       "latin": {
         "label": "Credo",
-        "html": "<span class=\"rubric\"><em>Dicitur.</em></span>"
+        "html": "<span class=\"rubric\"><em>omit.</em></span>"
       },
       "english": {
         "label": "Credo",
-        "html": "<span class=\"rubric\"><em>Said.</em></span>"
+        "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -97,11 +125,15 @@
       "kind": "offertory",
       "latin": {
         "label": "Offertorium",
-        "html": "<span class=\"rubric\"><em>Luc 1:28 1:42</em></span><br>\nAve, María, grátia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui."
+        "html": "<span class=\"rubric\"><em>Dan 9:17; 9:18; 9:19</em></span><br>\nOrávi Deum meum ego Dániel, dicens: Exáudi, Dómine, preces servi tui: illúmina fáciem tuam super sanctuárium tuum: et propítius inténde pópulum istum, super quem invocátum est nomen tuum, Deus."
       },
       "english": {
         "label": "Offertorium",
-        "html": "<span class=\"rubric\"><em>Lk 1:28; 1:42</em></span><br>\nHail, Mary, full of grace, the Lord is with you. Blessed are you among women and blessed is the fruit of your womb."
+        "html": "<span class=\"rubric\"><em>Dan 9:17-19</em></span><br>\nI, Daniel, prayed to my God, saying, Hear, O Lord, the prayers of Your servant; show Your face upon Your sanctuary, and favorably look down upon this people, upon whom Your name is invoked, O God."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Dan. 9:17-19</em></span><br>\nYo, Daniel, rogué a mi Dios, diciendo: Oye, Señor, los ruegos de tu siervo: brille tu rostro sobre tu santuario: y atiende propicio a este pueblo, sobre el cual ha sido invocado tu nombre, oh Dios."
       }
     },
     {
@@ -109,11 +141,15 @@
       "kind": "secret",
       "latin": {
         "label": "Secreta",
-        "html": "Tua, Dómine, propitiatióne, et beátæ Maríæ semper Vírginis intercessióne, ad perpétuam atque præséntem hæc oblátio nobis profíciat prosperitátem et pacem.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Maiestátem tuam, Dómine, supplíciter deprecámur: ut hæc sancta, quæ gérimus, et a prætéritis nos delictis éxuant et futúris.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio Beatæ Mariæ Virginis de Mercede</em></span><br>\nTua, Dómine, propitiatióne, et beátæ Maríæ semper Vírginis intercessióne, ad perpétuam atque præséntem hæc oblátio nobis profíciat prosperitátem et pacem.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Secreta",
-        "html": "Through Your mercy, O Lord, and by the intercession of blessed Mary, ever Virgin, the Mother of Your only-begotten Son, may this offering profit us for prosperity and peace, now and forevermore.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "O Lord, we humbly pray Your Majesty that the holy rite which we are celebrating may free us from past and future sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Our Lady of Ransom</em></span><br>\nThrough Your mercy, O Lord, and by the intercession of blessed Mary, ever Virgin, the Mother of Your only-begotten Son, may this offering profit us for prosperity and peace, now and forevermore.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Suplicamos, Señor, humildemente a tu Majestad, que estos santos misterios que celebramos, nos purifiquen de las culpas pasadas y futuras.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Nuestra Señora de la Merced</em></span><br>\nAprovéchenos, Señor, esta oblación, para que por vuestra gracia y por la intercesión de la bienaventurada siempre Virgen María logremos la dicha y la paz así en esta vida, como en la eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Blessed Virgin</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should praise and bless, and proclaim Thee, in the Feast of the Blessed Mary, ever-Virgin: Who also conceived Thine only-begotten Son by the overshadowing of the Holy Ghost, and the glory of her virginity still abiding, gave forth to the world the everlasting Light, Jesus Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Bienaventurada Virgen</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Y que os alabemos, bendigamos y aclamemos en la festividad de la bienaventurada siempre Virgen María. La cual concibió a vuestro Unigénito por obra del Espíritu Santo y, permaneciendo intacta la gloria de su virginidad, dio al mundo la luz eterna, Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -133,11 +173,15 @@
       "kind": "communion",
       "latin": {
         "label": "Communio",
-        "html": "Beáta víscera Maríæ Vírginis, quæ portavérunt ætérni Patris Fílium."
+        "html": "<span class=\"rubric\"><em>Ps 75:12-13</em></span><br>\nVovéte et réddite Dómino, Deo vestro, omnes, qui in circúitu eius affértis múnera: terríbili, et ei qui aufert spíritum príncipum: terríbili apud omnes reges terræ."
       },
       "english": {
         "label": "Communio",
-        "html": "Blessed is the womb of the Virgin Mary, which bore the Son of the eternal Father."
+        "html": "<span class=\"rubric\"><em>Ps 75:12-13</em></span><br>\nMake vows to the Lord, your God, and fulfill them; let all round about Him bring gifts to the terrible Lord Who checks the pride of princes, Who is terrible to the kings of the earth."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal. 75:12-13</em></span><br>\nHaced votos y ofrecedlos al Señor Dios vuestro, todos los que traéis ofrendas en torno suyo, al terrible que abate el orgullo de los príncipes; al que es terrible para todos los reyes de la tierra."
       }
     },
     {
@@ -145,17 +189,26 @@
       "kind": "postcommunion",
       "latin": {
         "label": "Postcommunio",
-        "html": "Orémus.<br>\nSumptis, Dómine, salútis nostræ subsídiis: da, quǽsumus, beátæ Maríæ semper Vírginis patrocíniis nos ubíque prótegi; in cuius veneratióne hæc tuæ obtúlimus maiestáti.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nSanctificatiónibus tuis, omnípotens Deus, et vítia nostra curéntur, et remédia nobis ætérna provéniant.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio Beatæ Mariæ Virginis de Mercede</em></span><br>\nSumptis, Dómine, salútis nostræ subsídiis: da, quǽsumus, beátæ Maríæ semper Vírginis patrocíniis nos ubíque prótegi; in cuius veneratióne hæc tuæ obtúlimus maiestáti.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nHaving received the aids conducive to our salvation, O Lord, we beseech You, grant that we may everywhere be protected by the patronage of blessed Mary, ever Virgin, in veneration of whom we have made these offerings to Your Majesty.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nBy the workings of Your sanctifying power, almighty God, may our vices be cured and eternal remedies provided for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Our Lady of Ransom</em></span><br>\nHaving received the aids conducive to our salvation, O Lord, we beseech You, grant that we may everywhere be protected by the patronage of blessed Mary, ever Virgin, in veneration of whom we have made these offerings to Your Majesty.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios omnipotente, haz que con tus santos se curen nuestros vicios, y consigamos los remedios eternos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Nuestra Señora de la Merced</em></span><br>\nHabiendo recibido la sagrada prenda de nuestra salvación, danos, Señor, que merezcamos ser amparados en todo lugar y tiempo con la protección de la bienaventurada siempre Virgen María, en cuya veneración te hemos ofrecido estos dones.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

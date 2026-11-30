@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria IV Quattuor Temporum in Adventu",
-  "rank": "II. classis",
-  "note": "Commemoratio : S. Eusebii Episcopi et Martyris",
+  "rank": "",
+  "note": "II. classis Commemoratio : S. Eusebii Episcopi et Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Isa 45:8</em></span><br>\nDrop down dew, you heavens, from above, and let the clouds rain the just: let the earth be opened and bud forth a Saviour.<br>\n<span class=\"rubric\"><em>Ps 18:2</em></span><br>\nThe heavens declare the glory of God, and the firmament proclaims His handiwork.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nDrop down dew, you heavens, from above, and let the clouds rain the just: let the earth be opened and bud forth a Saviour."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Isa 45:8</em></span><br>\nOh cielos, derramad desde arriba vuestro rocio, y lluevan las nubes al Justo: ábrase la tierra y brote al Salvador.<br>\n<span class=\"rubric\"><em>Ps 18:2</em></span><br>\nLos cielos publican la gloria de Dios y el firmamento anuncia la grandeza de las obras de sus manos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nOh cielos, derramad desde arriba vuestro rocio, y lluevan las nubes al Justo: ábrase la tierra y brote al Salvador."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\n<span class=\"marker\"><em>℣.</em></span> Let us kneel.<br>\n<span class=\"marker\"><em>℟.</em></span> Arise.<br>\nGrant us, we beseech You, almighty God, that the coming feast of our redemption may bring us both help for our present life, and the reward of everlasting happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><strong><em>Lesson</em></strong></span><br>\nLesson from the book of Isaias<br>\n<span class=\"rubric\"><em>Isa. 2:2-5</em></span><br>\nIn those days the prophet Isaiah said: In days to come, the mountain of the Lord’s house shall be established as the highest mountain and raised above the hills. All nations shall stream toward it; many peoples shall come and say: ‘Come, let us climb the Lord’s mountain, to the house of the God of Jacob, that He may instruct us in His ways, and we may walk in His paths.’ For from Sion shall go forth instruction, and the word of the Lord from Jerusalem. He shall judge between the nations, and impose terms on many peoples. They shall beat their swords into plowshares and their spears into pruning hooks; one nation shall not raise the sword against another, nor shall they train for war again. O house of Jacob, come, let us walk in the light of the Lord, our God.<br>\nDeo Gratias<br>\n<br>\n<span class=\"rubric\"><strong><em>Gradual</em></strong></span><br>\n<span class=\"rubric\"><em>Ps 23:7; 23:3-4</em></span><br>\nLift up, O gates, your lintels; reach up, you ancient portals, that the King of glory may come in!<br>\n<span class=\"marker\"><em>℣.</em></span> Who can ascend the mountain of the Lord? or who may stand in His holy place? He whose hands are sinless, whose heart is clean.<br>\n<br>\n<span class=\"rubric\"><strong><em>Collect</em></strong></span><br>\n<span class=\"marker\"><em>℣.</em></span> The Lord be with you.<br>\n<span class=\"marker\"><em>℟.</em></span> And with thy spirit.<br>\nLet us pray.<br>\nHasten, we beseech You, O Lord, and delay not; bestow upon us the help of power from on high, that they who trust in Your goodness may be supported by the encouragement of Your coming.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Eusebius, Bishop and Martyr</em></span><br>\nO God, who year by year dost gladden us by the solemn feast day of thy Blessed Martyr and Bishop Eusebius, mercifully grant that we who keep his birthday, may ever feel the joyful effects of his protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n<span class=\"marker\"><em>℣.</em></span> Doblad las rodillas.<br>\n<span class=\"marker\"><em>℟.</em></span> Levantaos.<br>\nTe suplicamos, Dios todopoderoso, nos concedas que la solemnidad venidera de nuestra redención, nos confiera los consuelos de la vida presente y nos conceda el premio de la eterna bienaventuranza.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><strong><em>Lectura</em></strong></span><br>\nLección del profeta Isaías<br>\n<span class=\"rubric\"><em>Isa 2:2-5</em></span><br>\nEn los días futuros estará firme el monte de la casa del Señor, en la cumbre de las montañas, más elevado que las colinas. Hacia él confluirán todas las naciones, caminarán pueblos numerosos y dirán: «Venid, subamos al monte del Señor, a la casa del Dios de Jacob. Él nos instruirá en sus caminos y marcharemos por sus sendas; porque de Sión saldrá la ley, la palabra del Señor de Jerusalén». Juzgará entre las naciones, será árbitro de pueblos numerosos. De las espadas forjarán arados, de las lanzas, podaderas. No alzará la espada pueblo contra pueblo, no se adiestrarán para la guerra. Casa de Jacob, venid; caminemos a la luz del Señor.<br>\nDeo Gratias<br>\n<br>\n<span class=\"rubric\"><strong><em>Gradual</em></strong></span><br>\n<span class=\"rubric\"><em>Ps 23:7; 23:3-4</em></span><br>\nAlzad, príncipes, vuestras puertas y vosotras agrandaos, puertas eternas; y hará su entrada el Rey de la Gloria.<br>\n<span class=\"marker\"><em>℣.</em></span> ¿Quién podrá subir al monte del Señor, y permanecer en su lugar santo?. El de manos inocentes y puro corazón.<br>\n<br>\n<span class=\"rubric\"><strong><em>Colecta</em></strong></span><br>\n<span class=\"marker\"><em>℣.</em></span> El Señor esté con vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Y con tu espíritu.<br>\nOremos.<br>\nApresúrate a venir, oh Señor, te rogamos, y no tardes; y concédenos el auxilio de la virtud celestial; a fin de que rebosen con los consuelos de tu venida quienes confían en tu clemencia.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Eusebio, Obispo y Mártir</em></span><br>\nOh ¡Dios!, que cada año nos alegras con la solemnidad de tu santo obispo y mártir Eusebio; concédenos propicio gozar de la protección de aquel cuya entrada en el cielo celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Isaias<br>\n<span class=\"rubric\"><em>Isa 7:10-15</em></span><br>\nIn those days, the Lord spoke to Achaz: Ask for a sign from the Lord, your God; let it be deep as the nether world, or high as the sky! But Achaz answered, I will not ask! I will not tempt the Lord! Then he said, Listen, O house of David! Is it not enough for you to weary men, must you also weary my God? Therefore the Lord Himself will give you this sign: the virgin shall be with child, and bear a Son, and shall name Him Emmanuel. He shall be living on curds and honey by the time He learns to reject the bad and choose the good.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del profeta Isaías<br>\n<span class=\"rubric\"><em>Isa 7:10-15</em></span><br>\nEl Señor volvió a hablar a Ajaz y le dijo: «Pide un signo al Señor, tu Dios: en lo hondo del abismo o en lo alto del cielo». Respondió Ajaz: «No lo pido, no quiero tentar al Señor». Entonces dijo Isaías: «Escucha, casa de David: ¿no os basta cansar a los hombres, que cansáis incluso a mi Dios? Pues el Señor, por su cuenta, os dará un signo. Mirad: la virgen está encinta y da a luz un hijo, y le pondrá por nombre Emmanuel. Comerá requesón con miel, para que aprenda a  rechazar el mal y a escoger el bien.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 144:18, 21</em></span><br>\nThe Lord is near to all who call upon Him, to all who call upon Him in truth.<br>\n<span class=\"marker\"><em>℣.</em></span> May my mouth speak the praise of the Lord, and may all flesh bless His holy name."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 144:18, 21</em></span><br>\nEl Señor esta cerca de los que le invocan; de los que le imploran con sinceridad.<br>\n<span class=\"marker\"><em>℣.</em></span> Mi boca publique las alabanzas del Señor; y toda carne bendiga su nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 1:26-38</em></span><br>\nAt that time, the angel Gabriel was sent from God to a town of Galilee called Nazareth, to a virgin betrothed to a man named Joseph, of the house of David, and the virgin’s name was Mary. And when the angel had come to her, he said, Hail, full of grace, the Lord is with you. Blessed are you among women. When she had heard him she was troubled at his word, and kept pondering what manner of greeting this might be. And the angel said to her, Do not be afraid, Mary, for you have found grace with God. Behold, you shall conceive in your womb and shall bring forth a son; and you shall call His name Jesus. He shall be great, and shall be called the Son of the most High; and the Lord God will give Him the throne of David His father, and He shall be king over the house of Jacob forever; and of His kingdom there shall be no end. But Mary said to the angel, How shall this happen, since I do not know man? And the angel answered and said to her, The Holy Spirit shall come upon you, and the power of the Most High shall overshadow you, and therefore the Holy One to be born shall be called the Son of God. And, behold, Elizabeth your kinswoman also has conceived a son in her old age, and she who was called barren is now in her sixth month; for nothing shall be impossible with God. But Mary said: Behold the handmaid of the Lord; be it done to me according to your word.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 1:26-38</em></span><br>\nEn aquel tiempo, en el mes sexto, el ángel Gabriel fue enviado por Dios a una ciudad de Galilea llamada Nazaret, a una virgen desposada con un hombre llamado José, de la casa de David; el nombre de la virgen era María. El ángel, entrando en su presencia, dijo: «Alégrate, llena de gracia, el Señor está contigo».  Ella se turbó grandemente ante estas palabras y se preguntaba qué saludo era aquel. El ángel le dijo: «No temas, María, porque has encontrado gracia ante Dios. Concebirás en tu vientre y darás a luz un hijo, y le pondrás por nombre Jesús. Será grande, se llamará Hijo del Altísimo, el Señor Dios le dará el trono de David, su padre; reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin». Y María dijo al ángel: «¿Cómo será eso, pues no conozco varón?». El ángel le contestó: «El Espíritu Santo vendrá sobre ti, y la fuerza del Altísimo te cubrirá con su sombra; por eso el Santo que va a nacer será llamado Hijo de Dios. También tu pariente Isabel ha concebido un hijo en su vejez, y ya está de seis meses la que llamaban estéril, porque para Dios nada hay imposible». María contestó: «He aquí la esclava del Señor; hágase en mí según tu palabra».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Isa 35:4</em></span><br>\nBe strong, fear no longer! For, behold, our God will bring judgment. He Himself will come to save us."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Isa 35:4</em></span><br>\nEa, buen ánimo, y no temáis: mirad a vuestro dios que viene a ejecutar una justa venganza: el mismo vendrá y os salvara."
       }
     },
     {
@@ -109,11 +141,15 @@
       "kind": "secret",
       "latin": {
         "label": "Secreta",
-        "html": "Acépta tibi sint, quǽsumus, Dómine, nostra ieiúnia: quæ et expiándo nos tua grátia dignos effíciant, et ad sempiterna promíssa perdúcant.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio S. Eusebii Episcopi et Martyris</em></span><br>\nMúnera tibi, Dómine, dicáta sanctífica: et, intercedénte beáto Eusébii Mártyre tuo atque Pontífice, per éadem nos placátus inténde.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Acépta tibi sint, quǽsumus, Dómine, nostra ieiúnia: quæ et expiándo nos tua grátia dignos effíciant, et ad sempiterna promíssa perdúcant.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio S. Eusebii Episcopi et Martyris</em></span><br>\nMúnera tibi, Dómine, dicáta sanctífica: et, intercedénte beáto Eusébio Mártyre tuo atque Pontífice, per éadem nos placátus inténde.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Secreta",
         "html": "May our fasting, we beseech You, O Lord, be acceptable to You, and by its purifying power make us worthy of Your grace and bring us to the eternal bliss You have promised us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Eusebius, Bishop and Martyr</em></span><br>\nSanctify the offerings dedicated to You, O Lord, and through the intercession of blessed Eusebius, Your Martyr and Bishop, look upon us with mercy because of them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te pedimos, Señor, que te sean gratos nuestros ayunos: los cuales, expiándonos, nos hagan dignos de tu gracia y de las promesas eternas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Eusebio, Obispo y Mártir</em></span><br>\nAcoge, Señor, benignamente, los dones que gozosos te ofrecemos, y concédenos por intercesión del bienaventurado Eusebio, que tu Iglesia se regocije en la integridad de la fe, y goce siempre de tiempos bonancibles.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Advent</em></span><br>\nIt is truly fitting and proper, right and profitable to salvation, that we should at all times and in all places give thanks to You, Lord, holy Father, Almighty and everlasting God, through Christ our Lord. For You have promised Him, O faithful and merciful One, as a Saviour for the lost human race; so that His truth might instruct the ignorant, His holiness might sanctify sinners, and His power might strengthen the weak. Since, therefore, the time of His coming is near, and the day of our liberation is dawning, we trust in Your promises and exult with joyous love. And, therefore, with Angels and Archangels, with Thrones and Dominations, and with the whole host of the heavenly army, we sing a hymn to Your glory, saying without ceasing:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Adviento</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, por Cristo nuestro Señor. Quien, al venir por vez primera en la humildad de nuestra carne, realizó el plan de redención trazado desde antiguo y nos abrió el camino de la salvación eterna, para que cuando venga de nuevo en la majestad de su gloria, revelando así la plenitud de su obra, podamos recibir los bienes prometidos que ahora, en vigilante espera, confiamos alcanzar. Por eso, con los Ángeles y Arcángeles, Tronos y Dominaciones, y con todos los coros celestiales, cantamos sin cesar el himno de tu gloria:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Isa 7:14</em></span><br>\nBehold, the virgin shall be with child and bear a Son, and shall name Him Emmanuel."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Isa 7:14</em></span><br>\nSabed que una Virgen concebirá y dará a luz un Hijo, y su nombre será Emmanuel."
       }
     },
     {
@@ -145,17 +189,26 @@
       "kind": "postcommunion",
       "latin": {
         "label": "Postcommunio",
-        "html": "Orémus.<br>\nSalutáris tui, Dómine, munere satiáti, súpplices deprecámur: ut, cuius lætámur gustu, renovémur efféctu.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio S. Eusebii Episcopi et Martyris</em></span><br>\nHæc nos commúnio, Dómine, purget a crímine: et, intercedénte beáto Eusébii Mártyre tuo atque Pontífice, coeléstis remédii fáciat esse consórtes.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nSalutáris tui, Dómine, munere satiáti, súpplices deprecámur: ut, cuius lætámur gustu, renovémur efféctu.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio S. Eusebii Episcopi et Martyris</em></span><br>\nHæc nos commúnio, Dómine, purget a crímine: et, intercedénte beáto Eusébio Mártyre tuo atque Pontífice, coeléstis remédii fáciat esse consórtes.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRefreshed by the sacramental gift of Your salvation, we humbly beseech You, O Lord, that enjoying its savor we may be made new by its action.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Eusebius, Bishop and Martyr</em></span><br>\nMay this Communion, O Lord, cleanse us of sin, and through the intercession of blessed Eusebius, Your Martyr and Bishop, may it make us sharers of heavenly healing.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSatisfechos, Señor, con el don de tu salvación, te rogamos humildemente que quienes nos alegramos de haberle recibido y nos renovemos por efecto de él.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Eusebio, Obispo y Mártir</em></span><br>\nQue esta comunión, Señor, nos limpie de pecado, y, por la intercesión del bienaventurado Eusebio, Mártir tuyo y Pontífice, nos haga partícipes del celestial remedio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Ludovici Regis Franciæ Confessoris",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria Tertia infra Hebdomadam XIII post Octavam Pentecostes IV. Augusti",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nThe mouth of the just man tells of wisdom, and his tongue utters what is right. The law of his God is in his heart.<br>\n<span class=\"rubric\"><em>Ps 36:1</em></span><br>\nBe not vexed over evildoers, nor jealous of those who do wrong.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe mouth of the just man tells of wisdom, and his tongue utters what is right. The law of his God is in his heart."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nLa boca del justo derrama sabiduría, y su lengua expresa la justicia; la ley de Dios está en su corazón.<br>\n<span class=\"rubric\"><em>Ps 36:1</em></span><br>\nNo te irrites a la vista de los malvados, ni envidies a los que obran la maldad.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLa boca del justo derrama sabiduría, y su lengua expresa la justicia; la ley de Dios está en su corazón."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who transported Your blessed Confessor Louis from an earthly throne to the glory of the heavenly kingdom, by his merits and intercession we beseech You to make us of the company of the King of kings, Jesus Christ Your Son.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que trasladaste a tu confesor S. Luis, del reino terreno al celestial: suplicámoste que, por sus méritos e intercesión, nos hagas coherederos del Rey de los reyes, Jesucristo tu Hijo.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 10:10-14</em></span><br>\nThe Lord guided the just in direct ways, showed him the kingdom of God, and gave him knowledge of holy things; He prospered him in his labors and made abundant the fruit of his works, stood by him against the greed of his defrauders, and enriched him; He preserved him from foes, and secured him against ambush, and He gave him the prize for his stern struggle that he might recognize that devotion to God is mightier than all else. He did not abandon the just man when he was sold, but delivered him from sin. He went down with him into the dungeon, and did not desert him in his bonds, until He brought him the scepter of royalty and authority over his oppressors, and showed those who had defamed him false; and the Lord our God gave him eternal glory.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sab. 10:10-14</em></span><br>\nCondujo el Señor al justo por caminos derechos, su sabiduría le mostró el reino de Dios, y le dio la ciencia de las cosas santas; le hizo salir con bien de sus duros trabajos e hizo fructificar sus labores. Le protegió contra la avaricia de sus opresores y le proporcionó riquezas. Le guardó de sus enemigos y lo resguardó de los que le ponían asechanzas y tras dura lucha le otorgó el galardón, para que conociese que la piedad es más fuerte que todo. No abandonó al justo vendido, antes lo libró del pecado, descendió con él al calabozo y no le desamparó en las cadenas, hasta que le proporcionó el cetro real y señorío sobre sus tiranos, hasta que sacó mentirosos a los que le denigraban y que el Señor nuestro Dios le dio una gloria eterna.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 91:13; 91:14</em></span><br>\nThe just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow in the house of the Lord.<br>\n<span class=\"rubric\"><em>Ps 91:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> To proclaim Your kindness at dawn and Your faithfulness throughout the night. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Jas 1:12</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Blessed is the man who endures temptation; for when he has been tried, he will receive the crown of life. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 91:13-14</em></span><br>\nEl justo crece como la palma, y cual cedro del Libano se eleva en la casa del Señor.<br>\n<span class=\"rubric\"><em>Ps 91:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Para anunciar desde por la mañana tu misericordia, y tu lealtad hasta por la noche. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Santiago 1:12</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dichoso el hombre que soporta la prueba, porque, una vez probado, recibirá la corona de vida. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 19:12-26</em></span><br>\nAt that time, Jesus spoke this parable to His disciples: A certain nobleman went into a far country to obtain for himself a kingdom and then return. And having summoned ten of his servants, he gave them ten gold pieces and said to them, ‘Trade till I come.’ But his citizens hated him; and they sent a delegation after him to say, ‘We do not wish this man to be king over us.’ And it came to pass when he had returned, after receiving the kingdom, that he ordered the servants to whom he had given the money to be called to him in order that he might learn how much each one had made by trading. And the first came, saying, ‘Lord, your gold piece has earned ten gold pieces.’ And he said to him, ‘Well done, good servant; because you have been faithful in a very little, you shall have authority over ten towns.’ Then the second came, saying, ‘Lord, your gold piece has made five gold pieces.’ And he said to him, ‘Be you also over five towns.’ And another came, saying, ‘Lord, behold your gold piece, which I have kept laid up in a napkin; for I feared you, because you are a stern man. You take up what you did not sow.’ He said to him, ‘Out of your own mouth I judge you, you wicked servant. You knew that I am a stern man, taking up what I did not lay down and reaping what I did not sow. Why, then, did you not put my money in a bank, so that I on my return might have gotten it with interest?’ And he said to the bystanders, ‘Take away the gold piece from him, and give it to him who has the ten gold pieces.’ But they said to him, ‘Lord, he has ten gold pieces.’ I say to you that to everyone who has shall be given; but from him who does not have, even that which he has shall be taken away.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc. 19:12-26</em></span><br>\nEn aquel tiempo: propuso Jesús a sus discípulos esta parábola: Un hombre noble partió a una provincia lejos, para tomar para sí un reino, y volver. Mas llamados diez siervos suyos, les dió diez minas, y díjoles: Negociad entre tanto que yo vengo. Empero sus ciudadanos le aborrecían, y enviaron tras de él una embajada, diciendo: No queremos que éste reine sobre nosotros. Y aconteció, que vuelto él, habiendo tomado el reino, mandó llamar a si a aquellos siervos a los cuales había dado el dinero, para saber lo que cada cual había negociado. Y vino el primero, diciendo: Señor, tu mina ha ganado diez minas. Y él le dice: Está bien, buen siervo; pues que en lo poco has sido fiel, tendrás potestad sobre diez ciudades. Y vino otro, diciendo: Señor, tu mina ha hecho cinco minas. Y también a éste dijo: Tú también sé sobre cinco ciudades. Y vino otro, diciendo: Señor, he aquí tu mina, la cual he tenido guardada en un pañuelo: porque tuve miedo de ti, que eres hombre recio; tomas lo que no pusiste, y siegas lo que no sembraste. Entonces él le dijo: Mal siervo, de tu boca te juzgo. Sabías que yo era hombre recio, que tomo lo que no puse, y que siego lo que no sembré; ¿Por qué, pues, no diste mi dinero al banco, y yo viniendo lo demandara con el interés? Y dijo a los que presentes estaban: Quitadle la mina, y dadla al que tiene las diez minas. Y ellos le dijeron: Señor, ya tiene diez minas. Pues yo os digo que a cualquiera que tuviere, le será dado; mas al que no tuviere, aun lo que tiene le será quitado.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMy faithfulness and My kindness shall be with him, and through My name shall his horn be exalted."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMi lealtad y mi gracia son con el justo; y en mi nombre se hará grande su poderío."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Grant, we beseech You, almighty God, that as blessed Louis, Your Confessor, spurning the delights of the world, labored earnestly to please Christ, the only King, so may his prayer make us pleasing to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Suplicámoste, oh Dios omnipotente, nos concedas, que así como tu confesor S. Luis, despreciados los halagos del mundo, tan solo procuró agradar a Cristo su único Rey, así su oración nos haga gratos a Ti.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 24:46-47</em></span><br>\nBlessed is that servant whom his master, when he comes, shall find watching. Amen I say to you, he will set him over all his goods."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 24:46-47</em></span><br>\nDichoso el siervo a quien cuando venga su Señor lo halle velando; en verdad os digo que le encomendará el gobierno de todos sus bienes."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO God, Who made Your blessed Confessor, Louis, wonderful on earth and glorious in heaven, make him, we beseech You, the defender of Your Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios, que hiciste ilustre en la tierra a tu confesor S. Luis y luego glorioso en los cielos: rogámoste que le hagas asimismo defensor de tu Iglesia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

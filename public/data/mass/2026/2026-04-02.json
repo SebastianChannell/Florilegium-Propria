@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "De missa chrismatis",
-  "rank": "I. classis",
-  "note": "",
+  "rank": "",
+  "note": "I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ex 30:25,31</em></span><br>\nFácies unctiónis óleum, et fíliis Israël dices: Hoc óleum unctiónis sanctum erit mihi in generatiónes vestras.<br>\n<span class=\"rubric\"><em>Ps 88:2</em></span><br>\nMisericórdias Dómini in ætérnum cantábo: in generatiónem et generatiónem annuntiábo veritátem tuam in ore meo. Fácies unctiónis.<br>\nFácies unctiónis óleum, et fíliis Israël dices: Hoc óleum unctiónis sanctum erit mihi in generatiónes vestras."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ex 30:25, 31</em></span><br>\nHarás el óleo de la unción, y dirás a los hijos de Israel: Este óleo de la unción me será santo por vuestras generaciones.<br>\n<span class=\"rubric\"><em>Sal. 88:2</em></span><br>\nCantaré eternamente las misericordias del Señor: anunciaré con mi boca tu verdad por generación y generación. Harás la unción.<br>\nHarás el óleo de la unción, y dirás a los hijos de Israel: Este óleo de la unción me será santo por vuestras generaciones."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nDómine, Deus, qui in regenerándis plébibus tuis ministério úteris sacerdótum; tríbue nobis perseverántem in tua voluntáte famulátum; ut dono grátiæ tuæ, in diébus nostris, et méritis et número sacrátus tibi pópulus augeátur.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSeñor, Dios, que en la regeneración de tus pueblos te sirves del ministerio de los sacerdotes; concédenos perseverar en el servicio de tu voluntad, para que, por don de tu gracia, crezca en nuestros días el pueblo a ti consagrado, tanto en méritos como en número.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Léctio Epístolæ beáti Jacóbi Apóstoli.<br>\n<span class=\"rubric\"><em>Jc 5:13-16</em></span><br>\nFratres: Tristátur áliquis vestrum? Oret. Æquo ánimo est? Psallat. Infirmátur quis in vobis? Indúcat presbýteros ecclésiæ, et orent super eum, ungéntes eum óleo in nómine Dómini; et orátio fídei salvábit infírmum, et alleviábit eum Dóminus; et si in peccátis sit, remitténtur ei. Confitémini ergo altérutrum peccáta vestra, et oráte pro ínvicem ut salvémini; multum enim valet deprecátio justi assídua.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la Carta del Apóstol Santiago<br>\n<span class=\"rubric\"><em>Sant 5:13-16</em></span><br>\nHermanos: ¿Está triste alguno de vosotros? Ore. ¿Está alegre? Cante salmos. ¿Está enfermo alguno entre vosotros? Llame a los presbíteros de la Iglesia, y oren sobre él, ungiéndole con óleo en el nombre del Señor; y la oración de la fe salvará al enfermo, y el Señor le aliviará; y si hubiere cometido pecados, le serán perdonados. Confesaos, pues, mutuamente vuestros pecados, y orad unos por otros para que seáis salvos; porque mucho vale la súplica asidua del justo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 27:7-8</em></span><br>\nIn Deo sperávit cor meum, et adjútus sum. Et reflóruit caro mea: et ex voluntáte mea confitébor ei.<br>\n<span class=\"marker\"><em>℣.</em></span> Dóminus fortitúdo plebis suæ: et protéctor salvatiónum Christi sui est."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 27:7-8</em></span><br>\nEn Dios esperó mi corazón, y fui socorrido. Y floreció mi carne: y con mi voluntad le alabaré.<br>\n<span class=\"marker\"><em>℣.</em></span> El Señor es la fortaleza de su pueblo: y el protector de las salvaciones de su Cristo."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Sequéntia <span class=\"rubric-symbol\">+</span> sancti Evangélii secúndum Marcum.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Marc 6:7-13</em></span><br>\nIn illo témpore: Vocávit Jesus duódecim, et coepit eos míttere binos, et dabat illis potestátem spirítuum immundórum. Et præcépit eis, ne quid tóllerent in via, nisi virgam tantum; non peram, non panem, neque in zona æs, sed calceátos sandáliis, et ne indueréntur duábus túnicis. Et dicébat eis: «&nbsp;Quocúmque introiéritis in domum, illic manéte, donec exeátis inde; et quicúmque non recéperint vos, nec audíerint vos, exeúntes inde, excútite púlverem de pédibus vestris, in testimónium illis&nbsp;». Et exeúntes prædicábant ut pæniténtiam ágerent; et dæmónia multa ejiciébant, et ungébant óleo multos ægros, et sanábant.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span></em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Marcos<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mc 6:7-13</em></span><br>\nEn aquel tiempo: Llamó Jesús a los doce, y comenzó a enviarlos de dos en dos, y les daba potestad sobre los espíritus inmundos. Y les mandó que no llevasen nada para el camino, sino solo un bastón; ni alforja, ni pan, ni dinero en el cinto, sino calzados con sandalias, y que no se vistiesen con dos túnicas. Y les decía: «Dondequiera que entrareis en una casa, quedaos allí hasta que salgáis de aquel lugar; y cuantos no os recibieren ni os escucharen, al salir de allí, sacudid el polvo de vuestros pies en testimonio contra ellos». Y saliendo, predicaban que se hiciese penitencia; y expulsaban muchos demonios, y ungían con óleo a muchos enfermos, y los sanaban.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span></em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:7</em></span><br>\nDilexísti justítiam, et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo lætítiæ."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 44:7</em></span><br>\nAmaste la justicia, y aborreciste la iniquidad: por eso te ungió Dios, tu Dios, con óleo de alegría."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Hujus sacrifícii poténtia, Dómine, quǽsumus, et vetustátem nostram cleménter abstérgat, et novitátem nobis áugeat et salútem.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, que la eficacia de este sacrificio borre clementemente nuestra vejez, y nos aumente la novedad y la salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -121,11 +157,15 @@
       "kind": "preface",
       "latin": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>special</em></span><br>\nVere dignum et iustum est, aequum et salutáre, cleméntiam tuam supplíciter obsecráre, ut spirituális lavácri baptísmo renovándis creatúram chrísmatis in sacraméntum perféctae salútis vitaéque confírmes&nbsp;; ut sanctificatióne unctiónis infúsa, corruptióne primae nativitátis absórpta, sanctum uniuscuiúsque templum acceptábilis vitae innocéntiae odóre redoléscat&nbsp;; ut secúndum constitutiónis tuae sacraméntum, régio et sacerdotáli propheticóque honóre perfúsi, vestiménto incorrúpti múneris induántur: per Christum Dóminum nostrum. Per quem maiestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Caeli, caelorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti iúbeas, deprecámur, súpplici confessióne dicéntes:"
+        "html": "<span class=\"rubric\"><em>de Missa Chrismatis</em></span><br>\nVere dignum et iustum est, aequum et salutáre, cleméntiam tuam supplíciter obsecráre, ut spirituális lavácri baptísmo renovándis creatúram chrísmatis in sacraméntum perféctae salútis vitaéque confírmes&nbsp;; ut sanctificatióne unctiónis infúsa, corruptióne primae nativitátis absórpta, sanctum uniuscuiúsque templum acceptábilis vitae innocéntiae odóre redoléscat&nbsp;; ut secúndum constitutiónis tuae sacraméntum, régio et sacerdotáli propheticóque honóre perfúsi, vestiménto incorrúpti múneris induántur: per Christum Dóminum nostrum. Per quem maiestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Caeli, caelorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti iúbeas, deprecámur, súpplici confessióne dicéntes:"
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>special</em></span><br>\nVere dignum et justum est, aequum et salutáre, cleméntiam tuam supplíciter obsecráre, ut spirituális lavácri baptísmo renovándis creatúram chrísmatis in sacraméntum perféctae salútis vitaéque confírmes&nbsp;; ut sanctificatióne unctiónis infúsa, corruptióne primae nativitátis absórpta, sanctum uniuscujúsque templum acceptábilis vitae innocéntiae odóre redoléscat&nbsp;; ut secúndum constitutiónis tuae sacraméntum, régio et sacerdotáli propheticóque honóre perfúsi, vestiménto incorrúpti múneris induántur: per Christum Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Caeli, caelorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti júbeas, deprecámur, súpplici confessióne dicéntes:"
+        "html": "<span class=\"rubric\"><em>de Missa Chrismatis</em></span><br>\nVere dignum et justum est, aequum et salutáre, cleméntiam tuam supplíciter obsecráre, ut spirituális lavácri baptísmo renovándis creatúram chrísmatis in sacraméntum perféctae salútis vitaéque confírmes&nbsp;; ut sanctificatióne unctiónis infúsa, corruptióne primae nativitátis absórpta, sanctum uniuscujúsque templum acceptábilis vitae innocéntiae odóre redoléscat&nbsp;; ut secúndum constitutiónis tuae sacraméntum, régio et sacerdotáli propheticóque honóre perfúsi, vestiménto incorrúpti múneris induántur: per Christum Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Caeli, caelorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti júbeas, deprecámur, súpplici confessióne dicéntes:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santo Crisma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable suplicar humildemente a tu clemencia, que confirmes en sacramento de perfecta salvación y de vida la criatura del crisma para los que han de ser renovados por el bautismo del lavacro espiritual; para que, infundida la santificación de la unción y absorbida la corrupción del primer nacimiento, el templo santo de cada uno exhale el perfume de una vida inocente y agradable; para que, revestidos del honor regio, sacerdotal y profético según el sacramento de tu institución, se vistan con la vestidura del don incorruptible: por Cristo nuestro Señor. Por quien alaban tu majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Marc. 6:12-13</em></span><br>\nPrædicábant Apóstoli ut pæniténtiam ágerent, et ungébant óleo multos ægros, et sanábant."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mc 6:12-13</em></span><br>\nPredicaban los Apóstoles que se hiciese penitencia, y ungían con óleo a muchos enfermos, y los sanaban."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nPræsta, quǽsumus, Dómine: ut, sicut de prætéritis ad nova transímus; ita, vetustáte depósita, sanctificátis méntibus innovémur.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nConcédenos, te rogamos, Señor, que, así como pasamos de lo antiguo a lo nuevo, depuesta la vejez, nos renovemos con mentes santificadas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

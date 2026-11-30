@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Philippi Neri Confessoris",
-  "rank": "III. classis",
-  "note": "Commemoratio ad Laudes tantum: S. Eleutherii Papæ et Martyris",
+  "rank": "",
+  "note": "III. classis Commemoratio ad Laudes tantum: S. Eleutherii Papæ et Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Rom 5:5</em></span><br>\nThe charity of God is poured forth in our hearts, by His Spirit dwelling within us.<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBless the Lord, O my soul; and, all my being, bless His holy name.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe charity of God is poured forth in our hearts, by His Spirit dwelling within us."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Rom 5:5</em></span><br>\nEl amor de Dios ha sido derramado en nuestros corazones por su Espíritu que habita dentro de nosotros .<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBendice, alma mía, al Señor; y todo mi ser bendiga su santo nombre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl amor de Dios ha sido derramado en nuestros corazones por su Espíritu que habita dentro de nosotros ."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who raised blessed Philip, Your Confessor, to the glory of Your Saints, graciously grant that we who rejoice in his feast may profit by the example of his virtues.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Eleutherius, Pope and Martyr</em></span><br>\nLook forgivingly on thy flock, Eternal Shepherd, and keep it in thy constant protection, by the intercession of blessed Eleutherius thy Martyr and Sovereign Pontiff, whom thou didst constitute Shepherd of the whole Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, que elevaste a la gloria de tus santos a tu bienaventurado confesor Felipe; haz propicio que nos aprovechemos del ejemplo de las virtudes de aquél cuya solemnidad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Eleuterio, Papa y Mártir</em></span><br>\nMira con benevolencia, ¡oh Pastor eterno!, a tu grey, y por la intercesión de tu bienaventurado mártir y sumo pontifice Eleuterio, a quien has constituido pastor de toda la Iglesia, guárdala por siempre bajo tu protección.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 7:7-14</em></span><br>\nI prayed, and prudence was given me; I pleaded, and the spirit of Wisdom came to me. I preferred her to scepter and throne, and deemed riches nothing in comparison with her. Nor did I liken any priceless gem to her; because all gold, in view of her, is a little sand, and before her, silver is to be accounted mire. Beyond health and comeliness I loved her, and I chose to have her rather than the light, because the splendor of her never yields to sleep. Yet all good things together came to me in her company, and countless riches at her hands; and I rejoiced in them all, because Wisdom is their leader, though I had not known that she is the mother of these. Simply I learned about her, and ungrudgingly do I share - her riches I do not hide away; for to men she is an unfailing treasure; those who gain this treasure win the friendship of God; to Whom the gifts they have from discipline commend them.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sab 7:7-14</em></span><br>\nHe rogado y se me ha dado la inteligencia; he invocado y me ha venido el espíritu de sabiduría. La he preferido a los cetros y a los tronos, y a su lado, en nada he tenido la riqueza. No la he comparado a las piedras preciosas, porque todo el oro a su lado es un poco de arena, y la plata ante ella será estimada como lodo. La he amado más que la salud y la hermosura, y la he preferido a la luz, porque jamás se extingue su resplandor. Todos los biens me han venido con ella, y riquezas incalculables por sus manos. He hallado gozo en todos estos biens, porque es la sabiduría quien las trae, pero yo ignoraba fuese ella su madre. Lo que sin dolo he aprendido, lo reparto sin pesar y no quiero ocultar sus riquezas; porque es para los hombres tesoro inagotable; los que la adquieren, se atraen la amistad de Dios, ante el cual los recomiendan los beneficios de sus lecciones.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 33:12; 32:6</em></span><br>\nCome, children, hear me; I will teach you the fear of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Look to Him that you may be radiant with joy, and your faces may not blush with shame. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Lam 1:13</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> From above He has sent a fire into my bones, and has instructed me. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 33:12; 32:6</em></span><br>\nVenid, hijos, oídme; os enseñare el temor de Dios.<br>\n<span class=\"marker\"><em>℣.</em></span> Acercaos a él y resplandeceréis y vuestra cara no tendrá por qué sonrojarse. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Lam 1:13</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Desde lo alto envió a mis huesos un fuego que los devora. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 12:35-40</em></span><br>\nAt that time, Jesus said to His disciples, Let your loins be girt about and your lamps burning, and you yourselves like men waiting for their master’s return from the wedding; so that when he comes and knocks, they may straight-way open to him. Blessed are those servants whom the master, on his return, shall find watching. Amen I say to you, he will gird himself, and will make them recline at table, and will come and serve them. And if he comes in the second watch, and if in the third, and finds them so, blessed are those servants! But of this be assured, that if the householder had known at what hour the thief was coming, he would certainly have watched, and not have let his house be broken into. You also must be ready, because at an hour that you do not expect, the Son of Man is coming.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 12:35-40</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discpulos: Tened ceñidos vuestros lomos y encendidas vuestras lámparas. Sed como los hombres que aguardan a su amo, a su regreso de las bodas, para abrirle prontamente cuando llegue y llame a la puerta. Dichosos los siervos a quienes el amo, a su llegada, encuentre velando&nbsp;; en verdad os digo que se ceñirá, y los hará sentar a la mena, y, pasando del uno al otro, les servirá. Que viene en la segunda vigilia, o que viene en la tercera y halla así las cosas, dichosos los siervos aquéllos. Sabed que si el padre de familia hubiera sabido a qué hora iba a venir el ladrón, no hubiera dejado que le socavasen su casa. Así, vosotros estad siempre prevenidos, porque a la hora que no pensáis vendrá el Hijo del hombre.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 118:32</em></span><br>\nI will run the way of Your commands when You enlarge my heart."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 118:32</em></span><br>\nHe corrido por el camino de tus mandatos, pero tú eras quien ensanchaba mi corazón, ."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Look favorably, we beseech You, O Lord, upon the sacrificial gifts here before You; and grant that the Holy Spirit may enkindle within us that fire with which He miraculously filled the heart of blessed Philip.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<span class=\"rubric\"><em>Commemoration St. Eleutherius, Pope and Martyr</em></span><br>\nBy the offered gifts we beseech thee, O Lord, that thou kindly enlighten thy Church, so that thy flock may everywhere progress and prosper, and thy shepherds, under thy guidance may be pleasing to thy name.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te suplicamos, Señor, atiendas benigno al presente sacrificio, y haz que nos inflame el Espíritu Santo con aquel mismo fuego con que penetró maravillosamente el corazón de san Felipe.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Eleuterio, Papa y Mártir</em></span><br>\nEn mérito de los dones ofrecidos, ilumina, Señor, benignamente a tu Iglesia; a fin de que en todas partes progrese la marcha de tu grey; y los pastores, gobernados por ti, se hagan gratos a tus ojos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 83:3</em></span><br>\nMy heart and my flesh cry out for the living God."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 83:3</em></span><br>\nMi corazón y mi carne aclamen, llenos de gozo, al Dios vivo, ."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nNourished by Your heavenly food, O Lord, we beseech You that, through the merits and example of blessed Philip, Your Confessor, we may always have a taste for things that give us true life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Eleutherius, Pope and Martyr</em></span><br>\nBeing appeased, O Lord, guide thy Church, which has been nourished by holy refreshment, that under thy direction and powerful rule it may receive increase of liberty and may continue in religious integrity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAlimentados, Señor, con los manjares celestiales, te pedimos, que por los méritos y la imitación de tu santo confesor Felipe, apetezcamos siempre aquello por lo cual verdaderamente vivimos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Eleuterio, Papa y Mártir</em></span><br>\nTe suplicamos, Señor, guíes con bondad a tu Iglesia, alimentada con los santos manjares, a fin de que, conducida bajo tu poderosa dirección, vea crecer su libertad y permanezca en la integridad de la fe.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

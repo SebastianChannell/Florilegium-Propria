@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Antonii Mariæ Zaccaria Confessoris",
-  "rank": "Duplex",
-  "note": "Commemoratio: Septima die infra Octavam Ss. Apostolorum Petri et Pauli",
+  "rank": "",
+  "note": "Duplex Commemoratio: Septima die infra Octavam Ss. Apostolorum Petri et Pauli",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>1 Cor. 2:4</em></span><br>\nMy speech and my preaching were not in the persuasive words of human wisdom, but in the demonstration of the Spirit and of the power.<br>\n<span class=\"rubric\"><em>Ps 110:1</em></span><br>\nI will give thanks to You, O Lord, with all my heart; in the company and assembly of the just.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nMy speech and my preaching were not in the persuasive words of human wisdom, but in the demonstration of the Spirit and of the power."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>1 Cor 2:4.</em></span><br>\nMi palabra y mi mensaje no fueron con discursos persuasivos de la ciencia, sino con demostración de espíritu y de fortaleza.<br>\n<span class=\"rubric\"><em>Salm. 110:1</em></span><br>\nAlabaré al Señor de todo mi corazón en la reunión y asamblea de los justos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nMi palabra y mi mensaje no fueron con discursos persuasivos de la ciencia, sino con demostración de espíritu y de fortaleza."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant us, O Lord God, to learn in the spirit of Paul the Apostle that excelling knowledge of Jesus Christ, by which St. Anthony Mary, himself wondrously learned, gathered together in Your Church new families of clerics and virgins.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Seventh Day Within the Octave of the Apostles Sts. Peter and Paul</em></span><br>\nO God, Who made this day holy by the martyrdom of Your Apostles Peter and Paul, grant Your Church to follow in all things the teaching of those from whom she first received the faith.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nHaz, Señor y Dios nuestro, que aprendamos la altísima ciencia, que es el conocimiento de Jesucristo, según el espíritu del apóstol san Pablo, con la cual san Antonio María, enseñado maravillosamente, reunió en tu Iglesia nuevas familias de clérigos y de vírgenes.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Septima die infra Octavam Ss. Petri et Pauli</em></span><br>\nOh Dios, que consagraste este día con el martirio de tus Apóstoles Pedro y Pablo: concede a tu Iglesia que siga en todo las enseñanzas de aquellos, por quienes fue iniciada en la religión.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>1 Tim. 4:8-16</em></span><br>\nDearly beloved: Godliness is profitable in all respects, since it has the promise of the present life as well as of that which is to come. This saying is true and worthy of entire acceptance; for we work and are reviled for this reason, that we hope in the living God, Who is the Saviour of all men, especially of believers. Command and teach these things. Let no man despise your youth, but be an example to the faithful in speech, in conduct, in charity, in faith, in chastity. Until I come, be diligent in reading, in exhortation and in teaching. Do not neglect the grace that is in you, granted to you by reason of prophecy with the laying on of hands of the presbyterate. Meditate on these things, give yourself entirely to them, that your progress may be manifest to all. Take heed to yourself and to your teaching, be earnest in them. For in so doing you will save both yourself and those who hear you.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "<span class=\"rubric\"><em>1. Tim 4:8-16</em></span><br>\nLectura de la primera carta del Apóstol San Pablo a Timoteo<br>\nCarísimo: La piedad para todo es útil, porque tiene promesas para la vida presente y futura. Es palabra segura y digna de todo crédito, porque si nos fatigan1os y luchamos, es porque esperamos en el Dios vivo, que es e1 Salvador de todos y sobre todo de los creyentes. Esto has de mandar y enseñar. Nadie menosprecie tu juventud: sé más bien modelo para los creyentes por la palabra, el trato, la caridad, la fe, la castidad. Aplícate en tanto que llego, a la lectura, a la exhortación, a la enseñanza. No malogres la gracia que hay en ti y que se te ha conferido de modo profético por la imposición de las manos del colegio presbiterial. Medita estas cosas, date a ellas para que todos vean tus progresos. Vela sobre ti mismo y sobre tu enseñanza, sé constante en ello. Haciéndolo así, te salvarás a ti mismo y a los que te escuchan.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Phil 1:8-11</em></span><br>\nGod is my witness how I long after you all in the heart of Christ Jesus. And this I pray, that your charity may more and more abound in knowledge and all discernment.<br>\n<span class=\"marker\"><em>℣.</em></span> That you may approve the better things, that you may be upright and without offense to the day of Christ. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Phil 1:11</em></span><br>\nFilled with the fruit of justice, through Jesus Christ, to the glory and praise of God. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Fil. 1:8-9</em></span><br>\nDios me es testigo de cómo os amo a todos en las entrañas de Jesucristo. Y lo que pido es que vuestra caridad crezca más y más en penetración y clarividencia.<br>\n<span class=\"rubric\"><em>Fil. 1:10</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Para que sepáis distinguir cuál es lo mejor, y seáis puros y sin pecado hasta el día de Cristo. Aleluya, Aleluya.<br>\n<span class=\"rubric\"><em>Fil. 1:11.</em></span><br>\nColmados de frutos de justicia por Jesucristo, para gloria y loor de Dios. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Mark<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Mark 10:15-21</em></span><br>\nAt that time, Jesus said to His disciples, Whoever does not accept the kingdom of God as a little child will not enter into it. And He put His arms about the children, and laying His hands upon them, He began to bless them. And as He was going forth on His journey, a certain man running up fell upon his knees before Him, and asked Him, Good Master, what shall I do to gain eternal life? But Jesus said to him, Why do you call Me good? No one is good but only God. You know the commandments: You shall not commit adultery. You shall not kill. You shall not steal. You shall not bear false witness. You shall not defraud. Honor your father and mother. And he answered and said, Master, all these I have kept ever since I was a child. And Jesus, looking upon him, loved him, and said to him, One thing is lacking to you; go, sell whatever you have, and give to the poor, and you shall have treasure in heaven; and come, follow Me.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del <span class=\"rubric-symbol\">+</span> Santo evangelio según San Marcos.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Marc 10:15-21</em></span><br>\nEn aquel tiempo, dijo Jesus sus discípulos: Quien no recibe el reino de Dios con la sencillez de un niño no entrará en él. Y tomando en sus brazos a los niños, les imponía las manos y los bendecía. Y cuando salía para proseguir su camino, vino uno corriendo y arrodillándose a sus pies, le preguntó: Maestro bueno, ¿qué debo hacer para conseguir la herencia de la vida eterna? Respondióle Jesús: ¿Por qué me llamas bueno? Nadie es bueno sino sólo Dios. Ya sabes los mandamientos: No cometas adulterio, no mates, no hurtes, no digas falso testimonio, no hagas mal a nadie, honra a tu padre y a tu madre. Replicó él: Maestro, todo esto lo he observado desde mi juventud. Entonces, Jesús, mirándole fijamente, le amó, y le dijo: Una cosa te falta aún: anda, vende cuanto tienes y dalo a los pobres y tendrás un tesoro en el cielo; ven luego y sígueme.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 137:1-2</em></span><br>\nIn the presence of the angels I will sing Your praise; I will worship at Your holy temple and give thanks to Your name."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm. 173:1-2</em></span><br>\nEn presencia de los ángeles te cantare; me prosternare, Señor, cara a tu santo templo y tributaré alabanzas a tu nombre."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May we bring to the table of the heavenly banquet, O Lord, that purity of mind and body with which St. Anthony Mary was so wondrously imbued and in which he excelled when he offered these sacrificial gifts.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Seventh Day Within the Octave of the Apostles Sts. Peter and Paul</em></span><br>\nHóstias, Dómine, quas nómini tuo sacrándas offérimus, apostolica prosequátur orátio: per quam nos expiári tríbuas et deféndi.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, Señor, que traigamos a la mesa del celestial convite aquella pureza de alma y de cuerpo con que san Antonio Maria resplandecía maravillosamente adornado al ofrecer esta hostia sacratísima.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Septima die infra Octavam Ss. Petri et Pauli</em></span><br>\nQue la oración apostólica acompañe, Señor, las hostias que te ofrecemos para consagrar a tu nombre; para que por ella nos concedas ser expiados y defendidos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em> of Apostles</em></span><br>\nIt is truly meet and just, right and for our salvation, to entreat Thee humbly, O Lord, that Thou wouldst not desert Thy flock, O everlasting Shepherd, but, through Thy blessed Apostles, wouldst keep it under Thy constant protection; that it may be governed by those same rulers, whom as vicars of Thy work, Thou didst set over it to be its pastors. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em> de Apóstoles</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable: Rogaros, Señor, que no desamparéis, Pastor eterno, a vuestra grey, sino que por la intercesión de vuestros Santos Apóstoles, la guardéis con protección continua: Para que sea gobernada por los mismos a quienes como vicarios vuestros constituisteis sus Pastores. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Phil 3:17</em></span><br>\nBrethren, be imitators of me, and mark those who walk after the pattern you have in us."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Fil. 3:17</em></span><br>\nSed imitadores míos, hermanos, y poned los ojos en los que viven conforme al dechado que os ofrecemos."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the heavenly banquet at which we have been fed, O Lord Jesus Christ, set our hearts aflame with that fire of love with which St. Anthony Mary bore the banner of the saving Victim to victory against the enemies of Your Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Seventh Day Within the Octave of the Apostles Sts. Peter and Paul</em></span><br>\nO Lord, by the intercession of Your Apostles, defend from all harm those whom You have filled with heavenly food.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, Señor Jesús, que el celestial manjar con que nos has alimentado inflame nuestros corazones con aquel fuego de caridad con el cual levantó victoriosamente san Antonio María el estandarte de la eucaristía contra los enemigos de tu Iglesia.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Septima die infra Octavam Ss. Petri et Pauli</em></span><br>\nDefiende, oh Señor, contra toda adversidad, por la intercesión de tus Apóstoles, a los que acabas de alimentar con el manjar celestial.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

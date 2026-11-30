@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Dominica XXI Post Pentecosten IV. Octobris",
-  "rank": "II. classis",
-  "note": "Commemoratio: S. Lucæ Evangelistæ",
+  "rank": "",
+  "note": "II. classis Commemoratio: S. Lucæ Evangelistæ",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Esth 13:9-11</em></span><br>\nIn Your will are all things, O Lord, and there is none that can resist Your will; for You have made all things, heaven and earth, and all things that are under the cope of heaven. You are Lord of all.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIn Your will are all things, O Lord, and there is none that can resist Your will; for You have made all things, heaven and earth, and all things that are under the cope of heaven. You are Lord of all."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Est 13:9-11</em></span><br>\nTodo está en tus manos, Señor, y no hay quien pueda resistir a tu poder; tú lo has creado todo, el cielo y la tierra y cuanto en ellos se contiene. Tú eres Señor de todo.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nDichosos los limpios de corazón; los que andan por el camino de la ley de Dios.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nTodo está en tus manos, Señor, y no hay quien pueda resistir a tu poder; tú lo has creado todo, el cielo y la tierra y cuanto en ellos se contiene. Tú eres Señor de todo."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGuard Your household, we beseech You, O Lord, with unceasing care, that under Your protection it may be free from all harm and serve You by good deeds.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Luke the Evangelist</em></span><br>\nO Lord, we beseech You, that Luke, Your holy Evangelist, who for the honor of Your name bore continually in his body the suffering of the cross, may intercede in our behalf.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que guardes con perpetua clemencia a tu familia, a fin de que, con tu protección, se vea libre de todo mal, y te sirva santamente.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Lucas, Evangelista</em></span><br>\nTe rogamos, Señor, que abogue por nosotros tu santo Evangelista Lucas, el cual llevó siempre en su cuerpo la mortificación de la Cruz por la gloria de tu nombre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Ephesians<br>\n<span class=\"rubric\"><em>Eph 6:10-17</em></span><br>\nBrethren: Be strengthened in the Lord and in the might of His power. Put on the armor of God, that you may be able to stand against the wiles of the devil. For our wrestling is not against flesh and blood, but against the Principalities and the Powers, against the world rulers of this darkness, against the spiritual forces of wickedness on high. Therefore, take up the armor of God, that you may be able to resist in the evil day, and stand in all things perfect. Stand, therefore, having girded your loins with truth, and having put on the breast-plate of justice, and having your feet shod with the readiness of the Gospel of peace, in all things taking up the shield of faith, with which you may be able to quench all the fiery darts of the most wicked one. And take unto you the helmet of salvation and the sword of the spirit, that is, the word of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol san Pablo a los Efesios<br>\n<span class=\"rubric\"><em>Ef 6:10-17</em></span><br>\nHermanos: Buscad vuestra fuerza en el Señor y en su invencible poder. Poneos las armas de Dios, para poder afrontar las asechanzas del diablo, porque nuestra lucha no es contra hombres de carne y hueso sino contra los principados, contra las potestades, contra los dominadores de este mundo de tinieblas, contra los espíritus malignos del aire. Por eso, tomad las armas de Dios para poder resistir en el día malo y manteneros firmes después de haber superado todas las pruebas. Estad firmes; ceñid la cintura con la verdad, y revestid la coraza de la justicia; calzad los pies con la prontitud para el evangelio de la paz. Embrazad el escudo de la fe, donde se apagarán las flechas incendiarias del maligno. Poneos el casco de la salvación y empuñad la espada del Espíritu que es la palabra de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 89:1-2</em></span><br>\nO Lord, You have been our refuge through all generations.<br>\n<span class=\"marker\"><em>℣.</em></span> Before the mountains were begotten and the earth and the world were brought forth, from everlasting to everlasting You are God.<br>\nAlleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 113:1</em></span><br>\nWhen Israel went out of Egypt, the house of Jacob from a barbarous people. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 89:1-2</em></span><br>\nSeñor, tú has sido nuestro baluarte, de generación en generación.<br>\n<span class=\"marker\"><em>℣.</em></span> Antes de engendrarse los montes, antes de nacer el orbe de la tierra, de eternidad a eternidad tú existes, oh Dios.<br>\nAleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 113:1</em></span><br>\nCuando Israel salió de Egipto, los hijos de Jacob de un pueblo extranjero. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 18:23-35</em></span><br>\nAt that time, Jesus spoke to His disciples this parable: The kingdom of heaven is likened to a king who desired to settle accounts with his servants. And when he had begun the settlement, one was brought to him who owed him ten thousand talents. And as he had no means of paying, his master ordered him to be sold, with his wife and children and all that he had, and payment to be made. But the servant fell down and besought him, saying, ‘Have patience with me and I will pay you all!’ And moved with compassion, the master of that servant released him, and forgave him the debt. But as that servant went out, he met one of his fellow-servants who owed him a hundred denarii and he laid hold of him, and throttled him, saying, ‘Pay what you owe.’ His fellow-servant therefore fell down and began to entreat him, saying, ‘Have patience with me and I will pay you all.’ But he would not; but went away and cast him into prison until he should pay what was due. His fellow-servants therefore, seeing what had happened, were very much saddened, and they went and informed their master of what had taken place. Then his master called him, and said to him, ‘Wicked servant! I forgave you all the debt, because you entreated me. Should not you also have had pity on your fellow-servant, even as I had pity on you?’ And his master, being angry, handed him over to the torturers until he should pay all that was due to him. So also My heavenly Father will do to you, if you do not each forgive your brothers from your hearts.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 18:23-35</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos esta parábola: Se parece el reino de los cielos a un rey que quiso ajustar las cuentas con sus criados. Al empezar a ajustarlas, le presentaron uno que debía diez mil talentos. Como no tenía con qué pagar, el señor mandó que lo vendieran a él con su mujer y sus hijos y todas sus posesiones, y que pagara así. El criado, arrojándose a sus pies, le suplicaba diciendo: “Ten paciencia conmigo y te lo pagaré todo”. Se compadeció el señor de aquel criado y lo dejó marchar, perdonándole la deuda. Pero al salir, el criado aquel encontró a uno de sus compañeros que le debía cien denarios y, agarrándolo, lo estrangulaba diciendo: “Págame lo que me debes”. El compañero, arrojándose a sus pies, le rogaba diciendo: “Ten paciencia conmigo y te lo pagaré”. Pero él se negó y fue y lo metió en la cárcel hasta que pagara lo que debía. Sus compañeros, al ver lo ocurrido, quedaron consternados y fueron a contarle a su señor todo lo sucedido. Entonces el señor lo llamó y le dijo: “¡Siervo malvado! Toda aquella deuda te la perdoné porque me lo rogaste. ¿No debías tú también tener compasión de tu compañero, como yo tuve compasión de ti?”. Y el señor, indignado, lo entregó a los verdugos hasta que pagara toda la deuda. Lo mismo hará con vosotros mi Padre celestial, si cada cual no perdona de corazón a su hermano».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Job 1.1</em></span><br>\nThere was a man in the land of Hus, whose name was Job, simple, and upright, and fearing God, whom Satan besought that he might tempt: and power was given him from the Lord over his possessions and his flesh; and he destroyed all his substance and his children, and wounded his flesh also with a grievous ulcer."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Job 1:1</em></span><br>\nHabía en el País de Hus, en Idumea, un hombre llamado Job, hombre sencillo, recto y temeroso de Dios, al cual pidió Satanás para tentarle, y Dios le dio poder de dañarlo en sus bienes y en su carne. Perdió Job todos sus bienes y sus hijos, viendo sus carnes llagadas de graves úlceras."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Graciously accept these sacrificial gifts, O Lord, with which You have willed us to find favor with You, and, by Your mighty love, restore salvation to us.<br>\n<span class=\"rubric\"><em>Commemoration St. Luke the Evangelist</em></span><br>\nBy Your heavenly gifts, grant us, O Lord, we pray, to serve You with a free mind, so that the offerings we present, may, by the intercession of blessed Luke, Your Evangelist, lead us to heavenly glory.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, propicio nuestras ofrendas, con las cuales quisiste ser aplacado, y concédenos la salvación por tu poderosa misericordia.<br>\n<span class=\"rubric\"><em>Conmemoración S. Lucas, Evangelista</em></span><br>\nTe rogamos, Señor, nos concedas que por los dones celestiales podamos servirte con libertad de espíritu, para que las ofrendas presentadas, por la intercesión de tu santo evangelista Lucas, nos sirvan de medicina y nos alcancen la gloria.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 118:81; 118:84; 118:86</em></span><br>\nMy soul pines for Your salvation; I hope in Your word. When will You do judgment on my persecutors? The wicked persecuted me wrongfully; help me, O Lord my God!"
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 118:81; 118:84; 118:86</em></span><br>\nMi alma ha esperado en ti, Salvador mío, y en tu palabra. ¿Cuándo harás justicia contra mis perseguidores? Los malvados me persiguen; ayúdame, Señor y Dios mío."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe who have eaten the food of eternal life beseech You, O Lord, that what we take by mouth, we may strive after with pure minds.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Luke the Evangelist</em></span><br>\nGrant, we beseech You, almighty God, that what we have received from Your holy altar may, by the prayers of Your blessed Evangelist, Luke, make our souls holy and thus keep us safe.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nDespués de recibir, Señor, el sustento que da la inmortalidad, te rogamos que lo que hemos tomado lo sigamos con pureza de corazón.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Lucas, Evangelista</em></span><br>\nTe rogamos, oh Dios omnipotente, nos concedas que lo que hemos recibido en tu santo altar, por los ruegos del evangelista san Lucas, santifique nuestras almas, y sea, a la vez, nuestra defensa.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

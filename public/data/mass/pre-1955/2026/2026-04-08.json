@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Die IV infra octavam Paschæ",
-  "rank": "Semiduplex",
-  "note": "",
+  "rank": "",
+  "note": "Semiduplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Matt 25:34</em></span><br>\nCome, ye blessed of my Father, possess you the kingdom alleluia, prepared for you from the foundation of the world, allelúja, allelúja, allelúja.<br>\n<span class=\"rubric\"><em>Ps 95:1</em></span><br>\nSing ye to the Lord a new canticle: sing to the Lord, all the earth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nCome, ye blessed of my Father, possess you the kingdom alleluia, prepared for you from the foundation of the world, allelúja, allelúja, allelúja."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Matt 25:34</em></span><br>\nVenid, benditos de mi Padre, tomad posesión del reino, aleluya, que os está preparado desde el principio del mundo, aleluya, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 95:1</em></span><br>\nCantad al Señor un cántico nuevo; cantad al Señor toda la tierra.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nVenid, benditos de mi Padre, tomad posesión del reino, aleluya, que os está preparado desde el principio del mundo, aleluya, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, Who gladden us with the annual solemnity of the Lord's Resurrection, mercifully grant that by celebrating these temporal feasts, we may become worthy to attain eternal joys.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, who thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO God, Who gladden us with the annual solemnity of the Lord's Resurrection, mercifully grant that by celebrating these temporal feasts, we may become worthy to attain eternal joys.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, whom thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, que nos alegras con la solemnidad anual de la resurrección del Señor; concédenos que, por las fiestas que en el tiempo celebramos, merezcamos llegar a los eternos goces.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Por el Papa</em></span><br>\nOh Dios, pastor y guía de todos los fieles, mira con bondad a tu siervo León, a quien quisiste poner al frente de tu Iglesia como pastor supremo; concédele, te rogamos, aprovechar con la palabra y el ejemplo a quienes gobierna, para que junto con el rebaño a él encomendado alcance la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 3:13-15; 3:17-19</em></span><br>\nIn that time, Peter opened his mouth and said: Men of Israel, and you who fear God, listen. The God of Abraham, and the God of Isaac, and the God of Jacob, the God of our fathers, hath glorified his Son Jesus, whom you indeed delivered up and denied before the face of Pilate, when he judged he should be released. But you denied the Holy One and the Just, and desired a murderer to be granted unto you. But the author of life you killed, whom God hath raised from the dead, of which we are witnesses. And now, brethren, I know that you did it through ignorance, as did also your rulers. But those things which God before had shewed by the mouth of all the prophets, that his Christ should suffer, he hath so fulfilled. Be penitent, therefore, and be converted, that your sins may be blotted out.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de los Hechos de los Apóstoles<br>\n<span class=\"rubric\"><em>Acts 3:13-15; 3:17-19</em></span><br>\nEn aquellos días: Tomó Pedro la palabra y dijo: Israelitas, y cuantos teméis a Dios, oíd. El Dios de Abraham, de Isaac y de Jacob, el Dios de nuestros padres, ha glorificado a su Hijo Jesús, a quien entregasteis y negasteis ante Pilato, quien juzgó debía ser libertado. Negasteis al santo y al justo, y pedisteis gracia para un homicida. Disteis la muerte al autor de la vida; pero Dios le ha resucitado de entre los muertos, de lo cual somos testigos. Y ahora, hermanos, bien sé que lo hicisteis por ignorancia, como también vuestros príncipes. Y Dios ha cumplido así lo vaticinado por boca de todos los profetas, en orden a la pasión de su Cristo. Arrepentíos, pues, y convertíos, para que se borren vuestros pecados.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 117:24; 117:16</em></span><br>\nThis is the day which the Lord hath made: let us be glad and rejoice therein.<br>\n<span class=\"marker\"><em>℣.</em></span> The right hand of the Lord hath wrought strength: the right hand of the Lord hath exalted me: Allelúja,allelúja.<br>\n<span class=\"rubric\"><em>Luke 24:34</em></span><br>\nThe Lord is risen indeed, and hath appeared to Simon.<br>\n<span class=\"marker\"><em>℣.</em></span> Surréxit Dóminus vere: et appáruit Petro.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nChristians! to the Paschal Victim offer your thankful praises.<br>\nThe Lamb the sheep redeemeth: Christ, who only is sinless, reconcileth sinners to the Father.<br>\nDeath and life contended in that conflict stupendous: the Prince of Life, who died, deathless reigneth.<br>\nSpeak, Mary, declaring what thou sawest wayfaring.<br>\n“The tomb of Christ who now liveth: and likewise the glory of the Risen.<br>\nBright Angels attesting, the shroud and napkin resting.<br>\nYea, Christ my hope is arisen: to Galilee He goeth before you.”<br>\nWe know that Christ is risen, henceforth ever living: Have mercy, Victor King, pardon giving. Amen. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 117:24; 117:16</em></span><br>\nEste es el día que ha hecho el Señor; alegrémonos y regocijémonos en él.<br>\n<span class=\"marker\"><em>℣.</em></span> La diestra del Señor ha obrado con fortaleza; la diestra del Señor me ha ensalzado.<br>\nAleluya, aleluya.<br>\n<span class=\"rubric\"><em>Luc 24:34</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Resucitó verdaderamente el Señor, y se apareció a Pedro.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nA la Víctima pascual entonen alabanzas los cristianos.<br>\nRedimió el Cordero a las ovejas; Cristo, inocente, reconcilió con su Padre a los pecadores.<br>\nLa muerte y la vida lucharon un duelo admirable; el Señor de la vida reina vivo después de muerto.<br>\nDinos, María, ¿qué has visto en el camino?<br>\nVi el sepulcro de Cristo vivo y la gloria del Resucitado.<br>\nVi ángeles como testigos, vi el sudario y los vestidos.<br>\n¡Resucitó Cristo, mi esperanza! Precederá a sus discípulos en Galilea.<br>\n¡Sabemos que Cristo ha resucitado verdaderamente de entre los muertos! Tú, ¡oh Rey triunfador!, apiádate de nosotros. Amén. Aleluya.<br>\n<span class=\"rubric\"><em>Sequentia dicitur usque ad Sabbatum in Albis inclusive.</em></span>"
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 21:1-14</em></span><br>\nIn that time, Jesus shewed himself again to the disciples at the sea of Tiberias. And he shewed himself after this manner. There were together Simon Peter, and Thomas, who is called Didymus, and Nathanael, who was of Cana of Galilee, and the sons of Zebedee, and two others of his disciples. Simon Peter saith to them: I go a fishing. They say to him: We also come with thee. And they went forth, and entered into the ship: and that night they caught nothing. But when the morning was come, Jesus stood on the shore: yet the disciples knew not that it was Jesus. Jesus therefore said to them: Children, have you any meat? They answered him: No. He saith to them: Cast the net on the right side of the ship, and you shall find. They cast therefore; and now they were not able to draw it, for the multitude of fishes. That disciple therefore whom Jesus loved, said to Peter: It is the Lord. Simon Peter, when he heard that it was the Lord, girt his coat about him, - for he was naked, - and cast himself into the sea. But the other disciples came in the ship, - for they were not far from the land, but as it were two hundred cubits, - dragging the net with fishes. As soon then as they came to land, they saw hot coals lying, and a fish laid thereon, and bread. Jesus saith to them: Bring hither of the fishes which you have now caught. Simon Peter went up, and drew the net to land, full of great fishes, one hundred and fifty-three. And although there were so many, the net was not broken. Jesus saith to them: Come, and dine. And none of them who were at meat, durst ask him: Who art thou? knowing that it was the Lord. And Jesus cometh and taketh bread, and giveth them, and fish in like manner. This is now the third time that Jesus was manifested to his disciples, after he was risen from the dead.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Joannes 21:1-14</em></span><br>\nEn aquel tiempo: Se apareció Jesús de nuevo a los discípulos a la orilla del mar de Tiberíades; y fue de esta manera: Hallábanse juntos Simón Pedro, y Tomás, llamado el Dídimo, y Natanael, el cual era de Caná de Galilea, y los hijos de Zebedeo, más otros dos de sus discípulos. Díceles Simón Pedro: Voy a pescar. Respóndenle ellos: Vamos también contigo. Fueron, pues, y entraron en la barca; y aquella noche nada cogieron. Venida la mañana, se apareció Jesús en la ribera; pero los discípulos no conocieron que fuese Él. Díjoles Jesús: Muchachos, ¿tenéis algo que comer? Respondiéronle: No. Díceles Él: Echad la red a la derecha de la barca, y encontraréis. Echáronla, pues, y ya no podían arrastrarla por los muchos peces que sacaba. Entonces el discípulo aquél que Jesús amaba, dijo a Pedro: ¡Es el Señor! Simón Pedro apenas oyó: Es el Señor, vistióse la túnica <span class=\"rubric\">pues estaba desnudo</span>, y lanzóse al mar. Los demás discípulos vinieron en la barca, tirando de la red llena de peces <span class=\"rubric\">pues no estaban lejos de tierra, sino como unos doscientos codos</span>. Al saltar a tierra vieron ascuas encendidas y un pez puesto encima, y pan. Díjoles Jesús: Dadme de los peces que acabáis de coger. Subió Simón Pedro y sacó a tierra la red llena de ciento cincuenta y tres peces grandes. Y siendo tantos, no se rasgó la red. Díceles Jesús: Venid, comed. Y ningún discípulo osaba preguntarle: ¿Quién eres tú?, sabiendo que era el Señor. Acercóse, pues, Jesús, tomó el pan, se lo dio y lo mismo hizo del pez. Esta fue la tercera vez que Jesús se apareció a sus discípulos, después que resucitó de entre los muertos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 77:23-25</em></span><br>\nAnd he had opened the doors of heaven,  and had given them the bread of heaven. Man ate the bread of angels: allelúja."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 77:23-25</em></span><br>\nAbrió el Señor las puertas del cielo e hizo llover maná sobre ellos para nutrirlos; dioles pan del cielo; el hombre comió pan de ángeles, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Amidst the joys of Easter, we offer unto thee, O Lord, the sacrifice wherewith thy Church is wonderfully fed and nourished.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nLook down favorably, O Lord, we beseech thee, upon the gifts we have offered: and let thy constant protection direct thy servant Leo, whom thou hast chosen to be the chief pastor of the Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, en las alegrías pascuales la víctima inmolada, con que maravillosamente se apacienta y nutre tu Iglesia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa</em></span><br>\nMira con favor, Señor, te rogamos, los dones que te hemos ofrecido, y dirige con tu constante protección a tu siervo León, a quien elegiste como pastor supremo de la Iglesia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Easter</em></span><br>\nIt is truly meet and just, right and for our salvation, at all times to praise Thee, O Lord, but more gloriously especially on this day when Christ our Pasch was sacrificed. For He is the Lamb Who hath taken away the sins of the world: Who by dying hath destroyed our death: and by rising again hath restored us to life. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Pascua</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable, Señor, que os aclamemos glorioso en todo tiempo, pero especialmente en este día, en que fue sacrificado Cristo, nuestra pascua. Porque Él es el verdadero Cordero que ha borrado los pecados del mundo. Él es quien, muriendo, ha destruido nuestra muerte; y resucitando, nos ha devuelto la vida. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Rom 6:9</em></span><br>\nChrist rising again from the dead, dieth now no more, death shall no more have dominion over him, allelúja, allelúja."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Rom 6:9</em></span><br>\nCristo, resucitado de entre los muertos, no muere ya, aleluya; la muerte no tendrá ya dominio sobre Él, aleluya, aleluya."
       }
     },
     {
@@ -149,13 +193,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nO Lord, we beseech Thee, that we, reverently receiving thy Sacrament, may be cleansed from all our former defilement, and become a new creature in Thee.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech theee: and may thy servant Leo, whom thou has chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO Lord, we beseech Thee, that we, reverently receiving thy Sacrament, may be cleansed from all our former defilement, and become a new creature in Thee.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech thee: and may thy servant Leo, whom thou hast chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nLímpianos de todo antiguo resabio, te rogamos, Señor, y que la veneranda recepción de tu sacramento nos transforme en una nueva criatura.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Por el Papa</em></span><br>\nProtéjanos la recepción de este divino Sacramento, te rogamos, Señor, y que tu siervo León, a quien elegiste como pastor supremo de tu Iglesia, junto con el rebaño a él encomendado, obtenga siempre de él protección y ayuda.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

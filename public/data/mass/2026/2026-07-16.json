@@ -4,20 +4,24 @@
   "rubricKey": "1960",
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
-  "title": "Beatæ Mariæ Virginis de Monte Carmelo",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria quinta infra Hebdomadam VII post Octavam Pentecostes",
+  "title": "Feria quinta infra Hebdomadam VII post Octavam Pentecostes",
+  "rank": "",
+  "note": "IV. classis Commemoratio : Beatæ Mariæ Virginis de Monte Carmelo",
   "sections": [
     {
       "id": "introit",
       "kind": "introit",
       "latin": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Sedulius</em></span><br>\nGaudeamus omnes in Domino diem festum celebrantes sub honore beatae Mariæ Virginis: de cuius assumptione gaudent, angeli, et collaudant Filium Dei.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nEructávit cor meum verbum bonum: dico ego ópera mea Regi.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nGaudeamus omnes in Domino diem festum celebrantes sub honore beatae Mariæ Virginis: de cuius assumptione gaudent, angeli, et collaudant Filium Dei."
+        "html": "<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nOmnes gentes, pláudite mánibus: iubiláte Deo in voce exsultatiónis.<br>\n<span class=\"rubric\"><em>Ps 46:3</em></span><br>\nQuóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nOmnes gentes, pláudite mánibus: iubiláte Deo in voce exsultatiónis."
       },
       "english": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Sedulius</em></span><br>\nLet us all rejoice in the Lord, celebrating a festival in honor of the Blessed Virgin Mary, for whose solemnity the angels rejoice, and join in praising the Son of God.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nMy heart overflows with a goodly theme; as I sing my ode to the King.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet us all rejoice in the Lord, celebrating a festival in honor of the Blessed Virgin Mary, for whose solemnity the angels rejoice, and join in praising the Son of God."
+        "html": "<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nAll you peoples clap your hands, shout to God with cries of gladness.<br>\n<span class=\"rubric\"><em>Ps 46:3</em></span><br>\nFor the Lord, the Most High, the awesome, is the great King over all the earth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAll you peoples clap your hands, shout to God with cries of gladness."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nBatid palmas todas las gentes; vitoread a Dios con voces de júbilo.<br>\n<span class=\"rubric\"><em>Ps 46:3</em></span><br>\nPorque el Señor es el Altísimo, el terrible; es el rey grande de toda la tierra.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nBatid palmas todas las gentes; vitoread a Dios con voces de júbilo."
       }
     },
     {
@@ -25,11 +29,15 @@
       "kind": "gloria",
       "latin": {
         "label": "Gloria",
-        "html": "<span class=\"rubric\"><em>Dicitur.</em></span>"
+        "html": "<span class=\"rubric\"><em>omit.</em></span>"
       },
       "english": {
         "label": "Gloria",
-        "html": "<span class=\"rubric\"><em>Said.</em></span>"
+        "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -37,11 +45,15 @@
       "kind": "collect",
       "latin": {
         "label": "Oratio",
-        "html": "Orémus.<br>\nDeus, qui beatíssimæ semper Vírginis et Genetrícis tuæ Maríæ singulári título Carméli órdinem decorásti: concéde propítius; ut, cuius hódie Commemoratiónem sollémni celebrámus offício, eius muníti præsídiis, ad gáudia sempitérna perveníre mereámur:<br>\nQui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nDeus, cuius providéntia in sui dispositióne non fállitur: te súpplices exorámus; ut nóxia cuncta submóveas, et ómnia nobis profutúra concédas.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio Beatæ Mariæ Virginis de Monte Carmelo</em></span><br>\nDeus, qui beatíssimæ semper Vírginis et Genetrícis tuæ Maríæ singulári título Carméli órdinem decorásti: concéde propítius; ut, cuius hódie Commemoratiónem sollémni celebrámus offício, eius muníti præsídiis, ad gáudia sempitérna perveníre mereámur:<br>\nQui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, Who honored the Order of Carmel with the special title of the most blessed Mary, ever Virgin, Your mother, graciously grant, that we who this day honor her commemoration with solemn rites, defended by her care, may be found worthy to attain everlasting happiness.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+        "html": "Let us pray.<br>\nO God, Whose providence never fails to set things in order, we humbly beseech You to remove from us whatever is harmful and grant whatever is for our benefit.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Commemoration of the Blessed Virgin Mary of Mount Carmel</em></span><br>\nO God, Who honored the Order of Carmel with the special title of the most blessed Mary, ever Virgin, Your mother, graciously grant, that we who this day honor her commemoration with solemn rites, defended by her care, may be found worthy to attain everlasting happiness.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, cuya providencia no se engaña en sus disposiciones; te suplicamos apartes de nosotros todo lo dañoso, y nos concedas todo lo saludable.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Bienaventurada Virgen María del Monte Carmelo</em></span><br>\nOh Dios, que has ennoblecido la Orden del Carmen con el insigne título de la bienaventurada siempre Virgen María, tu Madre; concédenos propicio que quienes en este día celebramos solemnemente su conmemoración,ayudados de su poderoso valimiento, merezcamos llegar a los goces, sempiternos.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -49,11 +61,15 @@
       "kind": "lesson",
       "latin": {
         "label": "Lectio",
-        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Eccli 24:23-31</em></span><br>\nEgo quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis. Ego mater pulchræ dilectiónis, et timóris, et agnitiónis, et sanctæ spei. In me grátia omnis viæ et veritátis: in me omnis spes vitæ et virtútis. Transíte ad me, omnes, qui concupíscitis me, et a generatiónibus meis implémini. Spíritus enim meus super mel dulcis, et heréditas mea super mel et favum. Memória mea in generatiónes sæculórum. Qui edunt me, adhuc esúrient: et qui bibunt me, adhuc sítient. Qui audit me, non confundétur: et qui operántur in me, non peccábunt. Qui elúcidant me, vitam ætérnam habébunt.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
+        "html": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános<br>\n<span class=\"rubric\"><em>Rom 6:19-23</em></span><br>\nFratres: Humánum dico, propter infirmitátem carnis vestræ: sicut enim exhibuístis membra vestra servíre immundítiæ et iniquitáti ad iniquitátem, ita nunc exhibéte membra vestra servíre iustítiæ in sanctificatiónem. Cum enim servi essétis peccáti, líberi fuístis iustítiæ. Quem ergo fructum habuístis tunc in illis, in quibus nunc erubéscitis? Nam finis illórum mors est. Nunc vero liberáti a peccáto, servi autem facti Deo, habétis fructum vestrum in sanctificatiónem, finem vero vitam ætérnam. Stipéndia enim peccáti mors. Grátia autem Dei vita ætérna, in Christo Iesu, Dómino nostro.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 24:23-31</em></span><br>\nI bud forth delights like the vine, my blossoms become fruit fair and rich. I am the mother of fair love, and of fear, and of knowledge, and of holy hope. In me is all grace of the way and of the truth, in me is all hope of life and of virtue. Come to me, all you that yearn for me, and be filled with my fruits; for my spirit is sweeter than honey, and my inheritance better to have than honey and the honeycomb. My memory is to everlasting generations. They who eat of me will hunger still, and they who drink of me will thirst for more. He who obeys me will not be put to shame, they who serve me will never fail. They who explain me shall have life everlasting.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the letter of St. Paul the Apostle to the Romans<br>\n<span class=\"rubric\"><em>Rom 6:19-23</em></span><br>\nBrethren: I speak in a human way because of the weakness of your flesh; for as you yielded your members as slaves of uncleanness and iniquity unto iniquity, so now yield your members as slaves of justice unto sanctification. For when you were slaves of sin, you were free as regards justice. But what fruit had you then from those things of which you are now ashamed? For the end of these things is death. But now set free from sin and become slaves to God, you have your fruit unto sanctification, and as your end, life everlasting. For the wages of sin is death, but the gift of God is life everlasting in Christ Jesus our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol san Pablo a los Romanos<br>\n<span class=\"rubric\"><em>Rom 6:19-23</em></span><br>\nHermanos: Hablo al modo humano, adaptándome a vuestra debilidad natural: lo mismo que antes ofrecisteis vuestros miembros a la impureza y a la maldad, como esclavos suyos, para que obrasen la maldad, ofreced ahora vuestros miembros a la justicia, como esclavos suyos, para vuestra santificación. Pues cuando erais esclavos del pecado, erais libres en lo que toca a la justicia. ¿Y qué fruto obteníais entonces? Cosas de las que ahora os avergonzáis, porque conducen a la muerte. Ahora, en cambio, liberados del pecado y hechos esclavos de Dios, dais frutos para la santidad que conducen a la vida eterna. Porque la paga del pecado es la muerte, mientras que el don de Dios es la vida eterna en Cristo Jesús, Señor nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -61,11 +77,15 @@
       "kind": "gradual",
       "latin": {
         "label": "Graduale",
-        "html": "Benedícta et venerábilis es, Virgo María: quæ sine tactu pudóris invénta es Mater Salvatóris.<br>\n<span class=\"marker\"><em>℣.</em></span> Virgo, Dei Génetrix, quem totus non capit orbis, in tua se clausit víscera factus homo.<br>\n<br>\nAllelúia, allelúia.<br>\nPer te, Dei Génetrix, nobis est vita pérdita data: quæ de cœlo suscepísti prolem, et mundo genuísti Salvatórem. Allelúia."
+        "html": "<span class=\"rubric\"><em>Ps 33:12; 33:6</em></span><br>\nVeníte, fílii, audíte me: timórem Dómini docébo vos.<br>\n<span class=\"marker\"><em>℣.</em></span> Accédite ad eum, et illuminámini: et fácies vestræ non confundéntur.<br>\nAllelúia, allelúia.<br>\n<span class=\"rubric\"><em>Ps 46:2</em></span><br>\nOmnes gentes, pláudite mánibus: iubiláte Deo in voce exsultatiónis. Allelúia."
       },
       "english": {
         "label": "Gradual",
-        "html": "O Virgin Mary, blessed and venerable art thou: who without blemish to thy maidenhood, didst become the Mother of the Savior.<br>\n<span class=\"marker\"><em>℣.</em></span> O Virgin Mother of God, He whom the whole world cannot contain, enclosed Himself within thy womb, and became man.<br>\n<br>\nAlleluia, alleluia.<br>\nThrough thee, O Mother of God, has the life we had lost been<br>\nrestored: from heaven didst thou beget thy Child, to the world brought forth a Savior. Alleluia."
+        "html": "<span class=\"rubric\"><em>Ps 33:12, 6</em></span><br>\nCome, children, hear me; I will teach you the fear of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Look to Him that you may be radiant with joy, and your faces may not blush with shame. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 46:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> All you peoples, clap your hands, shout to God with cries of gladness. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 33:12, 6</em></span><br>\nVenid, hijos, y oídme; os enseñaré el temor del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Acercaos a él y seréis iluminados, y vuestros rostros no serán confundidos. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 46:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Batid palmas todas las gentes; vitoread a Dios con voces de júbilo. Aleluya."
       }
     },
     {
@@ -73,11 +93,15 @@
       "kind": "gospel",
       "latin": {
         "label": "Evangelium",
-        "html": "Sequéntia <span class=\"rubric-symbol\">+</span> sancti Evangélii secúndum Lucam<br>\n<span class=\"marker\"><em>℟.</em></span> Glória tibi, Dómine.<br>\n<span class=\"rubric\"><em>Luc 11:27-28</em></span><br>\nIn illo témpore: Loquénte Iesu ad turbas, extóllens vocem quædam múlier de turba, dixit illi: Beátus venter, qui te portávit, et úbera, quæ suxísti. At ille dixit: Quinímmo beáti, qui áudiunt verbum Dei, et custódiunt illud.<br>\n<span class=\"marker\"><em>℟.</em></span> Laus tibi, Christe.<br>\n<span class=\"rubric\"><em>S.</em></span> Per Evangélica dicta, deleántur nostra delícta."
+        "html": "Sequéntia <span class=\"rubric-symbol\">+</span> sancti Evangélii secúndum Matthǽum<br>\n<span class=\"marker\"><em>℟.</em></span> Glória tibi, Dómine.<br>\n<span class=\"rubric\"><em>Matt 7:15-21</em></span><br>\nIn illo témpore: Dixit Iesus discípulis suis: Atténdite a falsis prophétis, qui véniunt ad vos in vestiméntis óvium, intrínsecus autem sunt lupi rapáces: a frúctibus eórum cognoscétis eos. Numquid cólligunt de spinis uvas, aut de tríbulis ficus? Sic omnis arbor bona fructus bonos facit: mala autem arbor malos fructus facit. Non potest arbor bona malos fructus fácere: neque arbor mala bonos fructus fácere. Omnis arbor, quæ non facit fructum bonum, excidétur et in ignem mittétur. Igitur ex frúctibus eórum cognoscétis eos. Non omnis, qui dicit mihi, Dómine, Dómine, intrábit in regnum cœlórum: sed qui facit voluntátem Patris mei, qui in cœlis est, ipse intrábit in regnum cœlórum. <br>\n<span class=\"marker\"><em>℟.</em></span> Laus tibi, Christe.<br>\n<span class=\"rubric\"><em>S.</em></span> Per Evangélica dicta, deleántur nostra delícta."
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 11:27-28</em></span><br>\nAt that time, as Jesus was speaking to the multitudes, a certain woman from the crowd lifted up her voice and said to Him, Blessed is the womb that bore You, and the breasts that nursed You. But He said, Rather, blessed are they who hear the word of God and keep it.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 7:15-21</em></span><br>\nAt that time, Jesus said to His disciples: Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravenous wolves. By their fruits you will know them. Do men gather grapes from thorns, or figs from thistles? Even so, every good tree bears good fruit, but the bad tree bears bad fruit. A good tree cannot bear bad fruit, nor can a bad tree bear good fruit. Every tree that does not bear good fruit is cut down and thrown into the fire. Therefore, by their fruits you will know them. Not everyone who says to Me, ‘Lord, Lord,’ shall enter the kingdom of heaven; but he who does the will of My Father in heaven shall enter the kingdom of heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 7:15-21</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Cuidado con los profetas falsos; se acercan con piel de oveja, pero por dentro son lobos rapaces. Por sus frutos los conoceréis. ¿Acaso se cosechan uvas de las zarzas o higos de los cardos? Así, todo árbol sano da frutos buenos; pero el árbol dañado da frutos malos. Un árbol sano no puede dar frutos malos, ni un árbol dañado dar frutos buenos. El árbol que no da fruto bueno se tala y se echa al fuego. Es decir, que por sus frutos los conoceréis. No todo el que me dice “Señor, Señor” entrará en el reino de los cielos, sino el que hace la voluntad de mi Padre que está en los cielos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -97,11 +125,15 @@
       "kind": "offertory",
       "latin": {
         "label": "Offertorium",
-        "html": "<span class=\"rubric\"><em>Ier 18:20</em></span><br>\nRecordáre, Virgo Mater, in conspéctu Dei, ut loquáris pro nobis bona, et ut avértat indignatiónem suam a nobis."
+        "html": "<span class=\"rubric\"><em>Dan 3:40</em></span><br>\nSicut in holocáustis aríetum et taurórum, et sicut in mílibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te, Dómine."
       },
       "english": {
         "label": "Offertorium",
-        "html": "<span class=\"rubric\"><em>Jer 18:20</em></span><br>\nRemember, O Virgin Mother, to speak good things before God’s face in our behalf, so that He may turn away His wrath from us."
+        "html": "<span class=\"rubric\"><em>Dan 3:40</em></span><br>\nAs though it were holocausts of rams and bullocks, or thousands of fat lambs, so let our sacrifice be in Your presence today, that it may please You; for those who trust in You cannot be put to shame, O Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Dan 3:40</em></span><br>\nComo el holocausto de carneros y de toros, y los sacrificios de millares de corderos gordales, así sea hoy grato nuestro sacrificio en tu acatamiento, pues no son confundidos los que en ti confían, Señor."
       }
     },
     {
@@ -109,11 +141,15 @@
       "kind": "secret",
       "latin": {
         "label": "Secreta",
-        "html": "Sanctífica, Dómine, quǽsumus, obláta libámina: et, beátæ Dei Genetrícis Maríæ salubérrima intercessióne, nobis salutária fore concéde.<br>\nPer eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Deus, qui legálium differéntiam hostiárum unius sacrifícii perfectione sanxísti: accipe sacrifícium a devótis tibi fámulis, et pari benedictióne, sicut múnera Abel, sanctífica; ut, quod sínguli obtulérunt ad maiestátis tuæ honórem, cunctis profíciat ad salútem.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoratio Beatæ Mariæ Virginis de Monte Carmelo</em></span><br>\nSanctífica, Dómine, quǽsumus, obláta libámina: et, beátæ Dei Genetrícis Maríæ salubérrima intercessióne, nobis salutária fore concéde.<br>\nPer eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Secreta",
-        "html": "O Lord, we beseech You, make holy the sacrificial gifts we offer, and by the most powerful prayers of blessed Mary, Mother of God, grant they may be helpful to our salvation.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "O God, You Who have given us in one perfect sacrifice the fulfillment of the various sacrifices made under the Old Law, accept these sacrificial gifts offered You by Your devoted servants, and make them holy as You did the gifts of Abel, so that what each one of us has offered in praise of Your majesty may profit for the salvation of all.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Commemoration of the Blessed Virgin Mary of Mount Carmel</em></span><br>\nO Lord, we beseech You, make holy the sacrificial gifts we offer, and by the most powerful prayers of blessed Mary, Mother of God, grant they may be helpful to our salvation.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios, que quisiste reemplazar las diferentes hostias de la antigua ley por un solo perfecto sacrificio; recibe el que te ofrecen tus devotos siervos y santifícalo con la misma bendición con que bendijiste el de Abel; y lo que cada cual ha ofrecido en honor de tu majestad, aproveche a todos para su salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Bienaventurada Virgen María del Monte Carmelo</em></span><br>\nSantifica, Señor, estas ofrendas que te presentamos y haz que, por la fructuosa intercesión de la Santísima Virgen Maria, Madre de Dios, sean saludables a nuestras almas.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -125,7 +161,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Blessed Virgin</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should praise and bless, and proclaim Thee, in the Commemoratione of the Blessed Mary, ever-Virgin: Who also conceived Thine only-begotten Son by the overshadowing of the Holy Ghost, and the glory of her virginity still abiding, gave forth to the world the everlasting Light, Jesus Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+        "html": "<span class=\"rubric\"><em>Blessed Virgin</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should praise and bless, and proclaim Thee, in the Feast of the Blessed Mary, ever-Virgin: Who also conceived Thine only-begotten Son by the overshadowing of the Holy Ghost, and the glory of her virginity still abiding, gave forth to the world the everlasting Light, Jesus Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Bienaventurada Virgen</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Y que os alabemos, bendigamos y aclamemos en la festividad de la bienaventurada siempre Virgen María. La cual concibió a vuestro Unigénito por obra del Espíritu Santo y, permaneciendo intacta la gloria de su virginidad, dio al mundo la luz eterna, Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -133,11 +173,15 @@
       "kind": "communion",
       "latin": {
         "label": "Communio",
-        "html": "Regína mundi digníssima, María Virgo perpétua, intercéde pro nostra pace et salúte, quæ genuísti Christum Dóminum, Salvatórem ómnium."
+        "html": "<span class=\"rubric\"><em>Ps 30:3</em></span><br>\nInclína aurem tuam, accélera, ut erípias me."
       },
       "english": {
         "label": "Communio",
-        "html": "Most worthy Queen of the world, Mary ever Virgin, who have borne Christ the Lord, the Saviour of all, intercede for our peace and salvation."
+        "html": "<span class=\"rubric\"><em>Ps 30:3</em></span><br>\nIncline Your ear to me, make haste to deliver me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 30:3</em></span><br>\nInclina a mí tu oído; apresúrate a salvarme."
       }
     },
     {
@@ -145,17 +189,26 @@
       "kind": "postcommunion",
       "latin": {
         "label": "Postcommunio",
-        "html": "Orémus.<br>\nAdiuvet nos, quǽsumus, Dómine, gloriósæ tuæ Genetrícis sempérque Vírginis Maríæ intercéssio veneránda: ut, quos perpétuis cumulávit benefíciis, a cunctis perículis absolútos, sua fáciat pietáte concórdes:<br>\nQui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Orémus.<br>\nTua nos, Dómine, medicinális operátio, et a nostris perversitátibus cleménter expédiat, et ad ea, quæ sunt recta, perdúcat.<br>\nPer Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nOrémus.<br>\n<span class=\"rubric\"><em>Commemoratio Beatæ Mariæ Virginis de Monte Carmelo</em></span><br>\nAdiuvet nos, quǽsumus, Dómine, gloriósæ tuæ Genetrícis sempérque Vírginis Maríæ intercéssio veneránda: ut, quos perpétuis cumulávit benefíciis, a cunctis perículis absolútos, sua fáciat pietáte concórdes:<br>\nQui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nMay the venerable intercession of Your glorious Mother Mary, ever Virgin, help us, O Lord, that those whom she has ladened with lasting benefits may be delivered from all dangers and be made of one mind by her godliness.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+        "html": "Let us pray.<br>\nMay Your healing action, O Lord, mercifully rid us of our evil inclinations and lead us to do good.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Commemoration of the Blessed Virgin Mary of Mount Carmel</em></span><br>\nMay the venerable intercession of Your glorious Mother Mary, ever Virgin, help us, O Lord, that those whom she has ladened with lasting benefits may be delivered from all dangers and be made of one mind by her godliness.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que tu acción curativa nos libre de nuestras perversas tendencias y nos guíe a obrar lo que es recto.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Bienaventurada Virgen María del Monte Carmelo</em></span><br>\nQue la santa intercesión de tu gloriosa Madre y siempre Virgen María nos ayude, para que libres de todo peligro, vivan en piadosa unión los que tan colmados se ven de sus singulares beneficios.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

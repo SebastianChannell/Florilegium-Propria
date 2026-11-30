@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria V infra Hebdomadam III Adventus",
-  "rank": "II. classis",
-  "note": "",
+  "rank": "",
+  "note": "II. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Phil. 4:4-6</em></span><br>\nRejoice in the Lord always: again I say, rejoice. Let your moderation be known to all men: for the Lord is near. Have no anxiety, but in everything, by prayer let your petitions be made known to God.<br>\n<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nYou have favored, O Lord, Your land; You have restored the well-being of Jacob.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nRejoice in the Lord always: again I say, rejoice. Let your moderation be known to all men: for the Lord is near. Have no anxiety, but in everything, by prayer let your petitions be made known to God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Fil 4:4-6</em></span><br>\nGozaos siempre en el Señor; otra vez digo, gozaos. Vuestra modestia sea patente a todos los hombres. El Señor está cerca. No tengáis solicitud de cosa alguna; mas en toda circunstancia, por la oración, manifestad vuestras peticiones a Dios.<br>\n<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nBendijiste, Señor, a tu tierra; apartaste la cautividad de Jacob.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nGozaos siempre en el Señor; otra vez digo, gozaos. Vuestra modestia sea patente a todos los hombres. El Señor está cerca. No tengáis solicitud de cosa alguna; mas en toda circunstancia, por la oración, manifestad vuestras peticiones a Dios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nLend Your ear to our prayers, O Lord, we beseech You; and brighten the darkness of our minds by the grace of Your coming.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, Señor, apliques tu oído a nuestras súplicas, e ilumines las tinieblas de nuestra inteligencia con la gracia de tu visita.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Philippians<br>\n<span class=\"rubric\"><em>Phil 4:4-7</em></span><br>\nBrethren: Rejoice in the Lord always; again I say, rejoice. Let your moderation be known to all men. The Lord is near. Have no anxiety, but in every prayer and supplication with thanksgiving let your petitions be made known to God. And may the peace of God which surpasses all understanding guard your hearts and your minds in Christ Jesus, our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol san Pablo a los Filipenses.<br>\n<span class=\"rubric\"><em>Fil 4:4-7</em></span><br>\nHermanos: Alegraos siempre en el Señor; os lo repito, alegraos. Que vuestra mesura la conozca todo el mundo. El Señor está cerca. Nada os preocupe; sino que, en toda ocasión, en la oración y en la súplica, con acción de gracias, vuestras peticiones sean presentadas a Dios. Y la paz de Dios, que supera todo juicio, custodiará vuestros corazones y vuestros pensamientos en Cristo Jesús Señor nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 79:2-3, 2</em></span><br>\nFrom Your throne, O Lord, upon the Cherubim, rouse Your power, and come.<br>\n<span class=\"marker\"><em>℣.</em></span> O Shepherd of Israel, hearken, O Guide of the flock of Joseph!"
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 79:2-3, 2</em></span><br>\nTú, Señor, que estás sentado sobre los Querubines, excita tu poder, y ven.<br>\n<span class=\"marker\"><em>℣.</em></span> Tú, que gobiernas a Israel, atiende; tú, que guías a José como a una ovejuela."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 1:19-28</em></span><br>\nAt that time, the Jews sent to John from Jerusalem priests and Levites to ask him, Who are you? And he acknowledged and did not deny; and he acknowledged, I am not the Christ. And they asked him, What then? Are you Elias? And he said, I am not. Are you the Prophet? And he answered, No. They therefore said to him, Who are you? that we may give an answer to those who sent us. What have you to say of yourself? He said, I am the voice of one crying in the desert, ‘Make straight the way of the Lord,’ as said Isaias the prophet. And they who had been sent were from among the Pharisees. And they asked him, and said to him, Why, then, do you baptize, if you are not the Christ, nor Elias, nor the Prophet? John said to them in answer, I baptize with water; but in the midst of you there has stood One Whom you do not know. He it is Who is to come after me, Who has been set above me, the strap of Whose sandal I am not worthy to loose. These things took place at Bethany, beyond the Jordan, where John was baptizing.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 1:19-28</em></span><br>\nEn aquel tiempo: Los judíos enviaron desde Jerusalén sacerdotes y levitas a que le preguntaran: «¿Tú quién eres?». Él confesó y no negó; confesó: «Yo no soy el Mesías». Le preguntaron: «¿Entonces, qué? ¿Eres tú Elías?». Él dijo: «No lo soy». «¿Eres tú el Profeta?». Respondió: «No». Y le dijeron: «¿Quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?». Él contestó: «Yo soy la voz que grita en el desierto: “Allanad el camino del Señor”, como dijo el profeta Isaías». Entre los enviados había fariseos y le preguntaron: «Entonces, ¿por qué bautizas si tú no eres el Mesías, ni Elías, ni el Profeta?». Juan les respondió: «Yo bautizo con agua; en medio de vosotros hay uno que no conocéis, el que viene detrás de mí, y al que no soy digno de desatar la correa de la sandalia». Esto pasaba en Betania, en la otra orilla del Jordán, donde Juan estaba bautizando.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nYou have favored, O Lord, Your land; You have restored the well-being of Jacob. You have forgiven the guilt of Your people."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 84:2</em></span><br>\nBendijiste, Señor, a tu tierra; pusiste fin a la cautividad de Jacob; perdonaste la maldad de tu pueblo."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We beseech You, O Lord, that the gift we dedicate to You, may be sacrificed continually, so that the sacramental rite You have ordained may be fully observed, and the work of Your salvation may be wonderfully effective within us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Que sin cesar, Señor, os sea ofrecido el sacrificio de nuestra religión, a fin de que produzca el efecto para el que fue instituido y obre maravillosamente en nosotros tu salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Advent</em></span><br>\nIt is truly fitting and proper, right and profitable to salvation, that we should at all times and in all places give thanks to You, Lord, holy Father, Almighty and everlasting God, through Christ our Lord. For You have promised Him, O faithful and merciful One, as a Saviour for the lost human race; so that His truth might instruct the ignorant, His holiness might sanctify sinners, and His power might strengthen the weak. Since, therefore, the time of His coming is near, and the day of our liberation is dawning, we trust in Your promises and exult with joyous love. And, therefore, with Angels and Archangels, with Thrones and Dominations, and with the whole host of the heavenly army, we sing a hymn to Your glory, saying without ceasing:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Adviento</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, por Cristo nuestro Señor. Quien, al venir por vez primera en la humildad de nuestra carne, realizó el plan de redención trazado desde antiguo y nos abrió el camino de la salvación eterna, para que cuando venga de nuevo en la majestad de su gloria, revelando así la plenitud de su obra, podamos recibir los bienes prometidos que ahora, en vigilante espera, confiamos alcanzar. Por eso, con los Ángeles y Arcángeles, Tronos y Dominaciones, y con todos los coros celestiales, cantamos sin cesar el himno de tu gloria:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Isa 35:4</em></span><br>\nSay to those who are frightened: Be strong, fear not! Here is our God, He comes to save us."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Isa 35:4</em></span><br>\nDecid a los pusilánimes: Animaos, y no temáis; mirad que viene nuestro Dios, y nos salvará."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe entreat You, merciful Lord, that these divine helps may cleanse us from our sins and prepare us for the coming festal season.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nImploramos, Señor, tu clemencia para que estos divinos auxilios, al purificarnos de los pecados nos dispongan para las fiestas venideras.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

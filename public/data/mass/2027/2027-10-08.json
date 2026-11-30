@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Birgittæ Viduæ",
-  "rank": "III. classis",
-  "note": "Commemoratio ad Laudes tantum: Ss. Sergii, Bacchi, Marcelli et Apuleji Martyrum",
+  "rank": "",
+  "note": "III. classis Commemoratio ad Laudes tantum: Ss. Sergii, Bacchi, Marcelli et Apuleji Martyrum",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:75; 118:120</em></span><br>\nI know, O Lord, that Your ordinances are just, and in Your faithfulness You have afflicted me. Pierce my flesh with Your fear; I fear Your ordinances.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI know, O Lord, that Your ordinances are just, and in Your faithfulness You have afflicted me. Pierce my flesh with Your fear; I fear Your ordinances."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Salm. 118:75; 118:120</em></span><br>\nReconozco, Señor, que tus juicios son justos, que me has afligido con razón; tiembla de terror ante ti mi carne; temo tus juicios.<br>\n<span class=\"rubric\"><em>Salm 118:1</em></span><br>\nBienaventurados los que, puros en sus sendas, caminan en la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nReconozco, Señor, que tus juicios son justos, que me has afligido con razón; tiembla de terror ante ti mi carne; temo tus juicios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, our God, Who through your only-begotten Son revealed secrets to blessed Bridget, grant that through her kind intercession, we, Your servants, may rejoice and be glad in the revelation of Your eternal glory.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Sergius, Bacchus, Marcellus and Apuleius, Martyrs</em></span><br>\nMay the blessed merits of Your holy Martyrs, Sergius, Bacchus, Marcellus and Apuleius, continually benefit us, O Lord, and make us ever fervent in Your love.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSeñor Dios nuestro, que por medio de tu Unigénito Hijo revelaste a la bienaventurada Brígida los secretos celestiales: concede a tus siervos que nos gocemos en la revelación de tu gloria.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Sergio, Baco, Marcelo y Apuleyo, Mártires</em></span><br>\nLos méritos de tus santos mártires Sergio, Baco, Marcelo y Apuleyo nos acompañen, Señor, y nos hagan siempre fervorosos en tu amor.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>1 Tim. 5:3-10.</em></span><br>\nDearly beloved: Honor widows, that are widows indeed. But if any widow have children or grandchildren, let her learn first to govern her own house, and to make a return of duty to her parents: for this is acceptable before God. But she that is a widow indeed and desolate, let her trust in God, and continue in prayers and supplications night and day. For she that liveth in pleasures, is dead while she is living. And this give in charge, that they may be blameless. But if any man have not care of his own, and especially of those of his house, he hath denied the faith, and is worse than an infidel. Let a widow be chosen of no less than threescore years of age, who hath been the wife of one husband, having testimony for her good words, if she have brought up children, if she have received to harbor, if she have washed the saints’ feet, if she have ministered to them that suffer tribulation, if she have diligently followed every good work.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "De la primera Epístola del Apóstol San Pablo a Timoteo<br>\n<span class=\"rubric\"><em>1 Tim 5:3-10</em></span><br>\nCarísimo: Honra a las viudas que en verdad lo sean. Si una viuda tiene hijos o nietos, aprenda primero a gobernar su propia casa y a corresponder a sus padres, porque esto es acepto delante de Dios. La que es verdaderamente viuda y desamparada, espere en Dios e insista en las súplicas y oraciones noche y día. La que vive en deleites, viviendo está muerta. Y manda esto, para que sean irreprensibles. Si alguno no tiene cuidado de los suyos, y mayormente de los de su casa, ha negado la fe y es peor que un infiel. Sea elegida viuda no menor de sesenta años, que haya sido mujer de un solo marido, teniendo testimonio en buenas obras, si educó hijos, si hospedó, si lavó los pies de los santos, si socorrió a los atribulados, si siguió toda obra buena.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:3; 44:5</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever.<br>\n<span class=\"marker\"><em>℣.</em></span> In the cause of truth and mercy and for the sake of justice: may your right hand show you wondrous deeds. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 44.5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> In your splendor and your beauty ride on triumphant, and reign. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Salm 44:3, 44:5</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre.<br>\n<span class=\"marker\"><em>℣.</em></span> Por medio de la verdad, de la mansedumbre y de la justicia;  y tu diestra te conducirá a cosas maravillosas.<br>\nAleluya, Aleluya.<br>\n<span class=\"rubric\"><em>Salm 44:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Con tu gallardía y hermosura camina, avanza prósperamente, y reina."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 13:44-52.</em></span><br>\nAt that time, Jesus spoke this parable to His disciples: The kingdom of heaven is like a treasure hidden in a field; he who finds it hides it, and in his joy goes and sells all that he has and buys that field. Again, the kingdom of heaven is like a merchant in search of fine pearls. When he finds a single pearl of great price, he goes and sells all that he has and buys it. Again, the kingdom of heaven is like a net cast into the sea that gathered in fish of every kind. When it was filled, they hauled it out, and sitting down on the beach, they gathered the good fish into vessels, but threw away the bad. So will it be at the end of the world. The angels will go out and separate the wicked from among the just, and will cast them into the furnace of fire, where there will be the weeping, and the gnashing of teeth. Have you understood all these things? They said to Him, Yes. And He said to them, So then, every Scribe instructed in the kingdom of heaven is like a householder who brings forth from his storeroom things new and old.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 13:44-52</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos esta parábola: El reino de los cielos se parece a un tesoro escondido en el campo: el que lo encuentra, lo vuelve a esconder y, lleno de alegría, va a vender todo lo que tiene y compra el campo. El reino de los cielos se parece también a un comerciante de perlas finas, que al encontrar una de gran valor se va a vender todo lo que tiene y la compra. El reino de los cielos se parece también a la red que echan en el mar y recoge toda clase de peces: cuando está llena, la arrastran a la orilla, se sientan y reúnen los buenos en cestos y los malos los tiran. Lo mismo sucederá al final de los tiempos: saldrán los ángeles, separarán a los malos de los buenos y los echarán al horno de fuego. Allí será el llanto y el rechinar de dientes. ¿Habéis entendido todo esto?». Ellos le responden: «Sí». Él les dijo: «Pues bien, un escriba que se ha hecho discípulo del reino de los cielos es como un padre de familia que va sacando de su tesoro lo nuevo y lo antiguo».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:3</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever, and for ages of ages."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm 44:3</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the service of thy holy people be acceptable to Thee, O Lord, and honorable to thy saints, through whose merits we know that we have received help in trouble.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Sergius, Bacchus, Marcellus and Apuleius, Martyrs</em></span><br>\nBy the worthy prayer of Your Saints, we beseech You, O Lord, may this victim, fitting for sacrifice, cause Your Majesty to be appeased in us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Séate acepta, Señor, la ofrenda que para honrar a tus santos te hace el pueblo fiel, a sabiendas de que debe a sus méritos el auxilio recibido en las pruebas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Sergio, Baco, Marcelo y Apuleyo, Mártires</em></span><br>\nTe rogamos, Señor, que por la meritoria intercesión de tus santos, aplaque a tu majestad esta víctima que va a ser inmolada.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 44:8</em></span><br>\nYou love justice and hate wickedness; therefore God, your God, has anointed you with the oil of gladness above your fellows."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Salm 44:8</em></span><br>\nAmaste la justicia y aborreciste la iniquidad; por eso te ungió, ¡oh Dios!, el Dios tuyo con óleo de alegría, con preferencia a tus compañeros."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Sergius, Bacchus, Marcellus and Apuleius, Martyrs</em></span><br>\nMay we be strengthened, O Lord, by the sacrament we have received, and protected through the intercession of Your holy Martyrs, Sergius, Bacchus, Marcellus and Apuleius, by heavenly armor against all the wickedness besetting us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Sergio, Baco, Marcelo y Apuleyo, Mártires</em></span><br>\nFortalézcanos, Señor, los sacramentos recibidos, y, por la intercesión de tus santos mártires Sergio, Baco, Marcelo y Apuleyo, protéjannos las armas celestiales contra todos los males que nos asaltan.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

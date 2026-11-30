@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Sexta Quattuor temporum Pentecostes",
-  "rank": "Dies Octavæ I. classis",
-  "note": "",
+  "rank": "",
+  "note": "Dies Octavæ I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 70:8; 70:23</em></span><br>\nLet my mouth be filled with Your praise, alleluia: that I may sing, alleluia. My lips shall shout for joy as I sing Your praises, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 70:1-2</em></span><br>\nIn You, O Lord, I take refuge; let me never be put to shame, in Your justice rescue me, and deliver me.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet my mouth be filled with Your praise, alleluia: that I may sing, alleluia. My lips shall shout for joy as I sing Your praises, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 70:8; 70:23</em></span><br>\nLlénese mi boca con tus alabanzas; para que pueda cantar, aleluya; se alegrarán mis labios mientras canto tus glorias, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 70:1-2</em></span><br>\nEn ti, Señor, he puesto mi confianza, jamás seré confundido: por tu justicia sálvame, ven en mi auxilio.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLlénese mi boca con tus alabanzas; para que pueda cantar, aleluya; se alegrarán mis labios mientras canto tus glorias, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant to Your Church, we beseech You, merciful God, that, united by the Holy Spirit, she may in no way be harmed by any assault of the enemy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, oh Dios misericordioso, concedas a tu Iglesia, que congregada en el Espíritu Santo, no sea turbada por las asechanzas del enemigo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Joel<br>\n<span class=\"rubric\"><em>Joel 2:23-24; 26-27</em></span><br>\nThus says the Lord God: O children of Sion, exult and rejoice in the Lord, your God! He has given you the teacher of justice: He has made the rain come down for you, the early and the late rain as before. The threshing floors shall be full of grain and the vats shall overflow with wine and oil. You shall eat and be filled, and shall praise the name of the Lord, your God, because He has dealt wondrously with you; My people shall nevermore be put to shame. And you shall know that I am in the midst of Israel; I am the Lord, your God, and there is no other; My people shall nevermore be put to shame, says the Lord almighty.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Joel<br>\n<span class=\"rubric\"><em>Joel 2:23-24; 26-27</em></span><br>\nEsto dice el Señor Dios: Y vosotros, ¡oh hijos de Sión!, gozaos y alegraos en el Señor Dios vuestro, porque os ha dado que nazca de vosotros el maestro de la justicia, y os enviará las lluvias de otoño y de primavera como antiguamente. Y se llenarán de trigo las eras, y los lagares rebosarán de vino y de aceite. Y comeréis abundantemente hasta saciaros del todo, y bendeciréis el Nombre del Señor Dios vuestro, que ha hecho a favor de vosotros cosas tan admirables; y nunca jamás será confundido mi pueblo. Y conoceréis que yo resido en medio de Israel, y que yo soy el Señor Dios vuestro, y que no hay otro sino yo; y jamás por jamás volverá a ser confundido el pueblo mío.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Wis 12:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O how good and sweet is Your Spirit, O Lord, within us! Alleluia. <span class=\"rubric\">Kneel.</span><br>\n<span class=\"marker\"><em>℣.</em></span> Come, O Holy Spirit, fill the hearts of Your faithful; and kindle in them the fire of Your love.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nHoly Spirit! Lord of light!<br>\nFrom Thy clear celestial height,<br>\nThy pure, beaming radiance give:<br>\n<br>\nCome, Thou, Father of the poor!<br>\nCome, with treasures which endure!<br>\nCome, Thou light of all that live!<br>\n<br>\nThou of all consolers best,<br>\nVisiting the troubled breast,<br>\nDost refreshing peace bestow:<br>\n<br>\nThou in toil art comfort sweet;<br>\nPleasant coolness in the heat;<br>\nSolace in the midst of woe.<br>\n<br>\nLight immortal! Light divine!<br>\nVisit Thou these hearts of Thine,<br>\nAnd our inmost being fill.<br>\n<br>\nIf Thou take Thy grace away,<br>\nNothing pure in man will stay;<br>\nAll his good is turn’d to ill.<br>\n<br>\nHeal our wounds - our strength renew;<br>\nOn our dryness pour Thy dew;<br>\nWash the stains of guilt away:<br>\n<br>\nBend the stubborn heart and will;<br>\nMelt the frozen, warm the chill;<br>\nGuide the steps that go astray.<br>\n<br>\nThou, on those who evermore<br>\nThee confess and Thee adore,<br>\nIn Thy sevenfold gifts descend.<br>\n<br>\nGive them comfort when they die;<br>\nGive them life with Thee on high;<br>\nGive them joys which never end.<br>\nAmen. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sab 12:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Oh qué bueno y suave es tu Espíritu en nosotros, Señor. Aleluya. <span class=\"rubric\">Se arrodillan.</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ven, Espíritu Santo, llena los corazones de tus fieles, enciende en ellos el fuego de tu amor.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nVenid, Espíritu Santo,<br>\ny enviad desde el cielo<br>\nun rayo de vuestra luz.<br>\n<br>\nVenid, Padre de los pobres;<br>\nvenid, dador de todo don;<br>\nvenid, luz de los corazones.<br>\n<br>\nVos sois el mejor Consolador,<br>\nel dulce huésped del alma<br>\ny su dulce refrigerio.<br>\n<br>\nSois descanso en el trabajo,<br>\nalivio en la aflicción<br>\ny consuelo en el llanto.<br>\n<br>\n¡Oh felicísima luz, llenad<br>\nlo más íntimo del alma<br>\nde vuestros fieles!<br>\n<br>\nSin vuestra inspiración<br>\nno hay nada en el hombre;<br>\nnada bueno y recto.<br>\n<br>\nLavad lo que está manchado,<br>\nregad lo que está árido,<br>\ncurad lo que está enfermo.<br>\n<br>\nDoblegad lo que es rígido,<br>\nenfervorizad lo que está frío,<br>\ndirigid lo que está descarriado.<br>\n<br>\nDad a vuestros fieles,<br>\nque en vos confían,<br>\nvuestros siete dones.<br>\n<br>\nDadles el mérito de la virtud,<br>\ndadles el buen éxito de la salvación,<br>\ndadles el gozo eterno.<br>\nAmén. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 5:17-26</em></span><br>\nAt that time, it came to pass on one of the days, that Jesus sat teaching. And there were Pharisees and teachers of the Law sitting by, who had come out of every village of Galilee and Judea and out of Jerusalem. And the power of the Lord was present to heal them. And behold, some men were carrying upon a pallet a man who was paralyzed, and they were trying to bring him in and to lay him before Him. And as they found no way of bringing him in, because of the crowd, they went up onto the roof and lowered him through the tiles, with his pallet, into the midst before Jesus. And seeing their faith, He said, Man, your sins are forgiven you. And the Scribes and Pharisees began to argue, saying, Who is this man who speaks blasphemies? Who can forgive sins, but God only? But Jesus, knowing their thoughts, answered and said to them, “Why are you arguing in your hearts? Which is easier, to say, 'Your sins are forgiven you,' or to say, 'Arise and walk'?” But that you may know that the Son of Man has power on earth to forgive sins - He said to the paralytic - I say to you, arise, take up your pallet and go to your house. And immediately he arose before them, took up what he had been lying on, and went away to his house, glorifying God. And astonishment seized upon them all, and they glorified God and were filled with fear, saying, We have seen wonderful things today.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 5:17-26</em></span><br>\nEn aquel tiempo, estaba Jesús un día sentado enseñando, y estaban asimismo sentados allí varios fariseos y doctores de la ley, que habían venido de todos los lugares de Galilea y de Judea, y de la ciudad de Jerusalén; y la virtud del Señor se manifestaba en sanar a los enfermos. Cuando he aquí que llegan unos hombres que traían tendido en una camilla a un paralítico: y hacían diligencias por meterle dentro de la casa en que estaba Jesús, y ponérselo delante. Y no hallando por dónde introducirle a causa del gentío, subieron sobre el terrado, y abierto el techo le descolgaron con la camilla al medio delante de Jesús. El cual viendo su fe, dijo: ¡Oh hombre!, tus pecados te son perdonados. Entonces los escribas y fariseos empezaron a pensar mal, diciendo para consigo: ¿Quién es éste, que así blasfema? ¿Quién puede perdonar pecados, sino Dios? Mas Jesús, que conoció sus pensamientos, respondiendo, les dijo: ¿Qué es lo que andáis resolviendo en vuestros corazones?, ¿qué es más fácil decir: Tus pecados te son perdonados; o decir: Levántate, y anda? Pues para que veáis que el Hijo del hombre tiene potestad en la tierra de perdonar pecados, levántate <span class=\"rubric\">dijo al paralítico</span>, yo te lo mando, carga con tu camilla, y vete a tu casa. Y levantándose al punto a vista de todos, cargó con la camilla en que yacía; y se marchó a su casa dando gloria a Dios. Con lo cual todos quedaron pasmados, y glorificaban a Dios. Y penetrados de temor, decían: Hoy sí que hemos visto cosas maravillosas.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 145:1-2</em></span><br>\nPraise the Lord, O my soul; I will praise the Lord all my life; I will sing praise to my God while I live, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 145:1-2</em></span><br>\nAlaba al Señor, oh alma mía; yo alabaré al Señor toda mi vida, cantaré a mi Dios mientras yo exista, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the sacrificial gifts offered in Your sight, O Lord, be consumed by that divine fire which the Holy Spirit enkindled in the hearts of the disciples of Christ, Your Son.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, Señor, que estos sacrificios ofrecidos en tu presencia sean consumidos por aquel fuego divino, que por el Espíritu Santo, inflamó los corazones de los discípulos de tu Hijo Cristo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Spirit</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: through Christ our Lord. Who ascending above all in the heavens and sitting at Thy Right Hand, poured out the Holy Spirit upon the children of adoption. Wherefore the whole world doth rejoice with overflowing joy; and the heavenly Hosts also and the angelic Powers sing together the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Espíritu Santo</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo ylugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, por Cristo nuestro Señor. Quien, subiendo a los más alto de los cielos y sentándose a vuestra diestra, envió a los hijos de la adopción el Espíritu Santo que les había prometido. Por lo que los hombres, esparcidos por toda la redondez de la tierra, se regocijan con la más eterna efusión. Las Virtudes celestiales y las Potestades angélicas cantan el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 14:18</em></span><br>\nI will not leave you orphans; I will come to you again, alleluia: and your heart shall rejoice, alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 14:18</em></span><br>\nNo os dejaré huérfanos: yo volveré de nuevo a vosotros, aleluya: y se alegrará vuestro corazón, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe who have received the gift of Your Blessed Sacrament, O Lord, humbly pray that what You have taught us to do in commemoration of You, may profit and help us in our weakness.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHabiendo recibido, Señor, los dones del misterio sagrado, suplicamos humildemente que redunde en auxilio de nuestra debilidad, lo que nos has mandado hacer en recuerdo tuyo.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

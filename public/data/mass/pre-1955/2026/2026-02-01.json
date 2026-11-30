@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Dominica in Septuagesima",
-  "rank": "Semiduplex Dominica II. classis",
-  "note": "Commemoratio: S. Ignatii Episcopi et Martyris",
+  "rank": "",
+  "note": "Semiduplex Dominica II. classis Commemoratio: S. Ignatii Episcopi et Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 17:5-7</em></span><br>\nThe terrors of death surged round me, the cords of the nether world enmeshed me. In my distress I called upon the Lord; from His holy temple He heard my voice.<br>\n<span class=\"rubric\"><em>Ps 17:2-3</em></span><br>\nI love You, O Lord, my strength, O Lord, my rock, my fortress, my deliverer.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe terrors of death surged round me, the cords of the nether world enmeshed me. In my distress I called upon the Lord; from His holy temple He heard my voice."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 17:5; 17:6; 17:7</em></span><br>\nMe cercaron angustias de muerte; dolores de infierno me rodearon: y en mi tribulación invoqué al Señor, y Él oyó mi voz desde su santo templo.<br>\n<span class=\"rubric\"><em>Ps 17:2-3</em></span><br>\nTe amaré, Señor, fortaleza mía: el Señor es mi fortaleza y mi refugio, y mi libertador.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nMe cercaron angustias de muerte; dolores de infierno me rodearon: y en mi tribulación invoqué al Señor, y Él oyó mi voz desde su santo templo."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, we beseech You, graciously hear the prayers of Your people, that we who are justly punished for our sins may be mercifully delivered for the glory of Your name.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Ignatius, Bishop and Martyr</em></span><br>\nBe mindful of our weakness, almighty God, and because the burden of our sins weighs heavily upon us, may the glorious intercession of blessed Ignatius, Your Martyr and Bishop, sustain us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, Señor, escuches benignamente las oraciones de tu pueblo, haciendo que los que nos sentimos justamente atormentados a consecuencia de nuestros pecados, seamos salvos misericordiosamente para honra de tu nombre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Ignacio, Obispo y Mártir</em></span><br>\nDios todopoderoso, mira nuestra debilidad, y, pues nos agobia el peso de tantos pecados, que la intercesión gloriosa de San Ignacio, mártir y obispo, nos ayude y nos proteja.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>1 Cor. 9:24-27; 10:1-5</em></span><br>\nBrethren: Do you not know that those who run in a race, all indeed run, but one receives the prize? So run as to obtain it. And everyone in a contest abstains from all things - and they indeed to receive a perishable crown, but we an imperishable. I, therefore, so run as not without a purpose; I so fight as not beating the air; but I chastise my body and bring it into subjection, lest perhaps after preaching to others I myself should be rejected. For I would not have you ignorant, brethren, that our fathers were all under the cloud, and all passed through the sea, all were baptized in Moses, in the cloud and in the sea. And all ate the same spiritual food, and all drank the same spiritual drink for they drank from the spiritual rock which followed them, and the rock was Christ. Yet with most of them God was not well pleased.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pablo a los Corintios<br>\n<span class=\"rubric\"><em>1 Cor 9:24-27; 10:1-5</em></span><br>\nHermanos: ¿No sabéis que en el estadio todos los corredores cubren la carrera, aunque uno solo se lleva el premio? Pues corred así: para ganar. Pero un atleta se impone toda clase de privaciones; ellos para ganar una corona que se marchita; nosotros, en cambio, una que no se marchita. Por eso corro yo, pero no al azar; lucho, pero no contra el aire; sino que golpeo mi cuerpo y lo someto, no sea que, habiendo predicado a otros, quede yo descalificado. Pues no quiero que ignoréis, hermanos, que nuestros padres estuvieron todos bajo la nube y todos atravesaron el mar y todos fueron bautizados en Moisés por la nube y por el mar; y todos comieron el mismo alimento espiritual; y todos bebieron la misma bebida espiritual, pues bebían de la roca espiritual que los seguía; y la roca era Cristo. Pero la mayoría de ellos no agradaron a Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 9:10-11; 9:19-20</em></span><br>\nA helper in due time in tribulation. Let them trust in thee who know thy name: for thou hast not forsaken them that seek thee, O Lord.<br>\nFor the poor man shall not be forgotten to the end: the patience of the poor shall not perish for ever. Arise, O Lord, let not man be strengthened.<br>\n<br>\n<span class=\"rubric\"><em>Tract</em></span><br>\n<span class=\"rubric\"><em>Ps 129:1-4</em></span><br>\nOut of the depths I cry to You, O Lord; Lord, hear my voice!<br>\n<span class=\"marker\"><em>℣.</em></span> Let Your ears be attentive to the prayer of Your servant.<br>\n<span class=\"marker\"><em>℣.</em></span> If You, O Lord, mark iniquities, Lord, who can stand it?<br>\n<span class=\"marker\"><em>℣.</em></span> But with You is forgiveness, and by reason of Your law I have waited for You, O Lord."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 9:10-11; 9:19-20</em></span><br>\nTú eres, oh Señor, nuestro socorro en los trances difíciles y en la tribulación: esperen en Ti los que te conocen, porque no abandonas a los que te buscan.<br>\n<span class=\"marker\"><em>℣.</em></span> Porque el desvalido no será siempre olvidado: la paciencia de los afligidos no se verá frustrada para siempre: levántate, Señor, y que no triunfe el hombre.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 129:1-4</em></span><br>\nDesde lo más profundo he clamado a Ti, Señor: Señor, oye mi voz.<br>\n<span class=\"marker\"><em>℣.</em></span> Estén atentos tus oídos a la oración de tu siervo.<br>\n<span class=\"marker\"><em>℣.</em></span> Si tienes en cuenta nuestras culpas, Señor, ¿quién podrá subsistir delante de Ti?<br>\n<span class=\"marker\"><em>℣.</em></span> Pero en Ti se encuentra el perdón, y confiado en tus palabras espero en Ti, oh Señor."
       }
     },
     {
@@ -77,7 +97,11 @@
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 20:1-16</em></span><br>\nAt that time, Jesus spoke to His disciples this parable: The kingdom of heaven is like a householder who went out early in the morning to hire laborers for his vineyard. And having agreed with the laborers for a denarius a day, he sent them into his vineyard. And about the third hour, he went out and saw others standing in the market place idle; and he said to them, ‘Go you also into the vineyard, and I will give you whatever is just.’ So they went. And again he went out about the sixth, and about the ninth hour, and did as before. But about the eleventh hour he went out and found others standing about and he said to them, ‘Why do you stand here all day idle?’ They said to him, ‘Because no man has hired us.’ He said to them, ‘Go you also into the vineyard.’ But when evening had come, the owner of the vineyard said to his steward, ‘Call the laborers, and pay them their wages, beginning from the last even to the first.’ Now when they of the eleventh hour came, they received each a denarius. And when the first in their term came, they thought that they would receive more; but they also received each his denarius. And on receiving it, they began to murmur against the householder, saying, ‘These last have worked a single hour, and you have put them on a level with us, who have borne the burden of the day’s heat.’ But answering one of them, he said, ‘Friend, I do you no injustice; did you not agree with me for a denarius? Take what is yours and go; I choose to give to this last even as to you. Have I not a right to do what I choose? Or are you envious because I am generous?’ Even so the last shall be first, and the first last; for many are called, but few are chosen.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 20:1-16</em></span><br>\nAt that time, Jesus spoke to His disciples this parable: The kingdom of heaven is like a householder who went out early in the morning to hire laborers for his vineyard. And having agreed with the laborers for a denarius a day, he sent them into his vineyard. And about the third hour, he went out and saw others standing in the market place idle; and he said to them, ‘Go you also into the vineyard, and I will give you whatever is just.’ So they went. And again he went out about the sixth, and about the ninth hour, and did as before. But about the eleventh hour he went out and found others standing about and he said to them, ‘Why do you stand here all day idle?’ They said to him, ‘Because no man has hired us.’ He said to them, ‘Go you also into the vineyard.’ But when evening had come, the owner of the vineyard said to his steward, ‘Call the laborers, and pay them their wages, beginning from the last even to the first.’ Now when they of the eleventh hour came, they received each a denarius. And when the first in their turn came, they thought that they would receive more; but they also received each his denarius. And on receiving it, they began to murmur against the householder, saying, ‘These last have worked a single hour, and you have put them on a level with us, who have borne the burden of the day’s heat.’ But answering one of them, he said, ‘Friend, I do you no injustice; did you not agree with me for a denarius? Take what is yours and go; I choose to give to this last even as to you. Have I not a right to do what I choose? Or are you envious because I am generous?’ Even so the last shall be first, and the first last; for many are called, but few are chosen.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 20:1-16</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos esta parábola: Pues el reino de los cielos se parece a un propietario que al amanecer salió a contratar jornaleros para su viña. Después de ajustarse con ellos en un denario por jornada, los mandó a la viña. Salió otra vez a media mañana, vio a otros que estaban en la plaza sin trabajo y les dijo: «Id también vosotros a mi viña y os pagaré lo debido». Ellos fueron. Salió de nuevo hacia mediodía y a media tarde, e hizo lo mismo. Salió al caer la tarde y encontró a otros, parados, y les dijo: «¿Cómo es que estáis aquí el día entero sin trabajar?». Le respondieron: «Nadie nos ha contratado». Él les dijo: «Id también vosotros a mi viña». Cuando oscureció, el dueño dijo al capataz: «Llama a los jornaleros y págales el jornal, empezando por los últimos y acabando por los primeros». Vinieron los del atardecer y recibieron un denario cada uno. Cuando llegaron los primeros, pensaban que recibirían más, pero ellos también recibieron un denario cada uno. Al recibirlo se pusieron a protestar contra el amo: «Estos últimos han trabajado solo una hora y los has tratado igual que a nosotros, que hemos aguantado el peso del día y el bochorno». Él replicó a uno de ellos: «Amigo, no te hago ninguna injusticia. ¿No nos ajustamos en un denario? Toma lo tuyo y vete. Quiero darle a este último igual que a ti. ¿Es que no tengo libertad para hacer lo que quiera en mis asuntos? ¿O vas a tener tú envidia porque yo soy bueno?». Así, los últimos serán primeros y los primeros, últimos. Porque muchos son los llamados, pero pocos los elegidos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nIt is good to give thanks to the Lord, and to sing praise to Your name, Most High."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nBueno es alabar al Señor y cantar salmos a tu nombre, ¡oh Altísimo!"
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "As thou hast received our gifts and prayers, O Lord, cleanse us, we ask by thy heavenly mysteries, and graciously hear us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Ignatius, Bishop and Martyr</em></span><br>\nO Lord, graciously accept, through the merits of Your blessed Martyr and Bishop Ignatius, the sacrificial gifts dedicated to You, and grant they may prove to be for us a lasting help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, que, recibidos nuestros dones y plegarias, nos purifiques con los misterios celestiales y nos escuches con clemencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Ignacio, Obispo y Mártir</em></span><br>\nRecibe, Señor con benignidad las hostias que te ofrecemos por los méritos de tu bienaventurado Mártir y Pontífice Ignacio, y concédenos llegar al descanso sempiterno.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 30:17-18</em></span><br>\nLet Your face shine upon Your servant; save me in Your kindness. O Lord, let me not be put to shame, for I call upon You."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 30:17-18</em></span><br>\nHaz brillar tu rostro sobre tu siervo y sálvame por tu misericordia: Señor, no sea confundido, pues yo te he invocado."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay Your faithful people, O God, be strengthened by Your gifts; that by receiving them, they may still desire them, and by desiring them, may evermore receive them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Ignatius, Bishop and Martyr</em></span><br>\nRefreshed by partaking of the sacred gift, we beseech You, O Lord our God, that we may enjoy the benefits of the rite we perform through the intercession of blessed Ignatius, Your Martyr and Bishop.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, oh Dios, que tus fieles se sientan fortalecidos con tus dones; para que, recibiéndolos, más y más los busquen, y buscándolos, eternamente los gusten.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Ignacio, Obispo y Mártir</em></span><br>\nFortalecidos con la participación de los dones sagrados, te suplicamos, Señor Dios nuestro, nos hagas sentir el efecto de la intercesión de tu santo obispo y martir Ignacio, cuyo culto celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

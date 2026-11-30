@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "In Purificatione Beatæ Mariæ Virginis",
-  "rank": "II. classis",
-  "note": "Scriptura: Feria II infra Hebdomadam Septuagesimæ",
+  "rank": "",
+  "note": "II. classis",
   "sections": [
     {
       "id": "de-benedictione-candelarum",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Blessing of Candles",
         "html": "<span class=\"rubric\"><em> If the blessing of candles and the procession cannot take place in the solemn form, because of the absence of sacred ministers, it is lawful to use the simple form, even without chant, provided that at least three servers assist the celebrant.</em></span><br>\n<span class=\"rubric\"><em> The celebrant vests in a white cope or without the chasuble, and goes with the ministers who are similarly vested to bless the candles, which are placed in the center before the altar or on the epistle side. Standing and facing the altar, the priest chants without inflection, with his hands joined:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> The Lord be with you.<br>\n<span class=\"marker\"><em>℟.</em></span> And with thy spirit.<br>\nLet us pray. O Holy Lord, Father almighty, everlasting God, who hast created all things out of nothing, and by Thy command hast caused this liquid to become perfect wax by the labor of bees: and who, on this day didst fulfill the petition of the righteous man Simeon: we humbly entreat Thee, that by the invocation of Thy most holy Name and through the intercession of Blessed Mary ever Virgin whose feast is today devoutly observed, and by the prayers of all Thy Saints, Thou wouldst vouchsafe to bless <span class=\"rubric-symbol\">✠</span> and sanctify <span class=\"rubric-symbol\">✠</span> these candles for the service of men and for the health of their bodies and souls, whether on land or on sea: and that Thou wouldst hear from Thy holy heaven, and from the throne of Thy Majesty the voices of this Thy people, who desire to carry them in their hands with honor, and to praise Thee with hymns; and wouldst be propitious to all that call upon Thee, whom Thou hast redeemed with the precious Blood of Thy Son: Who liveth and reigneth with thee, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "De la Bendición de las Candelas",
+        "html": "<span class=\"rubric\"><em> Si la bendición de las candelas y la procesión no pudieren hacerse en forma solemne por falta de ministros sagrados, es lícito usar la forma simple, aun sin canto, con tal que al menos tres acólitos asistan al celebrante.</em></span><br>\n<span class=\"rubric\"><em> El Celebrante revestido con capa blanca, o sin casulla, con los ministros igualmente revestidos, procede a bendecir las Candelas colocadas en medio ante el Altar o al lado de la Epístola, y allí mismo de pie vuelto hacia el Altar dice con las manos juntas en tono ferial:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> El Señor sea con vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Y con tu espíritu.<br>\nOremos. Señor santo, Padre omnipotente, eterno Dios, que creaste todo de la nada y por tu mandato hiciste que por obra de las abejas este licor llegase a ser cera perfecta; y que en este día cumpliste la petición del justo Simeón, humildemente te suplicamos que por la invocación de tu santísimo nombre y por la intercesión de la bienaventurada María siempre Virgen, cuya fiesta hoy celebramos devotamente, y por los ruegos de todos tus Santos, te dignes bendecir <span class=\"rubric-symbol\">✠</span> y santificar <span class=\"rubric-symbol\">✠</span> estas candelas para uso de los hombres y salud de cuerpos y almas, en tierra y en mar; y escuches desde tu santo cielo y desde el trono de tu majestad las voces de este pueblo tuyo que desea llevarlas honoríficamente en sus manos y alabarte cantando; y seas propicio a todos los que claman a Ti, a quienes redimiste con la preciosa Sangre de tu Hijo. Que contigo vive y reina por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "The Distribution of Candles",
         "html": "<span class=\"rubric\"><em> Next the senior cleric goes to the altar and the celebrant, without genuflecting, receives a candle from him. Then the celebrant stands in the center before the altar, turns toward the people, and distributes the candles, first to the senior cleric from whom he has received the candle, then to the vested deacon and subdeacon, and to the other clerics in order, one by one, and last of all to the laity. All kneel with the exception of prelates, if any are present. When the distribution of the candles begins, the choir sings:</em></span><br>\n<span class=\"rubric\"><em>Antiphon Luc 2:32</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>A light for the revelation of the Gentiles: and for the glory of Thy people Israel.<br>\n<span class=\"rubric\"><em>Luc 2:29-31</em></span><br>\nNow Thou dost dismiss Thy servant, O Lord, according to Thy word in peace.<br>\n<span class=\"rubric\"><em>Ant. </em></span>A light for the revelation of the Gentiles: and for the glory of Thy people Israel.<br>\nBecause mine eyes have seen Thy salvation.<br>\n<span class=\"rubric\"><em>Ant. </em></span>A light for the revelation of the Gentiles: and for the glory of Thy people Israel.<br>\nWhich Thou hast prepared, before the face of all peoples.<br>\n<span class=\"rubric\"><em>Ant. </em></span>A light for the revelation of the Gentiles: and for the glory of Thy people Israel.<br>\nGlory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"rubric\"><em>Ant. </em></span>A light for the revelation of the Gentiles: and for the glory of Thy people Israel.<br>\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\n<span class=\"rubric\"><em>Ant. </em></span>A light for the revelation of the Gentiles: and for the glory of Thy people Israel."
+      },
+      "spanish": {
+        "label": "De la Distribución de las Candelas",
+        "html": "<span class=\"rubric\"><em> Luego el más digno del Clero se acerca al Altar, y de él recibe el Celebrante la Candela, sin genuflexión ni beso de mano. Después el Celebrante de pie en medio ante el Altar vuelto al pueblo distribuye las Candelas, primero al más digno, de quien la había recibido, luego al Diácono y Subdiácono revestidos, y a los demás Clérigos uno por uno por orden, por último a los laicos; todos arrodillados, besando la Candela y la mano del Celebrante, excepto los Prelados si están presentes. Y al comenzar a distribuir las Candelas, el Coro canta:</em></span><br>\n<span class=\"rubric\"><em>Antífona Lc 2:32</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Luz para revelación de las gentes y gloria de tu pueblo Israel.<br>\n<span class=\"rubric\"><em>Lc 2:29-31</em></span><br>\nAhora despides, Señor, a tu siervo según tu palabra en paz.<br>\n<span class=\"rubric\"><em> Después se repite toda la Antífona “Luz para revelación”, que igualmente se repite después de cada Verso.</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Luz para revelación de las gentes y gloria de tu pueblo Israel.<br>\nPorque vieron mis ojos tu salvación.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Luz para revelación de las gentes y gloria de tu pueblo Israel.<br>\nLa que preparaste ante el rostro de todos los pueblos.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Luz para revelación de las gentes y gloria de tu pueblo Israel.<br>\nGloria al Padre, y al Hijo, y al Espíritu Santo.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Luz para revelación de las gentes y gloria de tu pueblo Israel.<br>\nComo era en el principio, y ahora, y siempre, y por los siglos de los siglos. Amén.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Luz para revelación de las gentes y gloria de tu pueblo Israel."
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "The Procession",
-        "html": "<span class=\"rubric\"><em> First, the celebrant places incense in the thurible, then the deacon turns to the people and says:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Let us go forth in peace.<br>\n<span class=\"marker\"><em>℟.</em></span> In the Name of Christ. Amen.<br>\n<span class=\"rubric\"><em> The thurifer goes first, carrying the thurible, followed by the vested subdeacon, who carries the cross between two acolytes with lighted candles, then the clergy in order, finally the celebrant with the deacon at his left. All hold lighted candles in their hands. The following anthems are sung:</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Adorn thy bridal-chamber, O Sion, and welcome Christ the King: with loving embrace greet Mary who is the very gate of heaven; for she bringeth to thee the glorious King of the new light: remaining ever a Virgin yet she bearest in her arms the Son begotten before the day-star: even the Child, whom Simeon taking into his arms, declared to the peoples to be the Lord of life and death, and the Saviour of the world.<br>\n<span class=\"rubric\"><em>Luc 2:26, 27 et 28-29.</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Simeon received an answer from the Holy Ghost, that he should not see death before he had seen the Christ of the Lord; and when they brought the Child into the temple, he took Him into His arms, and blessed God, and said: Now dost Thou dismiss Thy servant, O Lord, in peace.<br>\n<span class=\"marker\"><em>℣.</em></span> When His parents brought in the Child Jesus, to do for Him according to the custom of the law, he took Him into His arms.<br>\n<span class=\"rubric\"><em>When the procession re-enters the Church, the choir sings the following:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> They offered for Him to the Lord a pair of turtle doves, or two young pigeons: * As it is written in the Law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> After the days of the purification of Mary, according to the law of Moses, were fulfilled, they carried Jesus to Jerusalem, to present Him to the Lord. * As it is written in the Law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it is written in the Law of the Lord.<br>\n<span class=\"rubric\"><em> When the procession has been completed, the celebrant and ministers put on the vestments for Mass. In the Mass which follows the blessing of candles, the prayers to be said at the foot of the altar are omitted, as well as the prayers Aufer a nobis and Oramus te, Domine. When the priest comes to the altar, he immediately goes up to it and kisses it in the center. The candles are held during the Gospel and throughout the Canon.</em></span>"
+        "html": "<span class=\"rubric\"><em> First, the celebrant places incense in the thurible, then the deacon turns to the people and says:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Let us go forth in peace.<br>\n<span class=\"marker\"><em>℟.</em></span> In the Name of Christ. Amen.<br>\n<span class=\"rubric\"><em> The thurifer goes first, carrying the thurible, followed by the vested subdeacon, who carries the cross between two acolytes with lighted candles, then the clergy in order, finally the celebrant with the deacon at his left. All hold lighted candles in their hands. The following anthems are sung:</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Adorn thy bridal-chamber, O Sion, and welcome Christ the King: with loving embrace greet Mary who is the very gate of heaven; for she bringeth to thee the glorious King of the new light: remaining ever a Virgin yet she beareth in her arms the Son begotten before the day-star: even the Child, whom Simeon taking into his arms, declared to the peoples to be the Lord of life and death, and the Saviour of the world.<br>\n<span class=\"rubric\"><em>Luc 2:26, 27 et 28-29.</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Simeon received an answer from the Holy Ghost, that he should not see death before he had seen the Christ of the Lord; and when they brought the Child into the temple, he took Him into His arms, and blessed God, and said: Now dost Thou dismiss Thy servant, O Lord, in peace.<br>\n<span class=\"marker\"><em>℣.</em></span> When His parents brought in the Child Jesus, to do for Him according to the custom of the law, he took Him into His arms.<br>\n<span class=\"rubric\"><em>When the procession re-enters the Church, the choir sings the following:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> They offered for Him to the Lord a pair of turtle doves, or two young pigeons: * As it is written in the Law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> After the days of the purification of Mary, according to the law of Moses, were fulfilled, they carried Jesus to Jerusalem, to present Him to the Lord. * As it is written in the Law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it is written in the Law of the Lord.<br>\n<span class=\"rubric\"><em> When the procession has been completed, the celebrant and ministers put on the vestments for Mass. In the Mass which follows the blessing of candles, the prayers to be said at the foot of the altar are omitted, as well as the prayers Aufer a nobis and Oramus te, Domine. When the priest comes to the altar, he immediately goes up to it and kisses it in the center. The candles are held during the Gospel and throughout the Canon.</em></span>"
+      },
+      "spanish": {
+        "label": "De la Procesión",
+        "html": "<span class=\"rubric\"><em> Primero el Celebrante pone incienso en el incensario; después el Diácono vuelto al pueblo dice:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Caminemos en paz.<br>\n<span class=\"marker\"><em>℟.</em></span> En el nombre de Cristo. Amén.<br>\n<span class=\"rubric\"><em> Precede el turiferario con el incensario humeante; luego el Subdiácono revestido llevando la Cruz en medio de dos Acólitos con candeleros encendidos; sigue el Clero por orden, por último el Celebrante con el Diácono a su izquierda, todos con Candelas encendidas en las manos; y se cantan las Antífonas siguientes:</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Adorna tu tálamo, Sión, y recibe a Cristo Rey; abraza a María, que es puerta celestial; porque ella trae al Rey de gloria de la nueva luz; permanece Virgen llevando en sus manos al Hijo engendrado antes del lucero; a quien recibiendo Simeón en sus brazos predicó a los pueblos que Él es Señor de vida y muerte y Salvador del mundo.<br>\n<span class=\"rubric\"><em>Lc 2:26, 27 y 28-29</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Recibió Simeón respuesta del Espíritu Santo de no ver la muerte antes de ver al Cristo del Señor; y al introducir al Niño en el templo, lo recibió en sus brazos, bendijo a Dios y dijo: Ahora despides, Señor, a tu siervo en paz.<br>\n<span class=\"marker\"><em>℣.</em></span> Cuando introducían al niño Jesús sus padres para cumplir con Él según la costumbre de la ley, él lo recibió en sus brazos.<br>\n<span class=\"rubric\"><em>Y al entrar en la Iglesia, se canta:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Ofrecieron por Él al Señor un par de tórtolas o dos pichones: * Como está escrito en la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Cumplidos los días de la purificación de María según la ley de Moisés, llevaron a Jesús a Jerusalén para presentarlo al Señor. * Como está escrito en la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, y al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como está escrito en la ley del Señor.<br>\n<span class=\"rubric\"><em> Terminada la Procesión, celebrante y ministros toman los ornamentos para la Misa. En la Misa que sigue a la bendición de las candelas se omiten el salmo Júzgame con su antífona, así como la confesión con la absolución, los versos siguientes y las oraciones Quita de nosotros y Te rogamos, Señor. Al llegar al altar, el Sacerdote sube en seguida y lo besa en medio. Las Candelas se tienen en las manos durante el Evangelio y todo el Canon.</em></span>"
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 47:10-11</em></span><br>\nO God, we ponder Your kindness within Your temple. As Your name, O God, so also Your praise reaches to the ends of the earth. Of justice Your right hand is full.<br>\n<span class=\"rubric\"><em>Ps 47:2</em></span><br>\nGreat is the Lord and wholly to be praised in the city of our God, His holy mountain.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nO God, we ponder Your kindness within Your temple. As Your name, O God, so also Your praise reaches to the ends of the earth. Of justice Your right hand is full."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 47:10-11</em></span><br>\nHemos recibido, ¡oh Dios!, tu misericordia en medio de tu templo; como tu nombre, ¡oh Dios!, así tu gloria llega hasta los confines de la tierra; tu diestra da la salvación.<br>\n<span class=\"rubric\"><em>Ps 47:2</em></span><br>\nGrande es el Señor y dignísimo de alabanza en la ciudad de nuestro Dios, en su monte santo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nHemos recibido, ¡oh Dios!, tu misericordia en medio de tu templo; como tu nombre, ¡oh Dios!, así tu gloria llega hasta los confines de la tierra; tu diestra da la salvación."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nAlmighty, eternal God, we humbly beseech Your majesty that, as Your only-begotten Son was this day presented in the temple in the nature of our flesh, so may You grant us to be presented to You with purified minds.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nDios omnipotente y eterno, suplicamos a tu majestad que, así como tu Hijo unigénito fue en este día presentado en el templo con la sustancia de nuestra carne, así nos hagas presentarnos a Ti con mentes purificadas.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Malachias<br>\n<span class=\"rubric\"><em>Mal 3:1-4</em></span><br>\nThus says the Lord God: Lo, I am sending My messenger to prepare the way before Me; and suddenly there will come to the temple the Lord Whom you seek, and the Messenger of the covenant Whom you desire. Yes. He is coming, says the Lord of Hosts. But who will endure the day of His coming? And who can stand when He appears? For He is like the refiner's fire, or like the fuller's lye. He will sit refining and purifying silver, and He will purify the sons of Levi, refining them like gold or like silver that they may offer due sacrifice to the Lord. Then the sacrifice of Juda and Jerusalem will please the Lord, as in the days of old, as in years gone by, says the Lord almighty.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del Profeta Malaquías<br>\n<span class=\"rubric\"><em>Mal 3:1-4</em></span><br>\nEsto dice el Señor Dios: He aquí que yo envío a mi Ángel, y preparará el camino ante mi rostro. Y en seguida vendrá a su templo el Dominador a quien buscáis, y el Ángel de la alianza a quien deseáis. He aquí que viene, dice el Señor de los ejércitos; ¿y quién podrá pensar en el día de su venida, y quién se sostendrá para verlo? Porque Él es como fuego fundente y como hierba de bataneros; y se sentará a fundir y purificar la plata, y purificará a los hijos de Leví y los acrisolará como oro y plata; y ofrecerán al Señor sacrificios en justicia. Y agradará al Señor el sacrificio de Judá y Jerusalén como en los días antiguos y como en los años viejos, dice el Señor omnipotente.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 47:10-11, 9</em></span><br>\nO God, we ponder Your kindness within Your temple. As Your name, O God, so also Your praise reaches to the ends of the earth.<br>\n<span class=\"marker\"><em>℣.</em></span> As we have heard so have we seen, in the city of our God, in His holy mountain.<br>\n<span class=\"rubric\"><em>Luke 2:29-32</em></span><br>\nNow You dismiss Your servant, O Lord, according to Your word, in peace.<br>\n<span class=\"marker\"><em>℣.</em></span> Because my eyes have seen Your salvation.<br>\n<span class=\"marker\"><em>℣.</em></span> Which You have prepared before the face of all peoples.<br>\n<span class=\"marker\"><em>℣.</em></span> A light of revelation to the Gentiles, and a glory for Your people Israel."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 47:10-11; 47:9</em></span><br>\nRecibimos, oh Dios, tu misericordia en medio de tu templo; según tu nombre, oh Dios, así también tu alabanza hasta los confines de la tierra.<br>\n<span class=\"marker\"><em>℣.</em></span> Como lo oímos, así lo vimos en la ciudad de nuestro Dios, en su santo monte.<br>\n<span class=\"rubric\"><em>Lc 2:29-32</em></span><br>\nAhora despides, Señor, a tu siervo según tu palabra en paz.<br>\n<span class=\"marker\"><em>℣.</em></span> Porque vieron mis ojos tu salvación.<br>\n<span class=\"marker\"><em>℣.</em></span> La que preparaste ante el rostro de todos los pueblos.<br>\n<span class=\"marker\"><em>℣.</em></span> Luz para revelación de las gentes y gloria de tu pueblo Israel."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 2:22-32</em></span><br>\nAt that time, when the days of Mary's purification were fulfilled according to the Law of Moses, they took Jesus up to Jerusalem to present Him to the Lord - as it is written in the Law of the Lord, Every male that opens the womb shall be called holy to the Lord - and to offer a sacrifice according to what is said in the Law of the Lord, a pair of turtle doves or two young pigeons. And behold, there was in Jerusalem a man named Simeon, and this man was just and devout, looking for the consolation of Israel, and the Holy Spirit was upon him. And it had been revealed to him by the Holy Spirit that he should not see death before he had seen the Christ of the Lord. And he came by inspiration of the Spirit into the temple. And when His parents brought in the Child Jesus, to do for Him according to the custom of the Law, he also received Him into his arms and blessed God, saying, Now You dismiss Your servant, O Lord, according to Your word, in peace; because my eyes have seen Your salvation, which You have prepared before the face of all peoples: a light of revelation to the Gentiles, and a glory for Your people Israel.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 2:22-32</em></span><br>\nEn aquel tiempo: Cumplidos los días de la purificación de María según la ley de Moisés, llevaron a Jesús a Jerusalén para presentarlo al Señor, como está escrito en la ley del Señor: Todo varón que abre el seno materno será llamado santo para el Señor. Y para dar la ofrenda según lo dicho en la ley del Señor, un par de tórtolas o dos pichones. Y he aquí que había en Jerusalén un hombre llamado Simeón, y este hombre justo y temeroso esperaba la consolación de Israel, y el Espíritu Santo estaba en él. Y había recibido respuesta del Espíritu Santo de no ver la muerte antes de ver al Cristo del Señor. Y vino en espíritu al templo. Y al introducir al niño Jesús sus padres para cumplir con Él según la costumbre de la ley, él lo recibió en sus brazos, bendijo a Dios y dijo: Ahora despides, Señor, a tu siervo según tu palabra en paz, porque vieron mis ojos tu salvación, la que preparaste ante el rostro de todos los pueblos, luz para revelación de las gentes y gloria de tu pueblo Israel.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:3</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever, and for ages of ages."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm 44:3</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre."
       }
     },
     {
@@ -150,6 +194,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, heed our prayer, and give us the help of Your loving kindness so that the gifts we offer before the eyes of Your majesty may be worthy of You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Escucha, Señor, nuestras súplicas, y para que sean dignos los dones que ofrecemos ante los ojos de tu majestad, otórganos el auxilio de tu piedad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -161,7 +209,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Throne and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Navidad</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, pues que por el misterio de la Encarnación del Verbo habéis iluminado los ojos de nuestras almas con un nuevo destello de vuestro resplandor, para que, conociendo a Dios visiblemente, seamos atraídos por él al amor de las cosas invisibles. Por tanto, con los Ángeles, Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -174,6 +226,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 2:26</em></span><br>\nIt was revealed to Simeon by the Holy Spirit that he should not see death before he had seen the Christ of the Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 2:26</em></span><br>\nRecibió Simeón respuesta del Espíritu Santo de no ver la muerte antes de ver al Cristo del Señor."
       }
     },
     {
@@ -186,12 +242,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe beseech You, O Lord our God, that the sacrament You have given as the bulwark of our atonement may be made a saving remedy for us in this life and in the life to come.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe rogamos, Señor Dios nuestro, que los sacrosantos misterios que nos diste como defensa de nuestra reparación, por intercesión de la bienaventurada María siempre Virgen, nos sean remedio presente y futuro.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

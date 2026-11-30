@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Matthæi Apostoli et Evangelistæ",
-  "rank": "II. classis",
-  "note": "Scriptura: Feria Tertia infra Hebdomadam XVIII post Octavam Pentecostes III. Septembris",
+  "rank": "",
+  "note": "II. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nThe mouth of the just man tells of wisdom, and his tongue utters what is right. The law of his God is in his heart.<br>\n<span class=\"rubric\"><em>Ps 36:1</em></span><br>\nBe not vexed over evildoers, nor jealous of those who do wrong.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe mouth of the just man tells of wisdom, and his tongue utters what is right. The law of his God is in his heart."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nLa boca del justo derrama sabiduría, y su lengua expresa la justicia; la ley de Dios está en su corazón.<br>\n<span class=\"rubric\"><em>Ps 36:1</em></span><br>\nNo te irrites a la vista de los malvados, ni envidies a los que obran la maldad.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLa boca del justo derrama sabiduría, y su lengua expresa la justicia; la ley de Dios está en su corazón."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nMay we be helped, O Lord, by the prayers of the blessed Apostle and Evangelist Matthew, that what we ourselves cannot obtain, may be granted by his intercession.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nAyúdanos, Señor, por los méritos de tu Apóstol y Evangelista S. Mateo; para que por su intercesión alcancemos las gracias que por nosotros mismos no podemos conseguir.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ezekiel<br>\n<span class=\"rubric\"><em>Ezek 1:10-14</em></span><br>\nThe faces of the living creatures were like this: each of the four had the face of a man, but on the right side was the face of a lion, and on the left the face of an ox, and finally each had the face of an eagle. Their faces and their wings looked out on all their four sides; each had two wings spread out above so that they touched one another’s, while the other two wings of each covered his body. Each went straight forward; wherever the spirit wished to go, there they went; they did not turn when they moved. In among the living creatures something like burning coals of fire could be seen; they seemed like torches, moving to and fro among the living creatures. The fire gleamed, and from it came forth flashes of lightning. And the living creatures ran and returned like flashes of lightning.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de Ezequiel<br>\n<span class=\"rubric\"><em>Ez 1:10-14</em></span><br>\nHe aquí el aspecto de los cuatro animales: aspecto de hombre por delante, los cuatro; aspecto de león por la derecha, los cuatro; aspecto de toro por la izquierda, los cuatro, y aspecto de águila por detrás, los cuatro. Sus alas estaban desplegadas hacia lo alto; cada uno tenía dos alas que se tocaban y dos que le cubrían el cuerpo. Cada uno caminaba de frente; y se dirigían hacia donde el espíritu les impulsaba, sin volverse a caminar para atrás. En medio de los animales aparecía algo como carbones encendidos, semejantes a antorchas, que discurría entre los animales; el fuego era deslumbrador y del fuego salían relámpagos. Y los animales iban y venían, semejantes al rayo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 111:1-2</em></span><br>\nHappy the man who fears the Lord, who greatly delights in His commands.<br>\n<span class=\"marker\"><em>℣.</em></span> His posterity shall be mighty upon the earth; the upright generation shall be blessed. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> The glorious choir of Apostles praises You, O Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 111:1-2</em></span><br>\nBienaventurado el varón que teme al Señor, y que pone todo su empeño en cumplir sus mandamientos.<br>\n<span class=\"marker\"><em>℣.</em></span> Poderosa será sobre la tierra su posteridad; bendita será la generación de los justos. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> A Tí, Señor, te alaba el glorioso coro de los Apóstoles. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 9:9-13</em></span><br>\nAt that time, Jesus saw a man named Matthew sitting in the tax-collector’s place, and said to him, Follow Me. And he arose and followed Him. And it came to pass as He was at table in the house, that, behold, many publicans and sinners came to the table with Jesus and His disciples. And the Pharisees seeing it, said to His disciples, Why does your Master eat with publicans and sinners? But Jesus heard it, and said, It is not the healthy who need a physician, but they who are sick. But go, and learn what this means: ‘I desire mercy, and not sacrifice.’ For I have come to call sinners, not the just.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt. 9:9-13</em></span><br>\nEn aquel tiempo: Vió Jesús a un hombre llamado Mateo sentado en un banco; y díjole Jesús: Sígueme. Y él, levantándose, al momento le siguió. Sucedió, pues, que estando Jesús a la mesa en casa de Mateo, vinieron muchos publicanos y pecadores a sentarse a comer con él y con sus discípulos. Al ver esto los fariseos, decían a los discípulos de Jesús: ¿Cómo es que vuestro maestro come con publicanos y pecadores? Pero oyéndolo Jesús, les dijo: No son los que están sanos, sino los enfermos, quienes han menester de médico. Id, pues y aprended lo que significa: Misericordia quiero, y no sacrificio. Porque Yo no he venido a llamar a los justos sino a los pecadores.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 20:4-5</em></span><br>\nO Lord, You placed on his head a crown of pure gold; he asked life of You, and You gave it to him, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 20:4-5</em></span><br>\nPusiste, Señor, sobre su cabeza una corona de piedras preciosas; tepidió vida, y Tú se la concediste. Aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the prayers of the blessed Apostle and Evangelist, Matthew, recommend to You the offering made by Your Church, which is taught by his glorious preaching.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Rogámoste, Señor, que, por las súplicas del Apóstol y Evangelista S. Mateo, aceptes benévolo la ofrenda de tu Iglesia; ya que ésta es instruída con sus admirables predicaciones.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em> of Apostles</em></span><br>\nIt is truly meet and just, right and for our salvation, to entreat Thee humbly, O Lord, that Thou wouldst not desert Thy flock, O everlasting Shepherd, but, through Thy blessed Apostles, wouldst keep it under Thy constant protection; that it may be governed by those same rulers, whom as vicars of Thy work, Thou didst set over it to be its pastors. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em> de Apóstoles</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable: Rogaros, Señor, que no desamparéis, Pastor eterno, a vuestra grey, sino que por la intercesión de vuestros Santos Apóstoles, la guardéis con protección continua: Para que sea gobernada por los mismos a quienes como vicarios vuestros constituisteis sus Pastores. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 20:6</em></span><br>\nGreat is his glory in Your victory; majesty and splendor You conferred upon him, O Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal. 20:6</em></span><br>\nGrande es su gloria, gracias a tu protección; le vestiste, Señor, de esplendor y de soberana hermosura."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nHaving received Your sacrament, O Lord, we implore You, that what we have celebrated in honor of St. Matthew, Your Apostle and Evangelist, may by his intercession, benefit us as a healing remedy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHabiendo recibido estos sacramentos, suplicámoste Señor, que por las oraciones del Apóstol y Evangelista San Mateo, hagas que los misterios celebrados hoy en honor suyo, nos sirvan para remedio de nuestros males.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

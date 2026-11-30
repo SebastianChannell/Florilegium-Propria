@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Ss. Septem Fratrum Martyrum, ac Rufinæ et Secundæ Virginum et Martyrum",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria sexta infra Hebdomadam VI post Octavam Pentecostes",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 112:1, 9</em></span><br>\nPraise the Lord, you children, praise the name of the Lord. He establishes in her home the barren wife as the joyful mother of children.<br>\n<span class=\"rubric\"><em>Ps 112:2</em></span><br>\nBlessed be the name of the Lord both now and forever.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nPraise the Lord, you children, praise the name of the Lord. He establishes in her home the barren wife as the joyful mother of children."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Salm. 112:1; 112:9</em></span><br>\nAlabad , servidores del Señor, alabad el nombre del Señor, que hace morar en casa a la estéril, madre feliz de numerosos hijos.<br>\n<span class=\"rubric\"><em>Salm. 112:2</em></span><br>\nBendito sea el nombre del Señor desde ahora para siempre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nAlabad , servidores del Señor, alabad el nombre del Señor, que hace morar en casa a la estéril, madre feliz de numerosos hijos."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that we who know how courageously Your holy Martyrs have confessed the faith, may experience their goodness as they intercede for us with You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, omnipotente Dios, nos concedas que habiendo conocido la firmeza de tus gloriosos mártires en la confesión de su fe, experimentemos los efectos de su pía intercesión ante ti, en favor nuestro.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Proverbs<br>\n<span class=\"rubric\"><em>Prov 31:10-31</em></span><br>\nWhen one finds a worthy wife, her value is far beyond pearls. Her husband, entrusting his heart to her, has an unfailing prize. She brings him good, and not evil, all the days of her life. She obtains wool and flax and makes cloth with skillful hands. Like merchant ships, she secures her provisions from afar. She rises while it is still night, and distributes food to her household. She picks out a field to purchase; out of her earnings she plants a vineyard. She is girt about with strength, and sturdy are her arms. She enjoys the success of her dealings; at night her lamp is undimmed. She puts her hands to the distaff, and her fingers ply the spindle. She reaches out her hands to the poor, and extends her arms to the needy. She fears not the snow for her household; all her charges are doubly clothed. She makes her own coverlets; fine linen and purple are her clothing. Her husband is prominent at the city gates as he sits with the elders of the land. She makes garments and sells them, and stocks the merchants with belts. She is clothed with strength and dignity, and she laughs at the days to come. She opens her mouth in wisdom, and on her tongue is kindly counsel. She watches the conduct of her household, and eats not her food in idleness. Her children rise up and praise her; her husband, too, extols her: Many are the women of proven worth, but you have excelled them all. Charm is deceptive and beauty fleeting; the woman who fears the Lord is to be praised. Give her a reward of her labors, and let her works praise her at the city gates.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del Libro de la Sabíduria<br>\n<span class=\"rubric\"><em>Prov 31:10-31</em></span><br>\nLa mujer fuerte, ¿quién la hallará? Vale mucho más que las perlas. En ella confía el corazón de su marido y no tiene nunca falta de nada. Le proporciona siempre el bien, nunca el mal, todo el tiempo de su vida. Ella se procura lana y lino y hace las labores con sus manos. Es como nave de mercader, que desde lejos trae su pan. Se levanta cuando aún es de noche, y prepara a su familia la comida y la tarea de sus criados. Ve un campo y lo compra, y con el fruto de sus manos planta una viña. Se ciñe de fortaleza y esfuerza sus brazos. Ve alegre que su negocio va bien, y ni de noche apaga su lámpara. Coge la rueca en sus manos y hace bailar el huso. Tiende su mano al miserable y alarga la mano al menesteroso. No teme su familia el frío de la nieve, porque todos en casa tienen vestidos dobles. Ella se hace cobertores, y sus vestidos son de lana y púrpura. Celebrado es en las puertas su marido cuando se sienta entre los ancianos del lugar. Hace una hermosa tela y la vende, y vende al mercader un ceñidor. Se reviste de fortaleza y gracia, y sonríe al porvenir. La sabiduría abre su boca y en su lengua está la ley de bondad. Vigila a toda su familia, y no come su pan de balde. Alzanse sus hijos y la aclaman bienaventurada, y su marido la ensalza. “Muchas hijas han hecho proezas, pero tú a todas sobrepasas.” Engañosa es la gracia, fugaz la belleza; la mujer que teme a Dios, ésa es de alabar. Dadle los frutos del trabajo de sus manos, y alábenla sus hechos en las puertas.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nWe were rescued like a bird from the fowlers’ snare.<br>\n<span class=\"marker\"><em>℣.</em></span> Broken was the snare, and we were freed. Our help is in the name of the Lord, Who made heaven and earth. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> This is the true brotherhood, which overcame the wickedness of the world; it followed Christ, attaining the noble kingdom of heaven."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 123:7-8.</em></span><br>\nNuestra alma escapó, cual pájaro, del lazo de los cazadores.<br>\n<span class=\"marker\"><em>℣.</em></span> Se ha roto el lazo, y nosotros hemos sido liberados; nuestro socorro en el nombre del Señor, que ha hecho el cielo y la tierra. <span class=\"rubric\">T.P. Aleluya, Aleluya</span><br>\n<span class=\"marker\"><em>℣.</em></span> Esta es la verdadera hermandad, que ha triunfado de los pecados del mundo. <span class=\"marker\"><em>℣.</em></span> Ha seguido a Cristo; posee la gloria del reino celestial. ."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 12:46-50</em></span><br>\nAt that time, as Jesus was still speaking to the crowds, His mother and His brethren were standing outside, seeking to speak to Him. And someone said to Him, Behold, Your mother and your brethren are standing outside, seeking You. But He answered and said to him who told Him, Who is My mother and who are My brethren? And stretching forth His hand toward His disciples, He said, Behold My mother and My brethren! For whoever does the will of My Father in heaven, he is My brother and sister and mother.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del <span class=\"rubric-symbol\">+</span> santo Evangelio según San Mateo.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mat 12:46-50.</em></span><br>\nEn aquel tiempo; Hablando Jesús aún a las turbas, su madre y sus hermanos estaban fuera buscando hablarle. Alguien le dijo: Mira, tu madre y tus hermanos están fuera y te buscan. Pero el respondió al que le hablaba: ¿Quién es mi madre y quiénes son mis hermanos? Y extendiendo su mano hacia sus discípulos, dijo: He aquí a mi madre y mis hermanos. Porque quién hace la voluntad de mi Padre que está en los cielos, ése es mi hermano, mi hermana y mi madre.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 123:7</em></span><br>\nOur soul hath been delivered as a sparrow out of the snare of the fowlers. The snare is broken, and we are delivered."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 123:7</em></span><br>\nNuestra alma escapó como un pajarillo de la trampa del cazador. La trampa se rompió, y fuimos liberados."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Look with favor, we beseech You, O Lord, upon the offerings here before You, that, through the intercession of Your Saints, they may be beneficial for our devotion and salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Mira, Señor, aplacado el presente sacrificio; y por la intercesión de tus santos, haz que aproveche a nuestra fidelidad y a nuestra salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 12:50</em></span><br>\nWhoever does the will of My Father in heaven, he is My brother and sister and mother, says the Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mateo 12:50</em></span><br>\nEl que hace la voluntad de mi Padre, que está en los cielos, ese es mi hermano, mi hermana y mi madre; lo dice el Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that, by the intercession of Your Saints, we may obtain the effect of that salvation pledged to us through this sacred rite.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Dios omnipotente, que por la intercesión de tus santos nos hagamos partícipes de los frutos de aquella salvación, cuya prenda hemos recibido en estos misterios.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

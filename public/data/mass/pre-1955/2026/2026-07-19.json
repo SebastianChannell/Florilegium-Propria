@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Dominica VIII Post Pentecosten",
-  "rank": "Semiduplex Dominica minor",
-  "note": "Commemoratio: S. Vincentii a Paulo Confessoris",
+  "rank": "",
+  "note": "Semiduplex Dominica minor Commemoratio: S. Vincentii a Paulo Confessoris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 47:10-11</em></span><br>\nO God, we ponder Your kindness within Your temple. As Your name, O God, so also Your praise reaches to the ends of the earth. Of justice Your right hand is full.<br>\n<span class=\"rubric\"><em>Ps 47:2</em></span><br>\nGreat is the Lord and wholly to be praised in the city of our God, His holy mountain.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nO God, we ponder Your kindness within Your temple. As Your name, O God, so also Your praise reaches to the ends of the earth. Of justice Your right hand is full."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 47:10-11</em></span><br>\nHemos recibido, ¡oh Dios!, tu misericordia en medio de tu templo; como tu nombre, ¡oh Dios!, así tu gloria llega hasta los confines de la tierra; tu diestra da la salvación.<br>\n<span class=\"rubric\"><em>Ps 47:2</em></span><br>\nGrande es el Señor y dignísimo de alabanza en la ciudad de nuestro Dios, en su monte santo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nHemos recibido, ¡oh Dios!, tu misericordia en medio de tu templo; como tu nombre, ¡oh Dios!, así tu gloria llega hasta los confines de la tierra; tu diestra da la salvación."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nEver graciously bestow upon us, we beseech You, O Lord, the spirit of thinking and doing what is right, so that we, who cannot exist without You, may have the strength to live in accordance with Your law.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Vincent de Paul, Confessor</em></span><br>\nO God, Who endowed St. Vincent with apostolic strength to preach the Gospel to the poor and to enhance the dignity of clerical life; grant, we beseech You, that we who honor his holy merits may also conform to the example of his virtues.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, Señor, nos concedas propicio la gracia de pensar y obrar siempre con rectitud; y, pues sin ti no podemos subsistir, llevemos una vida conforme a tu voluntad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Vicente de Paúl, Confesor</em></span><br>\nOh Dios, que para evangelizar a los pobres y promover el decoro del clero, has fortalecido al bienaventurado Vicente con un ardor verdaderamente apostólico; concédenos, que honrando los méritos de su vida de caridad, sepamos tan1bién aprovecharnos del ejen1plo de sus virtudes.<br>\nPer Dominums"
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Romans<br>\n<span class=\"rubric\"><em>Rom 8:12-17</em></span><br>\nBrethren: We are debtors, not to the flesh, that we should live according to the flesh, for if you live according to the flesh you will die; but if by the spirit you put to death the deeds of the flesh, you will live. For whoever are led by the Spirit of God, they are the sons of God. Now you have not received a spirit of bondage so as to be again in fear, but you have received a spirit of adoption as sons, by virtue of which we cry, Abba! Father! The Spirit Himself gives testimony to our spirit that we are sons of God. But if we are sons, we are heirs also: heirs indeed of God and joint heirs with Christ.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol san Pablo a los Romanos<br>\n<span class=\"rubric\"><em>Rom 8:12-17</em></span><br>\nHermanos: Somos deudores, pero no de la carne para vivir según la carne. Pues si vivís según la carne, moriréis; pero si con el Espíritu dais muerte a las obras del cuerpo, viviréis. Cuantos se dejan llevar por el Espíritu de Dios, esos son hijos de Dios. Pues no habéis recibido un espíritu de esclavitud, para recaer en el temor, sino que habéis recibido un Espíritu de hijos de adopción, en el que clamamos: «¡Abba, Padre!». Ese mismo Espíritu da testimonio a nuestro espíritu de que somos hijos de Dios; y, si hijos, también herederos; herederos de Dios y coherederos con Cristo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 30:3</em></span><br>\nBe my rock of refuge, O God, a stronghold to give me safety.<br>\n<span class=\"rubric\"><em>Ps 70:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> In You, O God, I take refuge; O Lord, let me never be put to shame. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 47:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Great is the Lord and wholly to be praised in the city of our God, His holy mountain. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 30:3</em></span><br>\nSé para mí el Dios que protege y un lugar de refugio, para que me salves.<br>\n<span class=\"rubric\"><em>Ps 70:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> En ti, Señor, he buscado amparo; no sea jamás confundido. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 47:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Grande es el Señor y muy digno de alabanza en la ciudad de nuestro Dios, en su monte santo. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 16:1-9</em></span><br>\nAt that time, Jesus spoke to His disciples this parable: There was a certain rich man who had a steward, who was reported to him as squandering his possessions. And he called him and said to him, ‘What is this that I hear of you? Make an accounting of your stewardship, for you can be steward no longer.’ And the steward said within himself, ‘What shall I do, seeing that my master is taking away the stewardship from me? To dig I am not able; to beg I am ashamed. I know what I shall do, that when I am removed from my stewardship they may receive me into their houses.’ And he summoned each of his master’s debtors and said to the first, ‘How much do you owe my master?’ And he said, ‘A hundred jars of oil.’ He said to him, ‘Take your bond and sit down at once and write fifty.’ Then he said to another, ‘How much do you owe?’ He said, ‘A hundred kors of wheat.’ He said to him, ‘Take your bond and write eighty.’ And the master commended the unjust steward, in that he had acted prudently; for the children of this world, in relation to their own generation, are more prudent than the children of the light. And I say to you, make friends for yourselves with the mammon of wickedness, so that when you fail they may receive you into the everlasting dwellings.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 16:1-9</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos esta parábola: «Un hombre rico tenía un administrador, a quien acusaron ante él de derrochar sus bienes. Entonces lo llamó y le dijo: “¿Qué es eso que estoy oyendo de ti? Dame cuenta de tu administración, porque en adelante no podrás seguir administrando”. El administrador se puso a decir para sí: “¿Qué voy a hacer, pues mi señor me quita la administración? Para cavar no tengo fuerzas; mendigar me da vergüenza. Ya sé lo que voy a hacer para que, cuando me echen de la administración, encuentre quien me reciba en su casa”. Fue llamando uno a uno a los deudores de su amo y dijo al primero: “¿Cuánto debes a mi amo?”. Este respondió: “Cien barriles de aceite”. Él le dijo: “Toma tu recibo; aprisa, siéntate y escribe cincuenta”. Luego dijo a otro: “Y tú, ¿cuánto debes?”. Él dijo: “Cien fanegas de trigo”. Le dice: “Toma tu recibo y escribe ochenta”. Y el amo alabó al administrador injusto, porque había actuado con astucia. Ciertamente, los hijos de este mundo son más astutos con su propia gente que los hijos de la luz. Y yo os digo: ganaos amigos con el dinero de iniquidad, para que, cuando os falte, os reciban en las moradas eternas.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 17:28, 32</em></span><br>\nLowly people You save, O Lord, but haughty eyes You bring low; for who is God except You, O Lord?"
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 17:28, 32</em></span><br>\nTú salvas al pueblo humilde, y humillas los ojos de los soberbios, porque ¿qué otro Dios hay fuera de ti, Señor?"
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Accept, we beseech You, O Lord, the gifts which we bring to You out of Your own bounty, so that these most holy sacramental rites may, by the power of Your grace, sanctify us in the conduct of our present life, and lead us to everlasting joy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Vincent de Paul, Confessor</em></span><br>\nGrant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your Saints and may purify us in both body and mind.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, aceptes propicio los dones que recibidos de tus manos, te ofrecemos, para que, mediante la operación de tu gracia, nos santifiquen estos sacrosantos misterios en la presente vida, y nos conduzcan a los goces eternos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Vicente de Paúl, Confesor</em></span><br>\nTe suplicamos, oh Dios todopoderoso, que la oblación de nuestra humildad te sea agradable en honra de tus santos y nos dé pureza de alma y cuerpo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 33:9</em></span><br>\nTaste and see how good the Lord is; happy the man who takes refuge in Him."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 33:9</em></span><br>\nGustad y ved cuán suave es el Señor; dichoso el varón que en él confía."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the heavenly sacrament, O Lord, renew our minds and bodies, so that we may feel the benefit of the worship we perform.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Vincent de Paul, Confessor</em></span><br>\nWe pray You, almighty God, that we who have received heavenly nourishment may thereby, through the intercession of blessed Vincent, Your Confessor, be sustained against all harm and danger.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSírvanos, Señor, este celestial misterio para reparación de alma y cuerpo; para que al celebrarlo, experimentemos sus saludables efectos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Vicente de Paúl, Confesor</em></span><br>\nTe suplicamos, oh Dios omnipotente, que este celestial alimento que hemos recibido, nos defienda, por la intercesión de tu santo confesor Vicente, contra todas las fuerzas del enemigo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Feria Secunda infra Hebdomadam II post Octavam Paschæ",
-  "rank": "Feria",
-  "note": "",
+  "rank": "",
+  "note": "Feria",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 32:5-6</em></span><br>\nThe earth is full of the goodness of the Lord, alleluia: by the word of the Lord were the heavens made, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nRejoice in the Lord, O ye righteous: praise is comely for the upright.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe earth is full of the goodness of the Lord, alleluia: by the word of the Lord were the heavens made, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 32:5-6</em></span><br>\nToda la tierra está llena de la misericordia del Señor, aleluya; la palabra del Señor ha hecho los cielos, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nRegocijaos, justos, en el Señor; a los rectos conviene alabarle.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nToda la tierra está llena de la misericordia del Señor, aleluya; la palabra del Señor ha hecho los cielos, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, who, by the humility of Thy Son, didst lift up a fallen world, grant unending happiness to Thy faithful: that those whom Thou hast snatched from the perils of endless death, Thou mayest cause to rejoice in everlasting days.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, who thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO God, who, by the humility of Thy Son, didst lift up a fallen world, grant unending happiness to Thy faithful: that those whom Thou hast snatched from the perils of endless death, Thou mayest cause to rejoice in everlasting days.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nGrant us, Your servants, O Lord God, we beseech You, to enjoy lasting health of mind and body; and by the intercession of glorious and blessed Mary, ever Virgin, may we be delivered from present sorrow and partake to the full of eternal happiness.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, whom thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que con la humillación de tu Hijo has levantado al mundo postrado: concede a tus fieles perpetua alegría; para que hagas gozar de una felicidad sin fin a los que libraste de caer en la muerte eterna.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>de S. Maria</em></span><br>\nTe suplicamos ¡Oh Señor y Dios nuestro! concedas a los que somos tus siervos, que gocemos de perpetua salud en el alma y en el cuerpo; y que por la gloriosa intercesión de la bienaventurada siempre Virgen María, nos veamos libres de las tristezas de la vida presente, y disfrutemos de las alegrías de la eterna.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa</em></span><br>\nOh Dios, pastor y guía de todos los fieles, mira con bondad a tu siervo León, a quien quisiste poner al frente de tu Iglesia como pastor supremo; concédele, te rogamos, aprovechar con la palabra y el ejemplo a quienes gobierna, para que junto con el rebaño a él encomendado alcance la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Peter the Apostle<br>\n<span class=\"rubric\"><em>1 Pet 2:21-25</em></span><br>\nDearly beloved, Christ suffered for us, leaving you an example, that you should follow His steps who did no sin, neither was guile found in His mouth. Who when He was reviled, did not revile: when He suffered, He threatened not, but delivered Himself to him that judged Him unjustly: who His own self bore our sins in His body upon the tree: that we, being dead to sins, should live to justice; by whose stripes you were healed. For you were as sheep going astray: but you are now converted to the Shepherd and Bishop of your souls.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pedro<br>\n<span class=\"rubric\"><em>1 Petri 2:21-25</em></span><br>\nCarísimos: Cristo padeció por nosotros, dándoos ejemplo para que sigáis sus huellas. Él no cometió pecado alguno, ni se halló engaño en su boca; Él, cuando le maldecían, no maldecía; cuando le atormentaban, no amenazaba, antes se ponía en manos del que le sentenciaba injustamente; Él llevó la pena de nuestros pecados en su cuerpo sobre el madero, a fin de que, muertos a los pecados, viviésemos para la justicia; por sus llagas fuisteis sanados. Porque andabais como ovejas descarriadas, mas ahora os habéis convertido al Pastor y custodio de vuestras almas.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -78,6 +94,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 10:11-16</em></span><br>\nAt that time Jesus said to the Pharisees: I am the good Shepherd. The good Shepherd giveth his life for his sheep. But the hireling, and he that is not the shepherd, whose own the sheep are not, seeth the wolf coming and leaveth the sheep and flieth: and the wolf catcheth and scattereth the sheep: and the hireling flieth, because he is a hireling, and he hath no care for the sheep. I am the good Shepherd: and I know Mine, and Mine know Me, as the Father knoweth Me, and I know the Father: and I lay down My life for My sheep. And other sheep I have that are not of this fold: them also I must bring, and they shall hear My voice, and there shall be one fold and one shepherd.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Joann 10:11-16</em></span><br>\nEn aquel tiempo: Dijo Jesús a los fariseos: Yo soy el buen Pastor. El buen Pastor da su vida por sus ovejas. Mas el mercenario, y el que no es pastor propio, como no son suyas las ovejas, en viendo venir al lobo, desampara las ovejas y huye, y el lobo las arrebata y dispersa el rebaño; el mercenario huye, porque es asalariado y no tiene interés en las ovejas. Yo soy el buen Pastor, y conozco mis ovejas, y las mías me conocen a mí. Así como me conoce a Mí mi Padre, y Yo conozco a mi Padre, así doy Yo mi vida por mis ovejas. Tengo también otras ovejas que no son de este aprisco, las cuales debo recoger; y oirán mi voz, y se hará un solo rebaño y un solo pastor.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +110,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +126,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 62:2; 62:5</em></span><br>\nO God, my God, to Thee do I watch at break of day: and in Thy Name I will lift up my hands, allelúja."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 62:2; 62:5</em></span><br>\nDios mío, Dios mío, a Ti velo desde la aurora; y en tu nombre levantaré mis manos, aleluya."
       }
     },
     {
@@ -114,6 +142,10 @@
       "english": {
         "label": "Secreta",
         "html": "May this holy offering, O Lord, always bring to us Thy healing blessing: that what it represents in a Mystery, it may accomplish with power.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nThrough thy mercy, O Lord, and the intercession of blessed Mary ever Virgin, may this oblation obtain for us prosperity and peace both now and forever.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nLook down favorably, O Lord, we beseech thee, upon the gifts we have offered: and let thy constant protection direct thy servant Leo, whom thou hast chosen to be the chief pastor of the Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Confiéranos siempre, oh Señor, esta santa oblación una bendición saludable; a fin de que produzca realmente el efecto del misterio que representa.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nPor tu misericordia, Señor, y por la intercesión de la bienaventurada María, siempre Virgen, obtenga esta oblación para nosotros la prosperidad y la paz, ahora y por siempre.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa</em></span><br>\nMira con favor, Señor, te rogamos, los dones que te hemos ofrecido, y dirige con tu constante protección a tu siervo León, a quien elegiste como pastor supremo de la Iglesia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +158,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Easter</em></span><br>\nIt is truly meet and just, right and for our salvation, at all times to praise Thee, O Lord, but more gloriously especially in this season when Christ our Pasch was sacrificed. For He is the Lamb Who hath taken away the sins of the world: Who by dying hath destroyed our death: and by rising again hath restored us to life. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Pascua</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable, Señor, que os aclamemos glorioso en todo tiempo, pero especialmente en éste, en que fue sacrificado Cristo, nuestra pascua. Porque Él es el verdadero Cordero que ha borrado los pecados del mundo. Él es quien, muriendo, ha destruido nuestra muerte; y resucitando, nos ha devuelto la vida. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +174,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 10:14</em></span><br>\nI am the good Shepherd, alleluia: and I know My sheep, and Mine know Me, allelúja, allelúja."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Joannes 10:14</em></span><br>\nYo soy el buen Pastor, aleluya; y conozco mis ovejas, y las mías me conocen a mí, aleluya, aleluya."
       }
     },
     {
@@ -149,13 +189,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nGrant unto us, we beseech Thee, almighty God, that having received the grace of a new life, we may ever glory in Thy gift.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nGrant, O Lord, that we, who had partaken of the aids of salvation, may be everywhere protected by the patronage of blessed Mary ever Virgin, in whose honor we have offered these gifts of thy majesty.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech theee: and may thy servant Leo, whom thou has chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nGrant unto us, we beseech Thee, almighty God, that having received the grace of a new life, we may ever glory in Thy gift.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nGrant, O Lord, that we, who had partaken of the aids of salvation, may be everywhere protected by the patronage of blessed Mary ever Virgin, in whose honor we have offered these gifts of thy majesty.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech thee: and may thy servant Leo, whom thou hast chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe pedimos, oh Dios todopoderoso, nos concedas que, habiendo recibido la gracia de tu vivificación, podamos gloriarnos siempre de conservar este don divino.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nConcede, Señor, que quienes hemos participado de los auxilios de la salvación seamos protegidos en todas partes por el patrocinio de la bienaventurada María, siempre Virgen, en cuyo honor hemos ofrecido estos dones a tu majestad.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa</em></span><br>\nProtéjanos la recepción de este divino Sacramento, te rogamos, Señor, y que tu siervo León, a quien elegiste como pastor supremo de tu Iglesia, junto con el rebaño a él encomendado, obtenga siempre de él protección y ayuda.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

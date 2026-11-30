@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Dominica Pentecostes",
-  "rank": "Duplex I. classis",
-  "note": "",
+  "rank": "",
+  "note": "Duplex I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Wis 1:7.</em></span><br>\nThe Spirit of the Lord fills the world, alleluia, is all-embracing, and knows man’s utterance, alleluia, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 67:2</em></span><br>\nGod arises; His enemies are scattered, and those who hate Him flee before Him.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Spirit of the Lord fills the world, alleluia, is all-embracing, and knows man’s utterance, alleluia, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sab 1:7</em></span><br>\nEl Espíritu del Señor llenó toda la tierra, aleluya, y él, que todo lo abarca, sabe cuanto se dice, aleluya, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 67:2</em></span><br>\nQue se levante Dios  y se dispersen sus enemigos, huyan de su presencia los que le odian.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Espíritu del Señor llenó toda la tierra, aleluya, y él, que todo lo abarca, sabe cuanto se dice, aleluya, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, You Who on this day have taught the hearts of the faithful by the light of the Holy Spirit, grant us by that Holy Spirit Himself, to know what is right and ever to rejoice in His help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que hoy has iluminado los corazones de tus hijos con la luz del Espíritu Santo. Haznos dóciles a tu Espíritu, para gustar siempre el bien y gozar de su consuelo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 2:1-11.</em></span><br>\nWhen the days of Pentecost were drawing to a close, they were all together in one place. And suddenly there came a sound from heaven, as of a violent wind blowing, and it filled the whole house where they were sitting. And there appeared to them parted tongues as of fire, which settled upon each of them. And they were all filled with the Holy spirit and began to speak in foreign tongues, even as the Holy Spirit prompted them to speak. Now there were staying at Jerusalem, devout Jews, from every nation under heaven. And when this sound was heard, the multitude gathered and were bewildered in mind, because each heard them speaking in his own language. But they were all amazed and marvelled saying, Behold, are not all these that are speaking Galileans? And how have we heard each his own language in which he was born? Parthians and Medes and Elamites, and inhabitants of Mesopotamia, Judea, and Cappadocia, Pontus and Asia, Phrygia and Pamphilia, Egypt and the parts of Libya about Cyrene, and visitors from Rome, Jews also and proselytes, Cretens and Arabians, we have heard them speaking in our own languages of the wonderful works of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de los Hechos de los Apóstoles<br>\n<span class=\"rubric\"><em>Hch 2:1-11</em></span><br>\nLlegó el día de Pentecostés y estaban todos los discípulos reunidos en un mismo sitio; de pronto vino del cielo un ruido, como de un viento recio, que llenó toda la casa donde estaban. Y vieron aparecer unas lenguas como de fuego que se repartían posándose encima de cada uno. Y todos quedaron llenos del Espíritu Santo, y empezaron a hablar en lenguas extranjeras, según el Espíritu les concedía expresarse. Residían entonces en Jerusalén judíos devotos, oriundos de toda nación  que hay bajo el cielo; al correrse la voz, acudió la multitud y quedaron desconcertados, porque cada uno oía hablar en su propio idioma. Fuera de sí por la sorpresa decían: Pero ¿no son galileos todos esos que están hablando? Entonces ¿cómo es que cada uno les oímos hablar nuestra propia lengua nativa? Partos,  medos, elamitas, habitantes de Mesopotamia, Judea, Capadocia, Ponto, Asia, Frigia, Panfilia, Egipto, zona de Libia fronteriza de Cirene, romanos residentes, judíos y prosélitos, cretenses y árabes les estamos oyendo hablar en nuestras lenguas de las maravillas de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 103:30</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Send forth Your Spirit, and they shall be created: and You shall renew the face of the earth. Alleluia. <span class=\"rubric\">Kneel.</span><br>\n<span class=\"marker\"><em>℣.</em></span> Come, O Holy Spirit, fill the hearts of Your faithful: and kindle in them the fire of Your love.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nHoly Spirit! Lord of light!<br>\nFrom Thy clear celestial height,<br>\nThy pure, beaming radiance give:<br>\n<br>\nCome, Thou, Father of the poor!<br>\nCome, with treasures which endure!<br>\nCome, Thou light of all that live!<br>\n<br>\nThou of all consolers best,<br>\nVisiting the troubled breast,<br>\nDost refreshing peace bestow:<br>\n<br>\nThou in toil art comfort sweet;<br>\nPleasant coolness in the heat;<br>\nSolace in the midst of woe.<br>\n<br>\nLight immortal! Light divine!<br>\nVisit Thou these hearts of Thine,<br>\nAnd our inmost being fill.<br>\n<br>\nIf Thou take Thy grace away,<br>\nNothing pure in man will stay;<br>\nAll his good is turn’d to ill.<br>\n<br>\nHeal our wounds - our strength renew;<br>\nOn our dryness pour Thy dew;<br>\nWash the stains of guilt away:<br>\n<br>\nBend the stubborn heart and will;<br>\nMelt the frozen, warm the chill;<br>\nGuide the steps that go astray.<br>\n<br>\nThou, on those who evermore<br>\nThee confess and Thee adore,<br>\nIn Thy sevenfold gifts descend.<br>\n<br>\nGive them comfort when they die;<br>\nGive them life with Thee on high;<br>\nGive them joys which never end.<br>\nAmen. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps. 103:30</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Envía tu Espíritu, y créalos, y repuebla la faz de la tierra. Aleluya. <span class=\"rubric\">De rodillas.</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ven, Espíritu Santo, llena el corazón de tus fieles, enciende en ellos la llama de tu amor.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nVenid, Espíritu Santo,<br>\ny enviad desde el cielo<br>\nun rayo de vuestra luz.<br>\n<br>\nVenid, Padre de los pobres;<br>\nvenid, dador de todo don;<br>\nvenid, luz de los corazones.<br>\n<br>\nVos sois el mejor Consolador,<br>\nel dulce huésped del alma<br>\ny su dulce refrigerio.<br>\n<br>\nSois descanso en el trabajo,<br>\nalivio en la aflicción<br>\ny consuelo en el llanto.<br>\n<br>\n¡Oh felicísima luz, llenad<br>\nlo más íntimo del alma<br>\nde vuestros fieles!<br>\n<br>\nSin vuestra inspiración<br>\nno hay nada en el hombre;<br>\nnada bueno y recto.<br>\n<br>\nLavad lo que está manchado,<br>\nregad lo que está árido,<br>\ncurad lo que está enfermo.<br>\n<br>\nDoblegad lo que es rígido,<br>\nenfervorizad lo que está frío,<br>\ndirigid lo que está descarriado.<br>\n<br>\nDad a vuestros fieles,<br>\nque en vos confían,<br>\nvuestros siete dones.<br>\n<br>\nDadles el mérito de la virtud,<br>\ndadles el buen éxito de la salvación,<br>\ndadles el gozo eterno.<br>\nAmén. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 14:23-31.</em></span><br>\nAt that time, Jesus said to His disciples: If anyone love Me, he will keep My word, and My Father will love him, and We will come to him and make Our abode with him. He who does not love Me, does not keep My words. And the word that you have heard is not Mine, but the Father’s Who sent Me. These things I have spoken to you while yet dwelling with you. But the Advocate, the Holy Spirit, Whom the Father will send in My Name, He will teach you all things, and bring to your mind whatever I have said to you. Peace I leave with you, My peace I give to you; not as the world gives do I give to you. Do not let your heart be troubled, or be afraid. You have heard Me say to you, ‘I go away and I am coming to you.’ If you loved Me, you would indeed rejoice that I am going to the Father, for the Father is greater than I. And now I have told you before it comes to pass, that when it has come to pass you may believe. I will no longer speak much with you, for the prince of the world is coming and in Me he has nothing. But he comes that the world may know that I love the Father, and that I do as the Father has commanded Me.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 14:23-31</em></span><br>\nEn aquel tiempo dijo Jesús a sus discípulos: El que me ama, guardará mi Palabra, y mi Padre lo amará, y vendremos a él, y haremos morada en Él. El que no me ama, no guarda mis palabras. Y la palabra que estáis oyendo no es mía, sino del Padre que me envió. Os he hablado de esto ahora, que estoy a vuestro lado.; pero el Paráclito, el Espíritu Santo, que enviará el Padre en mi nombre, será quien os lo enseñe todo y os vaya recordando  todo lo que yo os he dicho. La paz os dejo, mi paz os doy; no os la doy yo como la da el mundo. Que no tiemble vuestro corazón ni se acobarde. Me habéis oído decir: “Me voy, y vuelvo a vuestro lado”. Si me amarais, os alegraríais de que vaya al Padre; porque el Padre es más que yo. Os lo he dicho ahora, antes de que suceda, para que cuando suceda sigáis creyendo. Ya no hablaré mucho con vosotros, pues se acerca el príncipe de este mundo; no es que él tenga poder sobre mí, pero es necesario que el mundo comprenda que yo amo al Padre, y que lo que el Padre me manda yo lo hago.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 67:29-30</em></span><br>\nConfirm, O God, what You have wrought in us; from Your temple, which is in Jerusalem, kings shall offer gifts to You. Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 67:29-30</em></span><br>\nConfirma, ¡oh Dios!, lo que has hecho en nosotros. A tu templo, de Jerusalén traerán su tributo, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sanctify these offerings, we beseech You, O Lord, and cleanse our hearts by the light of the Holy Spirit.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Santifica, Señor, nuestras ofrendas, y, por la luz del Espíritu Santo, purifica nuestros corazones.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Spirit</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: through Christ our Lord. Who ascending above all in the heavens and sitting at Thy Right Hand, poured out the Holy Spirit upon the children of adoption. Wherefore the whole world doth rejoice with overflowing joy; and the heavenly Hosts also and the angelic Powers sing together the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Espíritu Santo</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo ylugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, por Cristo nuestro Señor. Quien, subiendo a los más alto de los cielos y sentándose a vuestra diestra, envió a los hijos de la adopción el Espíritu Santo que les había prometido. Por lo que los hombres, esparcidos por toda la redondez de la tierra, se regocijan con la más eterna efusión. Las Virtudes celestiales y las Potestades angélicas cantan el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Acts 2:2; 2:4</em></span><br>\nSuddenly there came a sound from heaven, as of a violent wind blowing, where they were sitting, alleluia: and they were all filled with the Holy Spirit, speaking of the wonderful works of God, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Hch 2:2; 2:4</em></span><br>\nDe pronto vino del cielo un ruido, como de viento recio, que llenó toda la casa donde estaban, aleluya; todos quedaron llenos del Espíritu Santo, y comenzaron a proclamar las maravillas de Dios, aleluya, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the inpouring of the Holy Spirit cleanse our hearts, O Lord, and make them fertile through the dew He sprinkles upon them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTu Espíritu Santo, Señor, descienda sobre nosotros, purifique nuestros corazones y, con el suave rocío de su venida, los vuelva fecundos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

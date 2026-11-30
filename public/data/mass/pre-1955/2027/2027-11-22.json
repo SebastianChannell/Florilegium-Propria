@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Cæciliæ Virginis et Martyris",
-  "rank": "Duplex",
-  "note": "Scriptura: Feria Secunda infra Hebdomadam XXIV post Octavam Pentecostes V. Novembris",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:46-47.</em></span><br>\nI will speak of Your decrees before kings without being ashamed. And I will delight in Your commands, which I love exceedingly.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI will speak of Your decrees before kings without being ashamed. And I will delight in Your commands, which I love exceedingly."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal 118:46-47,1</em></span><br>\nHablaré de tus prescripciones ante los reyes y no he de avergonzarme;<br>\npondré mis delicias en tus preceptos: yo los amo.<br>\n<span class=\"rubric\"><em>Sal 118:1</em></span><br>\nBienaventurados los que andan sin mancilla, los que caminan en la ley del señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nHablaré de tus prescripciones ante los reyes y no he de avergonzarme;<br>\npondré mis delicias en tus preceptos: yo los amo."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who gladden us by the annual feast of blessed Cecilia, Your Virgin and Martyr, grant, we beseech You, that we may by virtuous conduct follow her whom we venerate in this sacred rite.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que nos alegras con la solemnidad anual de tu virgen y mártir santa Cecilia; haz que, además de honrarla con nuestros cultos, sigamos los ejemplos de su santa vida.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 51:13-17.</em></span><br>\nO Lord, my God, You have exalted my dwelling place upon the earth, and I have prayed for death to pass away. I called upon the Lord, the Father of my Lord, that He would not abandon me in the day of my trouble, and in the time of the proud without help. I will ever praise Your name, and will praise it with thanksgiving; and my prayer was heard. And You saved me from destruction, and delivered me from the evil time. For this reason I thank You and I praise You, O Lord, our God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Del Libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Sir 51:13-17</em></span><br>\nSeñor Dios mío, tú me has levantado una morada sobre la tierra; yo te he suplicado cuando la muerte se aproximaba. He invocado al Señor, Padre de mi Señor, para que no me desamparase en el tiempo de la tribulación, sin ayuda en el tiempo de los soberbios. Celebraré sin cesar tu nombre y lo glorificaré en mis alabanzas; mi oración ha sido escuchada y me has salvado de la ruina y me has librado de los días malos. Por eso te glorificaré y cantaré alabanzas, Señor y Dios nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:11-12, 5</em></span><br>\nHear, O daughter, and see; turn your ear; for the King shall desire your beauty.<br>\nIn your splendor and your beauty ride on triumphant, and reign. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Matt 25:4; 25:6</em></span><br>\nThe five wise virgins took oil in their vessels with the lamps: and at midnight a cry arose, Behold the bridegroom is coming, go forth to meet Christ our Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal 44:11-12, 5</em></span><br>\nOye hija, presta atención, inclina tu oído; porque el rey se ha prendado de tu belleza, camina, se feliz, reina.<br>\nAleluya, aleluya.<br>\n<span class=\"rubric\"><em>Mt 25:4-6</em></span><br>\nCinco vírgenes prudentes tomaron, con las lámparas, aceite en sus vasos; a media noche se oyó este clamor: He aquí que viene el esposo; salid al encuentro de Cristo Señor."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 25:1-13.</em></span><br>\nAt that time Jesus spoke this parable to His disciples: “Then will the kingdom of heaven be like ten virgins who took their lamps and went forth to meet the bridegroom and the bride. Five of them were foolish and five wise. But the five foolish, when they took their lamps, took no oil with them, while the wise did take oil in their vessels with the lamps. Then as the bridegroom was long in coming, they all became drowsy and slept. And at midnight a cry arose, 'Behold, the bridegroom is coming, go forth to meet him!' Then all those virgins arose and trimmed their lamps. And the foolish said to the wise, 'Give us some of your oil, for our lamps are going out.' The wise answered, saying, 'Lest there may not be enough for us and for you, go rather to those who sell it, and buy some for yourselves.' Now while they were gone to buy it, the bridegroom came; and those who were ready went in with him to the marriage feast, and the door was shut. Finally there came also the other virgins, who said, 'Sir, sir, open the door for us!' But he answered and said, 'Amen I say to you, I do not know you.' Watch therefore, for you know neither the day nor the hour.”<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 25:1-13</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos esta parábola: Semejante será el reino de los cielos a diez vírgenes que, tomando sus lámparas, salieron al encuentro del esposo y de la esposa. De ellas, cinco eran necias, y cinco prudentes. Las cinco necias, al coger sus lámparas, no llevaron aceite consigo; más las prudentes, con las lámparas, tomaron aceite en sus vasos. Como tardase en venir el esposo, se adormecieron todas y se durmieron. A la media noche sonó un grito: He aquí el esposo que llega. Salidle al encuentro. Despertaron entonces todas aquellas vírgenes, y aderezaron sus lámparas. Las necias dijeron a las prudentes: Dadnos de vuestro aceite, pues se apagan nuestras lámparas. Respondieron las prudentes: No sea que no nos baste para nosotras y para vosotras; mejor es que vayáis a los que lo venden, y compréis el que os falta. Mientras iban éstas a comprarlo, vino el esposo, y las que estaban preparadas, entraron con él a las bodas, y se cerró la puerta. Al fin vinieron también las otras vírgenes, diciendo: ¡Señor, ¡Señor, ábrenos! Pero él respondió: En verdad os digo, no os conozco. Velad, pues, ya que no sabéis el día ni la hora.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:15-16.</em></span><br>\nBehind her the virgins of her train are brought to the King. They are borne in to You with gladness and joy; they enter the palace of the Lord, the King."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal 44:15-16</em></span><br>\nEs conducida al rey, con su cortejo de vírgenes compañeras; con gozo y alegría se les conduce. Hacen su entrada en el palacio del Rey y Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May this sacrifice of atonement and praise, we beseech You, O Lord, by the intercession of blessed Cecilia, Your Virgin and Martyr, always make us worthy of your forgiveness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, que este sacrificio de expiación y alabanza, por la intercesión de tu virgen y martir santa Cecilia, nos haga siempre dignos de tu misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 118:78, 80</em></span><br>\nLet the proud be put to shame for oppressing me unjustly; I will meditate on Your precepts, on Your statutes, that I be not put to shame."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal 118:78, 80</em></span><br>\nConfundidos se vean los soberbios porque injustamente me han oprimido. Consérvese mi corazón irreprochable en tus leyes, para no tener que avergonzarme."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

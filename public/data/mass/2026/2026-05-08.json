@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Sexta infra Hebdomadam IV post Octavam Paschæ",
-  "rank": "IV. classis",
-  "note": "",
+  "rank": "",
+  "note": "IV. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 97:1; 97:2</em></span><br>\nSing ye to the Lord a new canticle, alleluia: because the Lord hath done wonderful things, alleluia. He hath revealed his justice in the sight of the Gentiles, alleluia, alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 97:1</em></span><br>\nHis right hand hath wrought for him salvation, and his arm is holy.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nSing ye to the Lord a new canticle, alleluia: because the Lord hath done wonderful things, alleluia. He hath revealed his justice in the sight of the Gentiles, alleluia, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 97:1; 97:2</em></span><br>\nCantad al Señor un cántico nuevo, aleluya; porque ha hecho maravillas el Señor, aleluya; ha manifestado su justicia ante las naciones, aleluya, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 97:1</em></span><br>\nSu diestra y su santo brazo le han dado la victoria.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nCantad al Señor un cántico nuevo, aleluya; porque ha hecho maravillas el Señor, aleluya; ha manifestado su justicia ante las naciones, aleluya, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que das a las almas de los fieles un solo querer: concede a tus pueblos amar tus mandatos y ansiar tus promesas; para que, entre los halagos del mundo, tengamos fijos nuestros corazones allí donde están los verdaderos goces.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. James the Apostle<br>\n<span class=\"rubric\"><em>Jas 1:17-21</em></span><br>\nDearly beloved: Every best gift, and every perfect gift, is from above, coming down from the Father of lights, with whom there is no change, nor shadow of alteration. For of his own will hath he begotten us by the word of truth, that we might be some beginning of his creatures. You know, my dearest brethren. And let every man be swift to hear, but slow to speak, and slow to anger. For the anger of man worketh not the justice of God. Wherefore casting away all uncleanness, and abundance of naughtiness, with meekness receive the ingrafted word, which is able to save your souls.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol Santiago<br>\n<span class=\"rubric\"><em>Jas 1:17-21</em></span><br>\nCarísimos: Toda dádiva preciosa y todo don perfecto de lo alto viene, y desciende del Padre de las luces, en quien no cabe mudanza ni sombra de variación. Porque de su voluntad nos ha engendrado con la palabra de la verdad, a fin de que seamos como las primicias de su creación. Bien lo sabéis, hermanos míos muy queridos. Y así sea todo hombre pronto para escuchar, pero comedido en el hablar y refrenado en la ira. Porque la ira del hombre no obra la justicia de Dios. Por lo cual, dando de mano a toda inmundicia y exceso vicioso, recibid con docilidad la divina palabra, que ha sido como ingerida en vosotros, y que puede salvar vuestras almas.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Alleluia.",
         "html": "Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 117:16</em></span><br>\nThe right hand of the Lord hath wrought strength: the right hand of the Lord hath exalted me: Alleluia.<br>\n<span class=\"rubric\"><em>Rom 6:9</em></span><br>\nKnowing that Christ rising again from the dead, dieth now no more, death shall no more have dominion over him. Alleluia."
+      },
+      "spanish": {
+        "label": "Aleluya.",
+        "html": "Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 117:16.</em></span><br>\nLa diestra del Señor ha hecho prodigios; la diestra del Señor me ha ensalzado. Aleluya.<br>\n<span class=\"rubric\"><em>Rom 6:9</em></span><br>\nCristo, resucitado de entre los muertos, ya no muere; la muerte no tendrá ya dominio sobre Él. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 16:5-14</em></span><br>\nAt that time: Jesus said to His disciples: I go to him that sent me, and none of you asketh me: Whither goest thou? But because I have spoken these things to you, sorrow hath filled your heart. But I tell you the truth: it is expedient to you that I go: for if I go not, the Paraclete will not come to you; but if I go, I will send him to you. And when he is come, he will convince the world of sin, and of justice, and of judgment. Of sin: because they believed not in me. And of justice: because I go to the Father; and you shall see me no longer. And of judgment: because the prince of this world is already judged. I have yet many things to say to you: but you cannot bear them now. But when he, the Spirit of truth, is come, he will teach you all truth. For he shall not speak of himself; but what things soever he shall hear, he shall speak; and the things that are to come, he shall shew you. He shall glorify me; because he shall receive of mine, and shall shew it to you.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Joannes 16:5-14</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Me voy a Aquél que me ha enviado, y ninguno de vosotros me pregunta: ¿A dónde vas? Mas porque os he dicho estas cosas, se ha llenado de tristeza vuestro corazón. Pero os digo la verdad: Os conviene que Yo me vaya; porque si no me voy, no vendrá a vosotros el Consolador; pero si me voy, os le enviaré. Y cuando venga Él, convencerá al mundo en orden al pecado, en orden a la justicia y en orden al juicio. En orden al pecado, por cuanto no han creído en Mí; respecto a la justicia, porque me voy al Padre, y ya no me veréis; y tocante al juicio, porque ya ha sido juzgado el príncipe de este mundo. Aún tengo otras muchas cosas que deciros; mas por ahora no podéis comprenderlas. Mas cuando venga el Espíritu de verdad, Él os enseñará todas las verdades; pues no hablará por Sí, sino que dirá las cosas que habrá oído, y os anunciará las venideras. Él me glorificará a Mí, porque recibirá de lo mío, y os lo anunciará.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 65:1-2; 85:16</em></span><br>\nShout with joy to God, all the earth, sing ye a psalm to His Name: come and hear, and I will tell you, all ye that fear God, what great things the Lord hath done for my soul, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 65:1-2; 65:16</em></span><br>\nAclamad a Dios, toda la tierra, cantad la gloria de su nombre; venid y oíd vosotros, todos los que teméis a Dios, y os contaré cuán grandes cosas ha hecho el Señor a mi alma, aleluya."
       }
     },
     {
@@ -113,7 +145,11 @@
       },
       "english": {
         "label": "Secreta",
-        "html": "O God, who by the august communion of this sacrifice hast make us partakers of one Sovereign Godhead, grant we beseech thee, that as we know thy truth, so we may follow it up by worthy behavior.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "O God, who by the august communion of this sacrifice hast made us partakers of one Sovereign Godhead, grant we beseech thee, that as we know thy truth, so we may follow it up by worthy behavior.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios, que por la sagrada recepción de este sacrificio nos has hecho partícipes de tu soberana divinidad: concede, te suplicamos, que, después de haber conocido tu verdad, podamos conseguirla con dignas costumbres.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Easter</em></span><br>\nIt is truly meet and just, right and for our salvation, at all times to praise Thee, O Lord, but more gloriously especially in this season when Christ our Pasch was sacrificed. For He is the Lamb Who hath taken away the sins of the world: Who by dying hath destroyed our death: and by rising again hath restored us to life. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Pascua</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable, Señor, que os aclamemos glorioso en todo tiempo, pero especialmente en éste, en que fue sacrificado Cristo, nuestra pascua. Porque Él es el verdadero Cordero que ha borrado los pecados del mundo. Él es quien, muriendo, ha destruido nuestra muerte; y resucitando, nos ha devuelto la vida. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 16:8</em></span><br>\nAnd when he is come, he will convince the world of sin, and of justice, and of judgment, alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Joann 16:8</em></span><br>\nCuando venga el Espíritu Consolador, convencerá al mundo en orden al pecado, y a la justicia, y al juicio, aleluya, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nStand by us, O Lord, our God, that by what we have faithfully received we may be cleansed from our vices and rescued from all dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAsiste a nosotros, Señor Dios nuestro, para que los misterios que con fe hemos recibido nos purifiquen de nuestras culpas y nos libren de todos los peligros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

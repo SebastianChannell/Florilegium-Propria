@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Ss. Angelorum Custodum",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria Sexta infra Hebdomadam XVIII post Octavam Pentecostes IV. Septembris",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 102:20</em></span><br>\nBless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word.<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBless the Lord, O my soul; and, all my being, bless His holy name.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 102:20</em></span><br>\nBendecid al Señor todos vosotros sus ángeles, poderosos guerreros que ejecutáis sus órdenes y dóciles a la voz de su palabra.<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBendice, alma mía, al Señor; y todo mi ser bendiga su santo nombre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nBendecid al Señor todos vosotros sus ángeles, poderosos guerreros que ejecutáis sus órdenes y dóciles a la voz de su palabra."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who in Your wondrous providence graciously send Your Angels to watch over us, grant that we who pray to You may be ever under their protection and may rejoice in their unending companionship.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que con inefable providencia te dignas enviar a tus Santos Ángeles para que nos guarden; concede a nuestras súplicas, que seamos siempre defendidos por su protección, y gocemos eternamente de su compañía.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Exodus<br>\n<span class=\"rubric\"><em>Exod 23:20-23</em></span><br>\nThus says the Lord God: See, I am sending My Angel before you, to guard you on the way and bring you to the place I have prepared. Be attentive to him and heed his voice. Do not rebel against him, for he will not forgive your sin. My authority resides in him. If you heed his voice and carry out all I tell you, I will be an enemy to your enemies and a foe to your foe, and My Angel will go before you.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Éxodo<br>\n<span class=\"rubric\"><em>Ex. 23:20-23</em></span><br>\nEsto dice el Señor Dios: Mira que yo enviaré el Ángel mío que te guíe y te guarde en el viaje, hasta introducirte en el país que te he preparado. Reverénciale y escucha su voz; de ningún modo le menosprecies, porque si haces algún mal, no te lo pasará, y en él se halla el nombre mío. Que si tú escuchares su voz, y ejecutares todas las cosas que te ordeno, seré enemigo de tus enemigos, y perseguiré a los que te persigan. Y mi Ángel irá delante de ti.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 90:11-12</em></span><br>\nTo His Angels God has given command about you, that they guard you in all your ways.<br>\n<span class=\"marker\"><em>℣.</em></span> Upon their hands they shall bear you up, lest you dash your foot against a stone. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 102:21</em></span><br>\nBless the Lord all you His hosts, His ministers, who do His will. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 90:11-12</em></span><br>\nDios mandó a sus Ángeles que cuiden de ti; los cuales te guardarán en todos tus pasos.<br>\n<span class=\"marker\"><em>℣.</em></span> Te llevarán en las palmas de sus manos, no sea que tropiece tu pie en alguna piedra. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sal. 102:21.</em></span><br>\nBendecid al Señor, todos vosotros que componéis su celestial milicia, ministros suyos que cumplís con su voluntad. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 18:1-10</em></span><br>\nAt that time, the disciples came to Jesus, saying, Who then is greatest in the kingdom of heaven? And Jesus called a little child to Him, set him in their midst, and said, Amen I say to you, unless you turn and become like little children, you will not enter into the kingdom of heaven. Whoever, therefore, humbles himself as this little child, he is the greatest in the kingdom of heaven. And whoever receives one such little child for My sake, receives Me. But whoever causes one of these little ones who believe in Me to sin, it were better for him to have a great millstone hung around his neck, and to be drowned in the depths of the sea. Woe to the world because of scandals! For it must needs be that scandals come, but woe to the man through whom scandal does come! And if your hand or your foot is an occasion of sin to you, cut it off and cast it from you! It is better for you to enter life maimed or lame, than, having two hands or two feet, to be cast into the everlasting fire. And if your eye is an occasion of sin to you, pluck it out and cast it from you! It is better for you to enter into life with one eye, than, having two eyes, to be cast into hell-fire. See that you do not despise one of these little ones; for I tell you, their Angels in heaven always behold the face of My Father in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 18:1-10</em></span><br>\nEn aquel tiempo, acercáronse los discipulos a Jesús y le dijeron: ¿Quién, pues, es el mayor en el reino de los cielos? Y llamando a sí a un niño, lo puso en medio de ellos, y dijo: En verdad os digo que, si no cambiáis y os hacéis semejantes a los niños, no entraréis en el reino de los cielos. Cualquiera, pues, que se haga pequeño como este niño, ése es el mayor en el reino de los cielos. Y el que reciba a uno de esos niños en mi nombre, a mi me recibe. Pero quien escandaliza a uno de estos niños que creen en mí, más le valiera que le colgaran alrededor del cuello una muela de tahona y lo arrojaran a lo profundo del mar. ¡Ay del mundo a causa de sus escándalos! Fuerza es que ocurran escándalos; mas, ¡ay del hombre por quien viene el escándalo! Si, pues, tu mano o pie te escandaliza, córtatelo y échalo lejos de ti; más te vale entrar en la vida manco o cojo, que ser arrojado con tus dos manos o tus dos pies al fuego eterno. Y si tu ojo te escandaliza, arráncatelo y échalo lejos de ti; más te vale entrar con un solo ojo en la vida, que ser arrojado con tus dos ojos en la gehena del fuego. Cuidado con menospreciar a uno de estos niños, porque os digo que sus ángeles, en los cielos, ven sin cesar el rostro de mi Padre que está en los cielos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 102:20-21</em></span><br>\nBless the Lord, all you His Angels, His ministers, who do His will, obeying His spoken word."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 102:20-21</em></span><br>\nBendecid al Señor todos vosotros, Ángeles suyos, ministros suyos, ejecutores de sus órdenes, prontos a obedecer a su voz y palabra."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Accept, O Lord, the gifts which we offer in honor of Your holy Angels, and mercifully grant that we may be freed from present perils by their perpetual protection and attain unto life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, los presentes que te ofrecemos en veneración de tus Santos Ángeles; y concédenos propicio, que con su auxilio perpetuo seamos libertados de los peligros presentes y merezcamos alcanzar la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Dan 3:58</em></span><br>\nAll you Angels of the Lord, bless the Lord: sing a hymn, and exalt Him above all forever."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Dan. 3:58</em></span><br>\nBendecid al Señor, Ángeles del Señor, alabadle y ensalzadle sobre todas las cosas por todos los siglos."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRejoicing on the feast of Your holy Angels, O Lord, we have received the divine sacrament; we pray that we may ever be freed, by their protection, from the snares of the enemy and be preserved from all harm.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHemos recibido, Señor, los divinos Misterios, alegrándonos en la festividad de tus Santos Ángeles; y te pedimos que con su protección, seamos libertados de las asechanzas del enemigo y defendidos contra toda la adversidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

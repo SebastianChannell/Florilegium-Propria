@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Martini Episcopi et Confessoris",
-  "rank": "III. classis",
-  "note": "Commemoratio ad Laudes tantum: S. Mennæ Martyris",
+  "rank": "",
+  "note": "III. classis Commemoratio ad Laudes tantum: S. Mennæ Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever.<br>\n<span class=\"rubric\"><em>Ps. 131:1</em></span><br>\nRemember, O Lord, David and all his meekness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Eclo 45:30</em></span><br>\nEl Señor estableció con él una alianza de paz y lo constituyó jefe de su pueblo, para que por siempre poseyera la dignidad sacerdotal.<br>\n<span class=\"rubric\"><em>Ps 131:1</em></span><br>\nTenle, Señor, en cuenta a David todas sus aflicciones.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor estableció con él una alianza de paz y lo constituyó jefe de su pueblo, para que por siempre poseyera la dignidad sacerdotal."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who see that we cannot survive by any power of our own, mercifully grant that, by the intercession of blessed Martin, Your Confessor and Bishop, we may be made safe from all harm.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Menna, Martyr</em></span><br>\nGrant, we beseech thee, almighty God, that we who celebrate the martyrdom of blessed Menna, through his intercession be strengthened in your love.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTú sabes, Señor, que no podemos subsistir por nuestras propias fuerzas; concédenos, por intercesión de San Martín, tu obispo, ser defendidos de todo mal.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Menas, Mártir</em></span><br>\nOh Dios, gloria de tus sacerdotes, haz que experimentemos la asistencia de tu santo mártir y obispo Menas, cuya fiesta celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 44:16-27; 45:3-20</em></span><br>\nBehold, a great priest, who in his days pleased God, and was found just;  and in the time of wrath he was made a reconciliation.  There was not  found the like to him, who kept the law of the Most High. Therefore, by an oath, the Lord made him to increase among his people. He gave him the blessing of all nations, and confirmed His covenant upon his head. He acknowledged him in His blessings; He preserved for him His mercy; and he found grace before the eyes of the Lord. He glorified him in the sight of kings, and gave him a crown of glory. He made an everlasting covenant with him, and gave him a great priesthood; and made him blessed in glory. To execute the office of the priesthood, and to have praise in His name, and to offer Him a worthy incense for an odor of sweetness.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eclo 44:16-27; 45:3-20</em></span><br>\nHe aquí al gran sacerdote que agradó a Dios en los días de su vida; fue hallado justo, y en el tiempo de la ira vino a ser nuestra reconciliación. No tuvo semejante en la observancia de la ley del Altísimo. Por eso juró el Señor engrandecerle a la cabeza de su pueblo. Ha bendecido en él a todas las naciones y ha confirmado su alianza con él. Ha derramado sobre él sus bendiciones, ha conservado para él su misericordia y ha hallado gracia a los ojos del Señor. Lo ha glorificado ante los reyes y le ha dado una corona de gloria. Ha cerrado con él una alianza eterna, le ha dado el sacerdocio supremo y le ha llenado de felicidad en la gloria, para que desempeñe el sacerdocio, y tenga alabanza en su nombre, y le ofrezca incienso digno en olor de suavidad.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Sir 44:16, 20</em></span><br>\nBehold a great priest, who in his days pleased God.<br>\n<span class=\"marker\"><em>℣.</em></span> There was not found the like to him, who kept the law of the Most High. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> The blessed man, St. Martin, Bishop of the city of Tours, has gone to rest; and the Angels, Archangels, Thrones, Dominations and Powers have received him. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Eclo 44:16,20</em></span><br>\nHe aquí el gran sacerdote que agradó a Dios en los días de su vida.<br>\n<span class=\"marker\"><em>℣.</em></span> No tuvo semejante en la observancia de la ley del Altísimo. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> El bienaventurado san Martín, obispo de Tours, a su muerte, fue recibido por los ángeles, los arcángeles, los tronos, las dominaciones y las virtudes. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 11:33-36</em></span><br>\nAt that time, Jesus said to His disciples, No one lights a lamp and puts it in a cellar or even under the measure, but upon the lamp-stand, that they who enter in may see the light. The lamp of your body is your eye. If your eye be sound, your whole body will be full of light. But if it be evil, your body also will be full of darkness. Take care, therefore, that the light that is in you is not darkness. If, then, your whole body is full of light, having no part in darkness, it will all be illumined, as when a bright lamp illumines you.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 11:33-36</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos: Nadie enciende una lámpara y la pone en lugar oculto, ni bajo el celemín, sino sobre el candelero, para que los que entran, vean la luz. La lámpara de tu cuerpo es tu ojo. Si tu ojo está sano, todo tu cuerpo estará iluminado; pero si está enfermo, también tu cuerpo quedará en tinieblas. Mira, pues, no sea que la luz que hay en ti sea obscuridad. Si, pues, todo tu cuerpo está iluminado, sin mezcla alguna de tinieblas, todo él estará iluminado, como cuando la lámpara te ilumina con sus rayos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMy faithfulness and My kindness shall be with him, and through My name shall his horn be exalted."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMi lealtad y mi gracia estarán con él y en mi nombre será grande su poder."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sanctify, we beseech You, O Lord God, the gifts we offer on the feast of Your holy Bishop, Martin, that through them our life, whether in fortune or misfortune, may always be directed aright.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration S. Menna, Martyr</em></span><br>\nAs thou hast received our gifts and prayers, O Lord, cleanse us, we ask by thy heavenly mysteries, and graciously hear us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te suplicamos, Señor Dios, santifiques los presentes que te ofrecemos en la solemnidad de tu santo obispo Martín: para que por ellos sea dirigida nuestra vida en todas partes, entre adversidades y prosperidades.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Menas, Mártir</em></span><br>\nOs suplicamos, Señor por nuestras ofrendas y preces, nos purifiquéis con los celestiales misterios y nos oigas benignamente.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 24:46-47</em></span><br>\nBlessed is that servant whom his master, when he comes, shall find watching. Amen I say to you, he will set him over all his goods."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 24:46-47</em></span><br>\nDichoso el siervo a quien cuando venga su Señor lo halle velando; en verdad os digo que le encomendará el gobierno de todos sus bienes."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, O Lord our God, that this sacrifice may be beneficial for our salvation, by the intercession of those on whose feast-day it is offered.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Menna, Martyr</em></span><br>\nGrant, we beseech thee, O our God, that we who in time render joyful service in memory of thy saints, may be gladdened by their company in eternity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nConcédenos, Señor, Dios nuestro, que este sacrificio sea provechoso para nuestra salvación, por la intercesión de aquél en cuya festividad se ofrece.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Menas, Mártir</em></span><br>\nTe rogamos, Señor, y Dios nuestro, que, así como nos congratulamos en la conmemoración de los santos en el tiempo, así nos alegremos al verlos en la eternidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

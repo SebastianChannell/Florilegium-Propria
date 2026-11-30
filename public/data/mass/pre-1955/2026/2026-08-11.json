@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Ss. Tiburtii et Susannæ Virginis, Martyrum",
-  "rank": "Simplex",
-  "note": "Scriptura: Feria tertia infra Hebdomadam XI post Octavam Pentecostes II. Augusti",
+  "rank": "",
+  "note": "Simplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 36:39</em></span><br>\nThe salvation of the just is from the Lord; He is their refuge in time of distress.<br>\n<span class=\"rubric\"><em>Ps 36:1</em></span><br>\nBe not vexed over evildoers, nor jealous of those who do wrong.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe salvation of the just is from the Lord; He is their refuge in time of distress."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 36:39</em></span><br>\nLa salvación de los justos viene del Señor; él es su refugio en el tiempo de la tribulación.<br>\n<span class=\"rubric\"><em>Ps 36:1</em></span><br>\nNo te irrites a la vista de los malvados, ni envidies a los que obran la maldad.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLa salvación de los justos viene del Señor; él es su refugio en el tiempo de la tribulación."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nMay the constant protection of Your holy Martyrs, Tiburtius and Susanna, support us, O Lord, for You never fail to look mercifully upon those whom You have given the help of such intercession.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and gloriosus ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, who thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nMay the constant protection of Your holy Martyrs, Tiburtius and Susanna, support us, O Lord, for You never fail to look mercifully upon those whom You have given the help of such intercession.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and glorious ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nO God, the shepherd and ruler of all the faithful, graciously look upon thy servant Leo, whom thou hast willed to be chief pastor of thy Church; grant him we beseech thee, by word and example to profit those over whom he rules, that together with the flock entrusted to him, he may attain to life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nAyúdenos, Señor, el auxilio incesante de tus santos Mártires Tiburcio y Susana; ya que no dejas de atender propicio a los que ayudas con el auxilio de un tal apoyo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nDefiéndenos de todos los peligros de alma y cuerpo, te rogamos, Señor, y por intercesión de la bienaventurada y gloriosa siempre Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, concédenos con bondad la salud y la paz, para que, superadas todas las adversidades y errores, tu Iglesia te sirva con seguridad y libertad.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa (o a voluntad)</em></span><br>\nOh Dios, pastor y guía de todos los fieles, mira con bondad a tu siervo León, a quien quisiste poner al frente de tu Iglesia como pastor supremo; concédele, te rogamos, aprovechar con la palabra y el ejemplo a quienes gobierna, para que junto con el rebaño a él encomendado alcance la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Hebrews<br>\n<span class=\"rubric\"><em>Hebr 11:33-39</em></span><br>\nWho by faith conquered kingdoms, wrought justice, obtained promises, stopped the mouths of lions, Quenched the violence of fire, escaped the edge of the sword, recovered strength from weakness, became valiant in battle, put to flight the armies of foreigners: Women received their dead raised to life again. But others were racked, not accepting deliverance, that they might find a better resurrection. And others had trial of mockeries and stripes, moreover also of bands and prisons. They were stoned, they were cut asunder, they were tempted, they were put to death by the sword, they wandered about in sheepskins, in goatskins, being in want, distressed, afflicted: Of whom the world was not worthy; wandering in deserts, in mountains, and in dens, and in caves of the earth. And all these being approved by the testimony of faith, received not the promise.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol san Pablo a los Hebreos<br>\n<span class=\"rubric\"><em>Heb 11:33-39 Hermanos: Por la fe conquistaron reinos los santos; obraron la justicia, alcanzaron las promesas, taparon las bocas de los leones, apagaron la violencia del fuego, escaparon al filo de la espada, curaron de sus enfermedades, se hicieron valientes en la guerra, desbarataron ejércitos extraños. Mujeres hubo que recibieron resucitados a sus difuntos. Unos se vieron torturados, no queriendo rescatar la vida para asegurar una mejor resurrección. Otros sufrieron escarnios y azotes, y aun cadenas y cárceles. Fueron apedreados, aserrados, muertos a espada; anduvieron errantes, cubiertos de pieles de oveja y de cabra, faltos de todo, angustiados, vejados; no era digno de ellos el mundo; extraviados por desiertos y montes, por cuevas y cavernas de la tierra. Y todos éstos, probados por el testimonio de la fe, fueron hallados fieles en Cristo Jesús, Señor nuestro.</em></span><br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 39:18-19</em></span><br>\nWhen the just cry out the Lord hears them, and from all their distress He rescues them.<br>\n<span class=\"marker\"><em>℣.</em></span> The Lord is close to those who are contrite of heart; and those who are humble of spirit He saves. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> The white-robed army of Martyrs praises You, O Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 33:18-19</em></span><br>\nClamaron los justos, y el Señor los oyó, y los libró de todas sus aflicciones.<br>\n<span class=\"marker\"><em>℣.</em></span> El Señor está al lado de los que tienen el corazón atribulado, y salvará a los humildes de espíritu. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> El blanco ejército de los mártires te alaba, Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 12:1-8</em></span><br>\nAt that time, Jesus said to His disciples, Beware of the leaven of the Pharisees, which is hypocrisy. But there is nothing concealed that will not be disclosed, and nothing hidden that will not be made known. For what you have said in darkness will be said in the light; and what you have whispered in the inner chambers will be preached on the housetops. But I say to you, My friends: Do not be afraid of those who kill the body, and after that have nothing more that they can do. But I will show you Whom you shall be afraid of; be afraid of Him Who, after He has killed, has power to cast into hell. Yes, I say to you, be afraid of Him. Are not five sparrows sold for two farthings? And yet not one of them is forgotten before God. Yes, the very hairs of your head are all numbered. Therefore do not be afraid, you are of more value than many sparrows. And I say to you, everyone who acknowledges Me before men, him will the Son of Man also acknowledge before the angels of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lucas 12:1-8</em></span><br>\nEn aquel tiempo: dijo Jesús a sus discípulos: Guardaos de la levadura de los fariseos, que es la hipocresía. Porque nada hay tan oculto, que no se manifieste; ni secreto, que no se sepa. Porque lo que habéis dicho a oscuras, se oirá a la luz del día; y lo que hablasteis al oído en el interior de las casas, se pregonará sobre los terrados. A vosotros os digo, mis amigos: Nada temáis a los que matan el cuerpo, y tras esto, no pueden hacer más. Voy a mostraros a quién habéis de temer: temed al que, después de quitar la vida, puede arrojaros al infierno; sí, os digo, temed a éste. ¿No se venden acaso cinco pajarillos por dos cuartos, y, con todo, ni a uno de ellos le olvida Dios? Aun los cabellos de vuestra cabeza están contados. No temáis; más valéis vosotros que muchos pajarillos juntos. Os lo digo yo: a todo aquél que me reconozca ante los hombres, también el Hijo del hombre le reconocerá ante los ángeles de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Wis 3:1-3</em></span><br>\nThe souls of the just are in the hand of God, and no torment shall touch them. They seemed, in the view of the foolish, to be dead: but they are in peace, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sab 3:1-3</em></span><br>\nLas almas de los justos están en la mano de Dios, y no les alcanzará tormento alguno; a los ojos de los insensatos pareció que morían, mas están en paz, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Heed the prayers of Your people, O Lord; look with favor on their offerings, so that what is offered in this sacred rite may please You by the intercession of Your Saints.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nHear us, O God, our salvation that through the power of this Sacrament thou mayest defend us from all enemies of soul and body and bestow upon us grace here and glory hereafter.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nLook down favorably, O Lord, we beseech thee, upon the gifts we have offered: and let thy constant protection direct thy servant Leo, whom thou hast chosen to be the chief pastor of the Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Atiende, Señor, a las súplicas de tu pueblo, y mira a sus presentes; a fin de que las ofrendas destinadas a los SS. Misterios te sean gratas por la intercesión de tus santos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nEscúchanos, oh Dios, salvación nuestra, para que por la virtud de este Sacramento nos defiendas de todos los enemigos de alma y cuerpo, y nos otorgues la gracia en el presente y la gloria en el futuro.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa (o a voluntad)</em></span><br>\nMira con favor, Señor, te rogamos, los dones que te hemos ofrecido, y dirige con tu constante protección a tu siervo León, a quien elegiste como pastor supremo de la Iglesia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 10:27</em></span><br>\nWhat I tell you in darkness, speak it in the light, says the Lord; and what you hear whispered, preach it on the housetops."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 10:27</em></span><br>\nLo que os digo en las tinieblas, decidlo a la luz del día, dice el Señor; y lo que oís al oído, pregonadlo desde los terrados."
       }
     },
     {
@@ -149,13 +193,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nWe have received, O Lord, the pledge of everlasting redemption; may it, by the intercession of Your holy Martyrs, be our help both now and in the life to come.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech theee: and may thy servant Leo, whom thou has chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nWe have received, O Lord, the pledge of everlasting redemption; may it, by the intercession of Your holy Martyrs, be our help both now and in the life to come.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>for the Pope (or any other)</em></span><br>\nLet the reception of this divine Sacrament protect us, O Lord, we beseech thee: and may thy servant Leo, whom thou hast chosen as the chief pastor of thy Church, along with the flock committed to him derive always from it protection and help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHabiendo recibido, Señor, la prenda de la eterna redención, te pedimos que por la intercesión de tus santos Mártires, nos sirva de auxilio para la vida presente y para la futura.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nLímpienos y protéjanos, te rogamos, Señor, la ofrenda de este divino Sacramento, y por intercesión de la Santísima Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, nos purifique de todo pecado y nos libre de toda adversidad.<br>\n<br>\n<span class=\"rubric\"><em>Por el Papa (o a voluntad)</em></span><br>\nProtéjanos la recepción de este divino Sacramento, te rogamos, Señor, y que tu siervo León, a quien elegiste como pastor supremo de tu Iglesia, junto con el rebaño a él encomendado, obtenga siempre de él protección y ayuda.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

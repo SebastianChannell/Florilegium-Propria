@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "In Commemoratione S. Pauli Apostoli",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria tertia infra Hebdomadam V post Octavam Pentecostes",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>2 Tim. 1:12</em></span><br>\nI know Whom I have believed, and I am certain that He is able to guard the trust committed to me, against that day; being a just Judge.<br>\n<span class=\"rubric\"><em>Ps 138:1-2</em></span><br>\nO Lord, You have probed me and You know me; You know when I sit and when I stand.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI know Whom I have believed, and I am certain that He is able to guard the trust committed to me, against that day; being a just Judge."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>2 Tim 1:12</em></span><br>\nSé en quién he puesto mi confianza, y cierto estoy de que puede guardar mi depósito hasta el día en que, justo Juez, aparecerá.<br>\n<span class=\"rubric\"><em>Ps 138:1-2</em></span><br>\nSeñor, tú me has probado y me conoces; tú lo sabes todo respecto de mí, la hora de mi muerte y la de mi resurrección.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nSé en quién he puesto mi confianza, y cierto estoy de que puede guardar mi depósito hasta el día en que, justo Juez, aparecerá."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, Who taught vast numbers of the Gentiles by the preaching of the blessed Apostle Paul, grant we beseech You that, by honoring his memory, we may enjoy the benefit of his patronal intercession.<br>\n<span class=\"rubric\"><em>For St. Peter</em></span><br>\nO God, who together with the keys of the kingdom of heaven didst bestow on thy blessed Apostle Peter the pontifical power of binding and loosing, grant that by the aid of this intercession, we may be released from the bonds of our sins.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+        "html": "Let us pray.<br>\nO God, Who taught vast numbers of the Gentiles by the preaching of the blessed Apostle Paul, grant we beseech You that, by honoring his memory, we may enjoy the benefit of his patronal intercession.<br>\n<span class=\"rubric\"><em>For St. Peter</em></span><br>\nO God, who together with the keys of the kingdom of heaven didst bestow on thy blessed Apostle Peter the pontifical power of binding and loosing, grant that by the aid of his intercession, we may be released from the bonds of our sins.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que has instruido muchedumbre de pueblos gentiles por la predicación del apóstol san Pablo; haz que sintamos en nosotros la protección de aquél cuya entrada en el cielo celebramos.<br>\n<span class=\"rubric\"><em>Pro S. Petro</em></span><br>\nOh Dios, que al entregar a tu Apóstol San Pedro las llaves del reino de los cielos, le otorgaste la potestad pontificia de atar y desatar; concédenos que, con el auxilio de su intercesión, nos libremos de las ataduras de nuestros pecados.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Galatians<br>\n<span class=\"rubric\"><em>Gal 1:11-20</em></span><br>\nBrethren: I give you to understand, that the gospel which was preached by me is not of man. For I did not receive it from man, nor was I taught it; but I received it by a revelation of Jesus Christ. For you have heard of my former manner of life in Judaism; how beyond all measure I persecuted the Church of God, and ravaged it. And I advanced in Judaism above many of my contemporaries in my nation, showing much more zeal for the traditions of my fathers. But when it pleased Him Who from my mother’s womb set me apart and called me by His grace, to reveal His Son in me, that I might preach Him among the Gentiles, immediately, without taking counsel with flesh and blood, and without going up to Jerusalem to those who were appointed Apostles before me, I retired into Arabia, and again returned to Damascus. Then after three years I went to Jerusalem to see Peter, and I remained with him fifteen days. But I saw none of the other Apostles, except James, the brother of the Lord. Now in what I am writing to you, behold, before God, I do not lie.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Gálatas<br>\n<span class=\"rubric\"><em>Gal 1:11-20</em></span><br>\nHermanos: Os hago saber que el Evangelio que yo os he predicado, no es de inspiración humana; pues no lo he recibido ni aprendido de hombre alguno, sino por revelación de Jesucristo. Porque ya habéis oído contar mi comportamiento de otro tiempo en el judaísmo, con qué saña perseguía a la Iglesia de Dios y la desolaba; y me señalaba en el judaísmo más que muchos compatriotas de mi edad, por mi extrema adhesión a las tradiciones de mis padres. Mas, cuando plugo a aquél que me había segregado desde el seno de mi madre y me había llamado con su gracia, revelar en mí a su Hijo, para que lo predicase a los gentiles, al punto, sin guiarme de la carne ni de la sangre, ni subir a Jerusalén en busca de los que antes de mí habían sido apóstoles, me fui a la Arabia, de donde volví otra vez a Damasco. Luego, al cabo de tres años, subí a Jerusalén para trabar conocimiento con Cefas, y estuve con él quince días. Y a ningún otro apóstol vi más que a Santiago, el primo del Señor. En todo esto que os escribo, pongo a Dios por testigo de que no miento.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Gal 2:8-9</em></span><br>\nHe Who worked in Peter for the apostleship, worked also in me among the Gentiles; and they recognized the grace of God, that was given to me.<br>\n<span class=\"rubric\"><em>1 Cor. 15:10</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> The grace of God in me has not been fruitless; but His grace always remains in me. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> Holy Apostle Paul, preacher of truth, and teacher of the Gentiles, intercede for us. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Gal 2:8-9</em></span><br>\nEl que ha hecho de Pedro el apóstol de la circuncisión, ha hecho también de mí el apóstol de los gentiles y han reconocido la gracia particular de Dios que se me ha dado.<br>\n<span class=\"marker\"><em>℣.</em></span> La gracia de Dios no ha sido en mí estéril, y sigue siempre conmigo. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Oh apóstol san Pablo, predicador de la verdad y doctor de las gentes, intercede por nosotros. Aleluya."
       }
     },
     {
@@ -77,7 +97,11 @@
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:16-22</em></span><br>\nAt that time, Jesus said to His disciples, Behold, I am sending you forth like sheep in the midst of wolves. Be therefore wise as serpents, and guileless as doves. But beware of men; for they will deliver you up to councils, and scourge you in their synagogues, and you will be brought before governors and kings for My sake, for a witness to them and to the Gentiles. But when they deliver you up, do not be anxious how or what you are to speak; for what you are to speak will be given you in that hour. For it is not you who are speaking, but the Spirit of your Father Who speaks through you. And brother will hand over brother to death, and the father of his child; children will rise up against parents and put them to death. And you will be hated by all for My name’s sake; but he who has persevered to the end will be saved.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:16-22</em></span><br>\nAt that time, Jesus said to His disciples, Behold, I am sending you forth like sheep in the midst of wolves. Be therefore wise as serpents, and guileless as doves. But beware of men; for they will deliver you up to councils, and scourge you in their synagogues, and you will be brought before governors and kings for My sake, for a witness to them and to the Gentiles. But when they deliver you up, do not be anxious how or what you are to speak; for what you are to speak will be given you in that hour. For it is not you who are speaking, but the Spirit of your Father Who speaks through you. And brother will hand over brother to death, and the father his child; children will rise up against parents and put them to death. And you will be hated by all for My name’s sake; but he who has persevered to the end will be saved.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 10:16-22</em></span><br>\nEn aquel tiempo dijo Jesús a sus discípulos: Mirad, os envío como ovejas en medio de lobos; sed, pues, prudentes como las serpientes y sencillos como las palomas. Guardaos de los hombres, porque os entregarán a los sanhedrines y os azotaran en sus sinagogas. Os llevarán por mi causa ante gobernadores y reyes, para dar testimonio ante ellos y ante los gentiles. Y cuando os entregaren, no os preocupéis de cómo o qué habéis de hablar; lo que hayáis de hablar se os dará en aquella hora. Porque no sois vosotros los que hablaréis, el Espiritu del Padre hablará en vosotros. El hermano entregará al hermano a la muerte, y el padre a su hijo, y se alzarán los hijos contra los padres y los harán morir; seréis odiados por todos a causa de mi nombre; mas el que se sostenga firme hasta el fin, éste se salvará.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 138:17</em></span><br>\nTo me, Your friends, O God, are made exceedingly honorable; their principality is exceedingly strengthened."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm. 138:17</em></span><br>\nOh Dios! Veo que honras sobremanera a tus amigos, y que su poderío se acrecienta grandemente."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, make holy the offerings of Your people, through the prayer of Paul, Your Apostle, that those things which You have established as pleasing to You may be more pleasing through his patronal intercession.<br>\n<span class=\"rubric\"><em>For St. Peter</em></span><br>\nWe beseech You, O Lord, may the prayer of the blessed Apostle, Peter, recommend the petitions and offerings of Your Church, so that what we celebrate in his honor may obtain forgiveness for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Santifica Señor, estas ofrendas de tu pueblo por las oraciones del apóstol Pablo, para que el sacrificio, que te es grato por ser institución tuya, lo sea aún más por el patrocinio de tal intercesor.<br>\n<span class=\"rubric\"><em>Pro S. Pedro</em></span><br>\nSuplicamos, Señor, que la oración del Apóstol San Pedro recomiende las plegarias y las ofrendas de tu Iglesia; a fin de que el sacrificio que en su honor celebramos nos aproveche para obtener el perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em> of Apostles</em></span><br>\nIt is truly meet and just, right and for our salvation, to entreat Thee humbly, O Lord, that Thou wouldst not desert Thy flock, O everlasting Shepherd, but, through Thy blessed Apostles, wouldst keep it under Thy constant protection; that it may be governed by those same rulers, whom as vicars of Thy work, Thou didst set over it to be its pastors. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em> de Apóstoles</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable: Rogaros, Señor, que no desamparéis, Pastor eterno, a vuestra grey, sino que por la intercesión de vuestros Santos Apóstoles, la guardéis con protección continua: Para que sea gobernada por los mismos a quienes como vicarios vuestros constituisteis sus Pastores. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 19:28-29</em></span><br>\nAmen I say to you that you, who have left all things and followed Me, shall receive a hundredfold, and shall possess life everlasting."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 19:28-29</em></span><br>\nEn verdad os digo, que Vosotros, que lo habéis dejado todo y me habéis seguido, recibiréis el ciento por uno, y poseeréis la vida eterna."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nHaving received Your sacrament, O Lord, we implore You, that what we have celebrated in honor of St. Paul, Your Apostle, may by his intercession benefit us as a healing remedy.<br>\n<span class=\"rubric\"><em>For St. Peter</em></span><br>\nO Lord, may the gift we offer bring us joy, that as we praise Your wondrous work in Your Apostle Peter, so through him may we share Your generous forgiveness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRecibidos, Señor los sacramentos, te rogamos, por intercesión del apóstol san Pablo, que el sacrificio celebrado en su honor redunde también en nuestra salud.<br>\n<span class=\"rubric\"><em>Pro S. Pedro</em></span><br>\nAlégrenos, Señor, el don ofrecido; para que, así como te proclamamos admirable en tu Apóstol Pedro, así por él recibamos la abundancia de tu indulgencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Feria III infra Hebdomadam Quinquagesimæ",
-  "rank": "Feria",
-  "note": "",
+  "rank": "",
+  "note": "Feria",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 30:3-4</em></span><br>\nBe my rock of refuge, O God, a stronghold to give me safety. You are my rock and my fortress; for Your name’s sake You will lead and guide me.<br>\n<span class=\"rubric\"><em>Ps 30:2</em></span><br>\nIn You, O Lord, I take refuge; let me never be put to shame. In Your justice rescue me and deliver me.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBe my rock of refuge, O God, a stronghold to give me safety. You are my rock and my fortress; for Your name’s sake You will lead and guide me."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 30:3-4</em></span><br>\nSé para mí un Dios protector y un lugar de refugio, para salvarme; porque Tú eres mi fortaleza y mi asilo; y por Tu Nombre me guiarás y me sustentaré.<br>\n<span class=\"rubric\"><em>Ps 30:2</em></span><br>\nOh Señor, en Ti tengo puesta mi esperanza: no quede yo para siempre confundido: sálvame, pues eres justo, y líbrame.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nSé para mí un Dios protector y un lugar de refugio, para salvarme; porque Tú eres mi fortaleza y mi asilo; y por Tu Nombre me guiarás y me sustentaré."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO Lord, we beseech You, mercifully hear our prayers; loose us from the chains of our sins and keep us from all adversity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and gloriosus ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>for the Church (or any other)</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and feedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO Lord, we beseech You, mercifully hear our prayers; loose us from the chains of our sins and keep us from all adversity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Collect of the Saints</em></span><br>\nFrom all perils of soul and body defend us, O Lord, we beseech thee, and by the intercession of blessed and glorious ever Virgin Mary, Mother of God, of blessed Joseph, of thy blessed apostles Peter and Paul, and of blessed N. and all the Saints, graciously grant us safety and peace that all adversities and errors being overcome, thy Church may serve thee in security and freedom.<br>\n<br>\n<span class=\"rubric\"><em>for the Church (or any other)</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nEscucha, te rogamos, Señor, nuestras súplicas según tu misericordia, y, libres de los lazos de nuestros pecados, presérvanos de toda adversidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nDefiéndenos de todos los peligros de alma y cuerpo, te rogamos, Señor, y por intercesión de la bienaventurada y gloriosa siempre Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, concédenos con bondad la salud y la paz, para que, superadas todas las adversidades y errores, tu Iglesia te sirva con seguridad y libertad.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia (o a voluntad)</em></span><br>\nEscucha con misericordia las oraciones de tu Iglesia, te rogamos, Señor, para que, superadas todas las adversidades y errores, te sirva con seguridad y libertad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>1 Cor. 13:1-13</em></span><br>\nBrethren: If I should speak with the tongues of men and of angels, but do not have charity, I have become as sounding brass or a tinkling cymbal. And if I have prophecy and know all mysteries and all knowledge, and if I have all faith so as to remove mountains, yet do not have charity, I am nothing. And if I distribute all my goods to feed the poor, and if I deliver my body to be burned, yet do not have charity, it profits me nothing. Charity is patient, is kind; charity does not envy, is not pretentious, is not puffed up, is not ambitious, is not self-seeking, is not provoked; thinks no evil, does not rejoice over wickedness, but rejoices with the truth; bears with all things, believes all things, hopes all things, endures all things. Charity never fails, whereas prophecies will disappear, and tongues will cease, and knowledge will be destroyed. For we know in part and we prophesy in part; but when that which is perfect has come, that which is imperfect will be done away with. When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away the things of a child. We see now through a mirror in an obscure manner, but then face to face. Now I know in part, but then I shall know even as I have been known. So there abide faith, hope and charity, these three; but the greatest of these is charity.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Corintios<br>\n<span class=\"rubric\"><em>1 Cor. 13:1-13</em></span><br>\nHermanos: Si yo hablara todas las lenguas de hombres y de los Ángeles, y no tuviese caridad, sería como metal que suena, o campana que retañe. Y si tuviera el don de profecía y penetrase los misterios, y poseyese todas las ciencias: y si tuviese toda la fe de manera que trasladase los montes de una parte a otra, y con todo no tuvire caridad, nada sería. Y si distribuyese todos mis bienes para dar de comer a los pobres: y entregase el cuerpo a las llamas no teniendo caridad, nada me aprovecharía. La caridad es paciente, es benigna. La caridad no es envidiosa, no obra precipitadamente, no se ensoberbece, no es ambiciosa, no busca sus provechos, no se irrita, no piensa mal, no le agrada la iniquidad, mas se complace en la verdad: todo lo sobrelleva, todo lo cree, todo lo espera, todo lo soporta. La caridad nunca fenece: aunque se terminen las profecías, y cesen las lenguas, y se acabe la ciencia. Porque ahora es imperfecto el conocimiento e imperfecta la profecía. Mas cuando llegare lo que es perfecto, desaparecerá lo imperfecto. Cuando yo era niño, hablaba como niño, jugaba como niño, discurría como niño. Ahora vemos a Dios como en un espejo bajo oscuras imágenes; mas entonces le veremos cara a cara. Ahora le conozco imperfectamente: mas entonces le conoceré como soy yo conocido por Dios. Ahora permanecen estas tres virtudes, la fe, la esperanza y la caridad; pero de las tres la mayor es la caridad.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 76:15-16</em></span><br>\nYou are the God Who alone works wonders; among the peoples You have made known Your power.<br>\n<span class=\"marker\"><em>℣.</em></span> With Your strong arm You delivered Your people, the sons of Israel and Joseph."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 76:15-16</em></span><br>\nTú eres el Dios que obra prodigios; hiciste conocer a los pueblos tu poder.<br>\n<span class=\"marker\"><em>℣.</em></span> Con tu brazo libraste a tu pueblo, a los hijos de Jacob y José."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 18:31-43</em></span><br>\nAt that time, Jesus taking to Himself the Twelve said to them, Behold, we are going up to Jerusalem, and all things that have been written by the prophets concerning the Son of Man will be accomplished. For He will be delivered to the Gentiles, and will be mocked and scourged and spit upon; and after they have scourged Him, they will put Him to death; and on the third day He will rise again. And they understood none of these things and this saying was hidden from them, neither did they get to know the things that were being said. Now it came to pass as He drew near to Jericho, that a certain blind man was sitting by the wayside, begging; but hearing a crowd passing by, he inquired what this might be. And they told him that Jesus of Nazareth was passing by. And he cried out, saying, Jesus, Son of David, have mercy on me! And they who went in front angrily tried to silence him. But he cried out all the louder, Son of David, have mercy on me! Then Jesus stopped and commanded that he should be brought to Him. And when he drew near, He asked him, saying, What would you have Me do for you? And he said, Lord, that I may see. And Jesus said to him, Receive your sight, your faith has saved you. And at once he received his sight, and followed Him, glorifying God. And all the people upon seeing it gave praise to God.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 18:31-43</em></span><br>\nEn aquel tiempo: Tomando Jesús consigo a los Doce, les dijo: «Mirad, estamos subiendo a Jerusalén y se cumplirá en el Hijo del hombre todo lo escrito por los profetas, pues será entregado a los gentiles y será escarnecido, insultado y escupido, y después de azotarlo lo matarán, y al tercer día resucitará». Pero ellos no entendieron nada de esto, este lenguaje era misterioso para ellos y no comprendieron lo que les decía. Cuando se acercaba a Jericó, había un ciego sentado al borde del camino pidiendo limosna. Al oír que pasaba gente, preguntaba qué era aquello; y le informaron: «Pasa Jesús el Nazareno». Entonces empezó a gritar: «¡Jesús, hijo de David, ten compasión de mí!». Los que iban delante lo regañaban para que se callara, pero él gritaba más fuerte: «¡Hijo de David, ten compasión de mí!». Jesús se paró y mandó que se lo trajeran. Cuando estuvo cerca, le preguntó: «¿Qué quieres que haga por ti?». Él dijo: «Señor, que recobre la vista». Jesús le dijo: «Recobra la vista, tu fe te ha salvado». Y enseguida recobró la vista y lo seguía, glorificando a Dios. Y todo el pueblo, al ver esto, alabó a Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 118:12-13</em></span><br>\nBlessed are You, O Lord; teach me Your statutes. With my lips I declare all the ordinances of Your mouth."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 118:12-13</em></span><br>\nBendito eres Tú, Señor; enséñame tus preceptos: con mis labios he pronunciado todos los oráculos que han salido de tu boca."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May these offerings, O Lord, we beseech You, wash away our sins; may it sanctify the bodies and souls of Your servants for the celebration of this sacrifice.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nHear us, O God, our salvation that through the power of this Sacrament thou mayest defend us from all enemies of soul and body and bestow upon us grace here and glory hereafter.<br>\n<br>\n<span class=\"rubric\"><em>for the Church (or any other)</em></span><br>\nProtect us, O Lord, who celebrate thy mysteries, that holding fast to divine things, we may serve thee with body and soul.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, Señor, que esta Hostia borre nuestros pecados, y santifique los cuerpos y espíritus de tus servidores para celebrar dignamente este sacrificio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nEscúchanos, oh Dios, salvación nuestra, para que por la virtud de este Sacramento nos defiendas de todos los enemigos de alma y cuerpo, y nos otorgues la gracia en el presente y la gloria en el futuro.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia (o a voluntad)</em></span><br>\nProtégenos, Señor, a quienes celebramos tus misterios, para que, apegados a las cosas divinas, te sirvamos en cuerpo y alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 77:29-30</em></span><br>\nThey ate and were wholly surfeited; the Lord had brought them what they craved: they were not defrauded of that which they craved."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 77:29-30</em></span><br>\nComieron y se hartaron; les concedió el Señor su deseo; no quedaron frustrados sus anhelos."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe beseech You, almighty God, that we who have received the Bread of heaven, may by it be protected from all adversity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Of the Saints</em></span><br>\nMay the offering of this divine Sacrament cleanse and protect us, O Lord we beseech thee, and by the intercession of the Blessed Virgin Mary, Mother of God, of blessed Joseph, of thy blessed Apostles Peter and Paul, and of blessed N. and all the Saints, may it purify us from all sin, and free us from all adversity.<br>\n<br>\n<span class=\"rubric\"><em>for the Church (or any other)</em></span><br>\nWe beseech thee, O Lord, our God, that thou permit not those, to whom thou hast given a participation of divine things to be subjected to human dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe rogamos, Dios Todopoderoso, hagas que, habiendo recibido el alimento celestial, éste nos fortifique contra toda adversidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De los Santos</em></span><br>\nLímpienos y protéjanos, te rogamos, Señor, la ofrenda de este divino Sacramento, y por intercesión de la Santísima Virgen María, Madre de Dios, del bienaventurado José, de tus bienaventurados apóstoles Pedro y Pablo, del bienaventurado N. y de todos los Santos, nos purifique de todo pecado y nos libre de toda adversidad.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia (o a voluntad)</em></span><br>\nTe rogamos, Señor, Dios nuestro, que no permitas que quienes han recibido la participación de las cosas divinas queden sometidos a peligros humanos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

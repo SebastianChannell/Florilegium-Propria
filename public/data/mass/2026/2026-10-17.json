@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Margaritæ Mariæ Alaquoque Virginis",
-  "rank": "III. classis",
-  "note": "Scriptura: Sabbato infra Hebdomadam XX post Octavam Pentecostes II. Octobris",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Cant 2:3</em></span><br>\nI rest in His shadow Whom I desire, and His fruit is sweet to my mouth.<br>\n<span class=\"rubric\"><em>Ps 83:2-3</em></span><br>\nHow lovely is Your dwelling place, O Lord of Hosts! My soul yearns and pines for the courts of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI rest in His shadow Whom I desire, and His fruit is sweet to my mouth."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Cant 2:3</em></span><br>\nA la sombra de aquél a quien yo deseaba me senté; y su fruto es dulce a mi paladar.<br>\n<span class=\"rubric\"><em>Ps 83:2-3</em></span><br>\nCuán amables son tus moradas, Señor de los ejércitos; suspira y desfallece mi alma por los atrios del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nA la sombra de aquél a quien yo deseaba me senté; y su fruto es dulce a mi paladar."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord Jesus Christ, Who wondrously revealed the unsearchable riches of Your Heart to blessed Margaret Mary, the Virgin, grant us, by her merits and through imitating her, to love You in all things and above all things, so that we may be found worthy to possess a lasting dwelling place in Your Heart itself.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSeñor Jesucristo, que revelaste de un modo admirable a la bienaventurada Margarita, Virgen, las insondables riquezas de tu Corazón: danos, por sus méritos e intercesión, que amándote en todo y sobre todo, merezcamos tener en este Corazón una mansión permanente.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Ephesians<br>\n<span class=\"rubric\"><em>Eph 3:8-9, 14-19</em></span><br>\nBrethren: To me, the very least of all saints, there was given this grace to announce among the Gentiles the good tidings of the unfathomable riches of Christ, and to enlighten all men as to what is the dispensation of the mystery which has been hidden from eternity in God, Who created all things. For this reason I bend my knees to the Father of our Lord Jesus Christ, from Whom all fatherhood in heaven and on earth receives its name, that He may grant you from His glorious riches to be strengthened with power through His Spirit unto the progress of the inner man; and to have Christ dwelling through faith in your hearts: so that, being rooted and grounded in love, you may be able to comprehend with all the saints what is the breadth and length and height and depth, and to know Christ’s love which surpasses knowledge, in order that you may be filled unto all the fullness of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Efesios<br>\n<span class=\"rubric\"><em>Ef 3:8-9; 14-19</em></span><br>\nHermanos: A mí, el último de todos los santos, se me ha dado esta gracia de anunciar a los paganos las insondables riquezas de Cristo y de iluminar el plan de este misterio, escondido desde el origen de los siglos en Dios, creador de todas las cosas. Por eso doblo mis rodillas ante el Padre de nuestro Señor Jesucristo, de quien toma su nombre toda paternidad en el cielo y en la tierra. Él os conceda, según las riquezas de su gloria, que seáis poderosamente fortalecidos por su Espíritu, para que crezca en vosotros el hombre interior. Habite Cristo en vuestros corazones por la fe, arraigados y fundados en la caridad, a fin de que podáis comprender con todos los santos qué cosa sea la anchura, la largura, la altura y la profundidad, y conocer el amor de Cristo que desafía a todo conocimiento. Así seréis colmados de toda la plenitud de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Cant 8:7</em></span><br>\nDeep waters cannot quench love, nor floods sweep it away.<br>\n<span class=\"rubric\"><em>Ps 72:26</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> My flesh and my heart waste away; God is the God of my heart and my portion forever. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Cant. 7:10</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> I belong to my lover and for me He yearns. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Cant 8:7</em></span><br>\nLas muchas aguas no pudieron extinguir la caridad, ni los ríos la anegarán.<br>\n<span class=\"rubric\"><em>Ps 72:26</em></span><br>\nMi carne y mi corazón se consumen; Dios es la roca de mi corazón, mi herencia para siempre. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Cant 7:10</em></span><br>\nYo para mi amado y sus deseos vienen a mí. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 11:25-30</em></span><br>\nAt that time, Jesus spoke and said, I praise You, Father, Lord of heaven and earth, that You hid these things from the wise and prudent, and revealed them to little ones. Yes, Father, for such was Your good pleasure. All things have been delivered to Me by My Father; and no one knows the Son except the Father; nor does anyone know the Father except the Son, and him to whom the Son chooses to reveal Him. Come to Me, all you who labor and are burdened, and I will give you rest. Take My yoke upon you, and learn from Me, for I am meek and humble of heart; and you will find rest for your souls. For My yoke is easy, and My burden light.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 11:25-30</em></span><br>\nEn aquel tiempo tomó Jesús la palabra y dijo: Yo te alabo, Padre, Señor del cielo y de la tierra, porque ocultaste estas cosas a los sabios y discretos y las revelaste a los pequeñuelos. Sí, Padre, porque así lo has querido. Todo me ha sido entregado por mi Padre, y nadie conoce al Hijo sino el Padre, y nadie conoce al Padre sino el Hijo y aquel a quien el Hijo quisiere revelárselo. Venid a mí todos los que estáis fatigados y cargados, que yo os aliviaré. Tomad sobre vosotros mi yugo y aprended de mí, que soy manso y humilde de corazón, y hallaréis descanso para vuestras almas, pues mi yugo es blando, y mi carga, ligera.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Zach 9:17</em></span><br>\nWhat wealth is His, and what beauty! grain that makes the chosen ones flourish, and new wine, the maidens."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Zac 9:17</em></span><br>\nCuál fue la raíz de su felicidad, el secreto de su belleza, sino el trigo de los elegidos y el vino que engendra vírgenes."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the gifts of Your people be acceptable to You, O Lord, and grant that we be enkindled with that divine fire radiating from the Heart of Your Son, which burned so fervently in blessed Margaret.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, las ofrendas de tu pueblo, y haz que nos inflame aquel fuego divino que, salido del Corazón de tu Hijo, abrasó en sus llamas a santa Margarita.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Cant 6:2</em></span><br>\nI belong to my lover and my lover to me; He browses among the lilies."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Cant 6:2</em></span><br>\nYo para mi amado y mi amado para mí, él que se apacienta entre los lirios."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nHaving received the sacrament of Your Body and Blood, we beseech You, O Lord Jesus, grant us by the intercession of blessed Margaret Mary, the Virgin, that, stripping ourselves of worldly vanities, we may be found worthy to put on the meekness and humility of Your Heart.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHabiendo participado, Señor Jesús, de los misterios de tu cuerpo y sangre, concédenos, te rogamos, que, por la intercesión de la santa virgen Margarita María, despojándonos de las locas vanidades del siglo, merezcamos revestirnos de la humildad y mansedumbre de tu Corazón.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

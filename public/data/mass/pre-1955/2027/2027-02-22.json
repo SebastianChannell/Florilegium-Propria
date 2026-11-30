@@ -5,19 +5,23 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Cathedra S. Petri Apostoli Antiochiæ",
-  "rank": "Duplex majus",
-  "note": "Commemoratio: Feria Secunda infra Hebdomadam II in Quadragesima",
+  "rank": "",
+  "note": "Duplex majus Commemoratio: Feria Secunda infra Hebdomadam II in Quadragesima",
   "sections": [
     {
       "id": "introit",
       "kind": "introit",
       "latin": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Ps 20:2-3</em></span><br>\nIn virtúte tua, Dómine, lætábitur justus: et super salutáre tuum exsultábit veheménter: desidérium ánimæ ejus tribuísti ei.<br>\n<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nQuóniam prævenísti eum in benedictiónibus dulcédinis: posuísti in cápite ejus corónam de lápide pretióso.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nIn virtúte tua, Dómine, lætábitur justus: et super salutáre tuum exsultábit veheménter: desidérium ánimæ ejus tribuísti ei."
+        "html": "<span class=\"rubric\"><em>Eccli 45:30</em></span><br>\nStátuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum.<br>\n<span class=\"rubric\"><em>Ps 131:1.</em></span><br>\nMeménto, Dómine, David: et omnis mansuetúdinis ejus.<br>\n<span class=\"marker\"><em>℣.</em></span> Glória Patri, et Fílio, et Spirítui Sancto.<br>\n<span class=\"marker\"><em>℟.</em></span> Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.<br>\nStátuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum."
       },
       "english": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Ps 20:2-3</em></span><br>\nIn thy strength, O Lord, the king shall joy; and in thy salvation he shall rejoice exceedingly. Thou hast given him his heart's desire.<br>\n<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nFor thou hast prevented him with blessings of sweetness: thou hast set on his head a crown of precious stones.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIn thy strength, O Lord, the king shall joy; and in thy salvation he shall rejoice exceedingly. Thou hast given him his heart's desire."
+        "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever.<br>\n<span class=\"rubric\"><em>Ps. 131:1</em></span><br>\nRemember, O Lord, David and all his meekness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos.<br>\n<span class=\"rubric\"><em>Ps 131:1</em></span><br>\nAcuérdate, Señor, de David y de su gran mansedumbre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, who together with the keys of the kingdom of heaven didst bestow on thy blessed Apostle Peter the pontifical power of binding and loosing, grant that by the aid of this intercession, we may be released from the bonds of our sins.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration of St. Paul</em></span><br>\nO God, Who taught vast numbers of the Gentiles by the preaching of the blessed Apostle Paul, grant, we beseech You, that by honoring his memory, we may enjoy the benefit of his patronal intercession with You.<br>\n<span class=\"rubric\"><em>Commemoration Monday in the Second Week of Lent</em></span><br>\nGrant, we beseech You, almighty God, that Your servants who discipline the body by fasting from food, may strive after righteousness by abstaining from sin.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO God, who together with the keys of the kingdom of heaven didst bestow on thy blessed Apostle Peter the pontifical power of binding and loosing, grant that by the aid of his intercession, we may be released from the bonds of our sins.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration of St. Paul</em></span><br>\nO God, Who taught vast numbers of the Gentiles by the preaching of the blessed Apostle Paul, grant, we beseech You, that by honoring his memory, we may enjoy the benefit of his patronal intercession with You.<br>\n<span class=\"rubric\"><em>Commemoration Monday in the Second Week of Lent</em></span><br>\nGrant, we beseech You, almighty God, that Your servants who discipline the body by fasting from food, may strive after righteousness by abstaining from sin.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que al entregar a tu Apóstol San Pedro las llaves del reino de los cielos, le otorgaste la potestad pontificia de atar y desatar; concédenos que, con el auxilio de su intercesión, nos libremos de las ataduras de nuestros pecados.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Commemoratio S. Pauli</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios, que instruiste al mundo entero con la predicación del apóstol San Pablo!; concédenos, a cuantos celebramos hoy su recuerdo, caminar hacia ti siguiendo sus ejemplos.<br>\n<span class=\"rubric\"><em>Conmemoración Lunes en la semana II de Cuaresma</em></span><br>\nTe suplicamos, Oh Dios todopoderoso, concedas a tu pueblo, que castiga su cuerpo absteniéndose de manjares, el abstenerse también de toda culpa, siguiendo el camino de la justicia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St Peter the Apostle<br>\n<span class=\"rubric\"><em>1 Pet 1:1-7</em></span><br>\nPeter, an apostle of Jesus Christ, to the sojourners of the Dispersion in Pontus, Galatia, Cappadocia, Asia and Bithynia, chosen unto the sanctification of the Spirit according to the foreknowledge of God the Father, unto obedience to Jesus Christ and the sprinkling of His blood: grace and peace be given you in abundance. Blessed be the God and Father of our Lord Jesus Christ, Who according to His great mercy has begotten us again, through the Resurrection of Jesus Christ from the dead, unto a living hope, unto an incorruptible inheritance - undefiled and unfading, reserved for you in heaven. By the power of God you are guarded through faith for salvation, which is ready to be revealed in the last time. Over this you rejoice; though now for a little while, if need be, you are made sorrowful by various trials, that the temper of your faith - more precious by far than gold which is tried by fire - may be found unto praise and glory and honor at the revelation of Jesus Christ our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera carta del Apóstol San Pedro<br>\n<span class=\"rubric\"><em>1 Pe 1:1-7</em></span><br>\nPedro, apóstol de Jesucristo, a los elegidos que viven como extranjeros en la Dispersión: en el Ponto, Galacia, Capadocia, Asia y Bitinia, según el previo conocimiento de Dios Padre, con la acción santificadora del Espíritu, para obedecer a Jesucristo y ser rociados con su sangre. A vosotros gracia y paz abundantes. Bendito sea el Dios y Padre de nuestro Señor Jesucristo quien, por su gran misericordia, mediante la Resurrección de Jesucristo de entre los muertos, nos ha reengendrado a una esperanza viva, a una herencia incorruptible, inmaculada e inmarcesible, reservada en los cielos para vosotros, a quienes el poder de Dios, por medio de la fe, protege para la salvación, dispuesta ya a ser revelada en el último momento. Por lo cual rebosáis de alegría, aunque sea preciso que todavía por algún tiempo seáis afligidos con diversas pruebas, a fin de que la calidad probada de vuestra fe, más preciosa que el oro perecedero que es probado por el fuego, se convierta en motivo de alabanza, de gloria y de honor, en la Revelación de Jesucristo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 106:32, 31</em></span><br>\nLet them extol him in the assembly of the people and praise him in the council of the elders.<br>\n<span class=\"marker\"><em>℣.</em></span> Let them give thanks to the Lord for His kindness and His wondrous deeds to the children of men.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Matt 16:18-19</em></span><br>\nYou are Peter, and upon this rock I will build My Church.<br>\n<span class=\"marker\"><em>℣.</em></span> And the gates of hell shall not prevail against it; and I will give you the keys of the kingdom of heaven.<br>\n<span class=\"marker\"><em>℣.</em></span> Whatever you shall bind on earth shall be bound in heaven.<br>\n<span class=\"marker\"><em>℣.</em></span> And whatever you shall loose on earth shall be loosed in heaven."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 106:32; 106:31</em></span><br>\nEnsálcenle en la asamblea del pueblo; alábenle en la junta de ancianos.<br>\n<span class=\"marker\"><em>℣.</em></span> Alaben al Señor por su misericordia y por sus maravillas en favor de los hijos de los hombres.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Mt 16:18-19</em></span><br>\nTú eres Pedro y sobre esta piedra edificaré mi Iglesia.<br>\n<span class=\"marker\"><em>℣.</em></span> Las puertas del infierno no prevalecerán contra ella y te daré las llaves del reino de los cielos.<br>\n<span class=\"marker\"><em>℣.</em></span> Todo lo que atares sobre la tierra, será atado también en los cielos.<br>\n<span class=\"marker\"><em>℣.</em></span> Y todo lo que desatares sobre la tierra, desatado será también en los cielos."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 16:13-19</em></span><br>\nIn that time: Jesus came into the quarters of Caesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is? But they said: Some John the Baptist, and other some Elias, and others Jeremias, or one of the prophets. Jesus saith to them: But whom do you say that I am? Simon Peter answered and said: Thou art Christ, the Son of the living God. And Jesus answering, said to him: Blessed art thou, Simon Bar-Jona: because flesh and blood hath not revealed it to thee, but my Father who is in heaven. And I say to thee: That thou art Peter; and upon this rock I will build My Church, and the gates of hell shall not prevail against it. And I will give to thee the keys of the kingdom of heaven. And whatsoever thou shalt bind upon earth, it shall be bound also in heaven: and whatsoever thou shalt loose upon earth, it shall be loosed also in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 16:13-19</em></span><br>\nEn aquel tiempo, llegado Jesús a la región de Cesarea de Filipo, hizo esta pregunta a sus discípulos: «¿Quién dicen los hombres que es el Hijo del hombre?» Ellos dijeron: «Unos, que Juan el Bautista; otros, que Elías; otros, que Jeremías o uno de los profetas.» Les dice él: «Y vosotros ¿quién decís que soy yo?» Simón Pedro contestó: «Tú eres el Cristo, el Hijo de Dios vivo.» Replicando Jesús le dijo: «Bienaventurado eres Simón, hijo de Jonás, porque no te ha revelado esto la carne ni la sangre, sino mi Padre que está en los cielos. Y yo a mi vez te digo que tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y las puertas del Hades no prevalecerán contra ella. A ti te daré las llaves del Reino de los Cielos; y lo que ates en la tierra quedará atado en los cielos, y lo que desates en la tierra quedará desatado en los cielos.»<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Matt 16:18-19</em></span><br>\nYou are Peter, and upon this rock I will build My Church, and the gates of hell shall not prevail against it; and I will give you the keys of the kingdom of heaven"
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Mt 16:18-19</em></span><br>\nTú eres Pedro y sobre esta piedra edificaré mi Iglesia; las puertas del infierno no prevalecerán contra ella. Yo te daré las llaves del reino de los cielos."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We beseech You, O Lord, may the prayer of the blessed Apostle, Peter, recommend the petitions and offerings of Your Church, so that what we celebrate in his honor may obtain forgiveness for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>For St. Paul</em></span><br>\nO Lord, make holy the offerings of Your people, through the prayer of Paul, Your Apostle, that those things which You have established as pleasing to You may be more pleasing through his patronal intercession.<br>\n<span class=\"rubric\"><em>Commemoration Monday in the Second Week of Lent</em></span><br>\nMay this sacrificial gift offered in appeasement and praise, O Lord, make us worthy of Your protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Suplicamos, Señor, que la oración del Apóstol San Pedro recomiende las plegarias y las ofrendas de tu Iglesia; a fin de que el sacrificio que en su honor celebramos nos aproveche para obtener el perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>Por S. Pablo</em></span><br>\nPor las oraciones de tu Apóstol Pablo, santifica, Señor, la ofrenda de tu pueblo; para que el sacrificio que te es grato por ser institución tuya, te sea más grato por la intercesión de tal abogado.<br>\n<span class=\"rubric\"><em>Conmemoración Lunes en la semana II de Cuaresma</em></span><br>\nHáganos, Señor, dignos de tu protección esta hostia de propiciación y de alabanza que te ofrecemos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em> of Apostles</em></span><br>\nIt is truly meet and just, right and for our salvation, to entreat Thee humbly, O Lord, that Thou wouldst not desert Thy flock, O everlasting Shepherd, but, through Thy blessed Apostles, wouldst keep it under Thy constant protection; that it may be governed by those same rulers, whom as vicars of Thy work, Thou didst set over it to be its pastors. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em> de Apóstoles</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable: Rogaros, Señor, que no desamparéis, Pastor eterno, a vuestra grey, sino que por la intercesión de vuestros Santos Apóstoles, la guardéis con protección continua: Para que sea gobernada por los mismos a quienes como vicarios vuestros constituisteis sus Pastores. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 16:18</em></span><br>\nThou art Peter; and upon this rock I will build My Church, and the gates of hell shall not prevail against it."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 16:18</em></span><br>\nTú eres Pedro, y sobre esta piedra edificaré mi Iglesia."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, may the gift we offer bring us joy, that as we praise Your wondrous work in Your Apostle Peter, so through him may we share Your generous forgiveness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>For St. Paul</em></span><br>\nMade holy by the sacrament of salvation, we beseech You, O Lord, that the prayers of him under whose patronal care You have granted us to be ruled may never fail us.<br>\n<span class=\"rubric\"><em>Commemoration Monday in the Second Week of Lent</em></span><br>\nMay this Communion, O Lord, cleanse us of sin, and make us partakers of heavenly healing.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAlégrenos, Señor, el don ofrecido; para que, así como te proclamamos admirable en tu Apóstol Pedro, así por él recibamos la abundancia de tu indulgencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Por S. Pablo</em></span><br>\nSantificados por el misterio salvador, te rogamos, Señor, que no nos falte la oración del Apóstol a cuya tutela nos confiaste.<br>\n<span class=\"rubric\"><em>Conmemoración Lunes en la semana II de Cuaresma</em></span><br>\nHaz señor, que esta comunión nos purifique de todo crimen y que nos haga participantes del remedio celestial.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

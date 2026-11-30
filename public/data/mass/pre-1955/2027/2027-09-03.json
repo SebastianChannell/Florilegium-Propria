@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Pii X Papæ Confessoris",
-  "rank": "Duplex",
-  "note": "Scriptura: Feria Sexta infra Hebdomadam XV post Octavam Pentecostes I. Septembris",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 88:20-22</em></span><br>\nI have raised up the chosen one from the people; with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong.<br>\n<span class=\"rubric\"><em>Ps 88:2</em></span><br>\nThe favors of the Lord I will sing forever; through all generations my mouth shall proclaim Your faithfulness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI have raised up the chosen one from the people; with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 88:20-22</em></span><br>\nHe exaltado a mi elegido de entre el pueblo, con mi óleo santo le he ungido, mi mano será su apoyo y mi brazo le fortalecerá.<br>\n<span class=\"rubric\"><em>Sal. 88:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Cantaré eternamente las bondades del Señor; por todas las generaciones anunciará tu fidelidad mi boca.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nHe exaltado a mi elegido de entre el pueblo, con mi óleo santo le he ungido, mi mano será su apoyo y mi brazo le fortalecerá."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God Who, for the defense of the Catholic faith and the restoration of all things in Christ, filled St. Pius, the Supreme Pontiff, with heavenly wisdom and apostolic fearlessness, mercifully grant that, by following his teachings and examples, we may receive Your eternal rewards.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios que, para defender la fe católica y restaurar todas las cosas en Cristo has llenado al sumo pontifice san Pío, de celeste sabiduría y apostólica fortaleza; concede propicio que, siguiendo sus enseñanzas y ejemplos, consigamos los premios eternos.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to the Thessalonians<br>\n<span class=\"rubric\"><em>1 Thess. 2:2-8</em></span><br>\nBrethren: We had confidence in our God to preach to you the gospel of God amid much anxiety. For our exhortation was not from error, nor from impure motives, nor from guile; but, as approved by God to be entrusted with the gospel, so we speak not as pleasing men, but God, Who proves our hearts. For at no time have we used words of flattery, as you know, nor any pretext for avarice, God is witness, nor have we sought glory from men, neither from you nor from others. Although as the apostles of Christ we could have claimed a position of honor among you, still while in your midst we were as children, as if a nurse were cherishing her own children. So, we, in our love for you, would gladly have imparted to you not only the gospel of God, but also our own souls, because you had become most dear to us.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera carta del Apóstol San Pablo a los Tesalonicenses<br>\n<span class=\"rubric\"><em>1 Tes. 2:2-8</em></span><br>\nHermanos: Hemos hallado valor en nuestro Dios para anunciaros el divino evangelio en medio de hartos combates. Porque nuestra predicación no se inspira en el error, ni en motivos impuros, ni en engaños; sino que, juzgados por Dios dignos de que se nos confiase el Evangelio, hablamos no para agradar a los hombres, sino a Dios que juzga nuestros corazones. Nunca, en efecto, hemos usado de palabras de adulación, ni de pensamientos solapados de codicia: Dios es testigo. Ni hemos buscado la gloria humana, ni la vuestra ni la de otros. Pudimos, sin embargo, darnos importancia como apóstoles de Cristo. Mas nos hicimos pequeñuelos entre vosotros. Como una madre rodea de cuidados a los niños que cría, así en nuestra ternura por vosotros, hubiéramos querido daros no sólo el Evangelio de Dios, sino incluso nuestra propia vida; tan queridos os habíais hecho.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 39:10-11</em></span><br>\nI announced Your justice in the vast assembly; I did not restrain my lips as You, O Lord, know.<br>\n<span class=\"marker\"><em>℣.</em></span> Your justice I kept not hid within my heart; Your faithfulness and Your salvation I have spoken of. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 22:5-6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> You spread the table before me; You anoint my head with oil; my cup overflows. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 39:10-11</em></span><br>\nHe anunciado tu justicia en la gran asamblea; no he cerrado mis labios; Señor, tú lo sabes.<br>\n<span class=\"marker\"><em>℣.</em></span> No he escondido tu justicia en mi corazón; he pregonado tu fidelidad y tu salvación. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sal. 22:5-6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Preparas una mesa ante mí; unges con óleo mi cabeza; mi cáliz desborda. Aleluya."
       }
     },
     {
@@ -77,7 +97,11 @@
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 21:15-17</em></span><br>\nAt that time, Jesus said to Simon Peter, Simon, son of John, do you love Me more than these do? He said to Him, Yes, Lord, You know that I love You. He said to him, Feed My lambs. He said to him a second time, Simon, son of John, do you love Me? He said to Him, Yes, Lord, You know that I love You. He said to him, Feed My lambs. And third time He said to him, Simon, son of John, do you love Me? Peter was grieved because He said to him for the third time, Do you love Me? And he said to Him, Lord, You know all things, You know that I love You. He said to him, Feed My sheep.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 21:15-17</em></span><br>\nAt that time, Jesus said to Simon Peter, Simon, son of John, do you love Me more than these do? He said to Him, Yes, Lord, You know that I love You. He said to him, Feed My lambs. He said to him a second time, Simon, son of John, do you love Me? He said to Him, Yes, Lord, You know that I love You. He said to him, Feed My lambs. And a third time He said to him, Simon, son of John, do you love Me? Peter was grieved because He said to him for the third time, Do you love Me? And he said to Him, Lord, You know all things, You know that I love You. He said to him, Feed My sheep.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn. 21:15-17</em></span><br>\nEn aquel tiempo: Dijo Jesús a Simón Pedro: Simón, hijo de Juan, ¿me amas más que éstos? Sí, Señor, respondió, tú sabes que te amo. Dícele: Apacienta mis corderos. Dícele de nuevo: Simón, hijo de Juan, ¿me amas más que éstos? Sí, Señor, respondió, tú sabes que te amo. Dícele: Apacienta mis corderos. Dícele tercera vez: Simón, hijo de Juan, ¿me amas? Entristecióse Pedro porque por tercera vez le había dicho: ¿Me amas? y respondió: Señor, tú lo sabes todo; tú sabes que te amo. Díjole: Apacienta mis ovejas.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 33:12</em></span><br>\nCome, children, hear me; I will teach you the fear of the Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 33:12</em></span><br>\nVenid, hijos míos, escuchadme; os enseñaré el temor de Dios."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Having graciously accepted our offerings, we beseech You, O Lord, that we may ever treat this divine sacrament with sincere veneration and receive it with faithful heart, through the prayers of St. Pius, Your Supreme Pontiff.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Pedimos, Señor, que al recibir benignamente las ofrendas, nos concedas por intercesión del Sumo Pontifice san Pío, tratar con sincera veneración estos divinos misterios y recibirlos con espíritu lleno de fe.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 6:56-57</em></span><br>\nMy Flesh is food indeed, and My Blood is drink indeed. He who eats My Flesh and drinks My Blood, abides in Me and I in him."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn. 6:56-57</em></span><br>\nMi carne es verdaderamente comida y mi sangre es verdaderamente bebida. Quien come mi carne y bebe mi sangre, en mí mora, y yo en él."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe, who have been filled with strength at the heavenly table, beseech You, O Lord, our God, that by the intercession of St. Pius, Supreme Pontiff, we may be made firm in faith and of one mind in Your love.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nNutridos con la virtud de la mesa celeste, pedimos, Señor Dios nuestro, que, por intercesión de san Pío, Sumo Pontífice, nos veamos fortalecidos en la fe y unidos en tu amor.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

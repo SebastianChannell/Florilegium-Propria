@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Augustini Episcopi et Confessoris",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria VI infra Hebdomadam I post Octavam Pentecostes",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 131:9-10</em></span><br>\nMay Your priests, O Lord, be clothed with justice; let Your faithful ones shout merrily for joy. For the sake of David Your servant, reject not the plea of Your anointed.<br>\n<span class=\"rubric\"><em>Ps 131:1</em></span><br>\nRemember, O Lord, David and all his meekness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nMay Your priests, O Lord, be clothed with justice; let Your faithful ones shout merrily for joy. For the sake of David Your servant, reject not the plea of Your anointed."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 131:9-10</em></span><br>\nVístanse, Señor, tus sacerdotes de justicia y estremézcanse tus fieles de alegría; en atención a David tu siervo, no rechaces la cara de tu ungido.<br>\n<span class=\"rubric\"><em>Ps 131:1</em></span><br>\nTenle, Señor, en cuenta, a David, todos sus sufrimientos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nVístanse, Señor, tus sacerdotes de justicia y estremézcanse tus fieles de alegría; en atención a David tu siervo, no rechaces la cara de tu ungido."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who graciously enlightened the English peoples with the light of the true faith by the preaching and miracles of blessed Augustine, Your Confessor and Bishop, grant, through his intercession, that the hearts of those who have strayed may return to the unity of the true faith and that we may be in harmony with Your will.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, que te has dignado alumbrar a los pueblos de Inglaterra con la luz de la verdadera fe, mediante la predicación y los milagros de tu santo obispo y confesor Agustín; concédenos que, por su intercesión, vuelvan los corazones extraviados a la unidad de la fe verdadera, y vivamos nosotros conforme a tu voluntad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -53,7 +65,11 @@
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the first letter of St. Paul the Apostle to the Thessalonians<br>\n<span class=\"rubric\"><em>1 Thess 2:2-9</em></span><br>\nBrethren: We had confidence in our God to preach to you the gospel of God amid much anxiety. For our exhortation was not from error, nor from impure motives, nor from guile. But as approved by God to be entrusted with the gospel, so we speak not as pleasing men, but God, who proves our hearts. For at no time have we used words of flattery, as you know, nor any pretext for avarice, God is witness, nor have we sought glory from me, neither from you nor from others. Although as the apostles of Christ we could have claimed a position of honor among you, still while in your midst we were as children: as if a nurse were cherishing her own children, so we in our love for you would gladly have imparted to you not only the gospel of God, but also our own souls; because you had become most dear to us. For you remember, brethren, our labor and toil. We worked night and day so as not to be a burden to any of you while we preached to you the gospel of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the first letter of St. Paul the Apostle to the Thessalonians<br>\n<span class=\"rubric\"><em>1 Thess 2:2-9</em></span><br>\nBrethren: We had confidence in our God to preach to you the gospel of God amid much anxiety. For our exhortation was not from error, nor from impure motives, nor from guile. But as approved by God to be entrusted with the gospel, so we speak not as pleasing men, but God, who proves our hearts. For at no time have we used words of flattery, as you know, nor any pretext for avarice, God is witness, nor have we sought glory from men, neither from you nor from others. Although as the apostles of Christ we could have claimed a position of honor among you, still while in your midst we were as children: as if a nurse were cherishing her own children, so we in our love for you would gladly have imparted to you not only the gospel of God, but also our own souls; because you had become most dear to us. For you remember, brethren, our labor and toil. We worked night and day so as not to be a burden to any of you while we preached to you the gospel of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera carta de San Pablo a los Tesalonicenses<br>\n<span class=\"rubric\"><em>1 Tes 2:2-9</em></span><br>\nHermanos: Hallamos en nuestro Dios valor para anunciaros el Evangelio de Dios en medio de hartos combates. Porque nuestra predicación no se inspira ni en el error ni en motivos impuros, ni en el engaño, sino que juzgados dignos por Dios de que se nos confiase el Evangelio, hablamos no para agradar a los hombres, sino a Dios que juzga nuestros corazones. Nunca, en efecto, usamos de lenguaje de adulación, ni de pensamientos solapados de avaricia&nbsp;: Dios es testigo. Ni hemos buscado gloria humana ni ante vosotros, ni ante los demás. Sin embargo, hubiéramos podido darnos importancia como apóstoles de Cristo; mas no; nos hicimos pequeñuelos entre vosotros. Como una madre rodea de cuidados los hijos que cria, así por la ternura que os teniamos, hubiéramos querido daros no sédo el Evangelio de Dios, sino también nuestras propias vidas: tan queridos os habíais hecho. Recordáis, hermanos, nuestros trabajos y fatigas; trabajando dia y noche, por no ser gravosos a nadie, os hemos predicado el Evangelio de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 131:16-17</em></span><br>\nHer priests I will clothe with salvation, and her faithful ones shall shout merrily for joy.<br>\n<span class=\"marker\"><em>℣.</em></span> In her will I make a horn to spout for David; I will place a lamp for My anointed. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nThe Lord has sworn, and He will not repent: You are a priest forever, according to the order of Melchisedec. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 131:16-17</em></span><br>\nVestiré de salud a sus sacerdotes y sus fieles se estremecerán de alegría.<br>\n<span class=\"marker\"><em>℣.</em></span> Allí haré crecer el poder de David, y prepararé una lámpara a mi ungido. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nEl Señor lo ha jurado y no ha de arrepentirse: tú eres sacerdote para siempre, a la manera de Melquisedec."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 10:1-9</em></span><br>\nAt that time, the Lord appointed seventy-two others, and sent them forth two by two before Him into every town and place where He Himself was about to come. And He said to them, The harvest indeed is great, but the laborers are few. Pray therefore the Lord of the harvest to send forth laborers into His harvest. Go. Behold, I send you forth as lambs in the midst of wolves. Carry neither purse, nor wallet, nor sandals, and greet no one on the way. Whatever house you enter, first say, ‘Peace to this house!’ And if a son of peace be there, your peace will rest upon him; but if not, it will return to you. And remain in the same house, eating and drinking what they have; for the laborer deserves his wages. Do not go from house to house. And whatever town you enter, and they receive you, eat what is set before you, and cure the sick who are there, and say to them, ‘The kingdom of God is at hand for you.’<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 10:1-9</em></span><br>\nEn aquel tiempo: Designó también el Señor a otros setenta y dos discípulos y los envió dos a dos delante de sí a todas las ciudades y localidades a donde él había de ir. Y les decía: La mies es abundante, y los obreros, pocos; rogad, pues, al señor de la mies que mande obreros a su mies. Id, mirad que os envío como corderos en medio de los lobos. No llevéis bolsa, ni alforja, ni zapatos, ni saludéis a nadie en el camino. En cualquier casa en que entréis, decid primero: «Paz a esta casa»; y si allí hubiere un hijo de la paz, 1 sobre él reposará la paz vuestra; si no, a vosotros se tornará. Quedaos en la misma casa, comiendo y bebiendo lo que allí hubiere, porque el obrero tiene derecho a su salario. No andéis de casa en casa. Y en cualquier ciudad donde entréis y os reciban, comed lo que os pusieren, y curad los enfermos que en ella hubiere, y decid a las gentes: el reino de Dios está cerca de vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMy faithfulness and My kindness shall be with him, and through My name shall his horn be exalted."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMi lealtad y mi gracia son con el justo; y en mi nombre se hará grande su poderío."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We offer sacrifice unto You, O Lord, on the feast of blessed Augustine, Your Bishop and Confessor, humbly beseeching You that the sheep who are perishing may return to the one fold and be fed with this food of salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, este sacrificio en la fiesta de tu santo obispo y confesor Agustín, implorando humildemente el retorno de las ovejas que perecieron al redil, para que allí las alimente este saludable manjar.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 24:46-47</em></span><br>\nBlessed is that servant whom his master, when he comes, shall find watching. Amen I say to you, he will set him over all his goods."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 24:46-47</em></span><br>\nDichoso el siervo a quien cuando venga su Señor lo halle velando; en verdad os digo que le encomendará el gobierno de todos sus bienes."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nStrengthened by the sacrifice of salvation, we humbly pray You, O Lord, that through the prayerful intercession of blessed Augustine, it may continuously be offered everywhere unto Your name.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAlimentados con la hostia de salvación, humildemente te rogamos, Señor, que por la intercesión de san Agustin, podamos en todo lugar inmolarla sin cesar en tu nombre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

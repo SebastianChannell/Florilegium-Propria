@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Die Octava Epiphaniæ",
-  "rank": "Feria major",
-  "note": "Scriptura: Feria III infra Hebdomadam I post Epiphaniam",
+  "rank": "",
+  "note": "Feria major",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Mal 3:1; 1 Par. 29:12</em></span><br>\nBehold, the Lord and Ruler is come; and the kingdom is in His hand, and power, and dominion.<br>\n<span class=\"rubric\"><em>Ps 71:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O God, with Your judgment endow the King, and with Your justice, the King’s Son.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBehold, the Lord and Ruler is come; and the kingdom is in His hand, and power, and dominion."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Mal 3:1:1; Par. 29:12</em></span><br>\nYa viene el Señor, el Dominador, y en su mano están el reino, y la potestad, y el imperio.<br>\n<span class=\"rubric\"><em>Ps 71:1</em></span><br>\n¡Oh Dios!, da al Rey tu juicio, y al Hijo del Rey tu justicia.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nYa viene el Señor, el Dominador, y en su mano están el reino, y la potestad, y el imperio."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Whose only-begotten Son appeared in the substance of our flesh, grant, we pray You, that we who acknowledge His outward likeness to us may deserve to be inwardly refashioned in His image.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, cuyo Unigénito se manifestó revestido de nuestra carne: haz que merezcamos ser renovados en nuestro interior por Aquel que como conocimos exteriormente semejante a nosotros.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Isaias<br>\n<span class=\"rubric\"><em>Isa 60:1-6</em></span><br>\nRise up in splendor, O Jerusalem! Your light has come, the glory of the Lord shines upon you. See, darkness covers the earth, and thick clouds cover the peoples; but upon you the Lord shines, and over you appears His glory. Nations shall walk by your light, and kings by your shining radiance. Raise your eyes and look about; they all gather and come to you: your sons come from afar, and your daughters in the arms of their nurses. Then you shall be radiant at what you see, your heart shall throb and overflow, for the riches of the sea shall be emptied out before you, the wealth of nations shall be brought to you. Caravans of camels shall fill you, dromedaries from Madian and Epha; all from Saba shall come bearing gold and frankincense, and proclaiming the praises of the Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del profeta Isaías<br>\n<span class=\"rubric\"><em>Isa 60:1-6</em></span><br>\n¡Levántate, Jerusalén, resplandece!, que ya se alza tu luz y se levanta sobre ti la gloria del Señor. Las tinieblas cubren la tierra y los pueblos están en tinieblas, mientras viene a ti el Señor y en ti se manifiesta su gloria. Las naciones caminan hacia tu luz y los reyes hacia la claridad de tu aurora. Levanta los ojos y mira en tomo de ti: todos se reúnen y vienen a ti; de lejos llegan tus hijos y tus hijas son traídas en brazos. A esta vista, resplandecerás, tu corazón palpitará y se dilatará; porque hacia ti afluirán los tesoros del mar y las riquezas de los pueblos llegarán a ti. Una oleada de camellos de dromedarios de Madián y de Efá te inundarán; de Sabá vendrán todos trayendo oro e incienso y cantando los loores del Señor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Isa 60:6, 1</em></span><br>\nAll they from Saba shall come, bringing gold and frankincense, and proclaiming the praises of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Rise up in splendor, O Jerusalem, for the glory of the Lord shines upon you. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Matt 2:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> We have seen His star in the East: and have come with gifts to worship the Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Isa 60:6, 1</em></span><br>\nDe Sabá vendrán todos trayendo oro e incienso y cantando los loores del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> ¡Levántate, Jerusalén, resplandece!, que ya se alza tu luz y se levanta sobre ti la gloria del Señor. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Mt 2:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Hemos visto su estrella en el Oriente, y venimos con presentes a adorar al Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 1:29-34</em></span><br>\nAt that time, John saw Jesus coming to him, and he said, Behold, the Lamb of God, Who takes away the sin of the world! This is He of Whom I said, ‘After me there comes One Who has been set above me, because He was before me.’ And I did not know Him. But that He may be known to Israel, for this reason have I come baptizing with water. And John bore witness, saying, I beheld the Spirit descending as a dove from heaven, and it abode upon Him. And I did not know Him. But He Who sent me to baptize with water said to me, ‘He upon Whom you will see the Spirit descending, and abiding upon Him, He it is Who baptizes with the Holy Spirit.’ And I have seen and have borne witness that this is the Son of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 1:29-34</em></span><br>\nAl día siguiente vio Juan a Jesús que venía a encontrarle, y dijo: He aquí el cordero de Dios, ved aquí el que quita los pecados del mundo. Este es aquel de quien yo dije: Detrás de mí viene un varón, el cual ha sido preferido a mí; por cuanto era antes que yo. Yo no le conocía; pero yo he venido a bautizar con agua; para que él sea reconocido por Mesías en Israel. Y dio entonces Juan este testimonio de Jesús, diciendo: Yo he visto al Espíritu Santo descender del cielo en forma de paloma, y reposar sobre él. Yo antes no le conocía, mas el que me envió a bautizar con agua, me dijo: Aquel sobre quien vieres que baja el Espíritu Santo, y reposa sobre él, ése es el que bautiza con el Espíritu Santo. Yo le he visto; y por eso doy testimonio de que él es el Hijo de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 71:10-11</em></span><br>\nThe kings of Tharsis and the Isles shall offer gifts; the kings of Arabia and Saba shall bring tribute. All kings shall pay Him homage, all nations shall serve Him."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 71:10-11</em></span><br>\nLos reyes de Tarsis y de las islas le pagarán el tributo; los reyes de Arabia y de Sabá le traerán presentes. Le adorarán todos los reyes de tierra, todos los pueblos servirán."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We bring You offerings, O Lord, for the epiphany of Your Son, Who has been born, humbly beseeching You that, as He is the creator of our gifts, so also He may mercifully receive them, our Lord Jesus Christ.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Señor, te ofrecemos estos dones el día en que tu Hijo se manifestó hecho hombre, y te pedimos fervorosamente que lo recibas con agrado, pues es él el autor de nuestro dones, Jesucristo nuestro Señor.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Epiphany</em></span><br>\nIt is truly meet and just, right and availing unto salvation, that we should in all times and in all places give thanks unto Thee, O holy Lord, Father almighty and everlasting God. For when Thine only begotten Son showed Himself in the substance of our mortal nature, He restored us by the new light of His own immortality. And therefore with angels and archangels, with thrones and dominions, and with all the heavenly hosts, we sing a hymn to Thy glory, saying without ceasing:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Epifanía</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno dios, porque al aparecer vuestro Unigénito Hijo revestido de nuestra carne mortal, nos ha recobrado el derecho a participar algún día de la luz y resplandor de su inmortalidad. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantemos el himno de vuestra gloria, diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 2:2</em></span><br>\nWe have seen His star in the East and have come with gifts to worship the Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 2:2</em></span><br>\nHemos visto su estrella en el Oriente, y venimos con presentes a adorar al Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe pray You, O Lord, to go before us at all times and in all places with Your heavenly light, that we may discern with clear sight and receive with the right disposition the sacrament of which You have willed that we should partake.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe rogamos, Señor, nos prevengas siempre y en todas partas con tu luz celestial, para que contemplemos con más pureza y recibamos con más amor este misterios eucarístico del que nos invitas a tomar parte.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

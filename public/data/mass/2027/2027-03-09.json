@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Tertia infra Hebdomadam IV in Quadragesima",
-  "rank": "III. classis",
-  "note": "Commemoratio : S. Franciscæ Romanæ Viduæ",
+  "rank": "",
+  "note": "III. classis Commemoratio : S. Franciscæ Romanæ Viduæ",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 54:2-3</em></span><br>\nHearken, O God, to my prayer; turn not away from my pleading; give heed to me, and answer me.<br>\n<span class=\"rubric\"><em>Ps 54:3-4</em></span><br>\nI rock with grief, and am troubled at the voice of the enemy and the clamor of the wicked.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nHearken, O God, to my prayer; turn not away from my pleading; give heed to me, and answer me."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 54:2-3</em></span><br>\nOye benigno, oh Dios, mi oración y no desprecies mí humilde suplica: atiende a mi ruego y escúchame.<br>\n<span class=\"rubric\"><em>Ps 54:3-4</em></span><br>\nMe he entristecido en mis trabajos y la turbación se ha apoderado de mí, a la voz del enemigo y delante de la opresión del pecado.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nOye benigno, oh Dios, mi oración y no desprecies mí humilde suplica: atiende a mi ruego y escúchame."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nMay the sacred practice of fasting, we beseech You, O Lord, win for us increased holiness of life and the continuing help of Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Frances of Rome, Widow</em></span><br>\nO God, Who along with other gifts of Your grace honored blessed Frances, Your handmaid, with the close companionship of an angel, grant, we beseech You, that by the help of her intercession we may be made worthy to attain the companionship of angels.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que los ayunos de este santo tiempo nos sirvan para aumentar nuestra piedad y para alcanzar el auxilio continuo de tu misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Francisca Romana, Viuda</em></span><br>\nOh Dios, que entre los demás dones de tu gracia concediste a la bienaventurada Francisca, tu sierva, un trato familiar con el Ángel; te suplicamos que por su intercesión, merezcamos obtener la compañía de los Ángeles.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Exodus<br>\n<span class=\"rubric\"><em>Ex 32:7-14</em></span><br>\nIn those days, the Lord said to Moses, Go down from the mountain to your people, whom you brought out of the land of Egypt, for they have become depraved. They have soon turned aside from the way I pointed out to them, making for themselves a molten calf and worshipping it, sacrificing to it and crying out, ‘This is your God, O Israel, Who brought you out of the land of Egypt!’ I see how stiff-necked this people is, continued the Lord to Moses. Let Me alone, then, that My wrath may blaze up against them to consume them. Then I will make of you a great nation. But Moses implored the Lord, his God, saying, Why, O Lord, should Your wrath blaze up against Your own people, whom You brought out of the land of Egypt with such great power and with so strong a hand? Why should the Egyptians say, ‘With evil intent He brought them out, that He might kill them in the mountains and exterminate them from the face of the earth’? Let Your blazing wrath die down; relent in punishing Your people. Remember Your servants Abraham, Isaac and Israel, and how You swore to them by Your own self, saying, ‘I will make your descendants as numerous as the stars in the sky; and all this land that I promised, I will give your descendants as their perpetual heritage.’ So the Lord relented in the punishment He had threatened to inflict on His people.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Éxodo<br>\n<span class=\"rubric\"><em>Ex 32:7-14</em></span><br>\nY el Señor habló a Moisés, diciendo: Anda, baja; pecado ha tu pueblo, que sacaste de la tierra de Egipto. Pronto se han desviado del camino que les enseñaste; se han formado un becerro de fundición y adorándole; y sacrificándole víctimas, han dicho: Estos son tus dioses, ¡oh Israel!, que te han sacado de la tierra de Egipto. Y añadió el Señor a Moisés: Veo que ese pueblo es de dura cerviz. Déjame desahogar mi indignación contra ellos, y acabarlos; que yo te haré a ti caudillo de una nación grande. Moisés rogaba al Señor Dios suyo, diciendo: ¿Por qué, oh Señor, se enardece así tu furor contra el pueblo tuyo, que tú sacaste de la tierra de Egipto con fortaleza grande y mano poderosa? ¡Ah! que no digan, te ruego, jamás los egipcios: Los saco maliciosamente fuera de Egipto para matarlos en los montes y exterminarlos de la tierra. Apláquese tu ira, y perdona la maldad de tu pueblo. Acuérdate de Abrahán, de Isaac y de Israel, tus siervos, a los cuales por ti mismo juraste, diciendo: Multiplicaré vuestra descendencia como las estrellas del cielo; y toda esta tierra de que os tengo hablado, se la daré a vuestra posteridad, y la poseeréis para siempre. Con esto se aplacó el Señor, y dejó de ejecutar contra su pueblo el castigo que había dicho.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 43:26, 2</em></span><br>\nArise, O Lord, help us! Redeem us for Your Name’s sake.<br>\n<span class=\"marker\"><em>℣.</em></span> O God, our ears have heard, our fathers have declared to us the deeds You did in their days, in days of old."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 43:26, 2</em></span><br>\nLevántate, oh Señor, socórrenos; y redímenos por amor de tu nombre.<br>\n<span class=\"marker\"><em>℣.</em></span> Nosotros, oh dios, hemos oído por nuestros propios oídos, nuestros padres nos han contado las obras que tu hiciste en sus días y en los tiempos antiguos."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 7:14-31</em></span><br>\nAt that time, when the feast was already half over, Jesus went up into the temple and began to teach. And the Jews marveled, saying, How does this man come by learning, since He has not studied? Jesus answered them and said, My teaching is not My own, but His Who sent Me. If anyone desires to do His will, he will know of the teaching whether it is from God, or whether I speak on My own authority. He who speaks on his own authority seeks his own glory. But he who seeks the glory of the one who sent him is truthful, and there is no injustice in him. Did not Moses give you the Law, and none of you observes the Law? Why do you seek to put Me to death? The crowd answered and said, You have a devil. Who seeks to put You to death? Jesus answered and said to them, One work I did and you all wonder. For this reason Moses gave you the circumcision -- not that it is from Moses, but from the fathers -- and on a Sabbath you circumcise a man. If a man receives circumcision on a Sabbath, that the Law of Moses may not be broken, are you indignant with me because I made a whole man well on a Sabbath? Judge not by appearances but give just judgment. Some therefore of the people of Jerusalem were saying, Is not this the man they seek to kill? And behold, He speaks openly and they say nothing to Him. Can it be that the rulers have really come to know that this is the Christ? Yet we know where this man is from; but when the Christ comes, no one will know where He is from. Jesus therefore, while teaching in the temple, cried out and said, You both know Me, and know where I am from. Yet I have not come of Myself, but He is true Who has sent Me, whom you do not know. I know Him because I am from Him, and He sent Me. They wanted therefore to seize Him, but no one laid hands on Him because His hour had not yet come. Many of the people, however, believed in Him.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 7:14-31</em></span><br>\nComo quiera, hacia la mitad de la fiesta, subió Jesús al templo, y se puso a enseñar. Y se maravillaban los judíos, y decían: ¿Cómo sabe éste las letras sagradas sin haber estudiado? Les respondió Jesús: Mi palabra no es mía sino de aquel que me ha enviado. Quien quisiere hacer la voluntad de éste, conocerá si mi palabra es de Dios, o si yo hablo de mí mismo. Quien habla de su propio movimiento, busca su propia gloria; mas el que únicamente busca la gloria del que le envió, ése es veraz, y no hay en él injusticia o fraude. ¿Por ventura, no os dio Moisés la ley, y con todo eso ninguno de vosotros observa la ley? ¿Pues, por qué intentáis matarme? Respondió la gente: Estás endemoniado: ¿Quién es el que trata de matarte? Jesús prosiguió, diciéndoles: Yo hice una sola obra milagrosa en día de sábado, y todos lo habéis extrañado. Mientras que, habiéndoos dado Moisés la ley de la circuncisión <span class=\"rubric\">no que traiga de él su origen, sino de los patriarcas</span>, no dejáis de circuncidar al hombre aun en día de sábado. Pues si un hombre es circuncidado en sábado, para no quebrantar la ley de Moisés, ¿os habéis de indignar contra mí, porque he curado a un hombre en todo su cuerpo en día de sábado? No queráis juzgar por las apariencias, sino juzgad por un juicio recto. Comenzaron entonces a decir algunos de Jerusalén: ¿No es éste a quien buscan para darle la muerte? Y con todo vedle que habla públicamente, y no le dicen nada. ¿Si será que nuestros príncipes de los sacerdotes y los senadores han conocido de cierto ser éste el Cristo? Pero de éste sabemos de dónde es; mas cuando venga el Cristo nadie sabrá su origen. Entretanto, prosiguiendo Jesús en instruirlos, decía en alta voz en el templo: Vosotros pensáis que me conocéis, y sabéis de dónde soy; pero yo no he venido de mí mismo, sino que quien me ha enviado es veraz, al cual vosotros no conocéis. Yo sí que le conozco, porque de él tengo el ser; y él es el que me ha enviado. Al oír esto buscaban cómo prenderle; mas nadie puso en él las manos, porque aún no era llegada su hora. Entretanto muchos del pueblo creyeron en él, y decían: Cuando venga el Cristo, ¿hará por ventura más milagros que los que hace éste?<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 39:2-4</em></span><br>\nI have waited, waited for the Lord, and He stooped toward me and heard my cry. And He put a new song into my mouth, a hymn to our God."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 39:2-4</em></span><br>\nCon ansia suma estuve aguardando al Señor, y se ha inclinado hacia mí y oyó mis plegarias; y he puesto en mi boca un cantico nuevo, un himno a nuestro Dios."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May this offering, O Lord, we beseech You, wipe away our sins, and make holy the minds and bodies of Your servants for celebrating this Sacrifice.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Frances of Rome, Widow</em></span><br>\nMay the service of thy holy people be acceptable to Thee, O Lord, and honorable to thy saints, through whose merits we know that we have received help in trouble.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, que esta hostia borre todos nuestros delitos y santifique los cuerpos y las almas de estos tus siervos, para celebrar dignamente el sacrificio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Francisca Romana, Viuda</em></span><br>\nSéate acepta, Señor, la ofrenda que para honrar a tus santos te hace el pueblo fiel, a sabiendas de que debe a sus méritos el auxilio recibido en las pruebas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 19:6</em></span><br>\nMay we shout for joy at Your victory and raise the standards in the Name of the Lord our God."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 19:6</em></span><br>\nNosotros nos alegraremos por tu salud, y nos gloriaremos en el nombre de nuestro Dios."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the reception of this sacrament, O Lord, cleanse us from guilt and bring us to the kingdom of heaven.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Frances of Rome, Widow</em></span><br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nHave mercy on Your people, O Lord, and graciously grant them relief from the unceasing tribulations which oppress them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, Señor, que la percepción de este sacramento nos purifique de todo crimen y nos conduzca al reino celestial.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Francisca Romana, Viuda</em></span><br>\nSeñor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nApiádate, Señor de tu pueblo; y concédele propicio se vea libre de las continuas tribulaciones que experimenta.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

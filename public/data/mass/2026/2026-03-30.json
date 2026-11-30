@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Secunda Hebdomadæ Sanctæ",
-  "rank": "I. classis",
-  "note": "",
+  "rank": "",
+  "note": "I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 34:1-2</em></span><br>\nJudge thou, O Lord, them that wrong me&nbsp;: overthrow them that fight against me. Take hold of arms and shield&nbsp;: and rise up to help me. O Lord, my salvation.<br>\n<span class=\"rubric\"><em>Ps 34:3</em></span><br>\nBring out the sword, and shut up the way against them that persecute me&nbsp;: say to my soul&nbsp;: I am thy salvation.<br>\nJudge thou, O Lord, them that wrong me&nbsp;: overthrow them that fight against me. Take hold of arms and shield&nbsp;: and rise up to help me. O Lord, my salvation."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 34:1-2</em></span><br>\nSeñor, juzga a los que me dañan: bate a los que pelean contra mi: ármate y embraza el escudo y sal a defenderme, Señor, fortaleza de mi salud.<br>\n<span class=\"rubric\"><em>Ps 34:3</em></span><br>\nDesenvaina la espada y cierra con los que me persiguen; dile a mi alma: Yo soy tu Salvador.<br>\nSeñor, juzga a los que me dañan: bate a los que pelean contra mi: ármate y embraza el escudo y sal a defenderme, Señor, fortaleza de mi salud."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech thee, almighty God, that we who fail through our weakness in so many difficulties, may be relieved through the pleading of the Passion of thy only-begotten Son.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, oh Dios todopoderoso, nos concedas que los que desfallecemos bajo el peso de nuestras miserias nos reanimemos por los merito de la pasión de tu Unigénito Hijo.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Book of Isaias, the Prophet<br>\n<span class=\"rubric\"><em>Isa 50:5-10</em></span><br>\nThe Lord God hath opened my ear, and I do not resist: I have not gone back. I have given my body to the strikers, and my cheeks to them that plucked them: I have not turned away my face from them that rebuked me, and spit upon me. The Lord God is my helper, therefore am I not confounded: therefore have I set my face as a most hard rock, and I know that I shall not be confounded. He is near that justifieth me, who will contend with me? let us stand together, who is my adversary? let him come near to me. Behold the Lord God is my helper: who is he that shall condemn me? Lo, they shall all be destroyed as a garment, the moth shall eat them up. Who is there among you that feareth the Lord, that heareth the voice of his servant, that hath walked in darkness, and hath no light? let him hope in the name of the Lord, and lean upon his God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la profecía de Isaías<br>\n<span class=\"rubric\"><em>Isa 50:5-10</em></span><br>\nEn aquellos días: el Señor Dios me abrió los oídos, y yo no me resistí, no me volví atrás. Entregué mis espaldas a quienes me azotaban, y mis mejillas a los que mesaban mi barba; no retiré mi rostro de los que me encarnecían y escupían. El Señor Dios es mi protector; por eso no he quedado yo confundido; por eso presenté mi cara a los golpes, firme como una piedra durísima, y sé que no quedaré avergonzado. A mi lado está el Dios, que me justifica; ¿quién se me opondrá? Presentémonos juntos en juicio: ¿quién es mi adversario?; lléguese a mí. Sabed que el Señor Dios es mi auxiliador. ¿Quién es el que me condenará? Ciertamente que todos mis contrarios serán consumidos como un vestido muy gastado; la polilla se los comerá. ¿Quién hay entre vosotros temeroso del Señor, y que escuche la voz de su siervo? Quien anduvo entre tinieblas y no tiene luz, espere en el nombre del Señor, y apóyese en su Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 34:23; 34:3</em></span><br>\nArise, and be attentive to my judgment&nbsp;: to my cause, my God, and my Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Bring out the sword, and shut up the way against them that persecute me<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nHe hath not dealt with us according to our sins: nor rewarded us according to our iniquities.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nRemember not our former iniquities: let thy mercies speedily prevent us, for we are become exceeding poor. <span class=\"rubric\">here genuflects</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our saviour: and for the glory of thy name, O Lord, deliver us: and forgive us our sins for thy name's sake:"
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 34:23; 34:3</em></span><br>\nLevántate, y hazme justicia; ocúpate de mi causa, oh mi Dios y Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Desenvaina la espada y cierra con los que me persiguen.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nSeñor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria. <span class=\"rubric\">Aquí se arrodilla.</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 12:1-9</em></span><br>\nJesus therefore, six days before the pasch, came to Bethania, where Lazarus had been dead, whom Jesus raised to life. And they made him a supper there: and Martha served: but Lazarus was one of them that were at table with him. Mary therefore took a pound of ointment of right spikenard, of great price, and anointed the feet of Jesus, and wiped his feet with her hair; and the house was filled with the odour of the ointment. Then one of his disciples, Judas Iscariot, he that was about to betray him, said: Why was not this ointment sold for three hundred pence, and given to the poor? Now he said this, not because he cared for the poor; but because he was a thief, and having the purse, carried the things that were put therein. Jesus therefore said: Let her alone, that she may keep it against the day of my burial. For the poor you have always with you; but me you have not always. A great multitude therefore of the Jews knew that he was there; and they came, not for Jesus' sake only, but that they might see Lazarus, whom he had raised from the dead.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span></em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 12:1-9</em></span><br>\nSeis días antes de la Pascua volvió Jesús a Betania, donde vivía Lázaro a quien Jesús resucitó. Aquí le dispusieron una cena, Marta servía, y Lázaro era uno de los que estaban a la mesa con él. Y María tomó una libra de ungüento de nardo puro, y de gran precio, y lo derramó sobre los pies de Jesús, y los enjugó con sus cabellos; y se llenó la casa de la fragancia del perfume. Por lo cual Judas Iscariote, uno de sus discípulos, aquel que le había de entregar, dijo: ¿Por qué no se ha vendido este perfume por trescientos denarios, para limosna de los pobres? Esto dijo, no porque él pasase algún cuidado por los pobres, sino porque era ladrón y teniendo la bolsa, llevaba o defraudaba el dinero que se echaba en ella. Pero Jesús respondió: Dejadla que lo emplee para honrar de antemano el día de mi sepultura. Pues en cuanto a los pobres, los tenéis siempre con vosotros; pero a mí no me tenéis siempre. Entretanto una gran multitud de judíos, luego que supieron que Jesús estaba allí, vinieron, no sólo por Jesús, sino también por ver a Lázaro, a quien había resucitado de entre los muertos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span></em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 142:9-10</em></span><br>\nDeliver me from my enemies, O Lord, to thee have I fled: teach me to do thy will, for thou art my God."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 142:9-10</em></span><br>\nLíbrame. Oh Señor, de mis enemigos: a ti me acojo. Enséñame a cumplir tu voluntad pues tú eres mi Dios."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May these sacrifices, almighty God, make us, whom thou cleansest by thy mighty power, to approach their source with greater purity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios omnipotente, haz que purificados por la poderosa virtud de los sacrificios, lleguemos con mayor pureza a ti, que eres su principio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 34:26</em></span><br>\nLet them blush: and be ashamed together, who rejoice at my evils. Let them be clothed with confusion and shame, who speak great things against me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 34:26</em></span><br>\nQueden todos ellos llenos de confusión y vergüenza, los que se congratulan por mis males. Cubiertos sean de ignominia y sonrojados los que se jactan contra mi."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nLet thy holy mysteries, O Lord, inspire us with divine fervor, that we may delight both in their celebration and in their fruit.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nHelp us, O God, our Saviour, and grant that we may draw nigh with joy, to keep the memory of those mercies, whereby thou didst deign to restore us to life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nInspírennos, oh Señor, estos tus santos misterios un fervor divino, con el que podamos gozar de sus delicias y de sus frutos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nAyúdanos, oh Dios Salvador nuestro: y concédenos que vengamos gozosos a celebrar la memoria de los beneficios con que te has dignado renovarnos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

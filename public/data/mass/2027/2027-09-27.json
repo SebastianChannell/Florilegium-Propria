@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Ss. Cosmæ et Damiani Martyrum",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria Secunda infra Hebdomadam XIX post Octavam Pentecostes IV. Septembris",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ecclus 44:15, 14</em></span><br>\nAt gatherings the wisdom of the Saints is retold, and the assembly sings their praises; their name lives on and on.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nExult, you just, in the Lord; praise from the upright is fitting.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAt gatherings the wisdom of the Saints is retold, and the assembly sings their praises; their name lives on and on."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Eccli 44:15; 44:14</em></span><br>\nEn las reuniones se cuenta la sabiduría de los Santos, y la asamblea canta sus alabanzas; su nombre vive por siempre.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nAlegraos, justos, en el Señor; a los rectos conviene la alabanza.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEn las reuniones se cuenta la sabiduría de los Santos, y la asamblea canta sus alabanzas; su nombre vive por siempre."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that we who celebrate the anniversary of the death of Your holy Martyrs, Cosmas and Damian, may by their intercession be delivered from all the evils that threaten us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nRogámoste, oh Dios todopoderoso, nos concedas que cuantos celebramos el natalicio de tus santos Mártires Cosme y Damián, nos veamos por su intercesión libres de todos los males que nos amenazan.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 5:16-20</em></span><br>\nBut the just live forever, and in the Lord is their recompense, and the thought of them is with the Most High. Therefore shall they receive the splendid kingdom and the beauteous diadem from the hand of the Lord - for He shall shelter them with His right hand, and protect them with His holy arm. He shall take His zeal for armor and He shall arm creation to requite the enemy; He shall don justice for a breastplate and shall wear sure judgment for a helmet; He shall take rectitude as an invincible shield.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sab 5:16-20</em></span><br>\nMas los justos viven eternamente, y su galardón está en el Señor, y el Altísimo se cuida de ellos. Por eso recibirán de mano del Señor la corona real de la gloria y la diadema de la belleza, porque los protegerá con su diestra, y con su santo brazo los defenderá. Tomará por armadura su celo, y armará también a la creación para vengarse de sus enemigos. Tomará la justicia por coraza, y ceñirá por yelmo el juicio leal; embrazará por escudo su invencible santidad.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 33:18-19</em></span><br>\nWhen the just cry out, the Lord hears them, and from all their distress He rescues them.<br>\n<span class=\"marker\"><em>℣.</em></span> The Lord is close to the brokenhearted, and those who are crushed in spirit He saves. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> This is the true brotherhood which overcame the wickedness of the world; it followed Christ, holding fast to the glorious heavenly kingdom. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 33:18-19</em></span><br>\nClamaron los justos y el Señor los atendió, y los libró de todas sus tribulaciones.<br>\n<span class=\"marker\"><em>℣.</em></span> El Señor está junto a los atribulados de corazón, y salvará a los humildes de espíritu. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Esta es la verdadera fraternidad que vence los crímenes del mundo; ha seguido a Cristo, poseyendo gloriosos los reinos celestiales. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 6:17-23</em></span><br>\nAt that time, Jesus coming down from the mountain, took His stand on a level stretch, with a crowd of His disciples, and a great multitude of people from all Judea and Jerusalem, and the sea coast of Tyre and Sidon, who came to listen to Him and to be healed of their diseases. And those who were troubled with unclean spirits were cured. And all the crowd were trying to touch Him, for power went forth from Him and healed all. And He lifted up His eyes to His disciples, and said, Blessed are you poor, for yours is the kingdom of God. Blessed are you who hunger now, for you shall be satisfied. Blessed are you who weep now, for you shall laugh. Blessed shall you be when men hate you, and when they shut you out, and reproach you, and reject your name as evil, because of the Son of Man. Rejoice on that day and exult, for behold your reward is great in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 6:17-23</em></span><br>\nEn aquel tiempo: Bajando Jesús del monte, detúvose en el llano, y con él numeroso grupo de sus discípulos, y gran tropel de gentes de toda la Judea, de Jerusalén, y del litoral de Tiro y de Sidón, venidas para oírle y ser curadas de sus dolencias. También se curaban los que eran vejados de espíritus inmundos. Y toda la turba procuraba tocarle, porque salía de él una virtud que sanaba a todos. Levantando él, entonces, los ojos hacia sus discípulos, dijo: Bienaventurados los pobres, porque vuestro es el reino de Dios. Bienaventurados los que ahora tenéis hambre, porque seréis saciados. Bienaventurados los que ahora lloráis, porque reiréis. Bienaventurados seréis cuando os odien los hombres y decreten vuestra expulsión y os insulten y proscriban vuestro nombre como infame por causa del Hijo del hombre. Alegraos en ese día, y saltad de gozo, porque vuestro premio será grande en el cielo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 5:12-13</em></span><br>\nAll who love Your name shall glory in You, for You, O Lord, bless the just man; O Lord, You surround us with the shield of your good will."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 5:12-13</em></span><br>\nRegocíjense todos cuantos aman tu nombre, porque tú, Señor, bendices al justo; Señor como de un escudo le rodeas de tu amor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Let not the gracious prayer of Your saints fail us, O Lord, but may it make our offerings acceptable to You and obtain for us your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "No nos falte, Señor, la piadosa oración de tus Santos, la cual haga aceptables nuestros dones, y nos alcance siempre tu indulgencia para con nosotros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 78:2, 11</em></span><br>\nThey have given the corpses of Your servants, O Lord, as food to the birds of heaven, the flesh of Your faithful ones to the beasts of the earth. With Your great power free those doomed to death."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 78:2, 11</em></span><br>\nPusieron, Señor, los cadáveres de tus siervos como pasto a las aves del cielo, y la carne de tus santos a las bestias de la tierra; con el poder de tu brazo, salva a los que están destinados a la muerte."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the participation granted in Your heavenly banquet and the united prayers of the saints, we beseech You, O Lord, protect Your people.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSuplicámoste, Señor, que proteja a tu pueblo la participación que del celestial banquete le concedes, como también la intercesión de los Santos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

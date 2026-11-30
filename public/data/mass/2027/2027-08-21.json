@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Joannæ Franciscæ Frémiot de Chantal Viduæ",
-  "rank": "III. classis",
-  "note": "Scriptura: Sabbato infra Hebdomadam XIII post Octavam Pentecostes III. Augusti",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:75; 118:120</em></span><br>\nI know, O Lord, that Your ordinances are just, and in Your faithfulness You have afflicted me. Pierce my flesh with Your fear; I fear Your ordinances.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI know, O Lord, that Your ordinances are just, and in Your faithfulness You have afflicted me. Pierce my flesh with Your fear; I fear Your ordinances."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Salm. 118:75; 118:120</em></span><br>\nReconozco, Señor, que tus juicios son justos, que me has afligido con razón; tiembla de terror ante ti mi carne; temo tus juicios.<br>\n<span class=\"rubric\"><em>Salm 118:1</em></span><br>\nBienaventurados los que, puros en sus sendas, caminan en la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nReconozco, Señor, que tus juicios son justos, que me has afligido con razón; tiembla de terror ante ti mi carne; temo tus juicios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nAlmighty and merciful God, Who endowed St. Jane Frances, burning with love of You, with a wondrous strength of spirit through all the paths of life in the way of perfection, and willed through her to ennoble Your Church by a new religious family; grant by her merits and prayers, that we who are aware of our weakness, may trust firmly in Your power and, by the assistance of divine grace, overcome all obstacles in our way.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios omnipotente y misericordioso, que a santa Juana Francisca, inflamada en tu amor, le diste un admirable espíritu de fortaleza en el camino de la perfección por todos los estados de la vida, y que por ella quisiste honrar a tu Iglesia con una nueva familia: danos por sus méritos y plegarias, que, pues reconocemos nuestra flaqueza y confiamos en tu poder, lleguemos mediante la ayuda de la gracia celestial, a triunfar de todas las adversidades.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Proverbs<br>\n<span class=\"rubric\"><em>Prov 31:10-31</em></span><br>\nWhen one finds a worthy wife, her value is far beyond pearls. Her husband, entrusting his heart to her, has an unfailing prize. She brings him good, and not evil, all the days of her life. She obtains wool and flax and makes cloth with skillful hands. Like merchant ships, she secures her provisions from afar. She rises while it is still night, and distributes food to her household. She picks out a field to purchase; out of her earnings she plants a vineyard. She is girt about with strength, and sturdy are her arms. She enjoys the success of her dealings; at night her lamp is undimmed. She puts her hands to the distaff, and her fingers ply the spindle. She reaches out her hands to the poor, and extends her arms to the needy. She fears not the snow for her household; all her charges are doubly clothed. She makes her own coverlets; fine linen and purple are her clothing. Her husband is prominent at the city gates as he sits with the elders of the land. She makes garments and sells them, and stocks the merchants with belts. She is clothed with strength and dignity, and she laughs at the days to come. She opens her mouth in wisdom, and on her tongue is kindly counsel. She watches the conduct of her household, and eats not her food in idleness. Her children rise up and praise her; her husband, too, extols her: Many are the women of proven worth, but you have excelled them all. Charm is deceptive and beauty fleeting; the woman who fears the Lord is to be praised. Give her a reward of her labors, and let her works praise her at the city gates.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del Libro de la Sabíduria<br>\n<span class=\"rubric\"><em>Prov 31:10-31</em></span><br>\nLa mujer fuerte, ¿quién la hallará? Vale mucho más que las perlas. En ella confía el corazón de su marido y no tiene nunca falta de nada. Le proporciona siempre el bien, nunca el mal, todo el tiempo de su vida. Ella se procura lana y lino y hace las labores con sus manos. Es como nave de mercader, que desde lejos trae su pan. Se levanta cuando aún es de noche, y prepara a su familia la comida y la tarea de sus criados. Ve un campo y lo compra, y con el fruto de sus manos planta una viña. Se ciñe de fortaleza y esfuerza sus brazos. Ve alegre que su negocio va bien, y ni de noche apaga su lámpara. Coge la rueca en sus manos y hace bailar el huso. Tiende su mano al miserable y alarga la mano al menesteroso. No teme su familia el frío de la nieve, porque todos en casa tienen vestidos dobles. Ella se hace cobertores, y sus vestidos son de lana y púrpura. Celebrado es en las puertas su marido cuando se sienta entre los ancianos del lugar. Hace una hermosa tela y la vende, y vende al mercader un ceñidor. Se reviste de fortaleza y gracia, y sonríe al porvenir. La sabiduría abre su boca y en su lengua está la ley de bondad. Vigila a toda su familia, y no come su pan de balde. Alzanse sus hijos y la aclaman bienaventurada, y su marido la ensalza. “Muchas hijas han hecho proezas, pero tú a todas sobrepasas.” Engañosa es la gracia, fugaz la belleza; la mujer que teme a Dios, ésa es de alabar. Dadle los frutos del trabajo de sus manos, y alábenla sus hechos en las puertas.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:3; 44:5</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever.<br>\n<span class=\"marker\"><em>℣.</em></span> In the cause of truth and mercy and for the sake of justice: may your right hand show you wondrous deeds. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 44.5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> In your splendor and your beauty ride on triumphant, and reign. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Salm 44:3, 44:5</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre.<br>\n<span class=\"marker\"><em>℣.</em></span> Por medio de la verdad, de la mansedumbre y de la justicia;  y tu diestra te conducirá a cosas maravillosas.<br>\nAleluya, Aleluya.<br>\n<span class=\"rubric\"><em>Salm 44:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Con tu gallardía y hermosura camina, avanza prósperamente, y reina."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 13:44-52.</em></span><br>\nAt that time, Jesus spoke this parable to His disciples: The kingdom of heaven is like a treasure hidden in a field; he who finds it hides it, and in his joy goes and sells all that he has and buys that field. Again, the kingdom of heaven is like a merchant in search of fine pearls. When he finds a single pearl of great price, he goes and sells all that he has and buys it. Again, the kingdom of heaven is like a net cast into the sea that gathered in fish of every kind. When it was filled, they hauled it out, and sitting down on the beach, they gathered the good fish into vessels, but threw away the bad. So will it be at the end of the world. The angels will go out and separate the wicked from among the just, and will cast them into the furnace of fire, where there will be the weeping, and the gnashing of teeth. Have you understood all these things? They said to Him, Yes. And He said to them, So then, every Scribe instructed in the kingdom of heaven is like a householder who brings forth from his storeroom things new and old.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 13:44-52</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos esta parábola: El reino de los cielos se parece a un tesoro escondido en el campo: el que lo encuentra, lo vuelve a esconder y, lleno de alegría, va a vender todo lo que tiene y compra el campo. El reino de los cielos se parece también a un comerciante de perlas finas, que al encontrar una de gran valor se va a vender todo lo que tiene y la compra. El reino de los cielos se parece también a la red que echan en el mar y recoge toda clase de peces: cuando está llena, la arrastran a la orilla, se sientan y reúnen los buenos en cestos y los malos los tiran. Lo mismo sucederá al final de los tiempos: saldrán los ángeles, separarán a los malos de los buenos y los echarán al horno de fuego. Allí será el llanto y el rechinar de dientes. ¿Habéis entendido todo esto?». Ellos le responden: «Sí». Él les dijo: «Pues bien, un escriba que se ha hecho discípulo del reino de los cielos es como un padre de familia que va sacando de su tesoro lo nuevo y lo antiguo».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:3</em></span><br>\nGrace is poured out upon your lips; thus God has blessed you forever, and for ages of ages."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm 44:3</em></span><br>\nDerramada se ve la gracia en tus labios; por eso te bendijo Dios para siempre."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, may this sacrificial gift enkindle in us that fire of love which burned so warmly in the heart of St. Jane Frances and consumed it by the flames of everlasting charity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Suplicámoste, Señor, que esta hostia de salvación nos inflame con aquel fuego de amor con el cual anduvo abrasado el corazón de santa Juana Francisca, consumiéndolo con las llamas de la eterna caridad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 44:8</em></span><br>\nYou love justice and hate wickedness; therefore God, your God, has anointed you with the oil of gladness above your fellows."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Salm 44:8</em></span><br>\nAmaste la justicia y aborreciste la iniquidad; por eso te ungió, ¡oh Dios!, el Dios tuyo con óleo de alegría, con preferencia a tus compañeros."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nPour upon us, O Lord, the spirit of Your love, that You Who have filled us with the strength of heavenly bread, may through the intercession of blessed Jane Frances, make us look upon the things of the world as nought and with pure minds seek You, the only God.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nInfunde, Señor, en nosotros el espíritu de tu caridad; a fin de que, por la intercesión de santa Juana Francisca, a todos cuantos han sido saciados con la fortaleza del Pan celestial, les hagas despreciar todo lo terreno y buscar tan solo a Ti con pureza de alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

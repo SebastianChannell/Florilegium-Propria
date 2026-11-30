@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Quinta infra Hebdomadam III in Quadragesima",
-  "rank": "III. classis",
-  "note": "Commemoratio : S. Gregorii Papæ Confessoris et Ecclesiæ Doctoris",
+  "rank": "",
+  "note": "III. classis Commemoratio : S. Gregorii Papæ Confessoris et Ecclesiæ Doctoris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "I am the salvation of the people, says the Lord. From whatever tribulation they shall cry to Me, I will hear them; and I will be their Lord forever.<br>\n<span class=\"rubric\"><em>Ps 77:1</em></span><br>\nHearken, My people, to My teaching; incline your ears to the words of My mouth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI am the salvation of the people, says the Lord. From whatever tribulation they shall cry to Me, I will hear them; and I will be their Lord forever."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "Yo soy la salud del pueblo, dice el Señor; yo les oiré benignamente, cuando clamaren a mí en medio de sus tribulaciones, y seré eternamente Dios suyo.<br>\n<span class=\"rubric\"><em>Ps 77:1</em></span><br>\nEscucha, pueblo mío, mi ley, y ten atentos tus oídos para percibir las palabras de mis labios.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nYo soy la salud del pueblo, dice el Señor; yo les oiré benignamente, cuando clamaren a mí en medio de sus tribulaciones, y seré eternamente Dios suyo."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nMay the blessed feast of Your saints, Cosmas and Damian, glorify You, O Lord; for on this day in Your marvelous providence, You gave them glory everlasting, and gave us their help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Gregory the Great, Pope, Confessor and Doctor of the Church</em></span><br>\nO God, Who granted the rewards of everlasting happiness to the soul of Your servant Gregory, mercifully grant that we who are weighed down with the burden of our sins may be raised up by his prayers to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nGlorificado seas, oh Señor, en la bienaventurada solemnidad de tus santos Cosme y Damián: en que a ellos les diste la gloria sempiterna y nos concedes a nosotros con providencia inefable su protección.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Gregorio, Papa, Confesor y Doctor de la Iglesia</em></span><br>\nOh Dios, que concediste al alma de tu siervo Gregorio el premio de la bienaventuranza eterna: concédenos propicio que, cuantos somos oprimidos por el peso de nuestros pecados, seamos auxiliados con sus preces delante de ti.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Prophecy of Jeremias<br>\n<span class=\"rubric\"><em>Jer 7:1-7</em></span><br>\nIn those days, the following message came to me from the Lord: Stand at the gate of the house of the Lord, and there proclaim this message: ‘Hear the word of the Lord, all you of Juda who enter these gates to worship the Lord! Thus says the Lord of Hosts, the God of Israel: Reform your ways and your deeds, so that I may remain with you in this place. Put not your trust in the deceitful words: This is the temple of the Lord! The temple of the Lord! The temple of the Lord! Only if you thoroughly reform your ways and your deeds; if each of you deals justly with his neighbor; if you no longer oppress the resident alien, the orphan, and the widow; if you no longer shed innocent blood in this place, or follow strange gods to your own harm, will I remain with you in this place, in the land which I gave your fathers long ago and forever,’ says the Lord almighty.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Jeremías<br>\n<span class=\"rubric\"><em>Jer 7:1-7</em></span><br>\nEn aquellos días, llegó la Palabra de Señor a mí, diciendo: Ponte a la puerta del templo del Señor, y predica allí este sermón, hablando en los términos siguientes: Oíd la palabra del Señor todos vosotros, ¡oh hijos de Judá!, que entráis por estas puertas para adorar al Señor. Esto dice el Señor de los ejércitos, Dios de Israel: Enmendad vuestra conducta y vuestras aficiones, y yo habitaré con vosotros en este lugar. No pongáis vuestra confianza en aquellas vanas y falaces expresiones, diciendo: Este es el templo del Señor, el templo del Señor, el templo del Señor. Porque si enderezáreis al bien vuestras acciones y vuestros deseos; si administráreis justicia entre hombre y hombre; si no hiciereis agravio al forastero, y al huérfano, y a la viuda, ni derramáreis la sangre inocente en este lugar; y no anduviereis en pos de dioses ajenos para vuestra misma ruina: Yo habitaré con vosotros en este lugar, en esta tierra que di a vuestros padres por siglos y siglos: así dice el Señor Omnipotente.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 144:15-16</em></span><br>\nThe eyes of all look hopefully to You, O Lord, and You give them their food in due season.<br>\n<span class=\"marker\"><em>℣.</em></span> You open Your hand and satisfy the desire of every living thing."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 144:15-16</em></span><br>\nPor eso las criaturas todas fijan en ti sus ojos, oh Señor; y tú les das el alimento necesario a su tiempo.<br>\n<span class=\"marker\"><em>℣.</em></span> Abres tu mano y colmas de bendiciones a todos los vivientes."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 4:38-44</em></span><br>\nAt that time, Jesus rose from the synagogue and entered Simon’s house. Now Simon’s mother-in-law was suffering from a great fever, and they besought Him for her. And standing over her He rebuked the fever, and it left her; and she rose at once and began to wait on them. Now when the sun was setting, all who had persons sick with various diseases brought them to Him. And He laid His hands upon each of them and cured them. And devils also came forth from many, crying out and saying, You are the Son of God. And He rebuked them, and did not permit them to speak, because they knew that He was the Christ. Now when it was day, He went out and departed into a desert place. And the crowds were seeking after Him, and they came to Him, and tried to detain Him, that He might not depart from them. But He said to them, To the other towns also I must proclaim the kingdom of God, for this is why I have been sent. And He was preaching in the synagogues of Galilee.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 4:38-44</em></span><br>\nEn aquel tiempo, saliendo Jesús de la sinagoga, entró en la casa de Simón. La suegra de Simón estaba con mucha fiebre y le rogaron por ella. Inclinándose sobre ella, conminó a la fiebre; y la fiebre la dejó; ella, levantándose al punto, se puso a servirles. A la puesta del sol, todos cuantos tenían enfermos de diversas dolencias se los llevaban; y él, poniendo las manos sobre cada uno de ellos, los curaba. Salían también demonios de muchos, gritando y diciendo: «Tú eres el Hijo de Dios.» Pero él les conminaba y no les permitía hablar, porque sabían que él era el Cristo. Al hacerse de día salió y se fue a un lugar solitario. La gente le andaba buscando y, llegando hasta él, trataban de retenerle para que no les dejara. Pero él les dijo: «También a otras ciudades tengo que anunciar la Buena Nueva del Reino de Dios, porque a esto he sido enviado.» E iba predicando por las sinagogas de Galilea.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 137:7</em></span><br>\nThough I walk amid distress, You preserve me, O Lord; against the anger of my enemies You raise Your hand; Your right hand saves me."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 137:7</em></span><br>\nSi me hallo, oh Dios, en medio de la tribulación, tú me animas, porque extiendes tu mano contra el furor de mis enemigos y me salvará tu diestra."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We offer You, O Lord, in honor of the meritorious death of Your just ones, this sacrifice which is the source of martyrdom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration S. Gregory the Great, Pope, Confessor and Doctor of the Church</em></span><br>\nGrant, we beseech You, O Lord, that through the intercession of blessed Gregory, this sacrifice may benefit us; for You have provided that by offering it, the sins of the whole world should be forgiven.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "En la preciosa muerte de tus santos, te ofrecemos, oh Señor, aquel sacrificio, de que tomó principio todo martirio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Gregorio, Papa, Confesor y Doctor de la Iglesia</em></span><br>\nHaz, Señor, que por las súplicas de san Gregorio nos aproveche este sacrificio, con cuya inmolación concediste el perdón de los delitos de todo el mundo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 118:4-5</em></span><br>\nYou have commanded that Your precepts be diligently kept. Oh, that I might be firm in the ways of keeping Your statutes!"
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 118:4-5</em></span><br>\nTú ordenaste que se guarden exactísimamente tus mandamientos; ojalá que sean enderezados mis pasos a observar tus justísimas leyes."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, we ask You through the merits of Your blessed martyrs, Cosmas and Damian, that Your holy sacrament will assure us of salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Gregory the Great, Pope, Confessor and Doctor of the Church</em></span><br>\nO God, Who made Your Bishop, blessed Gregory, an equal to the saints in merit, graciously grant that we, who keep this feast in his memory, may also imitate the example given by his life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nMay Your heavenly favor, O God, increase the number of Your subjects, and help them always to obey Your commands.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSirvamos, Señor, de salvación cierta la percepción de este sacramento; la cual imploramos por los méritos de tus bienaventurados mártires Cosme y Damián.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Gregorio, Papa, Confesor y Doctor de la Iglesia</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, que has igualado por sus méritos al santo pontífice Gregorio con los demás santos, haz propicio que, celebrando la fiesta de su conmemoración, imitemos también los ejemplos de su vida.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nTe suplicamos, Señor, que por tu bondad multipliques a tu pueblo fiel y hagas que te sirva siempre según tus mandatos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Sexta infra Hebdomadam II in Quadragesima",
-  "rank": "III. classis",
-  "note": "Commemoratio : Ss. Perpetuæ et Felicitatis Martyrum",
+  "rank": "",
+  "note": "III. classis Commemoratio : Ss. Perpetuæ et Felicitatis Martyrum",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 16:15</em></span><br>\nBut I in justice shall behold Your face; I shall be content when Your glory shall appear.<br>\n<span class=\"rubric\"><em>Ps 16:1</em></span><br>\nHear, O Lord, a just suit; attend to my outcry.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBut I in justice shall behold Your face; I shall be content when Your glory shall appear."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 16:15</em></span><br>\nYo compareceré en tu presencia con la justicia de mis obras; y quedaré plenamente saciado, cuando se me manifieste tu gloria.<br>\n<span class=\"rubric\"><em>Ps 16:1</em></span><br>\nAtiende, oh Señor, a mi justicia: acoge mis plegarias.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nYo compareceré en tu presencia con la justicia de mis obras; y quedaré plenamente saciado, cuando se me manifieste tu gloria."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that with the sacred fast to purify us, we may with sincere hearts reach the coming feast.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Perpetua and Felicity, Martyrs</em></span><br>\nGrant, we beseech thee, O Lord our God, that we may never cease devoutly to venerate the triumphs of thy holy Martyrs Perpetua and Felicitas: that, though we cannot worthily shew forth their praises, yet we may continually honour them with lowly service.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nHaz, te rogamos, Dios todopoderoso, que purificados con santo ayuno, podamos llegar con almas puras a las santas fiestas que se acercan.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Perpetua y Felicidad, Mártires</em></span><br>\nOtórganos, Señor Dios nuestro, que celebremos con no interrumpida devoción los triunfos de tus mártires Perpetua y Felicidad; para que ya que no podemos venerarlas debidamente, a lo menos las obsequiemos con humildes presentes.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Genesis<br>\n<span class=\"rubric\"><em>Gen 37:6-22</em></span><br>\nIn those days, Joseph said to his brothers, Listen to this dream which I had. We were binding sheaves in the field; my sheaf rose up and remained standing, while your sheaves gathered round and bowed down to my sheaf. His brothers answered, Are you to be our king? Are you to rule over us? And because of his dreams and words they hated him the more. He had another dream which he also told to his brothers. I had another dream, he said. The sun, the moon and eleven stars were worshipping me. When he told that to his father and his brothers, his father reproved him. What is this dream that you have had? he said. Can it be that I and your mother and your brothers will come to bow to the ground before you? So his brothers envied him, while his father pondered the matter. When his brothers had gone to pasture their father’s flocks at Sichem, Israel said to Joseph, Your brothers are pasturing the flocks at Sichem; get ready, I will send you to them. Joseph answered, I am ready. Go, then, said Israel, and see if all is well with your brothers and with the flocks; and bring back a report to me. So he sent him from the valley of Hebron, and he came to Sichem. A man found Joseph wandering about in the fields and asked him, What are you looking for? I am looking for my brothers, he answered. Tell me, please, where they are pasturing. The man said, They have moved on from here, because I heard them say, ‘Let us go to Dothain.’ So Joseph went after his brothers and found them in Dothain. They saw him in the distance, and before he drew near them, they plotted to kill him. They said to one another, Here comes that dreamer! Let us therefore kill him and throw him into a cistern; we can say that a wild beast devoured him. Let us see then what becomes of his dreams. But when Ruben heard of it, he tried to rescue him from them saying, We must not kill him. Then he continued, Do not shed blood. Throw him into the cistern there in the desert, but do not lay a hand on him. His purpose was to rescue him from them and restore him to his father.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Génesis<br>\n<span class=\"rubric\"><em>Gen 37:6-22</em></span><br>\nEn aquellos días, dijo José a sus hermanos: Oíd lo que he soñado. Parecíame que estábamos atando gavillas en el campo, y como que mi gavilla se alzaba, y se tenía derecha, y que vuestras gavillas, puestas alrededor adoraban la mía.  Respondieron sus hermanos: Pues qué, ¿has de ser tú nuestro rey?, ¿o hemos de estar sujetos nosotros a tu dominio? Así pues, la materia de estos sueños y coloquios fue fomento de la envidia y del odio. Vio también otro sueño, que refirió a sus hermanos, diciendo: He visto entre sueños, cómo el sol y la luna, y once estrellas me adoraban. Y habiéndolo contado a su padre y a sus hermanos, su padre le respondió, diciendo: ¿Qué quiere decir ese sueño que has visto?; ¿por ventura yo y tu madre y tus hermanos postrados por tierra te habremos de adorar? De aquí que sus hermanos le miraban con envidia; mas el padre consideraba en silencio estas cosas. Y como sus hermanos estuviesen en el territorio de Siquem apacentando los rebaños de su padre, le dijo Israel: Tus hermanos guardan las ovejas en los pastos de Siquem; ven, que quiero enviarte a ellos. Y respondiendo él: Pronto estoy. Jacob le añadió: Anda, ve y averigua si tus hermanos lo pasan bien, y si están en buen estado los ganados, y tráeme razón de lo que pasa. Despachado, pues, del valle de Hebrón, llegó a Siquem. Y habiéndole encontrado errante por los campos un hombre, le preguntó qué buscaba. A lo que respondió José: Ando en busca de mis hermanos, muéstrame dónde pastan los ganados. Le dijo aquél hombre: Se apartaron de este lugar, y les oí decir: Pasemos a Dotaín. Con esto se marchó José en busca de sus hermanos, y los halló en Dotaín. Los cuales luego que le vieron a lo lejos, antes que se acercase a ellos, trataron de matarle. Y se decían unos a otros: Aquí viene el soñador. Ea, pues, matémosle, y echémosle en una cisterna vieja; diremos que una bestia feroz lo devoró; y entonces se verá qué le aprovechan sus sueños. Oyendo esto Rubén, se esforzaba en librarle de sus manos, y decía: No le quitéis la vida, ni derraméis su sangre, sino echadle en aquella cisterna seca que está en el desierto, y no manchéis vuestras manos; lo que decía con el fin de librarle de ellos y restituirle a su padre.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 119:1-2</em></span><br>\nIn my distress I called to the Lord, and He answered me.<br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, deliver me from lying lip, from treacherous tongue.<br>\n<br>\n<span class=\"rubric\"><em>Tract</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em> Ps 78: 8-9</em></span><br>\nO Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 119:1-2</em></span><br>\nAl Señor clamé en mi tribulación y me escuchó.<br>\n<span class=\"marker\"><em>℣.</em></span> Señor, libra a mi alma de labios de maldad y de lengua pérfida.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"rubric\"><em>Ps 78: 8-9</em></span><br>\nSeñor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria. <span class=\"rubric\">aquí se arrodilla</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 21:33-46</em></span><br>\nAt that time, Jesus spoke this parable to the multitude of the Jews and the chief priests: There was a man, a householder, who planted a vineyard, and put a hedge about it, and dug a wine vat in it, and built a tower; then he let it out to vine-dressers, and went abroad. But when the fruit season drew near, he sent his servants to the vine-dressers to receive his fruits. And the vine-dressers seized his servants, and beat one, killed another, and stoned another. Again he sent another party of servants more numerous than the first; and they did the same to these. Finally he sent his son to them, saying, ‘They will respect my son.’ But the vine-dressers, on seeing the son, said among themselves, ‘This is the heir; come, let us kill him, and we shall have his inheritance.’ So they seized him, cast him out of the vineyard, and killed him. When, therefore, the owner of the vineyard comes, what will he do to those vine-dressers? They said to Him, He will utterly destroy those evil men, and will let out the vineyard to other vine-dressers, who will render to him the fruits in their seasons. Jesus said to them, Did you never read in the Scriptures, ‘The stone which the builders rejected, has become the cornerstone; by the Lord this has been done, and it is wonderful in our eyes’? Therefore I say to you, that the kingdom of God will be taken away from you and will be given to a people yielding its fruits. And he who falls on this stone will be broken to pieces; but upon whomever it falls, it will grind him to powder. And when the chief priests and Pharisees had heard His parables, they knew that He was speaking about them. And though they sought to lay hands on Him, they feared the people, because they regarded Him as a prophet.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 21:33-46</em></span><br>\nEn aquel tiempo dijo Jesús al pueblo de los judíos y a los príncipes de los sacerdotes esta parábola: «Había un propietario que plantó una viña, la rodeó con una cerca, cavó en ella un lagar, construyó una torre, la arrendó a unos labradores y se marchó lejos. Llegado el tiempo de los frutos, envió sus criados a los labradores para percibir los frutos que le correspondían. Pero los labradores, agarrando a los criados, apalearon a uno, mataron a otro y a otro lo apedrearon. Envió de nuevo otros criados, más que la primera vez, e hicieron con ellos lo mismo. Por último, les mandó a su hijo diciéndose: “Tendrán respeto a mi hijo”. Pero los labradores, al ver al hijo se dijeron: “Este es el heredero: venid, lo matamos y nos quedamos con su herencia”. Y agarrándolo, lo sacaron fuera de la viña y lo mataron. Cuando vuelva el dueño de la viña, ¿qué hará con aquellos labradores?». Le contestan: «Hará morir de mala muerte a esos malvados y arrendará la viña a otros labradores que le entreguen los frutos a su tiempo». Y Jesús les dice: «¿No habéis leído nunca en la Escritura: “La piedra que desecharon los arquitectos es ahora la piedra angular. Es el Señor quien lo ha hecho, ha sido un milagro patente”? Por eso os digo que se os quitará a vosotros el reino de Dios y se dará a un pueblo que produzca sus frutos. Y el que cayere sobre esta piedra se destrozará, y a aquel sobre quien cayere, lo aplastará». Los sumos sacerdotes y los fariseos, al oír sus parábolas, comprendieron que hablaba de ellos. Y, aunque intentaban echarle mano, temieron a la gente, que lo tenía por profeta.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 39:14-15</em></span><br>\nDeign, O Lord, to rescue me; let all be put to shame and confusion who seek to snatch away my life. Deign, O Lord, to rescue me."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 39:14-15</em></span><br>\nSeñor, atiende a mi auxilio; queden confusos y avergonzados los que quieren quitarme la vida; Señor, atiende a mi auxilio."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O God, may this sacrifice which is offered, stay in us and accomplish lasting effects.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Perpetua and Felicity, Martyrs</em></span><br>\nO Lord, we beseech thee, look down upon these gifts, laid upon thine altars on the festival of thy holy Martyrs Perpetua and Felicitas: that as by these blessed mysteries thou hast bestowed glory upon them; so thou wouldst vouchsafe to us thy pardon.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, oh Dios, que estos sacrificios ejerzan en nosotros acción duradera y se consoliden con su realización.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Perpetua y Felicidad, Mártires</em></span><br>\nTe rogamos, Señor, mires los dones puestos sobre tus altares en la festividad de tus santas mártires Perpetua y Felicidad: para que así como por estos santos misterios les has concedido a ellas la gloria, así nos concedas a nosotros el perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 11:8</em></span><br>\nYou, O Lord, will keep us and preserve us always from this generation."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 11:8</em></span><br>\nOh Señor, tú nos salvarás y nos defenderás siempre de esta raza de gentes."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, O Lord, that we who have received the pledge of everlasting salvation, may properly direct our course so that we may be able to attain our goal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Perpetua and Felicity, Martyrs</em></span><br>\nYou have filled us with spiritual joy and delight; grant, we beseech You, O Lord, that by the intercession of Your holy Martyrs Perpetua and Felicitas, we may spiritually attain what now we ritually perform.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nGrant unto Your people, we beseech You, O Lord, health of mind and body, that, by persevering in good works, we may be worthy to be protected by Your mighty power.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Señor, te pedimos que, después de recibir la prenda de la eterna salud, caminemos con tal acierto que podamos alcanzarla.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Perpetua y Felicidad, Mártires</em></span><br>\nConfortados, Señor, con místicos deseos y alegrías, te rogamos nos concedas que, por la intercesión de tus santas mártires Perpetua y Felicidad, consigamos espiritualmente lo que celebramos en el tiempo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nTe suplicamos, Señor, concedas a tu pueblo la salud del alma y del cuerpo; para que insistiendo en las buenas obras, merezcamos ser siempre defendidos con tu poderosa protección.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

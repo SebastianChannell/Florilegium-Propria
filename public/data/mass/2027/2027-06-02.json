@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria IV infra Hebdomadam II post Octavam Pentecostes",
-  "rank": "IV. classis",
-  "note": "Commemoratio : Ss. Marcellini, Petri, atque Erasmi, Episcopi, Martyrum",
+  "rank": "",
+  "note": "IV. classis Commemoratio : Ss. Marcellini, Petri, atque Erasmi, Episcopi, Martyrum",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps. 17:19-20.</em></span><br>\nThe Lord came to my support. He set me free in the open, and rescued me, because He loves me.<br>\n<span class=\"rubric\"><em>Ps 17:2-3</em></span><br>\nI love You, O Lord, my strength, O Lord, my rock, my fortress, my deliverer.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord came to my support. He set me free in the open, and rescued me, because He loves me."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 17:19-20.</em></span><br>\nEl Señor se ha constituido mi Protector; y me ha colocado en un lugar espacioso; me ha salvado, porque me quiso bien.<br>\n<span class=\"rubric\"><em>Ps 17:2-3</em></span><br>\nOs amaré, Señor, fortaleza mía. El Señor es mi defensa, mi refugio y mi libertador.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor se ha constituido mi Protector; y me ha colocado en un lugar espacioso; me ha salvado, porque me quiso bien."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, O Lord, that we may always fear and love Your holy Name, for You never fail to guide those whom You firmly establish in Your love.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Marcellinus, Peter, and Erasmus, Martyrs</em></span><br>\nO God, Who gladden us each year by the feast of Your holy Martyrs, Marcellinus, Peter and Erasmus, graciously grant that, as we rejoice in their merits, we may be inspired by their example.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nHaced, Señor, que siempre temamos y amemos vuestro santo Nombre; porque vuestra Providencia jamás abandona a los que fundáis en la solidez de vuestro amor.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Marcellini, Petri, atque Erasmi Martyrum</em></span><br>\nOh Dios, que nos alegras con la solemnidad anual de tus santos Mártires Marcelino, Pedro y Erasmo; haz, te pedimos, que seamos abrasados en tu amor, con el ejemplo de aquellos cuyos méritos celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St John the Apostle<br>\n<span class=\"rubric\"><em>1 John 3:13-18.</em></span><br>\nBeloved: Do not be surprised if the world hates you. We know that we have passed from death to life, because we love the brethren. He who does not love abides in death. Everyone who hates his brother is a murderer. And you know that no murderer has eternal life abiding in him. In this we have come to know His love, that He laid down His life for us; and we likewise ought to lay down our life for the brethren. He who has the goods of this world and sees his brother in need and closes his heart to him, how does the love of God abide in him? My dear children, let us not love in word, neither with the tongue, but in deed and in truth.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Juan<br>\n<span class=\"rubric\"><em>1 Jn 3:13-18</em></span><br>\nCarísimos: No os sorprenda que el mundo os odie; nosotros sabemos que hemos pasado de la muerte a la vida porque amamos a los hermanos. El que no ama permanece en la muerte. El que odia a su hermano es un homicida. Y sabéis que ningún homicida lleva permanentemente en sí vida eterna. En esto hemos conocido el amor: en que él dio su vida por nosotros. También nosotros debemos dar nuestra vida por los hermanos. Pero si uno tiene bienes del mundo y, viendo a su hermano en necesidad, le cierra sus entrañas, ¿cómo va a estar en él el amor de Dios? Hijos míos, no amemos de palabra y de boca, sino de verdad y con obras.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps. 119:1-2.</em></span><br>\nIn my distress I called to the Lord, and He answered me.<br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, deliver me from lying lip, from treacherous tongue. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 7:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord my God, in You I take refuge; save me from all my pursuers and rescue me. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 119:1-2</em></span><br>\nLlamé al Señor en la aflicción, y Él me respondió.<br>\n<span class=\"marker\"><em>℣.</em></span> Líbrame, Señor, de los labios mentirosos, de la lengua traidora. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 7:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor Dios mío, en ti he confiado: sálvame de mis perseguidores, y líbrame. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 14:16-24.</em></span><br>\nAt that time, Jesus spoke to the Pharisees this parable: A certain man gave a great supper, and he invited many. And he sent his servant at supper time to tell those invited to come, for everything is now ready. And they all with one accord began to excuse themselves. The first said to him, ‘I have bought a farm, and I must go out and see it; I pray you hold me excused.’ And another said, ‘I have bought five yoke of oxen, and I am on my way to try them; I pray you hold me excused.’ And another said, ‘I have married a wife, and therefore I cannot come.’ And the servant returned, and reported these things to his master. Then the master of the house was angry and said to his servant, ‘Go out quickly into the streets and lanes of the city, and bring in here the poor, and the crippled, and the blind, and the lame.’ And the servant said, ‘Sir, your order has been carried out, and still there is room.’ Then the master said to the servant, ‘Go out into the highways and hedges, and make them come in, so that my house may be filled. For I tell you that none of those who were invited shall taste of my supper.’<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 14:16-24</em></span><br>\nEn aquel tiempo, dijo Jesús a los fariseos esta parábola: «Un hombre daba un gran banquete y convidó a mucha gente; a la hora del banquete mandó a su criado a avisar a los convidados: “Venid, que ya está preparado”. Pero todos a una empezaron a excusarse. El primero le dijo: “He comprado un campo y necesito ir a verlo. Dispénsame, por favor”. Otro dijo: “He comprado cinco yuntas de bueyes y voy a probarlas. Dispénsame, por favor”. Otro dijo: “Me acabo de casar y, por ello, no puedo ir”. El criado volvió a contárselo a su señor. Entonces el dueño de casa, indignado, dijo a su criado: “Sal aprisa a las plazas y calles de la ciudad y tráete aquí a los pobres, a los lisiados, a los ciegos y a los cojos”. El criado dijo: “Señor, se ha hecho lo que mandaste, y todavía queda sitio”. Entonces el señor dijo al criado: “Sal por los caminos y senderos, e insísteles hasta que entren y se llene mi casa. Y os digo que ninguno de aquellos convidados probará mi banquete”».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps. 6:5.</em></span><br>\nReturn, O Lord, save my life; rescue me because of Your kindness."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 6:5</em></span><br>\nSeñor, volveos a mí, y librad mi alma; salvadme por vuestra gran misericordia."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the sacrifice we are about to offer unto Your holy Name, O Lord, make us pure, and day by day help us to live a more heavenly life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Marcellinus, Peter, and Erasmus, Martyrs</em></span><br>\nWe beseech You, O Lord, that this sacrificial gift, which we offer in commemorating the death of Your blessed Martyrs, may loose the bonds of our sins and bestow upon us the gifts of Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Purifíquenos, Señor, la ofrenda que os hemos ofrecido; y háganos adelantar en obras dignas del Cielo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Marcellini, Petri, atque Erasmi Martyrum</em></span><br>\nTe pedimos, Señor, que este Sacrificio que ofrecemos en la fiesta natalicia de los santos mártires; nos libres de los vínculos de nuestra perversidad y nos recabe los dones de tu misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps. 12:6.</em></span><br>\nI will sing of the Lord, He has been good to me; and I will sing to the Name of the Lord the Most High."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 12:6</em></span><br>\nCantaré al Señor, que tantos bienes me ha dado; cantaré al Nombre del Altísimo Señor."
       }
     },
     {
@@ -149,13 +193,22 @@
       },
       "english": {
         "label": "Postcommunio",
-        "html": "Let us pray.<br>\nWe beseech You, O Lord, that having received Your gifts, each partaking of this sacrament may increase within us its saving effects.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Marcellinus, Peter, and Erasmus, Martyrs</em></span><br>\nWe who have been filled with Your sacred gifts, humbly pray You, O Lord, that, what we celebrate as an act of our bounded duty, we may feel in the increase of Your saving grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nWe beseech You, O Lord, that having received Your gifts, each partaking of this sacrament may increase within us its saving effects.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Marcellinus, Peter, and Erasmus, Martyrs</em></span><br>\nWe who have been filled with Your sacred gifts, humbly pray You, O Lord, that, what we celebrate as an act of our bounden duty, we may feel in the increase of Your saving grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRecibidos vuestros dones, os rogamos, Señor, que frecuentando estos haga más segura nuestra salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Marcellini, Petri, atque Erasmi Martyrum</em></span><br>\nSaciados con el sagrado don, te rogamos, Señor, humildemente que al celebrar el servicio de nuestra debida servidumbre, sintamos aumento de salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

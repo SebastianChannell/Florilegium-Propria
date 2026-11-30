@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Tertia Hebdomadæ Sanctæ",
-  "rank": "I. classis",
-  "note": "",
+  "rank": "",
+  "note": "I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Gal 6:14.</em></span><br>\nBut God forbid that I should glory, save in the cross of our Lord Jesus Christ; by whom the world is crucified to me, and I to the world.<br>\n<span class=\"rubric\"><em>Ps 66:2</em></span><br>\nMay God have mercy on us, and bless us: may he cause the light of his countenance to shine upon us, and may he have mercy on us.<br>\nBut God forbid that I should glory, save in the cross of our Lord Jesus Christ; by whom the world is crucified to me, and I to the world."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Gal 6:14.</em></span><br>\nNosotros debemos gloriarnos en la cruz de nuestro Señor Jesucristo, en el cual esta la salud, la vida  y nuestra resurrección; por quien hemos sido salvados y libertados.<br>\n<span class=\"rubric\"><em>Ps 66:2</em></span><br>\nDios tenga misericordia de nosotros y nos bendiga; haga resplandecer sobre nosotros la luz de su rostro y apiádese de nosotros.<br>\nNosotros debemos gloriarnos en la cruz de nuestro Señor Jesucristo, en el cual esta la salud, la vida  y nuestra resurrección; por quien hemos sido salvados y libertados."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nAlmighty and eternal God, grant us so to celebrate the mysteries of our Lord's Passion, that we may deserve to obtain forgiveness.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nConcédenos, oh Dios todopoderoso y eterno que de tal modo celebremos los misterios de la Pasión del Señor, que merezcamos conseguir el perdón de los pecados.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Jeremias the Prophet.<br>\n<span class=\"rubric\"><em>Jer 11:18-20</em></span><br>\nBut thou, O Lord, hast shewn me, and I have known: then thou shewedst me their doings. And I was as a meek lamb, that is carried to be a victim: and I knew not that they had devised counsels against me, saying: Let us put wood on his bread, and cut him off from the land of the living, and let his name be remembered no more. But thou, O Lord of Sabaoth, who judgest justly, and triest the reins and hearts, let me see thy revenge on them: for to thee I have revealed my cause.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Jeremías<br>\n<span class=\"rubric\"><em>Jer 11:18-20</em></span><br>\nEn aquellos días: ¡oh Señor!, me lo hiciste ver, y lo conocí; tú me mostraste entonces sus depravados designios. Y yo era como un manso cordero, que es llevado al sacrificio, y no había advertido que ellos habían maquinado contra mí, diciendo: ¡Ea!, démosle el leño en lugar de pan, y exterminémosle de la tierra de los vivientes; y no quede ya más memoria de su nombre. Pero tú, ¡oh Señor de los ejércitos!, que juzgas con justicia, y escudriñas los corazones y los afectos, tú harás que yo te vea tomar venganza de ellos; puesto que en tus manos puse mi causa.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 34:13; 34:1-2</em></span><br>\nBut as for me, when they were troublesome to me, I was clothed with haircloth. I humbled my soul with fasting; and my prayer shall be turned into my bosom.<br>\n<span class=\"marker\"><em>℣.</em></span> Judge thou, O Lord, them that wrong me&nbsp;: overthrow them that fight against me. Take hold of arms and shield&nbsp;: and rise up to help me."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 34:13; 34:1-2</em></span><br>\nPero yo, mientras ellos me cubrían de cilicio: humillaban mi alma con el ayuno, no cesando de orar en mi corazón.<br>\n<span class=\"marker\"><em>℣.</em></span> Juzga, oh Señor, a los que me dañan: bate a los que pelean contra mí: ármate y embraza el escudo, y sal a defenderme."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Cleanse my heart and my lips, O almighty God, who didst cleanse the lips of the prophet Isaias with a burning coal, and vouchsafe, through Thy gracious mercy, so to purify me, that I may worthily announce Thy holy Gospel. Through Christ our Lord. Amen.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>D.</em></span></em></span></em></span> Sir, give me thy blessing.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span> The Lord be in your hearts and on your lips, that you may worthily and in a becoming manner, proclaim His holy Gospel. In the name of the Father, and of the Son, <span class=\"rubric-symbol\">✠</span> and of the Holy Ghost.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>D.</em></span></em></span></em></span> Amen.<br>\n<br>\nPassion of our Lord Jesus Christ, according to Mark<br>\n<span class=\"rubric\"><em>Mark 14:32-72; 15, 1-46</em></span><br>\nAnd they came to a farm called Gethsemani. And he saith to his disciples: Sit you here, while I pray. And he taketh Peter and James and John with him; and he began to fear and to be heavy. And he saith to them: My soul is sorrowful even unto death; stay you here, and watch. And when he was gone forward a little, he fell flat on the ground; and he prayed, that if it might be, the hour might pass from him. And he saith: Abba, Father, all things are possible to thee: remove this chalice from me; but not what I will, but what thou wilt. And he cometh, and findeth them sleeping. And he saith to Peter: Simon, sleepest thou? couldst thou not watch one hour? Watch ye, and pray that you enter not into temptation. The spirit indeed is willing, but the flesh is weak. And going away again, he prayed, saying the same words. And when he returned, he found them again asleep, - for their eyes were heavy, - and they knew not what to answer him. And he cometh the third time, and saith to them: Sleep ye now, and take your rest. It is enough: the hour is come: behold the Son of man shall be betrayed into the hands of sinners. Rise up, let us go. Behold, he that will betray me is at hand. And while he was yet speaking, cometh Judas Iscariot, one of the twelve: and with him a great multitude with swords and staves, from the chief priests and the scribes and the ancients. And he that betrayed him, had given them a sign, saying: Whomsoever I shall kiss, that is he; lay hold on him, and lead him away carefully. And when he was come, immediately going up to him, he saith: Hail, Rabbi; and he kissed him. But they laid hands on him, and held him. An one of them that stood by, drawing a sword, struck a servant of the chief priest, and cut off his ear. And Jesus answering, said to them: Are you come out as to a robber, with swords and staves to apprehend me? I was daily with you in the temple teaching, and you did not lay hands on me. But that the scriptures may be fulfilled. Then his disciples leaving him, all fled away. And a certain young man followed him, having a linen cloth cast about his naked body; and they laid hold on him. But he, casting off the linen cloth, fled from them naked. And they brought Jesus to the high priest; and all the priests and the scribes and the ancients assembled together. And Peter followed him from afar off, even into the court of the high priest; and he sat with the servants at the fire, and warmed himself. And the chief priests and all the council sought for evidence against Jesus, that they might put him to death, and found none. For many bore false witness against him, and their evidences were not agreeing. And some rising up, bore false witness against him, saying: We heard him say, I will destroy this temple made with hands, and within three days I will build another not made with hands. And their witness did not agree. And the high priest rising up in the midst, asked Jesus, saying: Answerest thou nothing to the things that are laid to thy charge by these men? But he held his peace, and answered nothing. Again the high priest asked him, and said to him: Art thou the Christ the Son of the blessed God? And Jesus said to him: I am. And you shall see the Son of man sitting on the right hand of the power of God, and coming with the clouds of heaven. Then the high priest rending his garments, saith: What need we any further witnesses? You have heard the blasphemy. What think you? Who all condemned him to be guilty of death. And some began to spit on him, and to cover his face, and to buffet him, and to say unto him: Prophesy: and the servants struck him with the palms of their hands. Now when Peter was in the court below, there cometh one of the maidservants of the high priest. And when she had seen Peter warming himself, looking on him she saith: Thou also wast with Jesus of Nazareth. But he denied, saying: I neither know nor understand what thou sayest. And he went forth before the court; and the cock crew. And again a maidservant seeing him, began to say to the standers by: This is one of them. But he denied again. And after a while they that stood by said again to Peter: Surely thou art one of them; for thou art also a Galilean. But he began to curse and to swear, saying; I know not this man of whom you speak. And immediately the cock crew again. And Peter remembered the word that Jesus had said unto him: Before the cock crow twice, thou shalt thrice deny me. And he began to weep. And straightway in the morning, the chief priests holding a consultation with the ancients and the scribes and the whole council, binding Jesus, led him away, and delivered him to Pilate. And Pilate asked him: Art thou the king of the Jews? But he answering, saith to him: Thou sayest it. And the chief priests accused him in many things. And Pilate again asked him, saying: Answerest thou nothing? behold in how many things they accuse thee. But Jesus still answered nothing; so that Pilate wondered. Now on the festival day he was wont to release unto them one of the prisoners, whomsoever they demanded. And there was one called Barabbas, who was put in prison with some seditious men, who in the sedition had committed murder. And when the multitude was come up, they began to desire that he would do, as he had ever done unto them. And Pilate answered them, and said: Will you that I release to you the king of the Jews? For he knew that the chief priests had delivered him up out of envy. But the chief priests moved the people, that he should rather release Barabbas to them. And Pilate again answering, saith to them: What will you then that I do to the king of the Jews? But they again cried out: Crucify him. And Pilate saith to them: Why, what evil hath he done? But they cried out the more: Crucify him. And so Pilate being willing to satisfy the people, released to them Barabbas, and delivered up Jesus, when he had scourged him, to be crucified. And the soldiers led him away into the court of the palace, and they called together the whole band: And they clothe him with purple, and platting a crown of thorns, they put it upon him. And they began to salute him: Hail, king of the Jews. And they struck his head with a reed: and they did spit on him. And bowing their knees, they adored him. And after they had mocked him, they took off the purple from him, and put his own garments on him, and they led him out to crucify him. And they forced one Simon a Cyrenian who passed by, coming out of the country, the father of Alexander and of Rufus, to take up his cross. And they bring him into the place called Golgotha, which being interpreted is, The place of Calvary. And they gave him to drink wine mingled with myrrh; but he took it not. And crucifying him, they divided his garments, casting lots upon them, what every man should take. And it was the third hour, and they crucified him. And the inscription of his cause was written over: THE KING OF THE JEWS. And with him they crucify two thieves; the one on his right hand, and the other on his left. And the scripture was fulfilled, which saith: And with the wicked he was reputed. And they that passed by blasphemed him, wagging their heads, and saying: Vah, thou that destroyest the temple of God, and in three days buildest it up again; Save thyself, coming down from the cross. In like manner also the chief priests mocking, said with the scribes one to another: He saved others; himself he cannot save. Let Christ the king of Israel come down now from the cross, that we may see and believe. And they that were crucified with him reviled him. And when the sixth hour was come, there was darkness over the whole earth until the ninth hour. And at the ninth hour, Jesus cried out with a loud voice, saying: Eloi, Eloi, lamma sabacthani? Which is, being interpreted, My God, my God, why hast thou forsaken me? And some of the standers by hearing, said: Behold he calleth Elias. And one running and filling a sponge with vinegar, and putting it upon a reed, gave him to drink, saying: Stay, let us see if Elias come to take him down. And Jesus having cried out with a loud voice, gave up the ghost. <span class=\"rubric\">here everybody kneels</span> And the veil of the temple was rent in two, from the top to the bottom. And the centurion who stood over against him, seeing that crying out in this manner he had given up the ghost, said: Indeed this man was the son of God. And there were also women looking on afar off: among whom was Mary Magdalen, and Mary the mother of James the less and of Joseph, and Salome: Who also when he was in Galilee followed him, and ministered to him, and many other women that came up with him to Jerusalem.<br>\nAnd when evening was now come, - because it was the Parasceve, that is, the day before the sabbath, - Joseph of Arimathea, a noble counsellor, who was also himself looking for the kingdom of God, came and went in boldly to Pilate, and begged the body of Jesus. But Pilate wondered that he should be already dead. And sending for the centurion, he asked him if he were already dead. And when he had understood it by the centurion, he gave the body to Joseph. And Joseph buying fine linen, and taking him down, wrapped him up in the fine linen, and laid him in a sepulchre which was hewed out of a rock. And he rolled a stone to the door of the sepulchre."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Limpia mi corazón y mis labios, oh Dios todopoderoso, que limpiaste los labios del profeta Isaías con un carbón encendido, y dígnate por tu grata misericordia purificarme, para que pueda anunciar dignamente tu santo Evangelio. Por Cristo nuestro Señor. Amén.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>D.</em></span></em></span></em></span> Mándame bendecir, señor.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span> El Señor esté en vuestros corazones y en vuestros labios, para que anunciéis digna y debidamente su Evangelio. En el nombre del Padre, y del Hijo, <span class=\"rubric-symbol\">✠</span> y del Espíritu Santo.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>D.</em></span></em></span></em></span> Amén.<br>\n<br>\nPasión de Nuestro Señor Jesucristo según San Marcos<br>\n<span class=\"rubric\"><em>Mark 14:32-72; 15, 1-46</em></span><br>\nEn aquel tiempo: Fueron a una finca, que llaman Getsemaní, y dijo a sus discípulos: Sentaos aquí mientras voy a orar. Se llevó a Pedro, a Santiago y a Juan, empezó a sentir terror y angustia, y les dijo: Me muero de tristeza: quedaos aquí velando. Y, adelantándose un poco, se postró en tierra pidiendo que, si era posible, se alejase de él aquella hora; y dijo: ¡Abba! <span class=\"rubric\">Padre</span>: tú lo puedes todo, aparta de mí ese cáliz. Pero no lo que yo quiero, sino lo que tú quieres. Volvió, y al encontrarlos dormidos, dijo a Pedro: Simón, ¿duermes?, ¿no has podido velar ni una hora? Velad y orad, para no caer en la tentación; el espíritu es decidido, pero la carne es débil. De nuevo se apartó y oraba repitiendo las mismas palabras. Volvió, y los encontró otra vez dormidos, porque tenían los ojos cargados. Y no sabían qué contestarle. Volvió y les dijo: Ya podéis dormir y descansar. ¡Basta! Ha llegado la hora; mirad que el Hijo del Hombre va a ser entregado en manos de los pecadores. ¡Levantaos, vamos! Ya está cerca el que me entrega. Todavía estaba hablando, cuando se presentó Judas, uno de los doce, y con él gente con espadas y palos, mandada por los sumos sacerdotes, los letrados y los ancianos. El traidor les había dado una contraseña, diciéndoles: Al que yo bese, es él: prendedlo y conducidlo bien sujeto. Y en cuanto llegó, se acercó y le dijo: ¡Maestro! Y lo besó. Ellos le echaron mano y lo prendieron. Pero uno de los presentes, desenvainando la espada, de un golpe le cortó la oreja al criado del sumo sacerdote. Jesús tomó la palabra y les dijo: ¿Habéis salido a prenderme con espadas y palos, como a caza de un bandido? A diario os estaba enseñando en el templo, y no me detuvisteis. Pero, que se cumplan las Escrituras. Y todos lo abandonaron y huyeron. Lo iba siguiendo un muchacho envuelto sólo en una sábana; y le echaron mano; pero él, soltando la sábana, se les escapó desnudo. Condujeron a Jesús a casa del sumo sacerdote, y se reunieron todos los sumos sacerdotes y los letrados y los ancianos. Pedro lo fue siguiendo de lejos, hasta el interior del patio del sumo sacerdote; y se sentó con los criados a la lumbre para calentarse. Los sumos sacerdotes y el sanedrín en pleno buscaban un testimonio contra Jesús, para condenarlo a muerte; y no lo encontraban. Pues, aunque muchos daban falso testimonio contra él, los testimonios no concordaban. Y algunos, poniéndose de pie, daban testimonio contra él diciendo: Nosotros le hemos oído decir: «Yo destruiré este templo, edificado por hombres, y en tres días construiré otro no edificado por hombres.» Pero ni en esto concordaban los testimonios. El sumo sacerdote se puso en pie en medio e interrogó a Jesús: ¿No tienes nada que responder? ¿Qué son estos cargos que levantan contra ti? Pero él callaba, sin dar respuesta. El sumo sacerdote lo interrogó de nuevo preguntándole: ¿Eres tú el Mesías, el Hijo de Dios bendito? Jesús contestó: Sí lo soy. Y veréis que el Hijo del Hombre está sentado a la derecha del Todopoderoso y que viene entre las nubes del cielo. El sumo sacerdote se rasgó las vestiduras diciendo: ¿Qué falta hacen más testigos? Habéis oído la blasfemia. ¿Qué decís? Y todos lo declararon reo de muerte. Algunos se pusieron a escupirlo, y tapándole la cara, lo abofeteaban y le decían: Haz de profeta. Y los criados le daban bofetadas. Mientras Pedro estaba abajo en el patio, llegó una criada del sumo sacerdote y, al ver a Pedro calentándose, lo miró fijamente y dijo: También tu andabas con Jesús el Nazareno. Él lo negó diciendo: Ni sé ni entiendo lo que quieres decir. Salió fuera al zaguán, y un galló cantó. La criada, al verlo, volvió a decir a los presentes: Este es uno de ellos. Y él lo volvió a negar. Al poco rato también los presentes dijeron a Pedro: Seguro que eres uno de ellos, pues eres galileo. Pero él se puso a echar maldiciones y a jurar: No conozco a ese hombre que decís. Y en seguida, por segunda vez, cantó el gallo. Pedro se acordó de las palabras que le había dicho Jesús: «Antes de que cante el gallo dos veces, me habrás negado tres», y rompió a llorar.] Apenas se hizo de día, los sumos sacerdotes con los ancianos, los letrados y el sanedrín en pleno, prepararon la sentencia; y, atando a Jesús, lo llevaron y lo entregaron a Pilato. Pilato le preguntó: ¿Eres tú el rey de los judíos? El respondió: Tú lo dices. Y los sumos sacerdotes lo acusaban de muchas cosas. Pilato le preguntó de nuevo: ¿No contestas nada? Mira de cuántas cosas te acusan. Jesús no contestó más; de modo que Pilato estaba muy extrañado. Por la fiesta solía soltarse un preso, el que le pidieran. Estaba en la cárcel un tal Barrabás, con los revoltosos que habían cometido un homicidio en la revuelta. La gente subió y empezó a pedir el indulto de costumbre. Pilato les contestó: ¿Queréis que os suelte al rey de los judíos? Pues sabía que los sumos sacerdotes se lo habían entregado por envidia. Pero los sumos sacerdotes soliviantaron a la gente para que pidieran la libertad de Barrabás. Pilato tomó de nuevo la palabra y les preguntó: ¿Qué hago con el que llamáis rey de los judíos Ellos gritaron de nuevo: Crucifícalo. Pilato les dijo: Pues ¿qué mal ha hecho? Ellos gritaron más fuerte: Crucifícalo. Y Pilato, queriendo dar gusto a la gente, les soltó a Barrabás; y a Jesús, después de azotarlo, lo entregó para que lo crucificaran. Los soldados se lo llevaron al interior del palacio al pretorio y reunieron a toda la compañía. Lo vistieron de púrpura, le pusieron una corona de espinas, que habían trenzado, y comenzaron a hacerle el saludo: ¡Salve, rey de los judíos! Le golpearon la cabeza con una caña, le escupieron; y, doblando las rodillas, se postraban ante él. Terminada la burla, le quitaron la púrpura y le pusieron su ropa. Y lo sacaron para crucificarlo. Y a uno que pasaba, de vuelta del campo, a Simón de Cirene, el padre de Alejandro y de Rufo, lo forzaron a llevar la cruz. Y llevaron a Jesús al Gólgota <span class=\"rubric\">que quiere decir lugar de «La Calavera»</span>, y le ofrecieron vino con mirra; pero él no lo aceptó. Lo crucificaron y se repartieron sus ropas, echándolas a suerte, para ver lo que se llevaba cada uno. Era media mañana cuando lo crucificaron. En el letrero de la acusación estaba escrito: EL REY DE LOS JUDIOCrucificaron con él a dos bandidos, uno a su derecha y otro a su izquierda. Así se cumplió la Escritura que dice: «Lo consideraron como un malhechor.» Los que pasaban lo injuriaban, meneando la cabeza y diciendo: S, ¡Anda!, tú que destruías el templo y lo reconstruías en tres días, sálvate a ti mismo bajando de la cruz. Los sumos sacerdotes se burlaban también de él diciendo: A otros ha salvado y a sí mismo no se puede salvar. Que el Mesías, el rey de Israel, baje ahora de la cruz, para que lo veamos y creamos. También los que estaban crucificados con él inaultaban. Al llegar el mediodía toda a región quedó en tinieblas hasta la media tarde. Y a la media tarde, Jesús clamó con voz potente: Eloí, Eloí, lamá sabaktaní. <span class=\"rubric\">Que significa: Dios mío, Dios mío, ¿por qué me has abandonado?</span> Algunos de los presentes, al oírlo, decían: Mira, está llamando a Elías. Y uno echó a correr y, empapando una esponja en vinagre, la sujetó a una caña, y le daba de beber diciendo: Dejad, a ver si viene Elías a bajarlo. Y Jesús, dando un fuerte grito expiró. <span class=\"rubric\">Genuflexión</span> El velo del templo se rasgó en dos, de arriba abajo. El centurión, que estaba enfrente, al ver cómo había expirado, dijo: Realmente este hombre era Hijo de Dios. Había también unas mujeres que miraban desde lejos; entre ellas María Magdalena, María la madre de Santiago el Menor y de José y Salomé, que cuando él estaba en Galilea, lo seguían para atenderlo; y otras muchas que habían subido con él a Jerusalén.<br>\nAl anochecer, como era el día de la Preparación, víspera del sábado, vino José de Arimatea, noble magistrado, que también aguardaba el Reino de Dios; se presentó decidido ante Pilato y le pidió el cuerpo de Jesús. Pilato se extrañó de que hubiera muerto ya; y, llamando al centurión, le preguntó si hacía mucho tiempo que había muerto. Informado por el centurión, concedió el cadáver a José. Este compró una sábana y, bajando a Jesús, lo envolvió en la sábana y lo puso en un sepulcro, excavado en una roca, y rodó una piedra a la entrada del sepulcro."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 139:5</em></span><br>\nKeep me, O Lord, from the hand of the wicked: and from unjust men deliver me."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 139:5</em></span><br>\nDefiéndeme, Señor, de las manos del pecador, y líbrame de los hombres inicuos."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May these sacrifices, we beseech thee, O Lord, which are observed along with health-giving fasts, speedily restore us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te suplicamos, Señor, que nos renueven mas intensamente estos sacrificios que van acompañados con saludables ayunos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 68:13-14</em></span><br>\nThey that sat in the gate spoke against me: and they that drank wine made me their song. But as for me, my prayer is to thee, O Lord; for the time of thy good pleasure, O God. In the multitude of thy mercy hear me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 68:13-14</em></span><br>\nHablaban contra mi los que estaban sentados a la puerta: y los que bebían vino cantaban contra mi coplas; mas yo entretanto, Señor, dirigía a ti mi oración: Este es, decía, oh Dios mío, el tiempo de reconciliación, según la grandeza de tu misericordia."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nBy thy holy mysteries, almighty God, may our vices be cured, and everlasting healing be granted to us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nMay thy mercy, O God, cleanse us from all traces of our old nature, and enable us to be formed anew unto holiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios omnipotente, con tus sacramentos sean curados nuestros vicios, y recibamos remedios para la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nQue tu misericordia, oh Dios, nos purifique de toda antigua corrupción, y nos haga capaces de una santa renovación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

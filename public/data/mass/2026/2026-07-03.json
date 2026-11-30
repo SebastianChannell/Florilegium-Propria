@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Irenæi Episcopi et Martyris",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria sexta infra Hebdomadam V post Octavam Pentecostes",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Mal 2:6</em></span><br>\nThe law of truth was in his mouth, and iniquity was not found in his lips: he walked with Me in peace, and in equity, and turned many away from iniquity.<br>\n<span class=\"rubric\"><em>Ps 77:1</em></span><br>\nHearken, My people, to My teaching; incline your ears to the words of My mouth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe law of truth was in his mouth, and iniquity was not found in his lips: he walked with Me in peace, and in equity, and turned many away from iniquity."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Mal 2:6</em></span><br>\nLa ley de la verdad estuvo en su boca, y no se halló iniquidad en sus labios; caminó conmigo en paz y en equidad, y apartó a muchos de la iniquidad.<br>\n<span class=\"rubric\"><em>Ps 77:1</em></span><br>\nEscucha, pueblo mío, mi enseñanza; inclina tus oídos a las palabras de mi boca.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLa ley de la verdad estuvo en su boca, y no se halló iniquidad en sus labios; caminó conmigo en paz y en equidad, y apartó a muchos de la iniquidad."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who enabled blessed Irenaeus, Your Martyr and Bishop, to overcome heresy with true doctrine and to establish peace happily in the Church, grant, we beseech You, that Your people may be steadfast in holy religion, and give us Your peace in our times.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que concediste al bienaventurado Ireneo, tu Mártir y Obispo, vencer la herejía con la verdadera doctrina y establecer felizmente la paz en la Iglesia, concede, te rogamos, que tu pueblo permanezca firme en la santa religión y nos des tu paz en nuestros tiempos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the second letter of St. Paul the Apostle to Timothy<br>\n<span class=\"rubric\"><em>2 Tim. 3:14-17; 4:1-5</em></span><br>\nBeloved: Continue in the things that you have learned and that have been entrusted to you, knowing of whom you have learned them. For from your infancy you have known the Sacred Writings, which are able to instruct you unto salvation by the faith which is in Christ Jesus. All Scripture is inspired by God and useful for teaching, for reproving, for correcting, for instructing in justice; that the man of God may be perfect, equipped for every good work. I charge you, in the sight of God and Christ Jesus, Who will judge the living and the dead by His coming and by His kingdom, preach the word, be urgent in season, out of season; reprove, entreat, rebuke with all patience and teaching. For there will come a time when they will not endure the sound doctrine; but having itching ears, will heap up to themselves teachers according to their own lusts, and they will turn away their hearing from the truth and turn aside rather to fables. But be watchful in all things, bear with tribulation patiently, work as a preacher of the Gospel, fulfill your ministry.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la segunda carta del Apóstol San Pablo a Timoteo<br>\n<span class=\"rubric\"><em>2 Tim 3:14-17; 4:1-5</em></span><br>\nAmado: Permanece en lo que has aprendido y te ha sido confiado, sabiendo de quién lo aprendiste. Porque desde tu infancia conoces las Sagradas Escrituras, que pueden instruirte para la salvación por la fe que es en Cristo Jesús. Toda Escritura inspirada por Dios es útil para enseñar, para reprender, para corregir, para instruir en la justicia, a fin de que el hombre de Dios sea perfecto, preparado para toda obra buena. Te conjuro delante de Dios y de Cristo Jesús, que ha de juzgar a vivos y muertos por su venida y por su reino: predica la palabra, insiste a tiempo y a destiempo, reprende, ruega, exhorta con toda paciencia y doctrina. Porque vendrá un tiempo en que no soportarán la sana doctrina, sino que con oídos pruriginosos se amontonarán maestros según sus propios deseos, y apartarán sus oídos de la verdad para volverlos a las fábulas. Mas tú vela en todo, soporta con paciencia la tribulación, haz obra de predicador del Evangelio, cumple tu ministerio.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 121:8</em></span><br>\nBecause of my relatives and friends I will say, Peace be within you!<br>\n<span class=\"rubric\"><em>Ps 36:37</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Keep innocence, and behold equity; for there is a future for the man of peace. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Eccli 6:35</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Frequent the company of the elders; whoever is wise, stay close to him. Be eager to hear every godly discourse. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 121:8</em></span><br>\nPor mis hermanos y amigos diré: ¡La paz sea contigo!<br>\n<span class=\"rubric\"><em>Ps 36:37</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Guarda la inocencia y mira la equidad, porque hay un porvenir para el hombre de paz. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Eccli 6:35</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Frecuenta la compañía de los ancianos; al que sea sabio, únete a él. Desea escuchar todo discurso piadoso. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:28-33</em></span><br>\nAt that time, Jesus said to His disciples, Do not be afraid of those who kill the body but cannot kill the soul. But rather be afraid of Him Who is able to destroy both soul and body in hell. Are not two sparrows sold for a farthing? And yet not one of them will fall to the ground without your Father’s leave. But as for you, the very hairs of your head are all numbered. Therefore do not be afraid; you are of more value than many sparrows. Therefore, everyone who acknowledges Me before men, I also will acknowledge him before My Father in heaven. But whoever disowns Me before men, I in turn will disown him before My Father in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 10:28-33</em></span><br>\nEn aquel tiempo dijo Jesús a sus discípulos: No temáis a los que matan el cuerpo pero no pueden matar el alma. Temed más bien al que puede perder alma y cuerpo en el infierno. ¿No se venden dos pajarillos por un as? Y sin embargo ni uno de ellos cae a tierra sin permiso de vuestro Padre. En cuanto a vosotros, aun los cabellos de vuestra cabeza están todos contados. No temáis, pues; valéis más que muchos pajarillos. A todo el que me confiese delante de los hombres, yo también lo confesaré delante de mi Padre que está en los cielos. Mas al que me niegue delante de los hombres, yo también lo negaré delante de mi Padre que está en los cielos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Eccli 24:44</em></span><br>\nI send my teachings forth to all shining like the dawn, and I will make them known afar off."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Eccli 24:44</em></span><br>\nEnvío mis enseñanzas a todos como aurora resplandeciente, y las daré a conocer hasta lejos."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O God, Who do not allow the nations that believe in You to be troubled by any distress, graciously accept the prayers and sacrificial gifts Your people dedicate to You, so that the peace bestowed by Your love may make Christian lands safe from every foe.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios, que no permites que las naciones que creen en Ti sean turbadas por angustia alguna, acepta propicio las oraciones y ofrendas que tu pueblo te dedica, para que la paz otorgada por tu amor ponga a salvo de todo enemigo a los países cristianos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ecclus 24:47</em></span><br>\nSee that I have not labored for myself only, but for all who seek out the truth."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Eccli 24:47</em></span><br>\nMira que no he trabajado para mí solo, sino para todos los que buscan la verdad."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO God, author and lover of peace, to know You is to live, and to serve You is to rule; protect from all assaults those who humbly implore You, that, trusting in Your protection, by the intercession of St. Irenaeus, Your Martyr and Bishop, we may not fear the power of any foe.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios, autor y amante de la paz, conocerte es vivir y servirte es reinar; protege de todo asalto a los que humildemente te imploran, para que, confiando en tu protección, por la intercesión de San Ireneo, tu Mártir y Obispo, no temamos el poder de enemigo alguno.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

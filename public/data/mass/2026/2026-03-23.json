@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Secunda infra Hebdomadam Passionis",
-  "rank": "III. classis",
-  "note": "",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 55:2</em></span><br>\nHave pity on me, O Lord, for men trample upon me; all the day they press their attack against me.<br>\n<span class=\"rubric\"><em>Ps 55:3</em></span><br>\nMy adversaries trample upon me all the day; yes, many fight against me. -- Have pity on me.<br>\nHave pity on me, O Lord, for men trample upon me; all the day they press their attack against me."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 55:2</em></span><br>\nApiádate de mí, oh Dios mío, porque el hombre me está atropellando indignamente: me tiene angustiado, combatiendo todo el día contra mí.<br>\n<span class=\"rubric\"><em>Ps 55:3</em></span><br>\nTodo el día me veo pisoteado de mis enemigos; pues son, muchos lo que contra mi pelean.<br>\nApiádate de mí, oh Dios mío, porque el hombre me está atropellando indignamente: me tiene angustiado, combatiendo todo el día contra mí."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, we beseech You, make holy our fasting, and graciously lavish upon us forgiveness for all our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que santifiques nuestros ayunos y nos concedas propicio el perdón de todos nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -53,7 +65,11 @@
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the Prophecy of Jonas<br>\n<span class=\"rubric\"><em>Jonas 3:1-10</em></span><br>\nIn those days, the word of the Lord came to Jona a second time: Set out for the great city of Ninive, and announce to it the message that I will tell you. So Jona made ready and went to Ninive, according to the Lord’s bidding. Now Ninive was an enormously large city; it took three days to go through it. Jona began his journey through the city, and had gone but a single day’s walk announcing, Forty days more and Ninive shall be destroyed, when the people of Ninive believed God; they proclaimed a fast and all of them, great and small, put on sackcloth. When the news reached the King of Ninive, he rose from his throne, laid aside his robe, covered himself with sackcloth, and sat in the ashes. Then he had this proclaimed throughout Ninive, by decree of the king and his nobles: Neither man nor beast, neither cattle nor sheep, shall taste anything; they shall not eat, nor shall they drink water. Man and beast shall be covered with sackcloth and call loudly to God; every man shall turn from his evil way and from violence he has in hand. Who knows, God may relent and forgive, and withhold His blazing wrath, so that we shall not perish. And God saw by their actions how they turned from their evil way; and the Lord, our God, had mercy upon His people.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the Prophecy of Jonas<br>\n<span class=\"rubric\"><em>Jonas 3:1-10</em></span><br>\nIn those days, the word of the Lord came to Jona a second time: Set out for the great city of Ninive, and announce to it the message that I will tell you. So Jona made ready and went to Ninive, according to the Lord’s bidding. Now Ninive was an enormously large city; it took three days to go through it. Jona began his journey through the city, and had gone but a single day’s walk announcing, Forty days more and Ninive shall be destroyed, when the people of Ninive believed God; they proclaimed a fast and all of them, great and small, put on sackcloth. When the news reached the King of Ninive, he rose from his throne, laid aside his robe, covered himself with sackcloth, and sat in the ashes. Then he had this proclaimed throughout Ninive, by decree of the king and his nobles: Neither man nor beast, neither cattle nor sheep, shall taste anything; they shall not eat, nor shall they drink water. Man and beast shall be covered with sackcloth and call loudly to God; every man shall turn from his evil way and from the violence he has in hand. Who knows, God may relent and forgive, and withhold His blazing wrath, so that we shall not perish. And God saw by their actions how they turned from their evil way; and the Lord, our God, had mercy upon His people.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Jonás<br>\n<span class=\"rubric\"><em>Jonás 3:1-10</em></span><br>\nEn aquellos días: habló el Señor por segunda vez al profeta Jonás, diciéndole: Anda y ve a Nínive, ciudad grande, y predica en ella aquello que yo te digo.  Marchó, pues, Jonás, y se dirigió a Nínive, según la orden del Señor. Era Nínive una ciudad grandísima, eran necesarios tres días para recorrerla.  Y comenzó Jonás a recorrer la ciudad, y anduvo por ella un día clamando y diciendo: De aquí a cuarenta días Nínive será destruida. Y creyeron los ninivitas en la palabra de Dios, y publicaron el ayuno, y se vistieron todos pequeños y grandes de sacos o cilicios. Y llegó la noticia al rey de Nínive, y se levantó del trono, y despojándose de sus regias vestiduras, se vistió de saco, y se sentó sobre la ceniza. En seguida se publicó en Nínive una orden del rey y de sus principales magnates que decía: Ni hombres ni bestias nada coman; no salgan a pacer ni a beber los bueyes y ganados; hombres y bestias cúbranse con sacos y arreos de luto, y clamen aquellos con todo ahínco al Señor, convirtiéndose cada uno de su mala vida e inicuo proceder: ¿Quién sabe si así cambiará el Señor su designio, y nos perdonará; y si se aplacará el furor de su ira, de suerte que no perezcamos? Viendo, pues, Dios las obras de penitencia que hacían, y cómo se habían convertido de su mala vida, se movió a misericordia, y no les envió los males que había decretado.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 53:4, 3</em></span><br>\nO God, hear my prayer; hearken to the words of my mouth.<br>\n<span class=\"marker\"><em>℣.</em></span> O God, by Your Name save me, and by your might deliver me.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 53:4, 3</em></span><br>\nOh Dios, oye mi plegaria; presta oídos a las palabras de mi boca.<br>\n<span class=\"marker\"><em>℣.</em></span> Sálvame, oh Dios, por tu nombre; que tu poder me libre.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria. <span class=\"rubric\">Aquí se arrodilla</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -77,7 +97,11 @@
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 7:32-39</em></span><br>\nAt that time, the rulers and Pharisees sent attendants to seize Jesus. Jesus then said, Yet a little while I am with you, and then I go to Him Who sent Me. You will seek Me and will not find Me; and where I am you cannot come. The Jews therefore said among themselves, Where is He going that we shall not find Him? Will He go to those dispersed among the Gentiles , and teach the Gentiles? What is this statement that He has made, ‘You will seek Me and will not find Me, and where I am you cannot come’? Now on the last, the great day of the feast, Jesus stood and cried out, saying, If anyone thirst, let him come to Me and drink. He who believes in Me, as the Scripture says, ‘From within him there shall flow rivers of living waters.’ He said this, however, of the Spirit Whom they who believed in Him were to receive.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 7:32-39</em></span><br>\nAt that time, the rulers and Pharisees sent attendants to seize Jesus. Jesus then said, Yet a little while I am with you, and then I go to Him Who sent Me. You will seek Me and will not find Me; and where I am you cannot come. The Jews therefore said among themselves, Where is He going that we shall not find Him? Will He go to those dispersed among the Gentiles, and teach the Gentiles? What is this statement that He has made, ‘You will seek Me and will not find Me, and where I am you cannot come’? Now on the last, the great day of the feast, Jesus stood and cried out, saying, If anyone thirst, let him come to Me and drink. He who believes in Me, as the Scripture says, ‘From within him there shall flow rivers of living waters.’ He said this, however, of the Spirit Whom they who believed in Him were to receive.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 7:32-39</em></span><br>\nEn aquel tiempo: Los príncipes de los sacerdotes y los fariseos, despacharon ministros para prender a Jesús. Pero Jesús les dijo: Todavía estaré con vosotros un poco de tiempo y después me voy a aquel que me ha enviado. Vosotros me buscaréis y no me hallaréis; y adonde yo voy a estar, vosotros no podéis venir. Sobre lo cual dijeron los judíos entre sí: ¿A dónde irá éste, que no le hayamos de hallar? ¿Se irá quizá por entre las naciones esparcidas por el mundo a predicar a los gentiles?  ¿Qué es lo que ha querido decir con estas palabras: Me buscaréis, y no me hallaréis; y a donde yo voy a estar, no podéis venir vosotros? En el último día de la fiesta, que es el más solemne, Jesús se puso en pie, y en alta voz decía: Si alguno tiene sed, venga a mí, y beba. Del seno de aquel que cree en mí, manarán, como dice la Escritura, ríos de agua viva. Esto lo dijo por el Espíritu Santo, que habían de recibir los que creyesen en él.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 6:5</em></span><br>\nReturn, O Lord, save my life; rescue me because of Your kindness."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 6:5</em></span><br>\nVuélvete a mí, Señor, y libra mi alma; sálvame por tu misericordia"
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Grant us, O Lord our God, that this saving sacrifice may cleanse us of our sins and gain us the favor of Your majesty.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Concédenos, Señor Dios nuestro, que esta hostia saludable sirva de expiación de nuestros pecados y de propiciación de tu divina majestad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 23:10</em></span><br>\nThe Lord of Hosts, He is the King of Glory."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 23:10</em></span><br>\nEl Señor de las virtudes, él mismo es el Rey de la gloria"
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the sacrament of salvation which we have received, we beseech You, O Lord, cleanse and restore us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nO Lord, we beseech You, grant unto Your people health of soul and body, that, by persevering in good works, we may be always worthy of Your powerful protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que la participación saludable de tu sacramento nos sirva de purificación y de remedio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nTe rogamos, Señor, concedas a tu pueblo la salud del alma y del cuerpo; para que insistiendo en la práctica de buenas acciones, merezca ser siempre defendido con tu protección.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

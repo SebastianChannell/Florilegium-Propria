@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria IV Cinerum",
-  "rank": "I. classis",
-  "note": "",
+  "rank": "",
+  "note": "I. classis",
   "sections": [
     {
       "id": "benedictio-cinerum",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Blessing of the Ashes",
         "html": "<span class=\"rubric\"><em>Antiphona.</em></span><br>\n<span class=\"rubric\"><em>Ps 68:17</em></span><br>\nHear me, O Lord, for thy mercy is kind; look upon me according to the multitude of thy tender mercies, O Lord.<br>\n<span class=\"rubric\"><em>Ps 68:2</em></span><br>\nSave me, O God: for the waters are come in even unto my soul.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nHear me, O Lord, for thy mercy is kind; look upon me according to the multitude of thy tender mercies, O Lord."
+      },
+      "spanish": {
+        "label": "Bendición de las cenizas",
+        "html": "<span class=\"rubric\"><em>Antífona</em></span><br>\n<span class=\"rubric\"><em>Ps 68:17</em></span><br>\nEscúchanos, Señor, ya que tu misericordia es benigna: vuelve a nosotros, Señor, tus ojos, inmensamente compasivo como eres y bondadoso. Ps.  V. Gloria al Padre.<br>\n<span class=\"rubric\"><em>Ps 68:2</em></span><br>\nSálvame, Dios mío: Porque las aguas han anegado mi alma.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEscúchanos, Señor, ya que tu misericordia es benigna: vuelve a nosotros, Señor, tus ojos, inmensamente compasivo como eres y bondadoso."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Wis 11:24-25, 27</em></span><br>\nYou have mercy on all, O Lord, and hate none of the things which You have made, overlooking the sins of men for the sake of repentance, and sparing them: because You are the Lord our God.<br>\n<span class=\"rubric\"><em>Ps 56:2</em></span><br>\nHave pity on me, O God; have pity on me, for in You I take refuge.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nYou have mercy on all, O Lord, and hate none of the things which You have made, overlooking the sins of men for the sake of repentance, and sparing them: because You are the Lord our God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sab 11:24-25, 27</em></span><br>\nDe todos, Señor, te compadeces, y nada aborreces de lo que creaste, disimulando los pecados de los hombres y perdonándoselos en atención a su penitencia; porque Tú eres el Señor, Dios nuestro.<br>\n<span class=\"rubric\"><em>Ps 56:2</em></span><br>\nCompadécete de mí, oh Dios, compadécete de mí: porque en Ti confía mi alma.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDe todos, Señor, te compadeces, y nada aborreces de lo que creaste, disimulando los pecados de los hombres y perdonándoselos en atención a su penitencia; porque Tú eres el Señor, Dios nuestro."
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, O Lord, that Your faithful people may, with true piety, undertake the time-honored custom of fasting and may carry it out with unwavering devotion.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nConcede, Señor, a tus fieles, la gracia de empezar con piedad sincera la venerable solemnidad de los santos ayunos y de observarlos hasta el fin con una constante devoción.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Joel<br>\n<span class=\"rubric\"><em>Joel 2:12-19</em></span><br>\nThus says the Lord: Return to Me with your whole heart, with fasting, and weeping, and mourning; rend your hearts, not your garments, and return to the Lord, your God. For gracious and merciful is He, slow to anger, rich in kindness, and relenting in punishment. Perhaps He will again relent and leave behind Him a blessing, offerings and libations for the Lord, your God. Blow the trumpet in Sion! proclaim a fast, call an assembly; gather the people, notify the congregation; assemble the elders, gather the children and the infants at the breast; let the bridegroom quit his room, and the bride her chamber. Between the porch and the altar let the priests, the ministers of the Lord, weep, and say, ‘Spare, O Lord, Your people, and make not Your heritage a reproach, with the nations ruling over them! Why should they say among the peoples: Where is their God?’ Then the Lord was stirred to concern for His land and took pity on His people. The Lord answered and said to His people: See, I will send you grain, and wine, and oil, and you shall be filled with them; no more will I make you a reproach among the nations, says the Lord almighty.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del Profeta Joel<br>\n<span class=\"rubric\"><em>Joel 2:12-19</em></span><br>\nEsto dice el Señor: Convertíos a mí de todo vuestro corazón, con ayuno y con llanto y con gemidos. Y rasgad vuestros corazones y no  vuestros vestidos, y convertíos al Señor Dios vuestro: porque es benigno y misericordioso, paciente y clementísimo, y su bondad sobrepasa nuestra malicia. ¿Quién sabe si se inclinará a piedad y os perdonará, y os dejará gozar de la bendición y el poder ofrecer sacrificios y libaciones al Señor, Dios vuestro? Tocad la trompeta en Sión, santificad su santo ayuno, convocad a junta, congregad al pueblo, purificad toda la gente, congregad los ancianos, juntad los párvulos y los niños de pecho; salga el esposo de su lecho, y la esposa de su tálamo. Entre el vestíbulo y el altar, llorarán los sacerdotes, ministros del Señor y dirán: Perdona, Señor, perdona a tu pueblo, y no  abandones tu heredad al oprobio, para que la dominen las naciones. Porque dirían las gentes: ¿En dónde está el Dios de ellos? Mas el Señor miró con amor a su tierra, y perdonó a su pueblo. Y habló el Señor, y dijo a su pueblo: Yo os enviaré trigo, y vino, y aceite, y os llenaréis de todo eso: y nunca ya más permitiré que seáis el escarnio de los gentiles: dice el Señor omnipotente.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 56:2, 4</em></span><br>\nHave pity on me, O God; have pity on me, for in You I take refuge.<br>\n<span class=\"marker\"><em>℣.</em></span> He has sent from heaven and saved me; He has made those a reproach who trample upon me.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nO Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 56:2, 4</em></span><br>\nCompadécete de mi, oh Dios, compadécete de mí; porque en Ti confía mi alma.<br>\n<span class=\"marker\"><em>℣.</em></span> Envió del cielo su socorro y me libró: cubrió de oprobio a los que me pisoteaban.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nNo nos trates, Señor, como lo merecemos por los pecados que hemos cometido, ni nos castigues con arreglo a nuestras iniquidades.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\nNo te acuerdes, Señor, de nuestras culpas pasadas, sino adelántate Tú en seguida con tu misericordia, por que hemos quedado empobrecidos hasta el extremo. <span class=\"rubric\">Aquí se arrodilla</span><br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios, Salvador nuestro; y, por la gloria de tu nombre, líbranos, y perdona nuestros pecados, por causa de tu nombre."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 6:16-21</em></span><br>\nAt that time, Jesus said to His disciples, When you fast, do not look gloomy like the hypocrites, who disfigure their face in order to appear to men as fasting. Amen I say to you, they have received their reward. But you, when you do fast, anoint your head and wash your face, so that you may not be seen fasting by men, but by your Father, Who is in secret; and your Father, Who sees in secret, will reward you. Do not lay up for yourselves treasures on earth, where rust and moth consume, and where thieves break in and steal; but lay up for yourselves treasures in heaven, where neither rust nor moth consumes, nor thieves break in and steal. For where your treasure is, there also will your heart be.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Mateo.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 6:16-21</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos: Cuando ayunéis no os pongáis tristes, como los hipócritas, los cuales desfiguran su rostro para hacer ver a los hombres que ayunan. En verdad os digo, que ya recibieron su paga. Mas tú, cuando ayunes, unge tu cabeza y lava bien tu cara, para que no conozcan los hombres que ayunas, sino solamente tu Padre, que está en lo más secreto, y tu Padre que ve lo más oculto te lo premiará. No amontonéis tesoros en la tierra, donde el orín y la polilla los roen, y donde los ladrones los desentierran y los roban. Mas atesorad para vosotros tesoros en el cielo, en donde ni los consume el orín ni la polilla, y donde los ladrones no los desentierran ni los roban. Porque en donde está tu tesoro, allí está también tu corazón.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 29:2-3</em></span><br>\nI will extol you, O Lord, for You drew me clear and did not let my enemies rejoice over me. O Lord, I cried out to You and You healed me."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 29:2-3</em></span><br>\nYo te ensalzaré, Señor, porque me has amparado, y no has permitido se burlen de mí mis enemigos: Señor, a Ti clamé y me sanaste."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, we beseech You, make us truly fit to offer these gifts by which we celebrate the beginning of this venerable observance.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, oh Señor, te rogamos, que nos preparemos debidamente para ofrecer estos dones, con los que damos principio a la celebración del venerable sacramental de la cuaresma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -150,6 +194,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 1:2-3</em></span><br>\nHe who shall meditate day and night on the law of the Lord shall yield his fruit in due season."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 1:2-3</em></span><br>\nEl que medita la ley del Señor día y noche, dará su fruto a su tiempo."
       }
     },
     {
@@ -162,12 +210,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the sacrament that we have received, O Lord, give us help, that our fast may be pleasing to You and may profit us as a healing remedy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nLook graciously O Lord, upon those who bow down before Your divine majesty, that they, being fed by Your holy gift, may always be nourished by help from heaven.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, oh Señor, que el sacramento que acabamos de recibir nos fortalezca: a fin de que nuestros ayunos cuaresmales te sean a Ti gratos y a nosotros nos sirvan de medicina saludable.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad vuestras cabezas ante Dios.<br>\nAtiende, Señor, propicio, a los que se inclinan ante tu Majestad, para que los que han sido alimentados con el don divino, sean siempre fortalecidos con auxilios celestiales.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

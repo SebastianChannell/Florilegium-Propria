@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Antonini Episcopi et Confessoris",
-  "rank": "III. classis",
-  "note": "Commemoratio ad Laudes tantum: Ss. Gordiani et Epimachi Martyrum",
+  "rank": "",
+  "note": "III. classis Commemoratio ad Laudes tantum: Ss. Gordiani et Epimachi Martyrum",
   "sections": [
     {
       "id": "introit",
@@ -17,7 +17,11 @@
       },
       "english": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever. Alléluia, alléluia.<br>\n<span class=\"rubric\"><em>Ps. 131:1</em></span><br>\nRemember, O Lord, David and all his meekness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever. Alléluia, alléluia."
+        "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 131:1</em></span><br>\nRemember, O Lord, David and all his meekness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever. Alleluia, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos. Alléluia, alléluia.<br>\n<span class=\"rubric\"><em>Ps 131:1</em></span><br>\nAcuérdate, Señor, de David y de su gran mansedumbre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos. Alléluia, alléluia."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO Lord, may the merits of St. Antoninus, Your Confessor and Bishop, help us; and just as we praise You for the wonders You have wrought in him, so may we glory in Your mercy toward us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Gordian and Epimachus, Martyrs</em></span><br>\nGrant, almighty God, we beseech You, that we who keep the feast of Your blessed Martyrs Gordian and Epimachus, may be helped by their intercession with You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSeamos, Señor, ayudados por los méritos de tu santo Confesor y Pontífice Antonino, y puesto que te proclamamos admirable en tu siervo, haz que podamos también gloriarnos de tu misericordia para con nosotros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Gordiano y Epímaco, Mártires</em></span><br>\nConcédenos, Dios todopoderoso, en la fiesta de tus mártires Gordiano y Epímaco, la ayuda de su intercesión.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 44:16-27; 45:3-20</em></span><br>\nBehold, a great priest, who in his days pleased God, and was found just;  and in the time of wrath he was made a reconciliation.  There was not  found the like to him, who kept the law of the Most High. Therefore, by an oath, the Lord made him to increase among his people. He gave him the blessing of all nations, and confirmed His covenant upon his head. He acknowledged him in His blessings; He preserved for him His mercy; and he found grace before the eyes of the Lord. He glorified him in the sight of kings, and gave him a crown of glory. He made an everlasting covenant with him, and gave him a great priesthood; and made him blessed in glory. To execute the office of the priesthood, and to have praise in His name, and to offer Him a worthy incense for an odor of sweetness.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 44:16-27; 45:3-20</em></span><br>\nHe aqui al gran sacerdote que agradé a Dios en los dias de su vida; fue hallado justo, y en el tiempo de la ira vino a ser nuestra reconciliación. No tuvo semejante en la observancia de la ley del Altisimo. Por eso juró el Señor engrandecerle a la cabeza de su pueblo. Ha bendecido en él a todas las naciones y ha confirmado su alianza con él. Ha derramado sobre él sus bendiciones, ha conservado para él su misericordia y ha hallado gracia a los ojos del Señor. Lo ha glorificado ante los reyes y le ha dado una corona de gloria. Ha cerrado con él una alianza eterna, le ha dado el sacerdocio supremo y le ha llenado de felicidad y de gloria. Lo ha escogido para ejercer las funciones del sacerdocio, para cantar sus alabanzas y ofrecerle dignamente un incienso de agradable olor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 109:4</em></span><br>\nYou are a priest forever, according to the order of Melchisedec. Alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> This is the priest whom the Lord has crowned. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nTú eres sacerdote por siempre a la manera de Melquisedec. Aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Este es el sacerdote a quien coronó el Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 25:14-23</em></span><br>\nAt that time, Jesus spoke this parable to His disciples: A man going abroad, called his servants and handed over his goods to them. And to one he gave five talents, to another two, and to another one, to each according to his particular ability, and then he went on his journey. And he who had received the five talents went and traded with them, and gained five more. In like manner, he who had received the two gained two more. But he who had received the one went away and dug in the earth and hid his master’s money. Then after a long time the master of those servants came and settled accounts with them. And he who had received the five talents came and brought five other talents, saying, ‘Master, you handed over to me five talents; behold, I have gained five others in addition.’ His master said to him, ‘Well done, good and faithful servant; because you have been faithful over a few things, I will set you over many; enter into the joy of your master.’ And he also who had received the two talents came, and said, ‘Master, you handed over to me two talents; behold, I have gained two more.’ His master said to him, ‘Well done, good and faithful servant; because you have been faithful over a few things, I will set you over many; enter into the joy of your master.’<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 25:14-23</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discipulos esta parábola: Un hombre que partió para lejanas tierras hizo llamar a sus criados, y les entregó sus bienes, y a uno le entregó cinco talentos, a otro dos, y a otro uno, a cada cual según su capacidad, y emprendió el viaje. En seguida, el que había recibido cinco talentos se fue, y negociando con ellos, ganó otros cinco. De la misma suerte, aquél que había recibido dos ganó otros dos. Mas el que recibió uno fue, hizo un hoyo en la tierra y en él escondió el dinero de su Señor. Pasado mucho tiempo vuelve et amo de estos criados y ajusta cuentas con ellos. Llegándose el que habia recibido cinco talentos, presentóle otros cinco, diciendo: Señor, cinco talentos me habias entregado, he aquí otros cinco que con ellos he ganado. Respondióle su amo: Bien, siervo bueno y leal; has sido fiel en cosa de poca importancia, te confiaré lo mucho; entra en el gozo de tu Señor. Llegándose también el que había recibido dos talentos, dijo: Señor, dos talentos me habías confiado  he aqui otros dos, que he granjeado con ellos. Díjole su amo: Bien, siervo bueno, has sido fiel en lo poco, yo te confiaré lo mucho; entra en el gozo de tu Señor.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nI have found David, My servant; with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong. Allelúja."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nHe hallado a David, mi siervo, lo he ungido con mi óleo santo; mí mano le protegerá y mi brazo le confortará. Allelúja."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May Your Saints, we beseech You, O Lord, everywhere make us joyful: so that, while we reflect upon their merits, we may enjoy their help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Gordian and Epimachus, Martyrs</em></span><br>\nGraciously accept, O Lord, the sacrifices dedicated to Your blessed Martyrs Gordian and Epimachus, and grant that they may bring us constant help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, que en todas partes nos alegren tus santos, para que celebrando sus méritos sintamos su patrocinio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Gordiano y Epímaco, Mártires</em></span><br>\nRecibe benignamente, ¡oh Señor!, este sacrificio consagrado por los méritos de tus santos mártires Gordiano y Epímaco; y haz que nos ayude a alcanzar la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Ascension</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: through Christ our Lord. Who, after His Resurrection, appeared openly to all His disciples, and, while they looked on, was taken up into heaven, that He might grant unto us to be sharers in His own divinity. And therefore, with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Ascensión</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, por Cristo nuestro Señor. el cual, después de su resurrección, se apareció manifiestamente a todos sus discípulos, y subió al Cielo en su presencia, para concedernos ser partícipes de su Divinidad. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 12:42</em></span><br>\nThe faithful and prudent servant whom the master will set over his household to give them their ration of grain in due time. Allelúja."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 12:42</em></span><br>\nFue siervo fiel y prudente, puesto por su amo sobre su familia, para distribuir a  cada uno, a su tiempo, la ración de trigo. Alleluia."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that as we thank You for the favors we have received, we may, by the intercession of blessed Antonius, Your Confessor and Bishop, obtain still greater blessings.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Gordian and Epimachus, Martyrs</em></span><br>\nWe who have eaten of the heavenly food beseech You, almighty God, that it may protect us from all harm by the intercession of Your holy Martyrs, Gordian and Epimachus.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe rogamos, ¡oh Dios todopoderoso!, que, dándote gracias por los dones recibidos, obtengamos por la intercesión de tu santo obispo y confesor Antonino, beneficios aún mayores.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Gordiano y Epímaco, Mártires</em></span><br>\nTe pedimos, ¡oh Dios todopoderoso!, que habiendo participado del alimento celestial, hallemos defensa en la intercesión de tus santos mártires Gordiano y Epímaco contra toda adversidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

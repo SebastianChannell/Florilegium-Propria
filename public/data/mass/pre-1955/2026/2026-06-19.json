@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Die Octava SSmi Cordis Jesu",
-  "rank": "Feria major",
-  "note": "Commemoratio: S. Julianæ de Falconeriis Virginis",
+  "rank": "",
+  "note": "Feria major Commemoratio: S. Julianæ de Falconeriis Virginis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps. 32:11, 19</em></span><br>\nThe thoughts of His Heart are to all generations: to deliver them from death and preserve them in spite of famine.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nExult, you just, in the Lord; praise from the upright is fitting.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe thoughts of His Heart are to all generations: to deliver them from death and preserve them in spite of famine."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 32:11; 32:19</em></span><br>\nLos designios misericordiosos de su Corazón se cumplen perpetuamente, para librar sus almas de la muerte y sustentarlos en tiempo de hambre.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nAlegraos, justos, en el Señor; cae bien la alabanza en los de recto corazón.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLos designios misericordiosos de su Corazón se cumplen perpetuamente, para librar sus almas de la muerte y sustentarlos en tiempo de hambre."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who in the Heart of Your Son, wounded by our sins, mercifully lavish upon us the infinite riches of love, grant, we beseech You, that as we offer Him the faithful service of our devotion, we may also show forth fitting reparation.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Juliana Falconeri, Virgin</em></span><br>\nO God, Who miraculously fortified blessed Juliana, Your Virgin, in her last illness with the precious Body of Your Son, grant, we beseech You, that with her merits pleading for us, we also, refreshed and strengthened by the same sacrament in our dying agony, may be brought to our heavenly home.<br>\n<span class=\"rubric\"><em>Commemoration Ss. Gervase and Protase, Martyrs</em></span><br>\nO God, Who gladden us by the annual festival of Your Martyrs Gervasii and Protasi, grant that we may be inspired by the example of those in whose merits we rejoice.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios que te dignaste otorgarnos bondadosamente los infinitos tesoros de tu amor, en el Corazón de tu Hijo, herido por nuestros pecados; concédenos, te suplicamos, que, al ofrecerle el devoto obsequio de nuestra piedad, le ofrezcamos también el obsequio de una digna reparación.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Juliana de Falconieri, Virgen</em></span><br>\nOh Dios, que por traza admirable te dignaste recrear con el precioso cuerpo de tu Hijo a la santa Virgen Juliana en su postrera enfermedad; te suplicamos nos concedas, por la intercesión de sus méritos, que, alimentados y confortados también con él en la agonía de nuestra muerte, con aquél mismo seamos llevados a la patria celestial.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Gervasio y Protasio, Mártires</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios, que todos los años nos alegras con la fiesta de tus santos mártires Gervasio y Protasio!; concédenos que, al celebrar su victoria, seamos también estimulados con su ejemplo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Ephesians<br>\n<span class=\"rubric\"><em>Eph. 3:8-12, 14-19</em></span><br>\nBrethren: To me, the very least of all saints, there was given this grace, to announce among the Gentiles the good tidings of the unfathomable riches of Christ, and to enlighten all men as to what is the dispensation of the mystery which has been hidden from eternity in God, Who created all things; in order that through the Church there be made known to the Principalities and the Powers in the heavens the manifold wisdom of God according to the eternal purpose which He accomplished in Christ Jesus our Lord. In Him we have assurance and confident access through faith in Him. For this reason I bend my knees to the Father of our Lord Jesus Christ, from Whom all fatherhood in heaven and on earth receives its name, that He may grant you from His glorious riches to be strengthened with power through His Spirit unto the progress of the inner man; and to have Christ dwelling through faith in your hearts: so that, being rooted and grounded in love, you may be able to comprehend with all the saints what is the breadth and length and height and depth, and to know Christ’s love which surpasses knowledge, in order that you may be filled unto all the fullness of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pablo a los Efesios.<br>\n<span class=\"rubric\"><em>Ef 3:8-12, 14-19</em></span><br>\nHermanos: A mí, el más insignificante de los santos, se me ha dado la gracia de anunciar a los gentiles la riqueza insondable de Cristo; e iluminar la realización del misterio, escondido desde el principio de los siglos en Dios, creador de todo. Así, mediante la Iglesia, los principados y potestades celestes conocen ahora la multiforme sabiduría de Dios, según el designio eterno, realizado en Cristo Jesús, Señor nuestro, por quien tenemos libre y confiado acceso a Dios por la fe en él. Por eso doblo las rodillas ante el Padre de nuestro Señor Jesucristo, de quien toma nombre toda paternidad en el cielo y en la tierra, pidiéndole que os conceda, según la riqueza de su gloria, ser robustecidos por medio de su Espíritu en vuestro hombre interior; que Cristo habite por la fe en vuestros corazones; que el amor sea vuestra raíz y vuestro cimiento; de modo que así, con todos los santos, logréis abarcar lo ancho, lo largo, lo alto y lo profundo, comprendiendo el amor de Cristo, que trasciende todo conocimiento. Así llegaréis a vuestra plenitud, según la plenitud total de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps. 24:8-9</em></span><br>\nGood and upright is the Lord; thus He shows sinners the way.<br>\n<span class=\"marker\"><em>℣.</em></span> He guides the humble to justice; He teaches the humble His way.<br>\n<span class=\"rubric\"><em>Matt 11:29</em></span><br>\nAlleluia, alleluia. Take My yoke upon you, and learn from Me, for I am meek, and humble of heart: and you will find rest for your souls. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 24:8-9</em></span><br>\nEl Señor es bueno y recto, señala el camino a los descarriados.<br>\n<span class=\"marker\"><em>℣.</em></span> Guía en la justicia a los humildes, enseña su camino a los afligidos.<br>\n<span class=\"rubric\"><em>Mt 11:29</em></span><br>\nAleluya, aleluya. Cargad con mi yugo y aprended de mí, que tengo un corazón amable y sencillo, y encontraréis la paz del alma. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 19:31-37</em></span><br>\nAt that time, the Jews, since it was the Preparation Day, in order that the bodies might not remain upon the cross on the Sabbath - for that Sabbath was a solemn day, - besought Pilate that their legs might be broken, and that they might be taken away. The soldiers therefore came and broke the legs of the first, and of the other, who had been crucified with Him. But when they came to Jesus, and saw that He was already dead, they did not break His legs; but one of the soldiers opened His side with a lance, and immediately there came out blood and water. And he who saw it has borne witness, and his witness is true; and he knows that he tells the truth, that you also may believe. For these things came to pass that the Scripture might be fulfilled, Not a bone of Him shall you break. And again another Scripture says, They shall look upon Him Whom they have pierced.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 19:31-37.</em></span><br>\nEn aquel tiempo, los judíos como era el día de la Preparación, para que no se quedaran los cuerpos en la cruz el sábado, porque aquel sábado era un día grande, pidieron a Pilato que les quebraran las piernas y que los quitaran. Fueron los soldados, le quebraron las piernas al primero y luego al otro que habían crucificado con él; pero al llegar a Jesús, viendo que ya había muerto, no le quebraron las piernas, sino que uno de los soldados, con la lanza, le traspasó el costado, y al punto salió sangre y agua. El que lo vio da testimonio, y su testimonio es verdadero, y él sabe que dice verdad, para que también vosotros creáis. Esto ocurrió para que se cumpliera la Escritura: «No le quebrarán un hueso»; y en otro lugar la Escritura dice: «Mirarán al que traspasaron».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps. 68:21</em></span><br>\nMy heart expected reproach and misery; I looked for sympathy, but there was none; and for comforters, and I found none."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 68:21</em></span><br>\nDesprecios e ingratitudes recibió mi Corazón: y esperé, por si alguno se condoliese conmigo, y no lo hubo. Busqué quién me consolase y no lo hallé."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Look, we beseech You, O Lord, upon the Heart of Your beloved Son, with its boundless love, so that what we offer, may be an acceptable gift in Your sight and an atonement for our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Juliana Falconeri, Virgin</em></span><br>\nMay the service of thy holy people be acceptable to Thee, O Lord, and honorable to thy saints, through whose merits we know that we have received help in trouble.<br>\n<span class=\"rubric\"><em>Commemoration Ss. Gervase and Protase, Martyrs</em></span><br>\nBe appeased by the gifts we offer You, O Lord, and through the intercession of Your holy Martyrs Gervasii and Protasi, safeguard us from all dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Os rogamos, Señor, que miréis al inefable amor del Corazón de vuestro amado Hijo; para que lo que os ofrecemos os sea así un obsequio agradable y expiación por nuestros pecados.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Juliana de Falconieri, Virgen</em></span><br>\nSéate acepta, Señor, la ofrenda que para honrar a tus santos te hace el pueblo fiel, a sabiendas de que debe a sus méritos el auxilio recibido en las pruebas.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Gervasio y Protasio, Mártires</em></span><br>\nTe rogamos, Señor, que te aplaques con los dones ofrecidos; y, por la intercesión de tus santos mártires Gervasio y Protasio, defiéndenos de todos los peligros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Sacred Heart</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst will that Thine only-begotten Son, while hanging on the cross, should be pierced by a soldier's spear, that the Heart thus opened, a shrine of divine bounty, should pour out on us streams of mercy and grace, and that what never ceased to burn with love for us, should be a resting-place to the devout, and open as a refuge of salvation to the penitent. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Sagrado Corazón</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno dios. Que quisisteis que vuestro Unigénito Hijo, pendiente de la Cruz, fuese traspasado con la lanza del soldado; para que el abierto Corazón, tesoro de la divina largueza, derramase sobre nosotros torrentes de misericordia y de gracia, y fuese este mismo Corazón, que nunca dejó de arder en amor por nosotros, reposo para los justos y asilo de salvación para los penitentes. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 19:34</em></span><br>\nOne of the soldiers opened His side with a lance, and immediately there came out blood and water."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 19:34</em></span><br>\nUno de los soldados abrió su costado con la lanza, y al instante salió sangre y agua."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay Your sacrament, O Lord Jesus, give us holy zeal, so that, seeing the sweetness of Your most loving Heart, we may learn to despise the things of earth and love those of heaven.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Juliana Falconeri, Virgin</em></span><br>\nThou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate.<br>\n<span class=\"rubric\"><em>Commemoration Ss. Gervase and Protase, Martyrs</em></span><br>\nMay this Communion, O Lord, cleanse us of sin, and, through the intercession of Your holy Martyrs Gervasii and Protasi, make us sharers of heavenly salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor Jesús, infundan vuestros Misterios en nuestras almas un divino fervor, con el cual, gustada la suavidad de vuestro dulcísimo Corazón, aprendamos a despreciar lo terreno y amar lo celestial.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Juliana de Falconieri, Virgen</em></span><br>\nSeñor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Gervasio y Protasio, Mártires</em></span><br>\nPurifíquenos, Señor, esta comunión de toda culpa, y, por la intercesión de tus santos mártires Gervasio y Protasio, háganos participantes del remedio celestial.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

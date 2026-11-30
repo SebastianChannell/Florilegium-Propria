@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Quarta Quattuor Temporum Septembris",
-  "rank": "II. classis",
-  "note": "Commemoratio : S. Thomæ de Villanova Episcopi et Confessoris",
+  "rank": "",
+  "note": "II. classis Commemoratio : S. Thomæ de Villanova Episcopi et Confessoris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 80:2-5</em></span><br>\nSing joyfully to God our strength; acclaim the God of Jacob. Take up a pleasant psalm with the harp; blow the trumpet in the beginning of the month; for it is a statute in Israel, an ordinance of the God of Jacob.<br>\n<span class=\"rubric\"><em>Ps 80:6</em></span><br>\nHe made it a decree for Joseph, when he came forth from the land of Egypt: he heard an unfamiliar speech.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nSing joyfully to God our strength; acclaim the God of Jacob. Take up a pleasant psalm with the harp; blow the trumpet in the beginning of the month; for it is a statute in Israel, an ordinance of the God of Jacob."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 80:2-5</em></span><br>\nRegocijaos, alabando a dios nuestro Protector: celebrad con júbilo al dios de Jacob: entonad salmos junto con la citara: tocad la trompeta en el principio de la estación, porque esto es la ley en Israel, y mandado del Dios de Jacob.<br>\n<span class=\"rubric\"><em>Ps 80:6</em></span><br>\nLe impuso esta ley a José, cuando salía de la tierra de Egipto: oyó entonces una voz que no conocía.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nRegocijaos, alabando a dios nuestro Protector: celebrad con júbilo al dios de Jacob: entonad salmos junto con la citara: tocad la trompeta en el principio de la estación, porque esto es la ley en Israel, y mandado del Dios de Jacob."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\n<span class=\"marker\"><em>℣.</em></span> Let us kneel.<br>\n<span class=\"marker\"><em>℟.</em></span> Arise.<br>\nMay our frailty, we beseech You, O Lord, find support in the help of Your mercy; so that what is marred by its own nature may be restored by Your grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><strong><em>Lesson</em></strong></span><br>\n<span class=\"rubric\"><em>Amos 9:13-15</em></span><br>\nThus says the Lord God: Yes, days are coming, when the plowman shall overtake the reaper, and the vintager, him who sows the seed; the juice of grapes shall drip down the mountains, and all the hills shall run with it. I will bring about the restoration of My people Israel; they shall rebuild and inhabit their ruined cities, plant vineyards and drink the wine, set out gardens and eat the fruits. I will plant them upon their own ground; never again shall they be plucked from the land I have given them, say I, the Lord, your God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God.<br>\n<br>\n<span class=\"rubric\"><strong><em>Gradual</em></strong></span><br>\n<span class=\"rubric\"><em>Ps 112:5-7</em></span><br>\nWho is like the Lord, our God, Who is enthroned on high and looks upon the heavens and the earth below?<br>\n<span class=\"marker\"><em>℣.</em></span> He raises up the lowly from the dust; from the dunghill He lifts up the poor.<br>\n<br>\n<span class=\"rubric\"><strong><em>Collect</em></strong></span><br>\n<span class=\"marker\"><em>℣.</em></span> The Lord be with you.<br>\n<span class=\"marker\"><em>℟.</em></span> And with thy spirit.<br>\nLet us pray.<br>\nO Lord, we beseech You, grant to Your praying household that, as they fast from bodily food, they may also abstain mentally from sin.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Thomas of Villanova, Bishop and Confessor</em></span><br>\nO God, Who endowed blessed Bishop Thomas with the virtue of special pity for the poor, we beseech You, through his intercession, generously to pour forth the riches of Your mercy upon all those who pray to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n<span class=\"marker\"><em>℣.</em></span> Doblad las rodillas.<br>\n<span class=\"marker\"><em>℟.</em></span> Levantaos.<br>\nTe suplicamos, Señor, que con los auxilios de tu misericordia sostengas nuestra fragilidad; para que, pues por su propia condición desfallece, sea con tu clemencia reparada.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><strong><em>Lectura</em></strong></span><br>\n<span class=\"rubric\"><em>Amos 9:13-15</em></span><br>\nEsto dice el Señor Dios: Vienen días cuando se encontrarán el que ara con el que siega, y el que pisa la uva con quien esparce la semilla; las montañas destilarán mosto y las colinas se derretirán. Repatriaré a los desterrados de mi pueblo Israel; ellos reconstruirán ciudades derruidas y las habitarán, plantarán viñas y beberán su vino, cultivaran huertos y comerán sus frutos. Yo los plantaré en su tierra, que yo les había dado, y ya no serán arrancados de ella —dice el Señor, tu Dios—.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios.<br>\n<br>\n<span class=\"rubric\"><strong><em>Gradual</em></strong></span><br>\n<span class=\"rubric\"><em>Ps 112:5-7</em></span><br>\n¿Quién como el Señor nuestro Dios? Él mora en las alturas y cuida de las criaturas humildes en el cielo y en la tierra.<br>\n<span class=\"marker\"><em>℣.</em></span> Levanta del polvo al desvalido y alza del estiércol a pobre.<br>\n<br>\n<span class=\"rubric\"><strong><em>Colecta</em></strong></span><br>\n<span class=\"marker\"><em>℣.</em></span> El Señor esté con vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Y con tu espíritu.<br>\nOremos.<br>\nTe suplicamos, Señor, concedas a tu pueblo suplicante; que, mientras se abstiene de los alimentos corporales, se abstenga también en espíritu de todo vicio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Tomás de Villanueva, Obispo y Confesor</em></span><br>\nOh Dios, que adornaste al santo Pontífice Tomás con la virtud de una insigne misericordia para con los pobres: suplicámoste que por su intercesión, derrames benigno entre los que te lo suplican, las riquezas de tu misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Esdra<br>\n<span class=\"rubric\"><em>2 Esd. 8:1-10</em></span><br>\nIn those days, all the people were gathered together as one man, to the street which is before the water-gate, and they spoke to Esdras the scribe, to bring the book of the law of Moses, which the Lord had commanded to Israel. Then Esdras the priest brought the law before the multitude of men and women, and all those that could understand, on the first day of the seventh month. And he read it plainly in the street that was before the water-gate, from the morning until midday, before the men and the women and all those that could understand; and the ears of all the people were attentive to the book. And Esdras the scribe stood upon a step of wood, which he made to speak upon. And he opened the book before all the people, for he was above all the people; and when he had opened it, all the people stood. And Esdras blessed the Lord the great God, and all the people answered, Amen, Amen, lifting up their hands: and they bowed down, and adored God, with their faces to the ground. Now the Levites made silence among the people to hear the law; and the people stood in their place: and they read in the book of the law of God distinctly and plainly to be understood; and they understood when it was read. And Nehemias, and Esdras the priest and scribe, and the Levites who interpreted to all the people, said, This is a holy day to the Lord our God; do not mourn nor weep. And he said to them, Go, eat fat meats and drink sweet wine, and send portions to them that have not prepared for themselves; because it is the holy day of the Lord, and be not sad, for the joy of the Lord is our strength.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de Esdras<br>\n<span class=\"rubric\"><em>2 Esd 8:1-10</em></span><br>\nEn aquellos días, el pueblo entero se reunió como un solo hombre en la plaza que está delante de la Puerta del Agua y dijeron a Esdras, el escriba, que trajese el libro de la ley de Moisés que el Señor había dado a Israel. El día primero del mes séptimo, el sacerdote Esdras trajo el libro de la ley ante la comunidad: hombres, mujeres y cuantos tenían uso de razón. Leyó el libro en la plaza que está delante de la Puerta del Agua, desde la mañana hasta el mediodía, ante los hombres, las mujeres y los que tenían uso de razón. Todo el pueblo escuchaba con atención la lectura del libro de la ley. El escriba Esdras se puso en pie sobre una tribuna de madera levantada para la ocasión. Esdras abrió el libro en presencia de todo el pueblo, de modo que toda la multitud podía verlo; al abrirlo, el pueblo entero se puso de pie. Esdras bendijo al Señor, el Dios grande, y todo el pueblo respondió con las manos levantadas: «Amén, amén». Luego se inclinaron y adoraron al Señor, rostro en tierra. Los levitas explicaron la ley al pueblo, que permanecía en pie. Leyeron el libro de la ley de Dios con claridad y explicando su sentido, de modo que entendieran la lectura. Entonces el gobernador Nehemías, el sacerdote y escriba Esdras, y los levitas que instruían al pueblo dijeron a toda la asamblea: «Este día está consagrado al Señor, vuestro Dios. No estéis tristes ni lloréis» <span class=\"rubric\">y es que todo el pueblo lloraba al escuchar las palabras de la ley</span>. Nehemías les dijo: «Id, comed buenos manjares y bebed buen vino, e invitad a los que no tienen nada preparado, pues este día está consagrado al Señor. ¡No os pongáis tristes; el gozo del Señor es vuestra fuerza!».<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 32:12, 6</em></span><br>\nHappy the nation whose God is the Lord, the people the Lord has chosen for His own inheritance.<br>\n<span class=\"marker\"><em>℣.</em></span> By the word of the Lord the heavens were made; by the breath of His mouth all their host."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 32:12, 6</em></span><br>\nDichoso el pueblo que tiene A Dios por Señor; y feliz la nación escogida por Dios como pueblo suyo.<br>\n<span class=\"marker\"><em>℣.</em></span> Con la palabra del Señor fueron creados los cielos; y al soplo de su boca toda la creación."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Mark<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Mark 9:16-28</em></span><br>\nAt that time, one of the crowd answering, said to Jesus, Master, I have brought to You my son, who has a dumb spirit; and wherever it seizes him it throws him down, and he foams and grinds his teeth; and he is wasting away. And I told Your disciples to cast it out, but they could not. And He answered and said to them, O unbelieving generation, how long shall I be with you? How long shall I put up with you? Bring him to Me. And they brought him to Him; and the spirit, when it saw Jesus, immediately threw the boy into convulsions, and he fell down on the ground, and rolled about foaming at the mouth. So He asked his father, How long is it since this has come upon him? And he said, From his infancy. Oftentimes it has thrown him into the fire and into the waters to destroy him. But if You can do anything, have compassion on us and help us. But Jesus said to him, If you can believe, all things are possible to him who believes. At once the father of the boy cried out, and said with tears, I do believe; help my unbelief. Now when Jesus saw that a crowd was rapidly gathering. He rebuked the unclean spirit, saying to it, Deaf and dumb spirit, I command you, go out of him and enter him no more. And crying out and violently convulsing him, it went out of him, and he became like one dead, so that many said, He is dead. But Jesus took him by the hand, and raised him and he stood up. And when He had come into the house, His disciples asked Him privately, Why could not we cast it out? And He said to them, This kind can be cast out in no way except by prayer and fasting.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Marcos<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mc 9:16-28</em></span><br>\nEn aquel tiempo, uno de la gente le contestó: «Maestro, te he traído a mi hijo; tiene un espíritu que no lo deja hablar; y cuando lo agarra, lo tira al suelo, echa espumarajos, rechina los dientes y se queda rígido. He pedido a tus discípulos que lo echen y no han sido capaces».  Él, tomando la palabra, les dice: «¡Generación incrédula! ¿Hasta cuándo estaré con vosotros? ¿Hasta cuándo os tendré que soportar? Traédmelo».  Se lo llevaron. El espíritu, en cuanto vio a Jesús, retorció al niño; este cayó por tierra y se revolcaba echando espumarajos. Jesús preguntó al padre: «¿Cuánto tiempo hace que le pasa esto?». Contestó él: «Desde pequeño. Y muchas veces hasta lo ha echado al fuego y al agua para acabar con él. Si algo puedes, ten compasión de nosotros y ayúdanos». Jesús replicó: «¿Si puedo? Todo es posible al que tiene fe». Entonces el padre del muchacho se puso a gritar: «Creo, pero ayuda mi falta de fe».  Jesús, al ver que acudía gente, increpó al espíritu inmundo, diciendo: «Espíritu mudo y sordo, yo te lo mando: sal de él y no vuelvas a entrar en él». Gritando y sacudiéndolo violentamente, salió. El niño se quedó como un cadáver, de modo que muchos decían que estaba muerto. Pero Jesús lo levantó cogiéndolo de la mano y el niño se puso en pie. Al entrar en casa, sus discípulos le preguntaron a solas: «¿Por qué no pudimos echarlo nosotros?». Él les respondió: «Esta especie solo puede salir con ayuno y oración».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 118:47-48</em></span><br>\nI will delight in Your commands, which I love exceedingly. And I will lift up my hands to Your commands, which I love."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 118:47-48</em></span><br>\nMeditare en tus mandamientos, objeto de mi amor; y levantare mis manos para cumplir tus mandamientos, que amé."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May this offering, O Lord, we beseech You, wipe away our transgressions, and make holy the minds and bodies of Your servants for celebrating this sacrifice.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Thomas of Villanova, Bishop and Confessor</em></span><br>\nMay the annual festival of blessed Thomas, Your Confessor and Bishop, we beseech You, O Lord, render us pleasing to Your loving kindness, so that this service of sacred propitiation may be a blessed recompense for him and secure for us the gifts of Your grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, Señor, te rogamos, que esta hostia nos purifique de todos nuestros pecados, y santifique los cuerpos y almas de tus siervos, para celebrar dignamente este sacrificio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Tomás de Villanueva, Obispo y Confesor</em></span><br>\nTe suplicamos, Señor, que nos haga aceptos a tu majestad la solemnidad anual de tu santo Confesor y Obispo Tomás, para que, por este culto de piadosa expiación, reciba él aumento de gloria y a nosotros nos concilie los dones de tu gracia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>2 Esd. 8:10</em></span><br>\nEat fat meats, and drink sweet wine, and send portions to those who have not prepared for themselves: because it is the holy day of the Lord, be not sad, for the joy of the Lord is our strength."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>2 Esd 8:10</em></span><br>\nComed manjares suculentos y bebed del vino dulce, y enviad porciones a aquellos que nada tienes dispuesto; pues éste es el día santo del Señor; y no estéis tristes, porque el gozo del Señor es nuestra fortaleza."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nIn partaking of Your heavenly gifts, we humbly entreat You, O Lord, that by Your grace we may receive what, through Your bounty, we perform in diligent service.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Thomas of Villanova, Bishop and Confessor</em></span><br>\nO God, Who rewards faithful souls, grant that, through the prayers of blessed Thomas, Your Confessor and Bishop, whose hallowed feast we are keeping, we may obtain pardon for our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAl recibir, Señor, estos dones celestiales, suplicamos humildemente que lo que nos permites dedicarte con debida sumisión, lo aprovechemos por tu favor con dignos sentimientos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Tomás de Villanueva, Obispo y Confesor</em></span><br>\nOh Dios, remunerador de las almas fieles: haz que consigamos el perdón de nuestros pecados por la intercesión de tu santo Confesor y Obispo Tomás, cuya venerable festividad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

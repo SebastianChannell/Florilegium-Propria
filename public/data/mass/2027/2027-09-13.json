@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Secunda infra Hebdomadam XVII post Octavam Pentecostes II. Septembris",
-  "rank": "IV. classis",
-  "note": "",
+  "rank": "",
+  "note": "IV. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:137; 118:124</em></span><br>\nYou are just, O Lord, and Your ordinance is right. Deal with Your servant according to Your kindness.<br>\n<span class=\"rubric\"><em>Ps 118:1</em></span><br>\nHappy are they whose way is blameless, who walk in the law of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nYou are just, O Lord, and Your ordinance is right. Deal with Your servant according to Your kindness."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 118:137 118:124</em></span><br>\nJusto eres, Señor, y rectos son tus juicios: obra en tu siervo según tu misericordia.<br>\n<span class=\"rubric\"><em>Sal. 118:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dichosos los que viven sin mancilla: los que andan según la ley del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nJusto eres, Señor, y rectos son tus juicios: obra en tu siervo según tu misericordia."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, O Lord, that Your people may avoid the temptations of the devil, and with pure minds follow You, the only God.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nRogámoste, Señor, concedas a tu pueblo, que evitando las asechanzas del diablo, y que a ti único te siga, con corazón puro.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Ephesians<br>\n<span class=\"rubric\"><em>Eph 4:1-6</em></span><br>\nBrethren: I, the prisoner in the Lord, exhort you to walk in a manner worthy of the calling with which you were called, with all humility and meekness, with patience, bearing with one another in love, careful to preserve the unity of the Spirit in the bond of peace: one body and one Spirit, even as you were called in one hope of your calling; one Lord, one faith, one Baptism, one God and Father of all, Who is above all, and throughout all, and in us all, Who is blessed forever and ever. Amen.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Efesios<br>\n<span class=\"rubric\"><em>Ef. 4:1-6</em></span><br>\nHermanos: Ruégoos yo, prisionero en el Señor, que andéis cual conviene a la vocación a que habéis sido llamados, con toda humildad y mansedumbre, con paciencia, sobrellevándoos unos a otros en caridad, esforzándoos en guardar la unidad del espíritu con el vínculo de la paz. Solo hay un cuerpo y un espíritu, como también fuisteis llamados a una sola esperanza de vuestra vocación. Hay un solo Señor, una sola fe, un solo bautismo. Un Dios y Padre de todos, que está sobre todos, y por todas las cosas, y en todos nosotros. El cual sea bendito por los siglos de los siglos. Amén.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 32:12; 32:6</em></span><br>\nHappy the nation whose God is the Lord, the people the Lord has chosen for His own inheritance.<br>\n<span class=\"marker\"><em>℣.</em></span> By the word of the Lord the heavens were made; by the breath of His mouth all their host. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 101:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, hear my prayer, and let my cry come to You. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 32:12 32:6</em></span><br>\nFeliz el pueblo, que tiene al Señor por su Dios: el pueblo a quien escogió para su heredad.<br>\n<span class=\"marker\"><em>℣.</em></span> La palabra del Señor creó los cielos: y por el espíritu de su boca a todos los astros. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sal. 101:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor, escucha mi oración y llegue a ti mi clamor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 22:34-46</em></span><br>\nAt that time, the Pharisees came to Jesus and one of them, a doctor of the Law, putting Him to the test, asked Him, Master, which is the great commandment in the Law? Jesus said to him, ‘You shall love the Lord your God with your whole heart, and with your whole soul, and with your whole mind.’ This is the greatest and first commandment. And the second is like it, ‘You shall love your neighbor as yourself.’ On these two commandments depend the whole Law and the Prophets. Now while the Pharisees were gathered together, Jesus questioned them, saying, What do you think of the Christ? Whose son is He? They said to Him, David’s. He said to them, How then does David in the spirit call Him Lord, saying, The Lord said to my Lord: Sit at My right hand, till I make Your enemies Your footstool?’ If David, therefore, calls Him ‘Lord,’ how is He his son? And no one could answer Him a word; neither did anyone dare from that day forth to ask Him any more questions.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt. 22:34-46</em></span><br>\nEn aquel tiempo: Llegáronse a Jesús los Fariseos, y le preguntó uno de ellos que era doctor de la Ley, tentándole: «Maestro, ¿cuál es el mandamiento más grande de la ley?». Jesús le dijo: «“Amarás al Señor tu Dios, de todo tu corazón, y de toda tu alma, y de todo tu entendimiento”. Este mandamiento es el mayor, y el primer mandamiento. El segundo semejante a éste: “Amarás a tu prójimo como a ti mismo”. De estos dos mandamientos depende toda la Ley y los Profetas». Y en otra ocasión, reunidos los Fariseos, preguntóles Jesús: «¿Qué pensáis del Cristo? ¿De quién es hijo?». Dícenle: «de David». Replicóles: «Pues ¿cómo David, en espíritu, le llama Señor, diciendo: “Dijo el Señor a mi Señor, siéntate a mi derecha, hasta que ponga tus enemigos por peana de tus pies”? Pues si David le llama Señor, ¿cómo es su hijo?». Y ninguno le pudo responder palabra: ni nadie desde aquel día se atrevió a hacerle más preguntas.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Dan 9:17-19</em></span><br>\nI, Daniel, prayed to my God, saying, Hear, O Lord, the prayers of Your servant; show Your face upon Your sanctuary, and favorably look down upon this people, upon whom Your name is invoked, O God."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Dan. 9:17-19</em></span><br>\nYo, Daniel, rogué a mi Dios, diciendo: Oye, Señor, los ruegos de tu siervo: brille tu rostro sobre tu santuario: y atiende propicio a este pueblo, sobre el cual ha sido invocado tu nombre, oh Dios."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, we humbly pray Your Majesty that the holy rite which we are celebrating may free us from past and future sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Suplicamos, Señor, humildemente a tu Majestad, que estos santos misterios que celebramos, nos purifiquen de las culpas pasadas y futuras.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 75:12-13</em></span><br>\nMake vows to the Lord, your God, and fulfill them; let all round about Him bring gifts to the terrible Lord Who checks the pride of princes, Who is terrible to the kings of the earth."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal. 75:12-13</em></span><br>\nHaced votos y ofrecedlos al Señor Dios vuestro, todos los que traéis ofrendas en torno suyo, al terrible que abate el orgullo de los príncipes; al que es terrible para todos los reyes de la tierra."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nBy the workings of Your sanctifying power, almighty God, may our vices be cured and eternal remedies provided for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios omnipotente, haz que con tus santos se curen nuestros vicios, y consigamos los remedios eternos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

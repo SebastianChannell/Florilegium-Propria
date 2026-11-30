@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "In Vigilia S. Laurentii Mart.",
-  "rank": "III. classis",
-  "note": "Commemoratio ad Laudes tantum: S. Romani Martyris",
+  "rank": "",
+  "note": "III. classis Commemoratio ad Laudes tantum: S. Romani Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 111:9</em></span><br>\nLavishly he gives to the poor; his generosity shall endure forever; his horn shall be exalted in glory.<br>\n<span class=\"rubric\"><em>Ps 111:1</em></span><br>\nHappy the man who fears the Lord, who greatly delights in His commands.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLavishly he gives to the poor; his generosity shall endure forever; his horn shall be exalted in glory."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 111:9</em></span><br>\nProdiga sus riquezas y dala a los pobres: su justicia perdura eternamente: su poder será ensalzado en la gloria.<br>\n<span class=\"rubric\"><em>Sal. 111:1.</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dichoso el que teme al Señor y se deleita en cumplir sus mandamientos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nProdiga sus riquezas y dala a los pobres: su justicia perdura eternamente: su poder será ensalzado en la gloria."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nHeed our prayers, O Lord, and by the intercession of Your blessed Martyr Lawrence, whose feast we anticipate, graciously grant us Your everlasting mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Romanus, Martyr</em></span><br>\nGrant, we beseech You, almighty God, that through the intercession of Your blessed Martyr Romanus, we may be delivered from all afflictions of the body and cleansed from all evil thoughts of the mind.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOye, Señor nuestras súplicas: y por la intercesión de tu mártir San Lorenzo, a cuya festividad nos preparamos, concédenos benigno tu perpetua misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Román, Mártir</em></span><br>\nConcédenos, ¡oh, Dios todopoderoso!, que por la intercesión de tu santo mártir Román nos veamos libres de todas las contrariedades en el cuerpo, y purificados de los malos pensamientos en el alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -49,11 +61,15 @@
       "kind": "lesson",
       "latin": {
         "label": "Lectio",
-        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Eccli 51:1-8; 51:12</em></span><br>\nConfitébor tibi, Dómine, Rex, et collaudábo te Deum, Salvatórem meum. Confitébor nómini tuo: quóniam adiútor et protéctor factus es mihi, et liberásti corpus meum a perditióne, a láqueo línguæ iníquæ et a lábiis operántium mendácium, et in conspéctu astántium factus es mihi adiutor. Et liberasti me secúndum multitúdinem misericórdiæ nóminis tui a rugiéntibus, præparátis ad escam, de mánibus quæréntium ánimam meam, et de portis tribulatiónum, quæ circumdedérunt me: a pressúra flammæ, quæ circúmdedit me, et in médio ignis non sum æstuáta: de altitúdine ventris ínferi, et a lingua coinquináta, et a verbo mendácii, a rege iníquo, et a lingua iniústa: laudábit usque ad mortem ánima mea Dóminum: quóniam éruis sustinéntes te, et líberas eos de mánibus géntium, Dómine, Deus noster.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
+        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Eccli 51:1-8; 51:12</em></span><br>\nConfitébor tibi, Dómine, Rex, et collaudábo te Deum, Salvatórem meum. Confitébor nómini tuo: quóniam adiútor et protéctor factus es mihi, et liberásti corpus meum a perditióne, a láqueo línguæ iníquæ et a lábiis operántium mendácium, et in conspéctu astántium factus es mihi adiútor. Et liberásti me secúndum multitúdinem misericórdiæ nóminis tui a rugiéntibus, præparátis ad escam, de mánibus quæréntium ánimam meam, et de portis tribulatiónum, quæ circumdedérunt me: a pressúra flammæ, quæ circúmdedit me, et in médio ignis non sum æstuáta: de altitúdine ventris ínferi, et a lingua coinquináta, et a verbo mendácii, a rege iníquo, et a lingua iniústa: laudábit usque ad mortem ánima mea Dóminum: quóniam éruis sustinéntes te, et líberas eos de mánibus géntium, Dómine, Deus noster.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
       },
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Ecclus 51:1-8, 12</em></span><br>\nI will give You thanks, O Lord, O King; I will praise You, O God my Saviour! I will make known Your name; for You have been my helper and protector, and have preserved my body from destruction, from the scourge of a slanderous tongue, and from lips that went over to falsehood; and in the sight of those who stood by You have been my helper. And You have delivered me, according to the multitude of the mercy of Your name, from those who did roar, prepared to devour; from the power of those who sought my life, and from the gates of afflictions which compassed me about; from the oppression of the flames which hemmed me in on every side, and in the midst of the fire I was not burnt; from the deep belly of the nether world, and from an unclean tongue, and from lying words, from an unjust king, and from dishonest tongues. My soul shall praise the Lord even to death; because You, O Lord our God, save those who take refuge in You, and rescue them out of the hands of the nations.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eclo 51:1-8, 12</em></span><br>\nTe celebraré, Señor, Rey mío; te alabaré, Dios, Salvador mío. Celebro tu nombre, porque tú has sido mi ayuda y mi protector. Tú has salvado mi cuerpo de la perdición, de los lazos de la lengua maligna y de los labios mendaces; y ante mis adversarios te has hecho mi defensor. En la inmensidad de tus misericordias me has librado de los que rechinaban de dientes, prontos a devorarme, de las manos de los que buscaban mi vida, y de las tribulaciones que me cercaban, de la violencia de las llamas que me rodeaban, y en medio del fuego, no he sentido quemadura; tú me has sacado del hondo abismo de la tumba, de los labios impuros y de las palabras mentirosas; de la calumnia de una lengua injusta ante el rey. Alabará mi alma al Señor hasta la muerte, porque tú salvas del peligro a los que en ti esperan, y los libras de las manos de las naciones, Señor Dios nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 111:9, 2</em></span><br>\nLavishly he gives to the poor; his generosity shall endure forever.<br>\n<span class=\"marker\"><em>℣.</em></span> His posterity shall be mighty upon the earth; the upright generation shall be blessed."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 111:9; 111:2</em></span><br>\nProdigó sus larguezas, dió a los pobres; por eso su justicia permanece eternamente.<br>\n<span class=\"marker\"><em>℣.</em></span> Poderosa será su raza sobre la tierra; la posteridad de los justos será bendecida."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 16:24-27</em></span><br>\nAt that time, Jesus said to His disciples, If anyone wishes to come after Me, let him deny himself, and take up his cross, and follow Me. For he who would save his life will lose it; but he who loses his life for My sake will find it. For what does it profit a man, if he gain the whole world, but suffer the loss of his own soul? Or what will a man give in exchange for his soul? For the Son of Man is to come with His angels in the glory of His Father, and then He will render to everyone according to His conduct.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 16:24-27</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos: Si alguien quiere venir en pos de mí, niéguese a sí mismo, tome a cuestas su cruz y sígame. Pues quien quisiere poner a salvo su vida, la perderá; mas quien perdiere su vida por mi causa, la recobrará. Porque ¿qué provecho sacará el hombre si gana todo el mundo, pero pierde su alma? O ¿qué dará el hombre a cambio de recobrar su alma? Porque el Hijo del hombre ha de venir en la gloria de su Padre, acompañado de sus ángeles, y entonces dará en pago a cada cual conforme a sus obras.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Job 16:20</em></span><br>\nMy prayer is pure, and therefore I ask that a place may be given to my voice in heaven; for there is my judge, and He Who knows my conscience is on high. Let my prayer ascend to the Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Job 16:20</em></span><br>\nMi oración es pura y por eso pido que mi voz sea oída en el Cielo; porque allí está mi juez, y en las alturas el que me conoce: suba al Señor mi plegaria."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Hóstias, Dómine, quas tibi offérimus, propítius súscipe: et, intercedénte beáto Lauréntio Mártyre tuo, víncula peccatórum nostrórum absólve.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Romanus, Martyr</em></span><br>\nMunéribus nostris, quǽsumus, Dómine, precibúsque suscéptis: et cæléstibus nos munda mystériis, et cleménter exáudi.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Señor, recibe propicio las ofrendas que te traemos; y por la intercesión de tu santo mártir Lorenzo, líbranos de los lazos de nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Román, Mártir</em></span><br>\nSuplicámoste, Señor, que, pues acogiste favorablemente nuestros dones y súplicas, purifiques nuestras almas con los misterios celestiales y nos escuches con agrado.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 16:24</em></span><br>\nHe who wishes to come after Me, let him deny himself, and take up his cross, and follow Me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 16:24</em></span><br>\nEl que quiera venir en pos de mí, niéguese a sí mismo, tome su cruz y sígame."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, O Lord, our God, that as we joyfully commemorate St. Lawrence, Your Martyr, in this life, so may we rejoice by beholding him in eternity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Romanus, Martyr</em></span><br>\nWe beseech You, O almighty God, that we who have eaten the food of heaven may find in it, by the intercession of blessed Romanus, Your Martyr, strength against all harm.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Señor y Dios nuestro, suplicámoste nos concedas que así como al conmemorar a tu santo mártir Lorenzo, nos alegramos con la festividad temporal, así nos gocemos con su perpetua compañía.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Román, Mártir</em></span><br>\nSuplicámoste, oh Dios omnipotente, que habiendo recibido los alimentos celestiales, por la intercesión de tu santo mártir Román, nos pertrechemos por los mismos contra todo lo adverso.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

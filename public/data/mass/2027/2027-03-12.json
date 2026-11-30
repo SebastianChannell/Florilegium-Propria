@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Sexta infra Hebdomadam IV in Quadragesima",
-  "rank": "III. classis",
-  "note": "Commemoratio : S. Gregorii Papæ Confessoris et Ecclesiæ Doctoris",
+  "rank": "",
+  "note": "III. classis Commemoratio : S. Gregorii Papæ Confessoris et Ecclesiæ Doctoris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 18:15</em></span><br>\nLet the thought of my heart find favor before You, O Lord, my Rock and my Redeemer.<br>\n<span class=\"rubric\"><em>Ps 18:2</em></span><br>\nThe heavens declare the glory of God, and the firmament proclaims His handiwork.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet the thought of my heart find favor before You, O Lord, my Rock and my Redeemer."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 18:15</em></span><br>\nLos pensamientos de mi corazón están siempre delante de ti, Señor mío y redentor mío.<br>\n<span class=\"rubric\"><em>Ps 18:2</em></span><br>\nLos cielos publicaran la gloria de Dios, y el firmamento anuncia la grandeza de las obras de sus manos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLos pensamientos de mi corazón están siempre delante de ti, Señor mío y redentor mío."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who by your wondrous sacraments renew the world, grant that Your church may benefit from Your eternal decrees and not be deprived of temporal help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Gregory the Great, Pope, Confessor and Doctor of the Church</em></span><br>\nO God, Who granted the rewards of everlasting happiness to the soul of Your servant Gregory, mercifully grant that we who are weighed down with the burden of our sins may be raised up by his prayers to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que renuevas el mundo con inefables sacramentos, te rogamos concedas a tu Iglesia que no solamente prospere en sus eternas instituciones, mas también goce siempre de los auxilios temporales.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Gregorio, Papa, Confesor y Doctor de la Iglesia</em></span><br>\nOh Dios, que concediste al alma de tu siervo Gregorio el premio de la bienaventuranza eterna: concédenos propicio que, cuantos somos oprimidos por el peso de nuestros pecados, seamos auxiliados con sus preces delante de ti.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Kings<br>\n<span class=\"rubric\"><em>3 Kings 17:17-24</em></span><br>\nIn those days, the son of the woman, the mistress of the house, fell sick, and the sickness was very grievous, so that there was no breath left in him. And she said to Elias, What have I to do with you, O man of God? Have you come to me that my iniquities should be remembered, and that you should kill my son? And Elias said to her, Give me your son. And he took him out of her bosom, and carried him into the upper chamber where he abode, and laid him upon his own bed, and he cried to the Lord, and said, O Lord my God, have You afflicted also the widow, with whom I am after a sort maintained, so as to kill her son? And he stretched, and measured himself upon the child three times, and cried to the Lord and said, O Lord my God, let the soul of this child, I beseech You, return into his body. And the Lord heard the voice of Elias; and the soul of the child returned into him, and he revived. And Elias took the child, and brought him down from the upper chamber to the house below, and delivered him to his mother, and said to her, Behold, your son lives. And the woman said to Elias, Now by this I knew that you are a man of God, and the word of the Lord in your mouth is true.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de los Reyes<br>\n<span class=\"rubric\"><em>3 Reyes 17:17-24</em></span><br>\nSucedió después que enfermó el hijo de aquella mujer dueña de la casa, y la enfermedad era mortal, de suerte que quedó sin respiración alguna. Por lo cual dijo a Elías: ¿Qué te he hecho yo, oh varón de Dios? ¿Has entrado en mi casa para renovar la memoria de mis pecados, y en castigo de ellos hacer morir a mi hijo. Le respondió Elías: Dame tu hijo. Y tomándole de su regazo, lo llevó al aposento de arriba, donde estaba hospedado, y lo puso sobre su cama. Y clamó al Señor diciendo: ¡Oh Señor Dios mío!, ¿aun a esta viuda, que me sustenta del modo que puede, la has afligido, quitando la vida a su hijo? Después de esto se tendió, y se encogió sobre el niño por tres veces, y clamó al Señor diciendo: ¡Señor Dios mío! Te ruego que vuelvas el alma de este niño a sus entrañas. Oyó el Señor la súplica de Elías, y volvió el alma del niño a entrar en él y resucitó. Entonces Elías tomó el niño y lo bajó de su aposento al cuarto bajo de la casa, y se lo entregó a su madre diciéndole: Aquí tienes vivo a tu hijo. Y dijo la mujer a Elías: Ahora acabo de reconocer en esto que tú eres un varón de Dios, y que verdaderamente la palabra de Dios está en tu boca.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 117:8-9</em></span><br>\nIt is better to take refuge in the Lord rather than to trust in man.<br>\n<span class=\"marker\"><em>℣.</em></span> It is better to take refuge in the Lord rather than to trust in princes.<br>\n<br>\n<span class=\"rubric\"><em>Tract</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nO Lord, deal with us not according to our sins, nor requite us according to our crimes.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, remember not against us the iniquities of the past; may Your compassion quickly come to us, for we are brought very low. <span class=\"rubric\">kneel</span><br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour, because of the glory of Your Name, O Lord; deliver us and pardon our sins for Your Name’s sake."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 117:8-9</em></span><br>\nMejor es confiar en el Señor, que confiar en el hombre.<br>\n<span class=\"marker\"><em>℣.</em></span> Mejor es poner la esperanza en el Señor, que ponerla en los príncipes.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Ps 102:10</em></span><br>\nSeñor, no nos trates según merecen nuestros pecados, ni según nuestras culpas nos castigues.<br>\n<span class=\"rubric\"><em>Ps 78:8-9</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor, no te acuerdes de nuestras antiguas maldades: anticípense a favor nuestro cuanto antes tus misericordias; pues nos hallamos reducidos a extrema miseria. <span class=\"rubric\">Aquí se arrodilla</span>.<br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios Salvador nuestro: y por la gloria de tu nombre, líbranos, Señor, y perdona nuestros pecados, por amor a tu nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 11:1-45</em></span><br>\nAt that time, a certain man was sick, Lazarus of Bethany, the village of Mary and her sister Martha. Now it was Mary who anointed the Lord with ointment, and wiped His feet dry with her hair, whose brother Lazarus was sick. The sisters therefore sent to Him, saying, Lord, behold, he whom You love is sick. But when Jesus heard this, He said to them, This sickness is not unto death, but for the glory of God, that through it the Son of God may be glorified. Now Jesus loved Martha and her sister Mary, and Lazarus. So when He heard that he was sick, He remained two more days in the same place. Then afterwards He said to His disciples, Let us go again into Judea. The disciples said to Him, Rabbi, just now the Jews were seeking to stone You; and do You go there again? Jesus answered, Are there not twelve hours in the day? If a man walks in the day, he does not stumble, because he sees the light of this world. But if he walks in the night, he stumbles, because the light is not in him. These things He spoke, and after this He said to them, Lazarus, our friend, sleeps. But I go that I may wake him from sleep. His disciples therefore said, Lord, if he sleeps, he will be safe. Now Jesus had spoken of his death, but they thought He was speaking of the repose of sleep. So then Jesus said to them plainly, Lazarus is dead; and I rejoice on your account that I was not there, that you may believe. But let us go to him. Thomas, who is called the Twin, said therefore to his fellow-disciples, Let us also go, that we may die with Him. Jesus therefore came and found him already four days in the tomb. Now Bethany was close to Jerusalem, some fifteen stadia distant. And many of the Jews had come to Martha and Mary, to comfort them on account of their brother. When, therefore, Martha heard that Jesus was coming, she went to meet Him. But Mary remained at home. Martha therefore said to Jesus, Lord, if You had been here my brother would not have died. But even now I know that whatever You shall ask of God, God will give it to You. Jesus said to her, Your brother shall rise. Martha said to Him, I know that he will rise at the resurrection, on the last day. Jesus said to her, I am the resurrection and the life; he who believes in Me, even if he die, shall live; and whoever lives and believes in Me, shall never die. Do you believe this? She said to Him, ‘Yes, Lord, I believe that You are the Christ, the Son of God, Who have come into the world. And when she had said this, she went away and quietly called Mary her sister, saying, The Master is here and calls you. As soon as she heard this, she rose quickly and came to Him, for Jesus had not yet come into the village, but was still at the place where Martha had met Him. When, therefore, the Jews who were with her in the house and were comforting her, saw Mary rise up quickly and go out, they followed her, saying, She is going to the tomb to weep there. When, therefore, Mary came where Jesus was, and saw Him, she fell at His feet, and said to him, Lord, if You had been here, my brother would not have died. When, therefore, Jesus saw her weeping, and the Jews who had come with her weeping, He groaned in spirit and was troubled, and said, Where have you laid him? They said to Him, Lord, come and see. And Jesus wept. The Jews therefore said, See how He loved him. But some of them said, Could not He Who opened the eyes of the blind, have caused that this man should not die? Jesus therefore, again groaning in Himself, came to the tomb. Now it was a cave and a stone was laid against it. Jesus said, Take away the stone. Martha, the sister of him who was dead, said to Him, Lord, by this time he is already decayed, for he is dead four days. Jesus said to her, Have I not told you that if you believe you shall behold the glory of God? They therefore removed the stone. And Jesus, raising His eyes, said, Father, I give You thanks that You have heard Me. Yet I knew that You always hear Me; but because of the people who stand round, I spoke, that they may believe that You have sent Me. When He had said this, He cried out with a loud voice, Lazarus, come forth! And at once he who had been dead came forth, bound feet and hands with bandages, and his face was tied up with a cloth. Jesus said to them, Unbind him, and let him go. Many therefore of the Jews who had come to Mary, and had seen what He did, believed in Him.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 11:1-45</em></span><br>\nEstaba enfermo por este tiempo un hombre llamado Lázaro, vecino de Betania, patria de María y de Marta sus hermanas. <span class=\"rubric\">Esta María es aquella misma que derramó sobre el Señor el perfume, y le limpió los pies con sus cabellos; de la cual era hermano el Lázaro que estaba enfermo</span>. Las hermanas, pues, enviaron a decirle: Señor, mira que aquel a quien amas está enfermo. Oyendo Jesús el mensaje, les dijo: Esta enfermedad no es mortal, sino que está ordenada para gloria de Dios, con la mira de que por ella el Hijo de Dios sea glorificado. Jesús tenía particular afecto a Marta y a su hermana María y a Lázaro. Cuando oyó que éste estaba enfermo, se quedó aún dos días más en el mismo lugar. Después de pasados estos, dijo a sus discípulos: Vamos otra vez a la Judea. Le dijeron sus discípulos: Maestro, hace poco que los judíos querían apedrearte, y ¿quieres volver allá? Jesús les respondió: Pues, ¿no son doce las horas del día? El que anda de día no tropieza, porque ve la luz de este mundo; al contrario, quien anda de noche, tropieza, porque no tiene luz. Así dijo, y les añadió después: Nuestro amigo Lázaro duerme; mas yo voy a despertarle del sueño. A lo que dijeron sus discípulos: Señor, si duerme, sanará. Más Jesús había hablado del sueño de la muerte; y ellos pensaban que hablaba del sueño natural. Entonces les dijo Jesús claramente: Lázaro ha muerto; y me alegro por vosotros de no haberme hallado allí, a fin de que creáis. Pero vamos a él. Entonces Tomás, por otro nombre Dídimo, dijo a sus condiscípulos: Vamos también nosotros, y muramos con él. Llegó, pues, Jesús y halló que hacía ya cuatro días que Lázaro estaba sepultado. <span class=\"rubric\">Distaba Betania de Jerusalén como unos quince estadios</span>. Y habían ido muchos de los judíos a consolar a Marta y a María por la muerte de su hermano. Marta, luego que oyó que Jesús venía, le salió a recibir; y María se quedó en casa. Dijo, pues, Marta a Jesús: Señor, si hubieses estado aquí, no hubiera muerto mi hermano. Aunque estoy persuadida de que ahora mismo te concederá Dios cualquiera cosa que le pidieres. Le dijo Jesús: Tu hermano resucitará. Le respondió Marta: Bien sé que resucitará en la resurrección universal, que será el último día. Le dijo Jesús: Yo soy la resurrección y la vida: Quien cree en mí, aunque hubiere muerto, vivirá; y todo aquel que vive y cree en mí no morirá para siempre; ¿crees tú esto? Le respondió: ¡Oh Señor!, sí que lo creo, y que tú eres el Cristo, el Hijo de Dios vivo, que has venido a este mundo. Dicho esto, se fue, y llamó secretamente a María, su hermana, diciéndole: Está aquí el Maestro y te llama. Apenas ella oyó esto, se levantó apresuradamente, y fue a encontrarle. Porque Jesús no había entrado todavía en la aldea, sino que aún estaba en aquel mismo sitio en que Marta le había salido a recibir. Por eso los judíos que estaban con María, en la casa, y la consolaban, viéndola levantarse de repente, y salir fuera, la siguieron diciendo: Esta va sin duda al sepulcro para llorar allí. María, pues, habiendo llegado a donde estaba Jesús, viéndole, se postró a sus pies, y le dijo: Señor, si hubieses estado aquí, no habría muerto mi hermano. Jesús al verla llorar, y llorar también los judíos que habían venido con ella, se estremeció en su alma, y se conturbó a sí mismo, y dijo: ¿Dónde le pusisteis? Ven, Señor, le dijeron, y lo verás. Entonces a Jesús se le arrasaron los ojos en lágrimas. En vista de lo cual dijeron los judíos: Mirad cómo le amaba. Mas algunos de ellos dijeron: Pues éste, que abrió los ojos a un ciego de nacimiento, ¿no podía hacer que Lázaro no muriese? Finalmente, prorrumpiendo Jesús en nuevos sollozos, vino al sepulcro, que era una gruta cerrada con una gran piedra. Dijo Jesús: Quitad la piedra. Marta, hermana del difunto, le respondió: Señor, mira que ya hiede, pues hace ya cuatro días que está ahí. Le dijo Jesús: ¿No te he dicho que si creyeres, verás la gloria de Dios? Quitaron, pues, la piedra; y Jesús levantando los ojos al cielo, dijo: ¡Oh Padre!, gracias te doy porque me has oído: bien es verdad que yo sabía que siempre me oyes; mas lo he dicho por este pueblo que está alrededor de mí, con el fin de que crean que tú eres el que me has enviado. Dicho esto, gritó con voz muy alta y sonora: Lázaro, sal afuera. Y al instante el que había muerto salió fuera, ligado de pies y manos con fajas y tapado el rostro con un sudario. Les dijo Jesús: Desatadle, y dejadle ir. Con eso muchos de los judíos que habían venido a visitar a María y a Marta, y vieron lo que Jesús hizo, creyeron en él.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 17:28, 32</em></span><br>\nLowly people You save, O Lord, but haughty eyes You bring low; for who is God except You, O Lord?"
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 17:28, 32</em></span><br>\nTú Señor, salvarás al pueblo humilde, y humillarás los ojos altaneros; porque ¿Qué Dios hay fuera del Señor?"
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the gifts we offer, O Lord, cleanse us, we beseech You, that You may be always merciful to us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration S. Gregory the Great, Pope, Confessor and Doctor of the Church</em></span><br>\nGrant, we beseech You, O Lord, that through the intercession of blessed Gregory, this sacrifice may benefit us; for You have provided that by offering it, the sins of the whole world should be forgiven.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, que nos purifiquen los dones ofrecidos y hagan que tu estés siempre propicio con nosotros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Gregorio, Papa, Confesor y Doctor de la Iglesia</em></span><br>\nHaz, Señor, que por las súplicas de san Gregorio nos aproveche este sacrificio, con cuya inmolación concediste el perdón de los delitos de todo el mundo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Jn 11:33, 35, 43-44, 39</em></span><br>\nThe Lord, seeing the sisters of Lazarus weeping at the tomb, wept before the Jews, and cried out: Lazarus, come forth”: and he who had been dead four days came forth, bound hands and feet."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 11:33, 35, 43-44, 39</em></span><br>\nViendo el Señor a las hermanas de Lázaro que lloraban junto al sepulcro, lloró en presencia de los judíos, y exclamo: Lázaro, sal fuera; y salió teniendo atados los pies y las manos, aquel que hacía cuatro días había muerto."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the reception of this sacrament, we beseech You, O Lord, always free us from sin and protect us from all that works against us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Gregory the Great, Pope, Confessor and Doctor of the Church</em></span><br>\nO God, Who made Your Bishop, blessed Gregory, an equal to the saints in merit, graciously grant that we, who keep this feast in his memory, may also imitate the example given by his life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nGrant us, we beseech You, almighty God, that, conscious of our weakness, we may place our trust in Your strength, and rejoice forever in Your fatherly love.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que la participación de este sacramento nos purifique continuamente de nuestros propios delitos y nos defienda de toda adversidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Gregorio, Papa, Confesor y Doctor de la Iglesia</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, que has igualado por sus méritos al santo pontífice Gregorio con los demás santos, haz propicio que, celebrando la fiesta de su conmemoración, imitemos también los ejemplos de su vida.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nConcédenos, te pedimos, oh Dios todopoderoso, que quienes persuadidos de nuestra fragilidad recurrimos a tu poder, nos regocijemos siempre con tu asistencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

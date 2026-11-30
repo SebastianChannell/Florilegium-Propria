@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Cyrilli Episcopi Hierosolymitani Confessoris et Ecclesiæ Doctoris",
-  "rank": "Duplex",
-  "note": "Commemoratio: Feria Quarta infra Hebdomadam IV in Quadragesima",
+  "rank": "",
+  "note": "Duplex Commemoratio: Feria Quarta infra Hebdomadam IV in Quadragesima",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sir 15:5</em></span><br>\nIn the midst of the assembly he opened his mouth; and the Lord filled him with the spirit of wisdom and understanding; He clothed him with a robe of glory.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nIt is good to give thanks to the Lord, to sing praise to Your name, Most High.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIn the midst of the assembly he opened his mouth; and the Lord filled him with the spirit of wisdom and understanding; He clothed him with a robe of glory."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Eccli 15:5</em></span><br>\nEl Señor le ha abierto la boca en medio de la asamblea; lo ha llenado del espíritu de sabiduría y de inteligencia, lo ha revestido de honor y de gloria.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nBueno es alabar al Señor; cantar tu nombre, oh Altísimo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor le ha abierto la boca en medio de la asamblea; lo ha llenado del  espíritu de sabiduría y de inteligencia, lo ha revestido de honor y de gloria."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant us, we beseech You, almighty God, through the intercession of the blessed Bishop Cyril, so to acknowledge You, the only true God, and Jesus Christ Whom You have sent, that we may be found worthy to be forever numbered among the sheep who hear His voice.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the Fourth Week of Lent</em></span><br>\nO God, Who graciously grant to the righteous the rewards of their merits, and to sinners forgiveness through fasting, have mercy upon Your humble servants, so that, confessing our guilt, we may obtain pardon for our transgressions.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nDanos, te suplicamos, Dios omnipotente, que por intercesión de tu santo obispo Cirilo, de tal manera te conozcamos a ti, único Dios verdadero, y a tu enviado Jesucristo, que merezcamos ser contados por siempre entre las ovejas que oyen su voz.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Miércoles en la semana IV de Cuaresma</em></span><br>\nOh Dios, que concedes a los justos el premio de los méritos, y a los pecadores el perdón por medio del ayuno, apiádate de los que suplicamos, a fin de que la confesión de nuestras culpas nos haga merecer el perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -49,11 +61,15 @@
       "kind": "lesson",
       "latin": {
         "label": "Lectio",
-        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Eccli 39:6-14</em></span><br>\nJustus cor suum tradet ad vigilándum dilúculo ad Dóminum, qui fecit illum, et in conspéctu Altíssimi deprecábitur. Apériet os suum in oratióne, et pro delíctis suis deprecábitur. Si enim Dóminus magnus volúerit, spíritu intellegéntias replébit illum: et ipse tamquam imbres mittet elóquia sapiéntiæ suæ, et in oratióne confitébitur Dómino: et ipse díriget consílium ejus et disciplínam, et in abscónditis suis consiliábitur. Ipse palam fáciet disciplínam doctrínæ suæ, et in lege testaménti Dómini gloriábitur. Collaudábunt multi sapiéntiam ejus, et usque in sǽculum non delébitur. Non recédet memória ejus, et nomen ejus requirétur a generatióne in generatiónem. Sapiéntiam ejus enarrábunt gentes, et laudem ejus enuntiábit ecclésia.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
+        "html": "Léctio libri Sapiéntiæ<br>\n<span class=\"rubric\"><em>Eccli 39:6-14</em></span><br>\nJustus cor suum tradet ad vigilándum dilúculo ad Dóminum, qui fecit illum, et in conspéctu Altíssimi deprecábitur. Apériet os suum in oratióne, et pro delíctis suis deprecábitur. Si enim Dóminus magnus volúerit, spíritu intelligéntiæ replébit illum: et ipse tamquam imbres mittet elóquia sapiéntiæ suæ, et in oratióne confitébitur Dómino: et ipse díriget consílium ejus et disciplínam, et in abscónditis suis consiliábitur. Ipse palam fáciet disciplínam doctrínæ suæ, et in lege testaménti Dómini gloriábitur. Collaudábunt multi sapiéntiam ejus, et usque in sǽculum non delébitur. Non recédet memória ejus, et nomen ejus requirétur a generatióne in generatiónem. Sapiéntiam ejus enarrábunt gentes, et laudem ejus enuntiábit ecclésia.<br>\n<span class=\"marker\"><em>℟.</em></span> Deo grátias."
       },
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Ecclus 39:6-14</em></span><br>\nThe just man will give his heart to resort early to the Lord his Maker, and he will pray in the sight of the Most High. He will open his mouth in prayer, and will ask pardon for his sins. Then, if it pleases the Lord Almighty, He will fill him with the spirit of understanding; and he will pour forth his words of wisdom as showers, and in prayer give thanks to the Lord, Who will direct his knowledge and his counsel, as he meditates upon His mysteries. He will show the wisdom of what he has learned and glory in the Law of the Lord’s covenant. Many will praise his understanding; his fame can never be effaced; unfading will be his memory, through all generations his name will live; peoples will speak of his wisdom, the assembly will sing his praises.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 39:6-14</em></span><br>\nEl justo se afanará desde la aurora en entregar su corazón al Señor, que lo ha creado, y orará en presencia del Altísimo. Abrirá su boca en la oración y dirigirá una súplica por sus pecados. Si el Señor Altísimo lo quiere, se verá lleno del espíritu de inteligencia; él mismo difundirá entonces como una lluvia las palabras de su sabiduría, y celebrará al Señor en la oración. El Señor mismo dirigirá su consejo y su ciencia, y él meditará sobre los misterios de Dios. Él mismo hará brillar la doctrina de su enseñanza y se gloriará en la ley de la alianza del Señor. Muchos alabarán su inteligencia y nunca será olvidada. No se borrará su memoria y su nombre vivirá de generación en generación. Los pueblos celebrarán su sabiduría y la Iglesia publicará su elogio.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nThe mouth of the just shall meditate wisdom&nbsp;:<br>\n<span class=\"marker\"><em>℣.</em></span>  And his tongue shall speak judgment. The law of his God is in his heart, and his steps shall not be supplanted.<br>\n<span class=\"rubric\"><em>Ps 111:1-3</em></span><br>\nBlessed is the man that feareth the Lord: he shall delight exceedingly in his commandments.<br>\n<span class=\"marker\"><em>℣.</em></span> His seed shall be mighty upon earth: the generation of the righteous shall be blessed.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory and wealth shall be in his house: and his justice remaineth for ever and ever."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 36:30-31</em></span><br>\nLa boca del justo derrama sabiduría y su lengua habla justicia.<br>\n<span class=\"marker\"><em>℣.</em></span> Tiene en su corazón la ley de su Dios, y anda con firmes pasos.<br>\n<span class=\"rubric\"><em>Ps 111:1-3</em></span><br>\nBienaventurado el varón que teme al Señor, que se deleita en sus mandamientos.<br>\n<span class=\"marker\"><em>℣.</em></span> Su descendencia poseerá la tierra, la generación justa será bendecida.<br>\n<span class=\"marker\"><em>℣.</em></span> Habrá en su casa riquezas, y su generosidad durará por siempre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:23-28.</em></span><br>\nAt that time, Jesus said to His disciples, When they persecute you in one town, flee to another. Amen I say to you, you will not have gone through the towns of Israel before the Son of Man comes. No disciple is above his teacher, nor is the servant above his master. It is enough for the disciple to be like his teacher, and for the servant to be like his master. If they have called the master of the house Beelzebub, how much more those of his household! Therefore do not be afraid of them. For there is nothing concealed that will not be disclosed, and nothing hidden that will not be made known. What I tell you in darkness, speak it in the light; and what you hear whispered, preach it on the housetops. And do not be afraid of those who kill the body but cannot kill the soul. But rather be afraid of Him Who is able to destroy both soul and body in hell.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 10:23-28</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Cuando os persigan en una ciudad, huid a otra. En verdad os digo que no habréis acabado con las ciudades de Israel antes que venga el Hijo del hombre. No es el discípulo más que su maestro, ni el siervo más que su señor. Bástale al discípulo ser como su maestro, y al criado como su señor. Si al padre de familia le han llamado Belcebú, ¿cuánto más a los suyos? Así que no les temáis; porque nada está encubierto que no se haya de descubrir, ni oculto que no se haya de saber. Lo que os digo de noche, decidlo a la luz del día; y lo que oís al oído, pregonadlo desde los terrados. Nada temáis a los que matan el cuerpo, pero no pueden matar el alma; antes bien temed al que puede arrojar alma y cuerpo en el infierno.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 91:13</em></span><br>\nThe just shall flourish like the palm tree: he shall grow up like the cedar of Libanus."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 91:13</em></span><br>\nEl justo crece como la palmera; se eleva como un cedro del Libano."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, look favorably upon the unblemished offering we present to You and grant that by the merits of Your blessed Bishop and Confessor Cyril, we may earnestly endeavor to receive it with a clean heart.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the Fourth Week of Lent</em></span><br>\nWe humbly entreat You, almighty God, that these sacrificial gifts may cleanse us from sin, for in this way You grant us true health of soul and body.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Mira, Señor, la víctima sin mancha que te ofrecemos, y concédenos que por los méritos de tu santo obispo y confesor Cirilo, procuremos recibirla con corazón limpio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Miércoles en la semana IV de Cuaresma</em></span><br>\nHumildemente re rogamos, Oh Dios todopoderoso, que por medio de estos sacrificios sean perdonados nuestros pecados; para que así nos concedas verdades salud de alma y cuerpo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 12:42</em></span><br>\nThe faithful and prudent servant whom the master will set over his household to give them their ration of grain in due time."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 12:42</em></span><br>\nFue siervo fiel y prudente, puesto por su amo sobre su familia, para distribuir a  cada uno, a su tiempo, la ración de trigo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, Jesus Christ, may the sacrament of Your Body and Blood which we have received, make holy our minds and hearts through the prayers of blessed Bishop Cyril, and thus make us worthy to become sharers of the divine nature.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Wednesday in the Fourth Week of Lent</em></span><br>\nMay the sacrament we have received, O Lord, both fill us with spiritual nourishment and sustain us with bodily aid.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\n¡Oh Señor Jesucristo!, que el sacramento de tu cuerpo y sangre que hemos recibido santifique, por los ruegos de tu santo obispo Cirilo, nuestra mente y nuestro corazón, para que merezcamos participar de la divina naturaleza.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Miércoles en la semana IV de Cuaresma</em></span><br>\nHaz, oh Señor nuestro, que estos sacramentos que acabamos de recibir nos sacien de alimento espiritual y nos defiendan con auxilios corporales.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Transfiguratione Domini Nostri Jesu Christi",
-  "rank": "Duplex II. classis",
-  "note": "Commemoratio ad Laudes & Matutinum: Ss. Xysti II Papæ, Felicissimi et Agapiti Martyrum",
+  "rank": "",
+  "note": "Duplex II. classis Commemoratio ad Laudes & Matutinum: Ss. Xysti II Papæ, Felicissimi et Agapiti Martyrum",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 76:19</em></span><br>\nYour lightning illumined the world; the earth quivered and quaked.<br>\n<span class=\"rubric\"><em>Ps 83:2-3</em></span><br>\nHow lovely is Your dwelling place, O Lord of Hosts! My soul yearns and pines for the courts of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nYour lightning illumined the world; the earth quivered and quaked."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 76:19</em></span><br>\nTus resplandores iluminaron el mundo: se conmovió y retembló la tierra.<br>\n<span class=\"rubric\"><em>Ps 83:2-3</em></span><br>\n¡Qué hermosas son tus moradas, Señor! Mi alma suspira y  desfallece por los atrios del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nTus resplandores iluminaron el mundo: se conmovió y retembló la tierra."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who in the glorious Transfiguration of Your only-begotten Son strengthened the mysteries of faith by the testimony of the fathers, and, by the voice coming down in a shining cloud, miraculously betokened the complete adoption of Your children, mercifully grant that we be made co-heirs with that King of glory, and sharers in that same glory.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Xystus II Pope, Felicissimus and Agapitus, Martyrs</em></span><br>\nO God, Who permits us to celebrate the anniversary of the death of Your holy Martyrs, Sixtus, Felicissimus and Agapitus, grant that we may enjoy their companionship in everlasting happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que confirmaste los misterios de la fe por medio de la transfiguración de tu Unigénito con el testimonio de los padres; y proclamaste de un modo admirable la adopción perfecta de tus hijos, por la voz que salió de la nube luminosa; concédenos propicio que seamos hechos coherederos  del mismo Rey celestial y participantes de su gloria.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Sixto II Papa, y Felicísimo y Agapito Mártires</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios, que nos concedes celebrar la solemnidad de tus santos mártires Sixto, Felicísimo y Agapito!; danos el gozo de su compañía en la eterna bienaventuranza.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the second letter of St. Peter the Apostle<br>\n<span class=\"rubric\"><em>2 Pet. 1:16-19</em></span><br>\nBeloved: We were not following fictitious tales when we made known to you the power and coming of our Lord Jesus Christ, but we had been eyewitnesses of His grandeur. For He received from God the Father honor and glory, when from out the majestic glory a voice came down to Him, speaking thus: This is My beloved Son in Whom I am well pleased. And this voice we ourselves heard borne from heaven when we were with Him on the holy mount. And we have the word of prophecy, surer still, to which you do well to attend, as to a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta de San Pedro Apóstol<br>\n<span class=\"rubric\"><em>2 Pe 1:16-19</em></span><br>\nCarísimos: No nos fundábamos en fábulas fantasiosas cuando os dimos a conocer el poder y la venida de nuestro Señor Jesucristo, sino en que habíamos sido testigos oculares de su grandeza. Porque él recibió de Dios Padre honor y gloria cuando desde la sublime Gloria se le transmitió aquella voz: «Este es mi Hijo amado, en quien me he complacido». Y esta misma voz, transmitida desde el cielo, es la que nosotros oímos estando con él en la montaña sagrada. Así tenemos más confirmada la palabra profética y hacéis muy bien en prestarle atención como a una lámpara que brilla en un lugar oscuro hasta que despunte el día y el lucero amanezca en vuestros corazones.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:3; 44:2</em></span><br>\nFairer in beauty are You than the sons of men; grace is poured out upon Your lips.<br>\n<span class=\"marker\"><em>℣.</em></span> My heart overflows with a goodly theme; as I sing my ode to the King. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Wis. 7:26</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> He is the refulgence of eternal light, the spotless mirror, and the image of His goodness. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 44:3; 44:2</em></span><br>\nEres el más bello de los hijos de los hombres: en tus labios se derrama la gracia.<br>\n<span class=\"marker\"><em>℣.</em></span> De mi pecho brotó un himno armonioso: yo consagro mis obras al Rey. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sab 7:26</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Es el esplendor de la luz eterna, espejo sin mancilla e imagen de su bondad. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 17:1-9</em></span><br>\nAt that time, Jesus took Peter, James and his brother John, and led them up a high mountain by themselves, and was transfigured before them. And His face shone as the sun, and His garments became white as snow. And behold, there appeared to them Moses and Elias talking together with Him. Then Peter addressed Jesus, saying, Lord, it is good for us to be here. If You will, let us set up three tents here, one for You, one for Moses, and one for Elias. As he was still speaking, behold, a bright cloud overshadowed them, and behold, a voice out of the cloud said, This is My beloved Son, in Whom I am well pleased; hear Him. And on hearing it the disciples fell on their faces and were exceedingly afraid. And Jesus came near and touched them, and said to them, Arise, and do not be afraid. But lifting up their eyes, they saw no one but Jesus only. And as they were coming down from the mountain, Jesus cautioned them, saying, Tell the vision to no one, till the Son of Man has risen from the dead.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 17:1-9</em></span><br>\nEn aquel tiempo: Jesús tomó consigo a Pedro, a Santiago y a su hermano Juan, y subió con ellos aparte a un monte alto. Se transfiguró delante de ellos, y su rostro resplandecía como el sol, y sus vestidos se volvieron blancos como la luz. De repente se les aparecieron Moisés y Elías conversando con él. Pedro, entonces, tomó la palabra y dijo a Jesús: «Señor, ¡qué bueno es que estemos aquí! Si quieres, haré tres tiendas: una para ti, otra para Moisés y otra para Elías». Todavía estaba hablando cuando una nube luminosa los cubrió con su sombra y una voz desde la nube decía: «Este es mi Hijo, el amado, en quien me complazco. Escuchadlo». Al oírlo, los discípulos cayeron de bruces, llenos de espanto. Jesús se acercó y, tocándolos, les dijo: «Levantaos, no temáis». Al alzar los ojos, no vieron a nadie más que a Jesús, solo. Cuando bajaban del monte, Jesús les mandó: «No contéis a nadie la visión hasta que el Hijo del hombre resucite de entre los muertos».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 111:3</em></span><br>\nWealth and riches shall be in His house; His generosity shall endure forever. Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 111:3</em></span><br>\nGloria y riquezas abundaran en su casa y su justicia durará eternamente, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Hallow our offerings, we beseech You, O Lord, through the glorious Transfiguration of Your only-begotten Son, and cleanse us from the stains of our sins by the light of that same revelation.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration S. Xystus II Pope, Felicissimus and Agapitus, Martyrs</em></span><br>\nWe offer You, O Lord, the gifts of our service; may they be pleasing to You for the honor of Your just ones and, through Your mercy, bring us salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Santifica, Señor, te pedimos, esta oblación por la Transfiguración de tu Unigénito Hijo y purifícanos de las manchas de nuestras deudas con los resplandores de su misma claridad.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Sixto II Papa, y Felicísimo y Agapito Mártires</em></span><br>\nTe ofrecemos, Señor, los dones de nuestra devoción; que ellos te sean gratos por el honor que a tus santos tributan y a nosotros nos sean provechosos, por tu misericordia, para nuestra salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -125,7 +161,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Throne and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Navidad</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, pues que por el misterio de la Encarnación del Verbo habéis iluminado los ojos de nuestras almas con un nuevo destello de vuestro resplandor, para que, conociendo a Dios visiblemente, seamos atraídos por él al amor de las cosas invisibles. Por tanto, con los Ángeles, Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 17:9</em></span><br>\nTell the vision you have seen to no one, till the Son of Man has risen from the dead."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 17:9</em></span><br>\nNo digáis a nadie la visión que habéis visto, hasta que el Hijo del hombre resucite de entre los muertos."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that by the understanding of our minds made pure, we may grasp the mystery of the Transfiguration of Your only-begotten Son, which we celebrate by these solemn rites.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration S. Xystus II Pope, Felicissimus and Agapitus, Martyrs</em></span><br>\nGrant, we beseech You, O almighty and merciful God, that through the intercession of Your holy Martyrs, Sixtus, Felicissimus and Agapitus what we take into our mouths we may eat with pure heart.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nConcédenos, oh Dios omnipotente, que comprendamos los sagrados misterios de la Transfiguración de tu Hijo, que solemnemente celebramos, con la claridad de una llama limpia de pecado.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Sixto II Papa, y Felicísimo y Agapito Mártires</em></span><br>\nTe pedimos, Señor, nos concedas por la intercesión de tus santos mártires Sixto, Felicísimo y Agapito que recibamos con alma limpia el manjar tomado en nuestra boca.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

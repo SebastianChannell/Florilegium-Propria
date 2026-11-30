@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Raphaëlis Archangeli",
-  "rank": "III. classis",
-  "note": "Scriptura: Sabbato infra Hebdomadam XXI post Octavam Pentecostes IV. Octobris",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 102:20</em></span><br>\nBless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word.<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBless the Lord, O my soul; and, all my being, bless His holy name.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 102:20</em></span><br>\nBendecid al Señor todos vosotros sus ángeles, poderosos guerreros que ejecutáis sus órdenes y dóciles a la voz de su palabra.<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBendice, alma mía, al Señor; y todo mi ser bendiga su santo nombre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nBendecid al Señor todos vosotros sus ángeles, poderosos guerreros que ejecutáis sus órdenes y dóciles a la voz de su palabra."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who gave blessed Raphael the Archangel as a traveling companion to Your servant Tobias, grant us, Your servants, ever to be protected by his guardianship and by his help.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios, que hiciste que el arcángel San Rafael fuese compañero de camino de tu siervo Tobías!; concédenos a tus siervos ser siempre protegidos por él y defendidos con su auxilio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Tobias<br>\n<span class=\"rubric\"><em>Tob 12:7-15</em></span><br>\nIn those days, the Angel Raphael said to Tobias: It is good to hide the secret of a king: but honorable to reveal and confess the works of God. Prayer is good with fasting and alms, more than to lay up treasures of gold: for alms delivers from death, and the same is that which purges away sins, and makes to find mercy and life everlasting. But they who commit sin and iniquity are enemies to their own soul. I discover then the truth to you, and I will not hide the secret from you. When you prayed with tears, and buried the dead, and left your dinner, and hid the dead by day in your house, and buried them by night, I offered your prayer to the Lord. And because you were acceptable to God, it was necessary that temptation should prove you. And now the Lord has sent me to heal you, and to deliver Sara your son’s wife from the devil.  For I am the angel Raphael, one of the seven who stand before the Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de Tobías<br>\n<span class=\"rubric\"><em>Tob 12:7-15</em></span><br>\nEn aquel tiempo, el ángel Rafael dijo a Tobías: Bueno es ocultar el secreto del rey, pero es loable revelar y publicar las obras de Dios. Buena es la oración con el ayuno, y la limosna mucho mejor que tener guardados el oro y los tesoros, porque la limosna libra de la muerte; ella es la que purifica de los pecados; hace hallar la misericordia y la vida eterna. Mas los que cometen el pecado y la iniquidad son enemigos de su propia alma. Por tanto, voy a manifestaros la verdad, sin encubriros cosa alguna: Cuando orabas con lágrimas, y enterrabas los muertos, y te levantabas de la mesa a medio comer, y escondías los cadáveres en tu casa durante el día para enterrarlos por la noche, yo presentaba tu oración al Señor. Y, por lo mismo que eras acepto a Dios, fue preciso que la tentación te probase. Y ahora el Señor me ha enviado para curarte y librar del demonio a Sara, esposa de tu hijo. Porque yo soy el ángel Rafael, uno de los siete que asistimos ante el Señor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Tob 8:3</em></span><br>\nThe Angel of the Lord, Raphael, took and bound the devil.<br>\n<span class=\"rubric\"><em>Ps 146:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Great is our Lord and mighty in power. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 137:1-2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> In the presence of the Angels I will sing Your praise; I will worship at Your holy temple and give thanks to Your name, O Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Tob 8:3</em></span><br>\nRafael, el ángel del Señor, apresó al demonio y lo encadenó.<br>\n<span class=\"rubric\"><em>Ps 146:5.</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Grande es el Señor nuestro y grande su poder. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 137:1-2.</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> En presencia de los ángeles te cantare; me prosternare, Señor, cara a tu santo templo y tributaré alabanzas a tu nombre. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 5:1-4</em></span><br>\nAt that time, there was a feast of the Jews, and Jesus went up to Jerusalem. Now there is at Jerusalem, by the Sheepgate, a pool called in Hebrew Bethsaida, having five porticoes. In these were lying a great multitude of the sick, blind, lame, and those with shriveled limbs, waiting for the moving of the water. For an Angel of the Lord used to come down at certain times into the pool, and the water was troubled. And the first to go down into the pool after the troubling of the water was cured of whatever infirmity he had.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Joann 5:1-4</em></span><br>\nEn aquel tiempo se celebraba la fiesta de los judíos, y subió Jesús a Jerusalén. Hay en Jerusalén, junto a la Puerta de las ovejas, una piscina, que en hebreo se llama Betsalda, la cual tiene cinco pórticos. En estos yacía gran multitud de enfermos, ciegos, cojos, tullidos, que esperaban la agitación del agua. Porque el ángel del Señor descendía de tiempo en tiempo a la piscina, y agitaba el agua, y el primero que, después de haber sido agitada el agua, entraba en la piscina, quedaba sano de cualquier enfermedad que tuviese.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Apoc 8:3-4</em></span><br>\nAn Angel stood near the altar of the temple, having a golden censer in his hand, and there was given to him much incense; and the smoke of the perfumes ascended before God. Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Apoc 8:3; 8:4</em></span><br>\nPúsose un ángel ante el altar, con un incensario de oro en la mano, y diéronle muchos perfumes, y el humo de las aromas subió al acatamiento de Dios."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We offer You sacrifices of praise, O Lord, humbly praying You to accept them graciously, and to grant that they may be helpful for our salvation through the intercession of the Angels who intercede for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, este sacrificio de alabanza, suplicándote humildemente lo admitas propicio por la intercesión de los ángeles, y nos concedas que sean para nuestra salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Dan 3:58</em></span><br>\nAll you Angels of the Lord, bless the Lord: sing a hymn, and exalt Him above all forever."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Dan 3:58</em></span><br>\nBendecid al Señor, Ángeles del Señor, alabadle y ensalzadle sobre todas las cosas por todos los siglos."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, graciously send Your holy Archangel Raphael to help us, that he who we know stands ever in the presence of Your Majesty, may present our humble prayers for Your blessing.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nDígnate, Señor Dios, enviar en nuestro auxilio al santo arcángel Rafael; y él, que sabemos asiste siempre a tu majestad, te presente nuestras pobres plegarias, para que las bendigas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

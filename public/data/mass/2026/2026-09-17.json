@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Quinta infra Hebdomadam XVI post Octavam Pentecostes II. Septembris",
-  "rank": "IV. classis",
-  "note": "Commemoratio : Impressionis Stigmatum S. Francisci",
+  "rank": "",
+  "note": "IV. classis Commemoratio : Impressionis Stigmatum S. Francisci",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 85:3; 85:5</em></span><br>\nHave pity on me, O Lord, for to You I call all the day; for You, O Lord, are good and forgiving, abounding in kindness to all who call upon You.<br>\n<span class=\"rubric\"><em>Ps 85:1</em></span><br>\nIncline Your ear, O Lord; answer me, for I am afflicted and poor.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nHave pity on me, O Lord, for to You I call all the day; for You, O Lord, are good and forgiving, abounding in kindness to all who call upon You."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 85:3; 85:5</em></span><br>\nSeñor, ten misericordia de mí, porque no ceso en todo el día de clamar a ti; porque tú eres, Señor, suave y benigno, y muy bueno para con todos los que te invocan.<br>\n<span class=\"rubric\"><em>Sal. 85:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Inclina, Señor, tu oído a mis ruegos, y escúchame, porque ando pobre y desvalido.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nSeñor, ten misericordia de mí, porque no ceso en todo el día de clamar a ti; porque tú eres, Señor, suave y benigno, y muy bueno para con todos los que te invocan."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nMay Your grace, we beseech You, O Lord, ever go before us and follow us, and may it make us ever intent upon good works.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Impression of the Stigmata of St. Francis</em></span><br>\nO Lord, Jesus Christ, Who, to inflame our hearts with the fire of Your love when the world was becoming cold in spirit, renewed in the flesh of most blessed Francis the sacred marks of Your own passion, graciously grant that by his merits and prayers we may steadfastly carry our cross and bring forth worthy fruits of penance.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nSuplicámoste, Señor, que se nos anticipe siempre y nos acompañe tu gracia, y que nos haga solícitos y constantes en la práctica de las buenas obras.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración La Impresión de las SS. Llagas en el cuerpo de S. Francisco</em></span><br>\nSeñor Jesucristo, que para encender nuestros corazones con el fuego de tu amor, al resfriarse el mundo renovaste en el cuerpo del santísimo Francisco las sagradas llagas de tu Pasión: concédenos propicio que, por sus méritos y súplicas, llevemos constantemente la cruz y hagamos dignos frutos de penitencia.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Ephesians<br>\n<span class=\"rubric\"><em>Eph 3:13-21</em></span><br>\nBrethren: I pray you not to be disheartened at my tribulations for you, for they are your glory. For this reason I bend my knees to the Father of our Lord Jesus Christ, from Whom all fatherhood in heaven and on earth receives its name, that He may grant you from His glorious riches to be strengthened with power through His Spirit unto the progress of the inner man; and to have Christ dwelling through faith in your hearts: so that, being rooted and grounded in love, you may be able to comprehend with all the saints what is the breadth and length and height and depth, and to know Christ’s love which surpasses knowledge, in order that you may be filled unto all the fullness of God. Now, to Him Who is able to accomplish all things in a measure far beyond what we ask or conceive, in keeping with the power that is at work in us - to Him be glory in the Church and in Christ Jesus down through all the ages of time without end. Amen.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Efesios<br>\n<span class=\"rubric\"><em>Ef. 3:13-21</em></span><br>\nHermanos: os ruego que no desmayéis a causa de mis tribulaciones por vosotros: ellas son vuestra gloria. Por esta causa doblo mis rodillas ante el Padre de nuestro Señor Jesucristo, del cual deriva toda paternidad en los cielos y en la tierra; para que según las riquezas de su gloria, os dé firmeza en la virtud por su Espíritu en el hombre interior, para que Cristo more por la fe en vuestros corazones: estando arraigados y cimentados en caridad; para que podáis comprender con todos los Santos, cuál sea la anchura y largura, la alteza y profundidad de este misterio, y conocer también la caridad de Cristo, que excede a todo entendimiento; para que seáis llenos de toda plenitud de Dios. Y al que es poderoso para hacer todas las cosas más cumplidamente de lo que pedimos o entendemos, según la virtud que obra en nosotros: a Él sea la gloria en la Iglesia y en Jesucristo, por todas las generaciones y por los siglos de los siglos. Amén.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 101:16-17</em></span><br>\nThe nations shall revere Your name, O Lord, and all the kings of the earth Your glory.<br>\n<span class=\"marker\"><em>℣.</em></span> For the Lord has rebuilt Sion, and He shall appear in His glory. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 97:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Sing to the Lord a new song, for the Lord has done wondrous deeds. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 101:16-17</em></span><br>\nTemerán las naciones tu nombre, oh Señor, y todos los reyes de la tierra, tu gloria.<br>\n<span class=\"marker\"><em>℣.</em></span> Porque edificó el Señor a Sión, y será visto en su majestad. Aleluya. Aleluya.<br>\n<span class=\"rubric\"><em>Sal. 97:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Cantad al Señor un cántico nuevo, porque obró maravillas el Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 14:1-11</em></span><br>\nAt that time, when Jesus entered the house of one of the rulers of the Pharisees on the Sabbath to take food, they watched Him. And behold, there was a certain man before Him who had the dropsy. And Jesus asked the lawyers and Pharisees, saying, Is it lawful to cure on the Sabbath? But they remained silent. And He took and healed him and let him go. Then addressing them, He said, Which of you shall have an ass or an ox fall into a pit, and will not immediately draw him up on the Sabbath? And they could give Him no answer to these things. But He also spoke a parable to those invited, observing how they were choosing the first places at table, and He said to them, When you are invited to a wedding feast, do not recline in the first place, lest perhaps one more distinguished than you have been invited by him, and he who invited you and him come and say to you, ‘Make room for this man’; and then you begin with shame to take the last place. But when you are invited go and recline in the last place; that when he who invited you comes in, he may say to you, ‘Friend, go up higher!’ Then you will be honored in the presence of all who are at table with you. For everyone who exalts himself shall be humbled, and he who humbles himself shall be exalted.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc. 14:1-11</em></span><br>\nEn aquel tiempo: Entrando Jesús un sábado a comer en casa de un Fariseo principal, le estaban acechando. Y he aquí que un hombre hidrópico se puso delante de él. Y Jesús dirigiendo su palabra a los Doctores de la Ley y a los Fariseos, les dijo: ¿Es lícito curar en sádado? Mas ellos callaron. Entonces tomando Jesús a aquel hombre de la mano, le sanó y le despidió. Dirigiéndose después a ellos, les dijo: ¿Quién de vosotros hay que viendo su asno o su buey caído en un pozo, no le saque luego en día de sábado? Y a esto no le podían replicar. Observando también cómo los convidados escogían los primeros asientos en la mesa, les propuso una parábola, diciéndoles: Cuando fueres convidado a bodas, no te sientes en el primer lugar, no sea que haya allí otro convidado más honrado que tú, y venga aquél que os convidó a entrambos, y dirigiéndose a ti te diga: Deja el puesto a éste: y encones tengas que ocupar el último lugar con vergüeza tuya. Mas cuando fueres llamado, ve y siéntate en el último puesto, para que cuando venga el que te convidó, te diga: Amigo, sube más arriba. Entonces serás honrado delante de los demás comensales: porque todo aquel que se ensalza, será humillado: y el que se humilla, será ensalzado.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 39:14-15</em></span><br>\nDeign, O Lord, to rescue me; let all be put to shame and confusion who seek to snatch away my life. Deign, O Lord, to rescue me."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 39:14-15</em></span><br>\nSeñor, vuelve a mí los ojos para socorrerme: queden confusos y avergonzados aquellos que buscan mi vida para quitármela: Señor vuelve a mí los ojos para socorrerme."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Cleanse us by this sacrifice, we beseech You, O Lord, and by the workings of Your mercy, make us worthy to receive it.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Impression of the Stigmata of St. Francis</em></span><br>\nMake holy the gifts dedicated to You, O Lord, and by the intercession of blessed Francis, cleanse us from every stain of sin.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Rogámoste, Señor, nos purifiques en virtud del presente Sacrificio, y haz por tu misericordia que merezcamos participar de él.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración La Impresión de las SS. Llagas en el cuerpo de S. Francisco</em></span><br>\nSantifica, Señor, los presentes ofrecidos, y por la intercesión de S. Francisco, purifícanos de todas las manchas de las culpas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 70:16-18</em></span><br>\nO Lord, I will tell of Your singular justice; O God, You have taught me from my youth; and now that I am old and gray, O God, forsake me not."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal. 70:16-18</em></span><br>\nSeñor, me acordaré de sola tu justicia: fuiste mi maestro, oh Dios, desde mi juventud: y hasta la vejez y decrepitud no me desampares, Dios mío."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, we beseech You, graciously cleanse and renew our minds with the heavenly sacrament, so we may thereby also receive bodily help for the present as well as for the future.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Impression of the Stigmata of St. Francis</em></span><br>\nO God, Who in many ways showed in blessed Francis the wondrous mysteries of the Cross, grant, we beseech You, that we may always follow the example of his holiness and be strengthened by unceasing meditation upon that very Cross.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRogámoste, Señor, purifiques benigno nuestras almas y las renueves con los Sacramentos celestiales; de manera que recibamos para nuestros cuerpos asistencia para el presente y para lo futuro.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración La Impresión de las SS. Llagas en el cuerpo de S. Francisco</em></span><br>\nOh Dios, que demostraste de muchas maneras los admirables misterios de la cruz en tu Confesor S. Francisco; rogámoste nos concedas que sigamos siempre los ejemplos de su devoción, y nos fortalezcamos con la asidua meditación de la misma cruz.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

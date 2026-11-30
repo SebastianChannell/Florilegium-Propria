@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Dedicatione Basilicarum Ss. Apostolorum Petri et Pauli",
-  "rank": "Duplex majus",
-  "note": "Scriptura: Feria IV infra Hebdomadam VI quæ superfuit post Epiphaniam IV. Novembris",
+  "rank": "",
+  "note": "Duplex majus",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Gen. 28:17</em></span><br>\nHow awesome is this place! This is none other than the house of God; this is the gate of heaven; and it shall be called the court of God.<br>\n<span class=\"rubric\"><em>Ps 83:2-3</em></span><br>\nHow lovely is Your dwelling place, O Lord of Hosts! My soul yearns and pines for the courts of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nHow awesome is this place! This is none other than the house of God; this is the gate of heaven; and it shall be called the court of God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Gen 28:17</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh cuan terrible es este lugar! En verdad que es la casa de Dios y la puerta del cielo. <span class=\"rubric\">T. P. Aleluya.</span><br>\n<span class=\"rubric\"><em>Salm 83:2-3</em></span><br>\n¡Qué hermosas son tus moradas, Señor! Mi alma suspira y  desfallece por los atrios del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh cuan terrible es este lugar! En verdad que es la casa de Dios y la puerta del cielo. <span class=\"rubric\">T. P. Aleluya.</span>"
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\n<span class=\"rubric\"><em> Prayer on the anniversary of the dedication:</em></span><br>\nO God, Who for us bring each year the recurrence of the consecration day of this Your holy temple, and always bring us back safely to the sacred rites, hear the prayers of Your people and grant that whoever enters this temple to pray for blessings, may rejoice in having obtained whatever he sought.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, que todos los años haces revivir el día de la consagración de este santo templo, y nos conservas en vida para asistir a los santos misterios, escucha las preces de tu pueblo, y haz, que todo el que entre en este templo para pedir tus beneficios, tenga la alegría de haberlos conseguido.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Revelation<br>\n<span class=\"rubric\"><em>Rev 21:2-5</em></span><br>\nIn those days, I saw the holy city, New Jerusalem, coming down out of heaven from God, made ready as a bride adorned for her husband. And I heard a loud voice from the throne saying, Behold the dwelling of God with men, and He will dwell with them. And they will be His people, and God Himself will be with them as their God. And God will wipe away every tear from their eyes. And death shall be no more; neither shall there be mourning, nor crying, nor pain any more, for the former things have passed away. And He Who was sitting on the throne said, Behold, I make all things new!<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Apocalipsis<br>\n<span class=\"rubric\"><em>Apoc 21:2-5</em></span><br>\nEn aquellos días: Vi la ciudad santa, la nueva Jerusalén, que bajaba del cielo, de junto a Dios, compuesta como novia engalanada para su esposo. Y oí una gran voz que venía del trono y decía: He aquí la morada de Dios entre los hombres; y el Señor habitará con ellos, y ellos serán su pueblo. El mismo Dios estará con ellos. Él enjugará toda lágrima de sus ojos y no habrá ya muerte, ni llanto, ni gemido, ni dolor alguno, porque el primer mundo habrá pasado. Y dijo el que estaba sentado en el trono: He aquí que renuevo todas las cosas.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "This place was made by God, a priceless mystery; it is without reproof.<br>\n<span class=\"marker\"><em>℣.</em></span> O God, before Whom stands the choir of angels, give ear to the prayers of Your servants. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 137:2</em></span><br>\nI will worship at Your holy temple and give thanks to Your name. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "Dios ha hecho de este lugar el inestimable sacramento de su presencia, templo de santidad.<br>\n<span class=\"marker\"><em>℣.</em></span> ¡Oh, Dios!, a quien asiste el coro de ángeles, oye las plegarias de tus siervos. Aleluya, Aleluya.<br>\n<span class=\"rubric\"><em>Salm 137:2</em></span><br>\nMe postraré cara a tu santo templo, y rendiré homenaje a tu nombre. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 19:1-10</em></span><br>\nAt that time, Jesus entered and was passing through Jericho. And behold there was a man named Zacchaeus; and he was a leading publican, and he was rich. And he was trying to see Jesus, Who He was, but could not, on account of the crowd, because he was small of stature. So he ran on ahead and climbed up into a sycamore tree to see Him, for He was going to pass that way. And when Jesus came to the place, He looked up and saw him, and said to him, Zacchaeus, make haste and come down; for I must stay in your house today. And he made haste and came down, and welcomed Him joyfully. And upon seeing it all began to murmur, saying, He has gone to be the guest of a man who is a sinner. But Zacchaeus stood and said to the Lord, Behold, Lord, I give one-half of my possessions to the poor, and if I have defrauded anyone of anything, I restore it fourfold. Jesus said to him, Today salvation has come to this house, since he, too, is a son of Abraham. For the Son of Man came to seek and to save what was lost.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación ✠ del Santo Evangelio según san Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Luc 19:1-10</em></span><br>\nEn aquel tiempo: Habiendo entrado Jesús en Jericó, atravesaba la ciudad. Y he aquí que un hombre, llama do Zaqueo, jefe de los publicanos y rico, trataba de ver quién era Jesús. Y no lo lograba a causa del gentío, por ser de pequeña estatura. Se adelantó, pues, corriendo, y subióse a un sicómoro para verle, porque había de pasar por allí. Y en llegando al lugar, alzó Jesús los ojos y le dijo: Zaqueo baja de prisa, porque hoy he de parar en tu casa. Bajó a toda prisa y le recibió gozoso. Todos, al ver esto, murmuraban diciendo: Ha entrado a hospedarse en casa de un hombre pecador. Más Zaqueo, puesto en presencia del Señor le dijo: Señor, la mitad de mis bienes doy a los pobres, y si en algo hubiere defraudado a alguien, le devuelvo cuatro veces más. Díjole Jesús: Éste ha sido día de salvación para esta casa, porque también éste es hijo de Abrahán. Porque el hijo del Hombre ha venido a buscar y a salvar lo que había perecido.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>1 Par 29:17-18</em></span><br>\nO Lord God, in the simplicity of my heart I have joyfully offered all these things; and I have seen with great joy Your people which are here present: O God of Israel, keep this will, alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>1 Crón. 29:17-18</em></span><br>\n¡Oh Dios y Señor!, con sincero corazón te he ofrecido todas estas cosas; y veo ahora gozoso a tu pueblo, aquí reunido. ¡Oh Dios de Israel!, consérvanos estas buenas disposiciones. Aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "<span class=\"rubric\"><em>Outside the dedicated church</em></span><br>\nLook with favor upon our prayers, we beseech You, O Lord, that as we offer our prayers before You, we may, with Your help attain eternal rewards.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "<span class=\"rubric\"><em>En las otras iglesias</em></span><br>\nTe rogamos, Señor, atiendas a nuestras humildes súplicas y ofreciéndote los presentes votos, merezcamos llegar, con tu ayuda, a las eternas recompensas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Dedication of a Church</em></span><br>\nIt is truly right and just, proper and helpful toward salvation, that we always and everywhere give thanks to you, O Lord, holy Father, Almighty and eternal God, for you, the giver of all good gifts, inhabit this house of prayer which we have built, and unceasingly sanctify the Church which you founded. For your Church is the true house of prayer signified by these visible buildings, the temple where your glory dwells, the seat of unchangeable truth, the sanctuary of eternal charity. She is the ark which rescues us from the flood of this world and brings us into the port of salvation. She is the one beloved Bride whom Christ acquired by his blood and quickens by his Holy Spirit. In her bosom we are born anew by your grace, nourished by the milk of the Word, strengthened by the bread of life, encouraged by your merciful aid. With the help of her Bridegroom she struggles faithfully on earth and, crowned by him, is triumphant forever in heaven. Therefore with the Angels and Archangels, the Thrones and Dominations, and all the militant hosts of heaven, we continuously praise your glory in song, and say:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Dedicación de la iglesia</em></span><br>\nEn verdad es justo y necesario, es nuestro deber y salvación darte gracias siempre y en todo lugar, Señor, Padre santo, Dios todopoderoso y eterno, por Cristo, Señor nuestro. Porque en esta casa visible que hemos construido, donde reúnes y proteges sin cesar a esta familia que hacia ti peregrina, manifiestas y realizas de manera admirable el misterio de tu comunión con nosotros. En este lugar, Señor, tú vas edificando aquel templo que somos nosotros, y así la Iglesia, extendida por toda la tierra, crece unida, como Cuerpo de Cristo, hasta llegar a ser la nueva Jerusalén, verdadera visión de paz.<br>\nPor eso, Señor, te celebramos en el templo de tu gloria, y con todos los ángeles te bendecimos y te glorificamos, diciendo:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 21:13</em></span><br>\nMy house shall be called a house of prayer, says the Lord; in it everyone who asks receives: and he who seeks finds, and to him who knocks it shall be opened."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mat. 21:13</em></span><br>\nMi casa será llamada casa de oración, dice el Señor. En ella, todo el que pide, recibe; el que busca, encuentra; y al que llame se le abrirá. <span class=\"rubric\">T. P. Aleluya</span>."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\n<span class=\"rubric\"><em>On the day of dedication</em></span><br>\nWe beseech You, almighty God, that in this place which we, all unworthy, have dedicated to Your name, You will give a favorable hearing to all who petition You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\n¡OH Dios!, que con piedras viva s y escogidas preparas la eterna morada de tu gloria; dígnate auxiliar al pueblo que te implora, para que la extensión material de tu Iglesia en sus templos sea seguida de un crecimiento espiritual.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

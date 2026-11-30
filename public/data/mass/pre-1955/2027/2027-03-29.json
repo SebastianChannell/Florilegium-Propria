@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Die II infra octavam Paschæ",
-  "rank": "Duplex I. classis",
-  "note": "",
+  "rank": "",
+  "note": "Duplex I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Exod 13:5; 13:9</em></span><br>\nAnd when the Lord shall have brought thee a land that floweth with milk and honey, alleluia; and that the law of the Lord be always in thy mouth, alleluia.<br>\n<span class=\"rubric\"><em>Ps 104:1</em></span><br>\nGive glory to the Lord, and call upon his name: declare his deeds among the Gentiles.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAnd when the Lord shall have brought thee a land that floweth with milk and honey, alleluia; and that the law of the Lord be always in thy mouth, alleluia."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Exod 13:5; 13:9</em></span><br>\nEl Señor os ha introducido en la tierra que mana leche y miel, aleluya; y esté siempre en vuestros labios la ley del Señor, aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 104:1</em></span><br>\nAlabad al Señor e invocad su santo nombre; anunciad sus obras por todos los pueblos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor os ha introducido en la tierra que mana leche y miel, aleluya; y esté siempre en vuestros labios la ley del Señor, aleluya, aleluya."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who dost heal the sick world by the solemn gladness of the Passover, continue, we beseech thee, to pour forth thine heavenly gifts upon thy people, till the same shall bring them into perfect liberty, and finally avail them unto life everlasting.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, que con la solemnidad pascual diste al mundo remedio, te suplicamos sigas favoreciendo a tu pueblo con dones celestiales, para que merezca conseguir la perfecta libertad, y aproveche para la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 10:37-43.</em></span><br>\nIn those days Peter standing among the people, said: You know the word which hath been published through all Judea: for it began from Galilee, after the baptism which John preached, Jesus of Nazareth: how God anointed him with the Holy Ghost, and with power, who went about doing good, and healing all that were oppressed by the devil, for God was with him. And we are witnesses of all things that he did in the land of the Jews and in Jerusalem, whom they killed, hanging him upon a tree. Him God raised up the third day, and gave him to be made manifest, not to all the people, but to witnesses preordained by God, even to us, who did eat and drink with him after he arose again from the dead; And he commanded us to preach to the people, and to testify that it is he who was appointed by God, to be judge of the living and of the dead. To him all the prophets give testimony, that by his name all receive remission of sins, who believe in him.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de los Hechos de los Apóstoles<br>\n<span class=\"rubric\"><em>Act. 10, 37-43.</em></span><br>\nEn aquellos días: Estando Pedro en medio del pueblo, dijo: Hermanos, bien sabéis lo que ha ocurrido en toda la Judea; y cómo todos estos sucesos han tenido principio en Galilea, desde que Juan predicó el bautismo; sabéis también cómo ungió Dios con el Espíritu Santo y su virtud a Jesús de Nazaret, el cual pasó haciendo bien y curando a todos los oprimidos por el demonio, porque Dios moraba con él. Nosotros mismos somos testigos de todo cuanto hizo en el país de Judea y en Jerusalén, y esto no obstante, le quitaron la vida, colgándole en una cruz. Pero Dios le resucitó al tercer día, y dispuso que se dejase ver, no de todo el pueblo, sino de los predestinados por Dios para ser testigos; de nosotros, que hemos comido y bebido con Él después que resucitó de entre los muertos. Él nos mandó que predicásemos y testificásemos al pueblo que Él es el que está constituido por Dios juez de vivos y muertos. Todos los profetas testifican del mismo Señor, que todos los que creen en Él recibirán, en virtud de su nombre, la remisión de los pecados.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 117:24; 117:2.</em></span><br>\nThis is the day which the Lord hath made: let us be glad and rejoice therein.<br>\n<span class=\"marker\"><em>℣.</em></span> Let Israel now say, that He is good: for His mercy endureth forever. Allelúja, allelúja.<br>\n<span class=\"rubric\"><em>Matt 28:2</em></span><br>\nAn angel of the Lord descended from heaven, and coming, rolled back the stone, and sat upon it.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nChristians! to the Paschal Victim offer your thankful praises.<br>\nThe Lamb the sheep redeemeth: Christ, who only is sinless, reconcileth sinners to the Father.<br>\nDeath and life contended in that conflict stupendous: the Prince of Life, who died, deathless reigneth.<br>\nSpeak, Mary, declaring what thou sawest wayfaring.<br>\n“The tomb of Christ who now liveth: and likewise the glory of the Risen.<br>\nBright Angels attesting, the shroud and napkin resting.<br>\nYea, Christ my hope is arisen: to Galilee He goeth before you.”<br>\nWe know that Christ is risen, henceforth ever living: Have mercy, Victor King, pardon giving. Amen. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 117:24; 117:2</em></span><br>\nEste es el día que ha hecho el Señor; alegrémonos y regocijémonos en él.<br>\n<span class=\"marker\"><em>℣.</em></span> Diga ahora Israel que Dios es bueno, que su misericordia dura por los siglos.<br>\nAleluya, aleluya.<br>\n<span class=\"rubric\"><em>Matt 28:2</em></span><br>\nUn ángel del Señor bajó del cielo; y, acercándose, rodó la piedra y se sentó sobre ella.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\nA la Víctima pascual entonen alabanzas los cristianos.<br>\nRedimió el Cordero a las ovejas; Cristo, inocente, reconcilió con su Padre a los pecadores.<br>\nLa muerte y la vida lucharon un duelo admirable; el Señor de la vida reina vivo después de muerto.<br>\nDinos, María, ¿qué has visto en el camino?<br>\nVi el sepulcro de Cristo vivo y la gloria del Resucitado.<br>\nVi ángeles como testigos, vi el sudario y los vestidos.<br>\n¡Resucitó Cristo, mi esperanza! Precederá a sus discípulos en Galilea.<br>\n¡Sabemos que Cristo ha resucitado verdaderamente de entre los muertos! Tú, ¡oh Rey triunfador!, apiádate de nosotros. Amén. Aleluya.<br>\n<span class=\"rubric\"><em>Sequentia dicitur usque ad Sabbatum in Albis inclusive.</em></span>"
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 24:13-35</em></span><br>\nIn that time two of them went, the same day, to a town which was sixty furlongs from Jerusalem, named Emmaus. And they talked together of all these things which had happened. And it came to pass, that while they talked and reasoned with themselves, Jesus himself also drawing near, went with them. But their eyes were held, that they should not know him. And he said to them: What are these discourses that you hold one with another as you walk, and are sad? And the one of them, whose name was Cleophas, answering, said to him: Art thou only a stranger to Jerusalem, and hast not known the things that have been done there in these days? To whom he said: What things? And they said: Concerning Jesus of Nazareth, who was a prophet, mighty in work and word before God and all the people; And how our chief priests and princes delivered him to be condemned to death, and crucified him. But we hoped, that it was he that should have redeemed Israel: and now besides all this, to day is the third day since these things were done. Yea and certain women also of our company affrighted us, who before it was light, were at the sepulchre, And not finding his body, came, saying, that they had also seen a vision of angels, who say that he is alive. And some of our people went to the sepulchre, and found it so as the women had said, but him they found not. Then he said to them: O foolish, and slow of heart to believe in all things which the prophets have spoken. Ought not Christ to have suffered these things, and so to enter into his glory? And beginning at Moses and all the prophets, he expounded to them in all the scriptures, the things that were concerning him. And they drew nigh to the town, whither they were going: and he made as though he would go farther. But they constrained him; saying: Stay with us, because it is towards evening, and the day is now far spent. And he went in with them. And it came to pass, whilst he was at table with them, he took bread, and blessed, and brake, and gave to them. And their eyes were opened, and they knew him: and he vanished out of their sight. And they said one to the other: Was not our heart burning within us, whilst he spoke in this way, and opened to us the scriptures? And rising up, the same hour, they went back to Jerusalem: and they found the eleven gathered together, and those that were staying with them, Saying: The Lord is risen indeed, and hath appeared to Simon. And they told what things were done in the way; and how they knew him in the breaking of the bread.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Luc. 24:13-35</em></span><br>\nEn aquel tiempo: Dos de los discípulos de Jesús iban en el mismo día a una aldea llamada Emaús, distante de Jerusalén sesenta estadios, y hablaban entre sí de todo lo sucedido. Mientras así discurrían y conversaban, se les juntó el mismo Jesús y caminaba en su compañía; mas sus ojos estaban como velados, para que no le reconociesen. Díjoles, pues: ¿Qué conversación es ésa que lleváis entre los dos, y por qué estáis tan tristes? Uno de ellos, llamado Cleofás, le respondió: ¿Tú solo eres tan extranjero en Jerusalén que no sabes lo que ha pasado en ella estos días? Replicó Él: ¿Qué? Lo de Jesús Nazareno, respondieron ellos, el cual fue un profeta poderoso en obras y en palabras a los ojos de Dios y de todo el pueblo; y cómo los príncipes de los sacerdotes y nuestros jefes le entregaron para que fuese condenado a muerte; y cómo le han crucificado. Nosotros esperábamos que Él habría de redimir a Israel; y no obstante, después de todo esto, henos ya en el tercer día después que acaecieron dichas cosas. Es verdad que algunas mujeres de las nuestras nos han sobresaltado, porque antes de hacerse de día han ido al sepulcro, y, no habiendo hallado su cuerpo, se han vuelto diciendo habérseles aparecido unos ángeles, quienes les han asegurado que está vivo. Con eso, algunos de los nuestros han ido al sepulcro y han hallado ser cierto lo que las mujeres han dicho; pero a Jesús no le han encontrado. Entonces les dijo Él: ¡Oh necios y tardos de corazón para creer todo lo que tienen anunciado ya los profetas! Pues qué, ¿no convenía que padeciese Cristo todas estas cosas, y así entrase en su gloria? Y luego, empezando por Moisés y discurriendo por todos los profetas, les interpretó todo lo que de Él decían las Escrituras. Y se acercaron a la aldea adonde iban; y Él hizo ademán de pasar adelante. Mas ellos le insistieron, diciendo: Quédate con nosotros, porque ya atardece y el día va de caída. Y entró con ellos. Y estando sentado a la mesa con ellos, tomó el pan, lo bendijo, lo partió y se lo dio. Entonces se les abrieron los ojos y le conocieron; mas Él desapareció de su vista. Y se dijeron unos a otros: ¿No ardía nuestro corazón dentro de nosotros mientras nos hablaba en el camino y nos explicaba las Escrituras? Y levantándose en aquella misma hora, volvieron a Jerusalén; y hallaron reunidos a los once y a los que estaban con ellos, que decían: Verdaderamente ha resucitado el Señor y se ha aparecido a Simón. Y ellos contaron lo sucedido en el camino, y cómo le habían conocido en la fracción del pan.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Matt 28:2; 28:5-6</em></span><br>\nAn angel of the Lord descended from heaven, and said to the women: Jesus, whom you seek He is not here, for he is risen, as he said. Allelúja."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Matt 28:2; 28:5-6</em></span><br>\nEl ángel del Señor bajó del cielo, y dijo a las mujeres: A quien buscáis, ha resucitado, como dijo, aleluya."
       }
     },
     {
@@ -113,7 +145,11 @@
       },
       "english": {
         "label": "Secreta",
-        "html": "Adept, O Lord we beseech thee, the prayers with the sacrifices of the people, and grant that what we have begun at these paschal mysteries, may with thy help be a remedy for life eternal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Accept, O Lord we beseech thee, the prayers with the sacrifices of the people, and grant that what we have begun at these paschal mysteries, may with thy help be a remedy for life eternal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, las oraciones de tu pueblo juntamente con la oblación de estas ofrendas, para que, santificadas con los misterios pascuales, por un efecto de tu gracia nos sirvan de remedio para la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Easter</em></span><br>\nIt is truly meet and just, right and for our salvation, at all times to praise Thee, O Lord, but more gloriously especially on this day when Christ our Pasch was sacrificed. For He is the Lamb Who hath taken away the sins of the world: Who by dying hath destroyed our death: and by rising again hath restored us to life. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Pascua</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable, Señor, que os aclamemos glorioso en todo tiempo, pero especialmente en este día, en que fue sacrificado Cristo, nuestra pascua. Porque Él es el verdadero Cordero que ha borrado los pecados del mundo. Él es quien, muriendo, ha destruido nuestra muerte; y resucitando, nos ha devuelto la vida. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 24:34</em></span><br>\nThe Lord is risen indeed, and hath appeared to Simon."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Luc 24:34</em></span><br>\nResucitó el Señor, y se apareció a Pedro, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nPour forth upon us, O Lord, the spirit of Thy love, that, by Thy loving kindness, Thou mayest make to be of one mind those whom Thou hast satisfied with the Paschal Sacraments.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nInfúndenos, Señor, el espíritu de tu amor, y haz que vivan unidos de corazón tus fieles, a quienes has alimentado con los sacramentos de la Pascua.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

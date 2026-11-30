@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Beatæ Mariæ Virginis Reginæ",
-  "rank": "Duplex II. classis",
-  "note": "Commemoratio: Die II infra Octavam SSmi Cordis Jesu",
+  "rank": "",
+  "note": "Duplex II. classis Commemoratio: Die II infra Octavam SSmi Cordis Jesu",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<br>\nLet us all rejoice in the Lord, celebrating a feast in honor of the blessed Virgin Mary, our Queen, on whose solemnity the angels rejoice, and join in praising the Son of God.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nMy heart overflows with a goodly theme: as I sing my ode to the King.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet us all rejoice in the Lord, celebrating a feast in honor of the blessed Virgin Mary, our Queen, on whose solemnity the angels rejoice, and join in praising the Son of God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "Gocémonos todos en el Señor, celebrando la fiesta en honor de la bienaventurada Virgen María Reina; en cuya solemnidad se alegran los ángeles y alaban al Hijo de Dios.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nRebosa mi corazón en un bello discurso; es a un rey a quien digo mi poema.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nGocémonos todos en el Señor, celebrando la fiesta en honor de la bienaventurada Virgen María Reina; en cuya solemnidad se alegran los ángeles y alaban al Hijo de Dios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant we beseech You, O Lord, that we who keep the feast of the Blessed Virgin Mary, Our Queen, safe under her protection, may be worthy to have peace now and glory in the future.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Boniface, Bishop and Martyr</em></span><br>\nO God, Who, through the zeal of blessed Boniface, Your Martyr and Bishop, graciously called a multitude of people to the knowledge of Your name, mercifully grant that we who keep his feast may also enjoy his patronage.<br>\n<span class=\"rubric\"><em>Commemoration Second Day of the Octave of the Sacred Heart</em></span><br>\nO God, Who in the Heart of Your Son, wounded by our sins, mercifully lavish upon us the infinite riches of love, grant, we beseech You, that as we offer Him the faithful service of our devotion, we may also show forth fitting reparation.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe pedimos que nos concedas, Señor, a los que celebramos la solemnidad de la Bienaventurada Virgen María nuestra Reina, que, fortalecidos con su protección, merezcamos conseguir la paz en la vida presente y la gloria en la futura.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Bonifacio, Obispo y Mártir</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, que te has dignado llamar al conocimiento de tu nombre a multitud de pueblos por el celo de tu santo obispo y mártir Bonifacio; concede propicio que experimentemos la protección de aquél cuya solemnidad celebramos.<br>\n<span class=\"rubric\"><em>Conmemoración Día II de la Octava del Sagrado Corazón de Jesús</em></span><br>\nOh Dios que te dignaste otorgarnos bondadosamente los infinitos tesoros de tu amor, en el Corazón de tu Hijo, herido por nuestros pecados; concédenos, te suplicamos, que, al ofrecerle el devoto obsequio de nuestra piedad, le ofrezcamos también el obsequio de una digna reparación.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -53,7 +65,11 @@
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Eccli 24:5; 14:7; 14:9-11; 24:30-31</em></span><br>\nFrom the mouth of the Most High I came forth, the firstborn before all creatures. In the highest heavens did I dwell, my throne on a pillar cloud. Over all the land, over every people and nation I held sway, and by my power I have trodden under my feet the hearts of all the high and low. He who obeys me will not be put to shame, and they who work by me shall not sin. They who explain me shall have life everlasting.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Eccli 24:5; 14:7; 14:9-11; 24:30-31</em></span><br>\nFrom the mouth of the Most High I came forth, the firstborn before all creatures. In the highest heavens did I dwell, my throne on a pillar of cloud. Over all the land, over every people and nation I held sway, and by my power I have trodden under my feet the hearts of all the high and low. He who obeys me will not be put to shame, and they who work by me shall not sin. They who explain me shall have life everlasting.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 24:5; 14:7; 14:9-11; 24:30-31</em></span><br>\nYo salí de la boca del Altísimo y como nube cubrí toda la tierra. Yo habité en las alturas, y mi trono fue la columna de nube. Ocupé toda la tierra, en todo pueblo y nación ejercí mi imperio; en todos busqué descansar para establecer en ellos mi morada. El que me escucha jamás será confundido y los que me sirven no pecaran.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Rev 19:16; Ps 44:10</em></span><br>\nHe has on His garment and on His thigh a name written: King of kings and Lord of lords.<br>\n<span class=\"marker\"><em>℣.</em></span> The Queen takes her place at His right hand, in gold of Ophir. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> Hail, Queen of mercy, protect us from the enemy, and receive us at the hour of death. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ap 19:16; Ps 44:10</em></span><br>\nTiene él escrito en su manto y su muslo: Rey de reyes y Señor de señores.<br>\n<span class=\"marker\"><em>℣.</em></span> Esta a tu diestra la reina adornada de oro de Ofir. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Salve, Reina de misericordia, protégenos contra el enemigo y recíbenos en la hora de la muerte. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 1:26-33</em></span><br>\nAt that time, the angel Gabriel was sent from God to a town of Galilee called Nazareth, to a virgin betrothed to a man named Joseph, of the house of David, and the virgin’s name was Mary. And when the angel had come to her, he said, Hail, full of grace, the Lord is with you. Blessed are you among women. When she had heard him she was troubled at his word, and kept pondering what manner of greeting this might be. And the angel said to her, Do not be afraid, Mary, for you have found grace with God. Behold, you shall conceive in your womb and shall bring forth a Son; and you shall call His name Jesus. He shall be great, and shall be called the Son of the Most High; and the Lord God will give Him the throne of David His father, and He shall be king over the house of Jacob forever; and of His kingdom there shall be no end.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del santo Evangelio según san Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 1:26-33</em></span><br>\nEn aquel tiempo, fue enviado por Dios el ángel Gabriel a una ciudad de Galilea, llamada Nazaret, a una virgen desposada con un hombre llamado José, de la casa de David; el nombre de la virgen era María. Y entrando, le dijo: Alégrate, llena de gracia, el Señor está contigo. Ella se conturbó por estas palabras, y discurría qué significaría aquel saludo. El ángel le dijo: No temas, María, porque has hallado gracia delante de Dios; vas a concebir en el seno y vas a dar a luz un hijo, a quien pondrás por nombre Jesús. El será grande y será llamado Hijo del Altísimo, y el Señor Dios le dará el trono de David, su padre; reinará sobre la casa de Jacob por los siglos y su reino no tendrá fin.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<br>\nSprung from a royal line, all radiant is Mary, by whose prayers we most devoutly beg to be helped both in mind and in spirit."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<br>\nNacida de linaje real brilla María, con cuyas oraciones pedimos con la mayor devoción de la mente y del espíritu ser ayudados. Aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Accept, we beseech You, O Lord, the gifts of the rejoicing Church and grant by the pleading merits of the Blessed Virgin Mary, the Queen, that they may be helpful for our salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Boniface, Bishop and Martyr</em></span><br>\nMay a bountiful blessing, O Lord, descend upon these offerings and, through Your mercy, may it help to make us holy and to be joyful on the feast of blessed Boniface, Your Martyr and Bishop.<br>\n<span class=\"rubric\"><em>Commemoration Second Day of the Octave of the Sacred Heart</em></span><br>\nLook, we beseech You, O Lord, upon the Heart of Your beloved Son, with its boundless love, so that what we offer, may be an acceptable gift in Your sight and an atonement for our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Acepta, Señor, los dones de tu Iglesia exultante, y por los méritos de la Bienaventurada Virgen María nuestra Reina, concédenos que ellos nos sean auxilio y salud.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Bonifacio, Obispo y Mártir</em></span><br>\nTe rogamos, Señor, descienda copiosa bendición sobre estas ofrendas; y que ella, por tu misericordia, santifique nuéstras almas, y nos haga gozarnos en la solemnidad de tu santo mártir y obispo Bonifacio.<br>\n<span class=\"rubric\"><em>Conmemoración Día II de la Octava del Sagrado Corazón de Jesús</em></span><br>\nOs rogamos, Señor, que miréis al inefable amor del Corazón de vuestro amado Hijo; para que lo que os ofrecemos os sea así un obsequio agradable y expiación por nuestros pecados.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Blessed Virgin</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should praise and bless, and proclaim Thee, in the Feast of the Blessed Mary, ever-Virgin: Who also conceived Thine only-begotten Son by the overshadowing of the Holy Ghost, and the glory of her virginity still abiding, gave forth to the world the everlasting Light, Jesus Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Bienaventurada Virgen</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Y que os alabemos, bendigamos y aclamemos en la festividad de la bienaventurada siempre Virgen María. La cual concibió a vuestro Unigénito por obra del Espíritu Santo y, permaneciendo intacta la gloria de su virginidad, dio al mundo la luz eterna, Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "Most worthy Queen of the world, Mary ever Virgin, who have borne Christ the Lord, the Saviour of all, intercede for our peace and salvation."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "Reina del mundo dignísima, María Virgen perpetua, intercede por nuestra paz y salvación, tú, que engendraste a nuestro Señor Jesucristo, Salvador de todos."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe who have celebrated the sacred rites in honor of Holy Mary, our Queen, pray, O Lord, that through the intercession of her in whose honor they have been joyously performed, they may be helpful for our salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Boniface, Bishop and Martyr</em></span><br>\nMade holy by the sacrament of salvation, we beseech You, O Lord, that the prayers of blessed Boniface, Your Martyr and Bishop, under whose patronal care You have granted us to be ruled may never fail us.<br>\n<span class=\"rubric\"><em>Commemoration Second Day of the Octave of the Sacred Heart</em></span><br>\nMay Your sacrament, O Lord Jesus, give us holy zeal, so that, seeing the sweetness of Your most loving Heart, we may learn to despise the things of earth and love those of heaven.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTerminadas, Señor, estas solemnidades, que en honor de nuestra Reina la Virgen<br>\nMaría hemos celebrado, te rogamos que nos resulten saludables por la intercesión<br>\nde Aquella, en cuyo honor las hemos celebrado.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Bonifacio, Obispo y Mártir</em></span><br>\nSantificados, Señor, con el misterio de salvación, te rogamos que no nos falte la piadosa plegaria de tu santo obispo y mártir Bonifacio, por cuyo patrocinio nos has concedido ser gobernados.<br>\n<span class=\"rubric\"><em>Conmemoración Día II de la Octava del Sagrado Corazón de Jesús</em></span><br>\nSeñor Jesús, infundan vuestros Misterios en nuestras almas un divino fervor, con el cual, gustada la suavidad de vuestro dulcísimo Corazón, aprendamos a despreciar lo terreno y amar lo celestial.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

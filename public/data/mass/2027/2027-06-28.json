@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "In Vigilia Ss. Petri et Pauli Apostolorum",
-  "rank": "II. classis",
-  "note": "Scriptura: Feria secunda infra Hebdomadam VI post Octavam Pentecostes",
+  "rank": "",
+  "note": "II. classis",
   "sections": [
     {
       "id": "introit",
@@ -17,7 +17,11 @@
       },
       "english": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>John 21:18-19</em></span><br>\nThe Lord said to Peter, When you were young you girded yourself and walked where you would. But when you are old you will stretch forth your hands, and another will gird you, and lead you where you would not.Now this He said to signify by what manner of death he should glorify God.<br>\n<span class=\"rubric\"><em>Ps 18:1</em></span><br>\nThe heavens declare the glory of God, and the firmament proclaims His handiwork.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord said to Peter, When you were young you girded yourself and walked where you would. But when you are old you will stretch forth your hands, and another will gird you, and lead you where you would not.Now this He said to signify by what manner of death he should glorify God."
+        "html": "<span class=\"rubric\"><em>John 21:18-19</em></span><br>\nThe Lord said to Peter, When you were young you girded yourself and walked where you would. But when you are old you will stretch forth your hands, and another will gird you, and lead you where you would not. Now this He said to signify by what manner of death he should glorify God.<br>\n<span class=\"rubric\"><em>Ps 18:1</em></span><br>\nThe heavens declare the glory of God, and the firmament proclaims His handiwork.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord said to Peter, When you were young you girded yourself and walked where you would. But when you are old you will stretch forth your hands, and another will gird you, and lead you where you would not. Now this He said to signify by what manner of death he should glorify God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Juan 21:18-19</em></span><br>\nDijo el Señor a Pedro: cuando eras joven, tú mismo te ceñías e ibas donde querías; más cuando seas viejo, extenderás tus manos, y otro te ceñirá, y te llevará adonde tú no quieras. Esto lo dijo significando con qué muerte había de glorificar a Dios.<br>\n<span class=\"rubric\"><em>Salm. 18:2.</em></span><br>\nLos cielos narran la gloria de Dios y el firmamento publica la obra de sus manos.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDijo el Señor a Pedro: cuando eras joven, tú mismo te ceñías e ibas donde querías; más cuando seas viejo, extenderás tus manos, y otro te ceñirá, y te llevará adonde tú no quieras. Esto lo dijo significando con qué muerte había de glorificar a Dios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that we, whom you solidly established upon the rock of apostolic faith, be not troubled by any distress.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nNo permitas, Señor, que inquietud alguna nos perturbe a quienes nos has cimentado en la sólida roca de la fe de los apóstoles.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 3:1-10</em></span><br>\nIn those days, Peter and John were going up into the temple at the ninth hour of prayer. And a certain man, who had been lame from his mother’s womb, was being carried by, whom they laid daily at the gate of the temple called the Beautiful, that he might ask alms of those going into the temple. And he, seeing Peter and John about to go into the temple, asked for an alms. But Peter, gazing upon him with John, said, Look at us. And he looked at them earnestly, hoping to receive something from them. But Peter said, Silver and gold I have none; but what I have, that I give you. In the name of Jesus Christ of Nazareth, arise and walk. And taking him by the right hand, he raised him up, and immediately his feet and ankles became strong. And leaping up, he stood and began to walk, and went with them into the temple, walking and leaping and praising God. And all the people saw him walking and praising God. And they recognized him as the man who used to sit for alms at the Beautiful Gate of the temple, and they were filled with wonder and amazement at what had happened to him.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de los hechos de los apóstoles<br>\n<span class=\"rubric\"><em>Hechos 3:1-10</em></span><br>\nEn aquellos días subían Pedro y Juan al templo a la oración de la hora nona. Precisamente se solía llevar un hombre cojo de nacimiento, a quien se colocaba todos los días a la puerta del templo, llamada la Hermosa, para pedir limosna a los que entraban en el templo. Al ver a Pedro y Juan, que iban a entrar en el templo, les rogaba le diesen limosna. Pedro, fijando en él la mirada a una con Juan, le dijo: Míranos. Y él clavó en ellos sus ojos, esperando recibir algo de ellos. Mas Pedro le dijo: Plata y oro no tengo; pero lo que tengo, te lo doy: En el nombre de Jesucristo nazareno, levántate y anda. Y, tomándole la mano derecha, lo levantó y al punto se le consolidaron las plantas de los pies y sus tobillos. Púsose en pie de un salto y echó a andar; y entró con ellos en el templo andando y saltando y alabando a Dios. Todo el pueblo lo vio caminar y alabar a Dios. Y lo reconocían; que él era el que, para pedir limosna, se sentaba junto a la puerta Hermosa del templo. Y estaban llenos de estupor y de espanto por lo que con él había ocurrido.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 18:5, 2</em></span><br>\nThrough all the earth their voice resounds, and to the ends of the world, their message.<br>\n<span class=\"marker\"><em>℣.</em></span> The heavens declare the glory of God, and the firmament proclaims His handiwork."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Salm. 18:5; 18:2</em></span><br>\nSu voz resuena por toda la tierra, y por todos los confines del orbe sus palabras.<br>\n<span class=\"marker\"><em>℣.</em></span> Los cielos cantan la gloria de Dios, y el firmamento pregona las obras de sus manos."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 21:15-19</em></span><br>\nAt that time, Jesus said to Simon Peter, Simon, son of John, do you love Me more than these do? He said to Him, Yes, Lord, You know that I love You. He said to him, Feed My lambs. He said to him a second time, Simon, son of John, do you love Me? He said to Him, Yes, Lord, You know that I love You. He said to him, Feed My lambs. A third time He said to him, Simon, son of John, do you love Me? Peter was grieved because He said to him for the third time, Do you love Me? And he said to Him, Lord, You know all things, You know that I love You. He said to him, Feed My sheep. Amen, amen, I say to you, when you were young you girded yourself and walked where you would. But when you are old you will stretch forth your hands, and another will gird you, and lead you where you would not. Now this He said to signify by what manner of death he should glorify God.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Juan.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Juan 21:15-19</em></span><br>\nEn aquel tiempo, dijo Jesús a Simón Pedro: Simón, hijo de Juan, ¿me amas más que éstos? Sí, Señor, le contestó. Bien sabes tú que te amo. Dícele: Apacienta mis corderos. Segunda vez le dice: Simón, hijo de Juan, ¿me amas? Respondióle: Sí, Señor, tú sabes que te amo. Dícele: Apacienta mis corderos. Dícele por vez tercera: Simón, hijo de Juan, ¿me amas? Pedro se entristeció de que por tercera vez le preguntase si le amaba, y respondió: Señor, tú lo sabes todo; tú bien sabes que te amo. Díjole Jesús: Apacienta mis ovejas. En verdad, en verdad te digo, cuando eras joven, tú mismo te ceñías e ibas adonde querías; más, cuando seas viejo, abrirás los brazos y otro te ceñirá y te conducirá adonde tu no quieras. Esto lo decia para indicar con que muerte habia de glorificar a Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 138:17</em></span><br>\nTo me, Your friends, O God, are made exceedingly honorable; their principality is exceedingly strengthened."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm. 138:17</em></span><br>\nOh Dios! Veo que honras sobremanera a tus amigos, y que su poderío se acrecienta grandemente."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Sanctify the gift of Your people, we beseech You, O Lord, by the intercession of the Apostles, and cleanse us from the stains of our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Santifica, Señor, por la intercesión de tus Apóstoles, las ofrendas de tu pueblo, y purifícanos de las manchas de nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 21:15, 17</em></span><br>\nSimon, son of John, do you love Me more than these do? Lord, You know all things; You know, Lord, that I love You."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Juan 21:15; 21:17</em></span><br>\nSimón, hijo de Juan, ¿me amas más que éstos? Señor, tú lo sabes todo; tú sabes Señor, que te amo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, by the intercession of Your Apostles, defend from all harm those whom You have filled with heavenly food.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nDefiende, oh Señor, contra toda adversidad, por la intercesión de tus Apóstoles, a los que acabas de alimentar con el manjar celestial.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

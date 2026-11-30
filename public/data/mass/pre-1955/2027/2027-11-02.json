@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Commemoratione Omnium Fidelium Defunctorum Ad primam Missam",
-  "rank": "Duplex",
-  "note": "Scriptura: Feria Tertia infra Hebdomadam IV quæ superfuit post Epiphaniam I. Novembris",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>4 Esd. 2:34-35</em></span><br>\nEternal rest give to them, O Lord; and let perpetual light shine upon them.<br>\n<span class=\"rubric\"><em>Ps 64:2-3</em></span><br>\nTo You we owe our hymn of praise, O God, in Sion; to You must vows be fulfilled in Jerusalem. Hear my prayer; to You all flesh must come.<br>\nEternal rest give to them, O Lord; and let perpetual light shine upon them."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>4 Esd 2:34-35</em></span><br>\nDales, Señor, el descanso eterno, y la luz perpetua brille para ellos.<br>\n<span class=\"rubric\"><em>Ps 64:2-3</em></span><br>\nPara Ti, oh Dios, se canta un himno en Sion y para Ti entregan ofrendas en Jerusalén; escucha mi oración, a ti vendrá todo lo que está vivo.<br>\nDales, Señor, el descanso eterno, y la luz perpetua brille para ellos."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Creator and Redeemer of all the faithful, grant to the souls of Your servants and handmaids the remission of all their sins, that they may obtain by our loving prayers the forgiveness which they have always desired.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, Creador y Redentor de todos los fieles, concede a las almas de tus siervos y siervas la remisión de todos sus pecados, para que por nuestras piadosas súplicas consigan el perdón que siempre desearon.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>1 Cor. 15:51-57</em></span><br>\nBrethren: Behold, I tell you a mystery: we shall all indeed rise, but we shall not all be changed - in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet shall sound, and the dead shall rise incorruptible and we shall be changed. For this corruptible body must put on incorruption, and this mortal body must put on immortality. But when this mortal body put on immortality, then shall come to pass the word that is written, Death is swallowed up in victory! O death, where is your victory? O death, where is your sting? Now the sting of death is sin, and the power of sin is the Law. But thanks be to God Who has given us the victory through our Lord Jesus Christ.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera carta del Apóstol San Pablo a los Corintios<br>\n<span class=\"rubric\"><em>1 Cor 15:51-57</em></span><br>\nHermanos: He aquí que os digo un misterio: todos resucitaremos, mas no todos seremos inmutados. En un momento, en un abrir y cerrar de ojos, a la final trompeta; porque sonará la trompeta, y los muertos resucitarán incorruptos, y nosotros seremos inmutados. Porque es preciso que esto corruptible se vista de incorrupción, y esto mortal se vista de inmortalidad. Y cuando esto mortal se hubiere vestido de inmortalidad, entonces se cumplirá la palabra escrita: La muerte ha sido absorbida en la victoria. ¿Dónde está, muerte, tu victoria? ¿Dónde está, muerte, tu aguijón? El aguijón de la muerte es el pecado, y la fuerza del pecado es la ley. Mas gracias a Dios, que nos dio la victoria por nuestro Señor Jesucristo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -65,7 +81,11 @@
       },
       "english": {
         "label": "Gradual",
-        "html": "<span class=\"rubric\"><em>4 Esd. 2:34-35</em></span><br>\nEternal rest give to them, O Lord; and let perpetual light shine upon them.<br>\n<span class=\"rubric\"><em>Ps 111:7</em></span><br>\nThe just man shall be in everlasting remembrance; an evil report he shall not fear.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\nO Lord, absolve the souls of all the faithful departed from every bond of sin.<br>\n<span class=\"marker\"><em>℣.</em></span> And by the help of Your grace may they be worthy to escape the sentence of vengeance.<br>\n<span class=\"marker\"><em>℣.</em></span> And to enjoy all the beatitude of the light eternal.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\n<span class=\"rubric\"><em>May be omitted at Daily Mass</em></span><br>\nDreaded day, that day of ire,<br>\nWhen the world shall melt in fire,<br>\nTold by Sibyl and David’s lyre.<br>\n<br>\nFright men’s hearts shall rudely shift,<br>\nAs the Judge through gleaming rift<br>\nComes each soul to closely sift.<br>\n<br>\nThen, the trumpet’s shrill refrain,<br>\nPiercing tombs by hill and plain,<br>\nSouls to judgment shall arraign.<br>\n<br>\nDeath and nature stand aghast,<br>\nAs the bodies rising fast,<br>\nHie to hear the sentence passed.<br>\n<br>\nThen, before Him shall be placed,<br>\nThat whereon the verdict’s based,<br>\nBook wherein each deed is traced.<br>\n<br>\nWhen the Judge His seat shall gain,<br>\nAll that’s hidden shall be plain,<br>\nNothing shall unjudged remain.<br>\n<br>\nWretched man, what can I plead?<br>\nWhom to ask to intercede,<br>\nWhen the just much mercy need?<br>\n<br>\nYou, O awe-inspiring Lord,<br>\nSaving e’en when unimplored,<br>\nSave me, mercy’s fount adored.<br>\n<br>\nO sweet Jesus, mindful be,<br>\nThat You came on earth for me:<br>\nCast me not from You this day.<br>\n<br>\nSeeking me Your strength was spent<br>\nRansoming Your limbs were rent:<br>\nIs this toil to no intent?<br>\n<br>\nYou, awarding pains condign,<br>\nMercy’s ear to me incline,<br>\nEre the reckoning You assign.<br>\n<br>\nI, felon-like, my lot bewail,<br>\nSuffused cheeks my shame unveil:<br>\nGod! O let my prayer prevail.<br>\n<br>\nMary’s soul You fashioned white,<br>\nAnd did to heaven the thief invite;<br>\nHope in me these now excite.<br>\n<br>\nPrayers of mine in vain ascend:<br>\nYou are good and will forefend,<br>\nIn quenchless fire my life to end.<br>\n<br>\nWhen the cursed by shame oppressed,<br>\nEnter flames at Your behest,<br>\nCall me then to join the blessed.<br>\n<br>\nPlace amid Your sheep accord,<br>\nKeep me from the tainted horde,<br>\nSet me in Your sight, O Lord.<br>\n<br>\nProstrate, suppliant, now no more<br>\nUnrepenting, as of yore,<br>\nSave me dying, I implore.<br>\n<br>\nMournful day that day of sighs,<br>\nWhen from dust shall man arise,<br>\nStained with guilt his doom to know,<br>\n<br>\nMercy, Lord, on him bestow.<br>\nJesus, kind! Your souls release,<br>\nLed them thence to realms of peace.<br>\nAmen."
+        "html": "<span class=\"rubric\"><em>4 Esd. 2:34-35</em></span><br>\nEternal rest give to them, O Lord; and let perpetual light shine upon them.<br>\n<span class=\"rubric\"><em>Ps 111:7</em></span><br>\nThe just man shall be in everlasting remembrance; an evil report he shall not fear.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\nO Lord, absolve the souls of all the faithful departed from every bond of sin.<br>\n<span class=\"marker\"><em>℣.</em></span> And by the help of Your grace may they be worthy to escape the sentence of vengeance.<br>\n<span class=\"marker\"><em>℣.</em></span> And to enjoy all the beatitude of the light eternal.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\n<span class=\"rubric\"><em>May be omitted at Daily Mass</em></span><br>\nDreaded day, that day of ire,<br>\nWhen the world shall melt in fire,<br>\nTold by Sibyl and David’s lyre.<br>\n<br>\nFright men’s hearts shall rudely shift,<br>\nAs the Judge through gleaming rift<br>\nComes each soul to closely sift.<br>\n<br>\nThen, the trumpet’s shrill refrain,<br>\nPiercing tombs by hill and plain,<br>\nSouls to judgment shall arraign.<br>\n<br>\nDeath and nature stand aghast,<br>\nAs the bodies rising fast,<br>\nHie to hear the sentence passed.<br>\n<br>\nThen, before Him shall be placed,<br>\nThat whereon the verdict’s based,<br>\nBook wherein each deed is traced.<br>\n<br>\nWhen the Judge His seat shall gain,<br>\nAll that’s hidden shall be plain,<br>\nNothing shall unjudged remain.<br>\n<br>\nWretched man, what can I plead?<br>\nWhom to ask to intercede,<br>\nWhen the just much mercy need?<br>\n<br>\nYou, O awe-inspiring Lord,<br>\nSaving e’en when unimplored,<br>\nSave me, mercy’s fount adored.<br>\n<br>\nO sweet Jesus, mindful be,<br>\nThat You came on earth for me:<br>\nCast me not from You this day.<br>\n<br>\nSeeking me Your strength was spent<br>\nRansoming Your limbs were rent:<br>\nIs this toil to no intent?<br>\n<br>\nYou, awarding pains condign,<br>\nMercy’s ear to me incline,<br>\nEre the reckoning You assign.<br>\n<br>\nI, felon-like, my lot bewail,<br>\nSuffused cheeks my shame unveil:<br>\nGod! O let my prayer prevail.<br>\n<br>\nMary’s soul You fashioned white,<br>\nAnd did to heaven the thief invite;<br>\nHope in me these now excite.<br>\n<br>\nPrayers of mine in vain ascend:<br>\nYou are good and will forefend,<br>\nIn quenchless fire my life to end.<br>\n<br>\nWhen the cursed by shame oppressed,<br>\nEnter flames at Your behest,<br>\nCall me then to join the blessed.<br>\n<br>\nPlace amid Your sheep accord,<br>\nKeep me from the tainted horde,<br>\nSet me in Your sight, O Lord.<br>\n<br>\nProstrate, suppliant, now no more<br>\nUnrepenting, as of yore,<br>\nSave me dying, I implore.<br>\n<br>\nMournful day that day of sighs,<br>\nWhen from dust shall man arise,<br>\nStained with guilt his doom to know,<br>\n<br>\nMercy, Lord, on him bestow.<br>\nJesus, kind! Your souls release,<br>\nLead them thence to realms of peace.<br>\nAmen."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>4 Esd 2:34-35.</em></span><br>\nDales, Señor, el descanso eterno, y la luz perpetua brille para ellos.<br>\n<span class=\"rubric\"><em>Ps 111:7</em></span><br>\nLa memoria del justo será eterna y no temerá un renombre funesto.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\nAbsuelve, Señor, las almas de los fieles difuntos de los lazos de sus pecados. V. Ayúdales tu gracia para que puedan escapar a la sentencia de condenación.<br>\n<span class=\"marker\"><em>℣.</em></span> Y gozar eternamente la dicha de vivir en tu luz.<br>\n<br>\n<span class=\"rubric\"><strong><em>Sequentia</em></strong></span>\n<br>\n¡Oh día de ira aquel<br>\nen que el mundo se disolverá,<br>\ncomo lo atestiguan David y Sibila!<br>\n<br>\nCuán grande será el terror<br>\ncuando el juez venga<br>\na juzgarlo todo con rigor.<br>\n<br>\nLa trompeta, al esparcir su atronador sonido<br>\npor la región de los sepulcros,<br>\nreunirá a todos ante el trono.<br>\n<br>\nLa muerte se asombrará, y la naturaleza,<br>\ncuando resucite lo creado,<br>\nresponderá ante el Juez.<br>\n<br>\nSe abrirá el libro<br>\nen que está escrito todo aquello<br>\npor lo que el mundo será juzgado.<br>\n<br>\nEntonces el Juez tomará asiento.<br>\nCuanto estaba oculto será revelado,<br>\nnada quedará oculto.<br>\n<br>\n¿Qué diré yo, miserable?<br>\n¿A qué abogado acudiré<br>\ncuando aun el justo apenas está seguro?<br>\n<br>\n¡Oh Rey de terrible majestad,<br>\nque a los que salvas, salvas por gracia!<br>\n¡Sálvame, fuente de piedad!<br>\n<br>\nAcuérdate, piadoso Jesús,<br>\nde que por mí has venido al mundo;<br>\nno me pierdas en aquel día.<br>\n<br>\nAl buscarme, te sentaste fatigado,<br>\nme redimiste padeciendo en la cruz.<br>\n¡Que no se pierda tanto trabajo!<br>\n<br>\nOh justo juez de las venganzas,<br>\nconcédeme el perdón en el día<br>\nen que pidas cuentas.<br>\n<br>\nGimo como reo,<br>\nla culpa ruboriza mi cara.<br>\nPerdona, Señor a quien te lo suplica.<br>\n<br>\nTú que perdonaste a María,<br>\ny escuchaste al ladrón<br>\ny a mí mismo me diste la esperanza.<br>\n<br>\nMis plegarias no son dignas;<br>\npero Tú, buen Señor, muéstrate benigno,<br>\npara que yo no arda en el fuego.<br>\n<br>\nDame un lugar entre tus ovejas<br>\ny apártame del infierno,<br>\ncolocándome a tu diestra.<br>\n<br>\nArrojados los malditos<br>\na las terribles llamas,<br>\nconvócame con tus elegidos.<br>\n<br>\nTe ruego, suplicante y anonadado,<br>\ncon el corazón contrito como el polvo,<br>\nque me cuides en mi hora final.<br>\n<br>\n¡Oh día de lágrimas, aquel<br>\nen el que resurgirá del polvo<br>\nel hombre para ser juzgado como reo!<br>\n<br>\nPerdónale oh Dios.<br>\nPiadoso Señor Jesús:<br>\ndales el descanso eterno.<br>\nAmén."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 5:25-29</em></span><br>\nAt that time, Jesus said to the multitudes of the Jews, Amen, amen, I say to you, the hour is coming, and now is here, when the dead shall hear the voice of the Son of God, and those who hear shall live. For as the Father has life in Himself, even so He has given to the Son also to have life in Himself; and He has granted Him power to render judgment, because He is Son of Man. Do not wonder at this, for the hour is coming in which all who are in the tombs shall hear the voice of the Son of God. And they who have done good shall come forth unto resurrection of life; but they who have done evil unto resurrection of judgment.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 5:25-29</em></span><br>\nEn aquel tiempo dijo Jesús a las turbas de los judíos: En verdad, en verdad os digo que viene la hora, y ahora es, cuando los muertos oirán la voz del Hijo de Dios, y los que la oyeren vivirán. Porque como el Padre tiene vida en sí mismo, así dio también al Hijo tener vida en sí mismo; y le dio potestad de hacer juicio, porque es Hijo del hombre. No os admiréis de esto, porque viene la hora en que todos los que están en los sepulcros oirán la voz del Hijo de Dios; y saldrán los que hicieron el bien para resurrección de vida, mas los que hicieron el mal para resurrección de juicio.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "O Lord, Jesus Christ, King of glory, deliver the souls of all the faithful departed from the pains of hell and the deep pit; deliver them from the lion’s mouth, that hell engulf them not, nor they fall into darkness, but that Michael, the holy standard-bearer, bring them into the holy light * which You once promised to Abraham and his seed.<br>\n<span class=\"marker\"><em>℣.</em></span> We offer You, O Lord, sacrifices and prayers of praise; accept them for those souls whom we this day commemorate; grant them, O Lord, to pass from death to the life * which You once promised to Abraham and his seed."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "Señor Jesucristo, Rey de gloria, liberad las almas de los fieles difuntos de las llamas del Infierno y del Abismo sin fondo: liberadlos de la boca del león para que el abismo horrible no los engulla y no caigan en los lazos de las tinieblas. Que san Miguel, portador del estandarte, los introduzca en la santa luz; * como le prometiste a Abrahán y a su descendencia.<br>\n<span class=\"marker\"><em>℣.</em></span> Súplicas y alabanzas, Señor, te ofrecemos en sacrificio. Acéptalas en nombre de las almas en cuya memoria hoy las hacemos. Hazlas pasar, Señor, de la muerte a la vida, * como antaño prometiste a Abraham y a su descendencia."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Look with mercy, we beseech You, O Lord, upon the sacrificial gifts we offer for the souls of Your servants and handmaids, so that, to those upon whom You conferred the merits of Christian faith, You will also grant its reward.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Mira propicio, te rogamos, Señor, las hostias que te ofrecemos por las almas de tus siervos y siervas, para que a quienes diste el mérito de la fe cristiana les des también el premio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Dead</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, through Christ our Lord. In whom the hope of a blessed resurrection hath shone forth unto us; so that those who are saddened by the certain lot of dying, may be consoled by the promise of a future deathless life. For to Thy faithful people, O Lord, life is changed, not taken away: and when the home of this earthly sojourn is dissolved, an eternal dwelling place is being prepared in the heavens. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Difuntos</em></span><br>\nEn verdad es digno y justo, equitativo y saludable, que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, por Cristo nuestro Señor. en quien brilló para nosotros la esperanza de la feliz resurrección; para que, a quienes entristece la ineludible necesidad de morir, los consuele la promesa de la futura inmortalidad. Porque a vuestros fieles, Señor, se les cambia la vida; no se les quita; y una vez deshecha la casa de esta terrena morada, se consigue en el Cielo una habitación eterna. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>4 Esdr 2:35; 2:34</em></span><br>\nMay light eternal shine upon them, O Lord, with Your Saints forever, for You are kind.<br>\n<span class=\"marker\"><em>℣.</em></span> Grant them eternal rest, O Lord; and let perpetual light shine upon them: with Your Saints forever, for You are kind."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>4 Esdr 2:35; 2:34</em></span><br>\nBrille, Señor, para ellos la luz eterna * con tus santos para siempre, porque eres piadoso.<br>\n<span class=\"marker\"><em>℣.</em></span> Dales Señor el descanso eternos y brille para ellos la luz perpetua; * con tus santos para siempre porque eres piadoso."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the prayer of Your suppliants, O Lord, benefit the souls of Your servants and handmaids, that You may deliver them from all sins and make them sharers in Your redemption.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAproveche, te rogamos, Señor, a las almas de tus siervos y siervas la oración de tus suplicantes, para que las despojes de todos los pecados y las hagas partícipes de tu redención.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

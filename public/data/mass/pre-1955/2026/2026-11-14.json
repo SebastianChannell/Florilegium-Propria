@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Josaphat Episcopi et Martyris",
-  "rank": "Duplex",
-  "note": "Scriptura: Sabbato infra Hebdomadam V quæ superfuit post Epiphaniam III. Novembris",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "Let us all rejoice in the Lord, celebrating a feast-day in honor of the Blessed Martyr Josaphat, at whose martyrdom the angels rejoice, and give praise to the Son of God.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nExult, you just, in the Lord; praise from the upright is fitting.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet us all rejoice in the Lord, celebrating a feast-day in honor of the Blessed Martyr Josaphat, at whose martyrdom the angels rejoice, and give praise to the Son of God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nGocémonos todos en el Señor, celebrando esta fiesta en honor del santo mártir Josafat, de cuyo martirio se alegran los ángeles, y aclaman al Hijo de Dios.<br>\n<span class=\"rubric\"><em>Ps 32:1</em></span><br>\nAlegraos, justos, en el Señor; a los rectos de corazón conviene la alabanza.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nGocémonos todos en el Señor, celebrando esta fiesta en honor del santo mártir Josafat, de cuyo martirio se alegran los ángeles, y aclaman al Hijo de Dios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nArouse in Your Church, O Lord, the spirit with which blessed Josaphat, Your Martyr and Bishop, was filled when he laid down his life for his flock; so that, by his intercession, we, also moved and strengthened by the same spirit, may not fear to lay down our lives for our brethren.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, Señor, excites en tu Iglesia aquel Espíritu, del cual, lleno tu Mártir y Pontífice San Josafat, dio su vida por sus ovejas; para que, por su intercesión, movidos y alentados también nosotros de ese mismo Espíritu, no nos avergoncemos de dar nuestra vida por los hermanos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Hebrews<br>\n<span class=\"rubric\"><em>Heb 5:1-6</em></span><br>\nBrethren: Every high priest taken from among men is appointed for men in the things pertaining to God, that he may offer gifts and sacrifices for sins. He is able to have compassion on the ignorant and erring, because he himself also is beset with weakness, and by reason thereof is obliged to offer for sins, as on behalf of the people so also for himself. And no man takes the honor to himself; he takes it who is called by God, as Aaron was. So also Christ did not glorify Himself with the high priesthood, but He Who spoke to Him, “You are My Son, I this day have Begotten You.” As He says also in another place, “You are a priest forever, according to the order of Melchisedec.”<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la carta del Apóstol San Pablo a los Hebreos<br>\n<span class=\"rubric\"><em>Heb 5:1-6</em></span><br>\nHermanos: Todo pontífice, tomado de entre los hombres, es constituido a favor de los hombres en lo que a Dios toca, para que ofrezca presentes y sacrificios por los pecados. Él puede mostrarse indulgente con aquellos que ignoran y yerran, como quien se halla igualmente rodeado de miserias. Por eso, debe ofrecer sacrificios por sus propios pecados y por los del pueblo. Y nadie toma para sí este honor, sino el que es llamado de Dios como Aarón. Así también, Cristo no se atribuyó a sí mismo la gloria de hacerse pontífice, sino que se la dio el que le dijo: Tú eres mi Hijo, yo te engendro hoy. Como también dice en otro lugar: Tú eres sacerdote eternamente, según el orden de Melquisedec.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 88:21-23</em></span><br>\nI have found David, My servant; with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong.<br>\n<span class=\"marker\"><em>℣.</em></span> No enemy shall deceive him, nor shall the wicked afflict him. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> This is the priest whom the Lord has crowned. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 88:21-23</em></span><br>\nHe hallado a David, mi siervo, lo he ungido con mi óleo sagrado; mi mano le protegerá y le fortalecerá mi brazo.<br>\n<span class=\"marker\"><em>℣.</em></span> No podrá engañarle el enemigo; ni oprimirle el hijo de la iniquidad. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Éste es el gran sacerdote a quien coronó el Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 10:11-16</em></span><br>\nAt that time, Jesus said to the Pharisees: I am the Good Shepherd. The good shepherd lays down his life for his sheep. But the hireling, who is not a shepherd, whose own the sheep are not, sees the wolf coming and leaves the sheep and flees. And the wolf snatches and scatters the sheep; but the hireling flees because he is a hireling, and has no concern for the sheep. I am the Good Shepherd, and I know Mine and Mine know Me, even as the Father knows Me and I know the Father; and I lay down My life for My sheep. And other sheep I have that are not of this fold. Them also I must bring, and they shall hear My voice, and there shall be one fold and one Shepherd.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Joann 10:11-16</em></span><br>\nEn aquel tiempo: Dijo Jesús a los fariseos: Yo soy el buen Pastor. El buen Pastor da su vida por sus ovejas. Mas el mercenario, y el que no es pastor propio, como no son suyas las ovejas, en viendo venir al lobo, desampara las ovejas y huye, y el lobo las arrebata y dispersa el rebaño; el mercenario huye, porque es asalariado y no tiene interés en las ovejas. Yo soy el buen Pastor, y conozco mis ovejas, y las mías me conocen a mí. Así como me conoce a Mí mi Padre, y Yo conozco a mi Padre, así doy Yo mi vida por mis ovejas. Tengo también otras ovejas que no son de este aprisco, las cuales debo recoger; y oirán mi voz, y se hará un solo rebaño y un solo pastor.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>John 15:13</em></span><br>\nGreater love than this no one has, that one lay down his life for his friends."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Jn 15:13</em></span><br>\nNadie tiene amor más grande que el que da su vida por sus amigos."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Most merciful God, shower these offerings with Your blessing and strengthen us in the faith which St. Josaphat, Your Martyr and Bishop, upheld by the shedding of his blood.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios clementísimo, penetre tu bendición estos dones y confírmanos en la fe, que tu mártir y obispo san Josafat confesó derramando su sangre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 10:14</em></span><br>\nI am the Good Shepherd, and I know My sheep, and Mine know Me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Joannes 10:14</em></span><br>\nYo soy el buen Pastor, aleluya; y conozco mis ovejas, y las mías me conocen a mí, aleluya, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay this heavenly food, O Lord, impart to us that spirit of strength which unfailingly sustained the life of blessed Josaphat, Your Martyr and Bishop, unto victory for the honor of Your Church.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nQue esta mesa celestial nos conceda, Señor, aquel espíritu de fortaleza que sostuvo sin cesar la vida de tu santo mártir y obispo Josafat por el honor de la Iglesia hasta la victoria.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Octava Ss. Innocentium",
-  "rank": "Simplex",
-  "note": "",
+  "rank": "",
+  "note": "Simplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 8:3</em></span><br>\nOut of the mouths of babes and of sucklings, O God, You have fashioned praise because of Your foes.<br>\n<span class=\"rubric\"><em>Ps 8:2</em></span><br>\nO Lord, our Lord, how glorious is Your name over all the earth!<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nOut of the mouths of babes and of sucklings, O God, You have fashioned praise because of Your foes."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 8:3</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, para confusión de tus enemigos has puesto una perfecta alabanza en la boca de los niños y de los que maman.<br>\n<span class=\"rubric\"><em>Ps 8:2</em></span><br>\nSeñor, Señor nuestro, ¡Cuán admirable es tu nombre en toda la tierra!<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, para confusión de tus enemigos has puesto una perfecta alabanza en la boca de los niños y de los que maman."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -41,7 +49,11 @@
       },
       "english": {
         "label": "Collect",
-        "html": "Let us pray.<br>\nO God, Whose praise the Innocents, Your martyrs, this day proclaimed, not by speaking, but by dying, put to death in us all the wickedness of sin, so that Your faith which our tongue professes may be proclaimed also by our life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nO God, Who by the fruitful virginity of blessed Mary, have bestowed upon mankind the reward of eternal salvation, grant, we beseech You, that we may enjoy the intercession of her through whom we have been found worthy to receive among us the author of life, our Lord Jesus Christ, Your Son,<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and feedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "Let us pray.<br>\nO God, Whose praise the Innocents, Your martyrs, this day proclaimed, not by speaking, but by dying, put to death in us all the wickedness of sin, so that Your faith which our tongue professes may be proclaimed also by our life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nO God, Who by the fruitful virginity of blessed Mary, have bestowed upon mankind the reward of eternal salvation, grant, we beseech You, that we may enjoy the intercession of her through whom we have been found worthy to receive among us the author of life, our Lord Jesus Christ, Your Son,<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nMercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios, cuya gloria proclaman en este día los santos mártires inocentes, no con palabras, sino con su propia muerte!; destruye en nosotros toda malicia de pecado, para que nuestra vida testimonie con hechos la fe que confesaron con los labios.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nOh Dios, que por la fecunda virginidad de la bienaventurada María, disteis al mundo el premio de la salud eterna: concedednos, os rogamos, que experimentemos a favor nuestro la intercesión de Aquella por quien merecimos recibir al Autor de la vida, Jesucristo nuestro Señor:<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nEscucha con misericordia las oraciones de tu Iglesia, te rogamos, Señor, para que, superadas todas las adversidades y errores, te sirva con seguridad y libertad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Revelation<br>\n<span class=\"rubric\"><em>Apoc 14:1-5</em></span><br>\nIn those days, I saw the Lamb standing upon Mount Sion, and with Him a hundred and forty-four thousand having His name and the name of His Father written on their foreheads. And I heard a voice from heaven like a voice of many waters, and like a voice of loud thunder; and the voice that I heard was as of harpers playing on their harps. And they were singing as it were a new song before the throne, and before the four living creatures and the elders; and no one could learn the song except those hundred and forty-four thousand, who have been purchased from the earth. These are they who were not defiled with women; for they are virgins. These follow the Lamb wherever He goes. These were purchased from among men, first-fruits unto God and unto the Lamb, and in their mouth there was found no lie; they are without blemish before the throne of God.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del Apocalipsis del Apóstol San Juan<br>\n<span class=\"rubric\"><em>Apoc 14:1-5</em></span><br>\nEn aquellos días: Yo, Juan, vi sobre el monte de Sión al Cordero que estaba en pie, y con él a ciento cuarenta y cuatro mil, que tenían sellado sobre sus frentes el nombre de él y el de su Padre. Oí también un coro del cielo, semejante al ruido de muchas aguas, y al estampido de un trueno grande; y el coro que oí era como de citaristas que tañían sus cítaras. Y cantaban un cantar nuevo ante el trono, y delante de los cuatro animales y de los ancianos; y nadie podía cantar aquel cántico, sino aquellos ciento cuarenta y cuatro mil que fueron rescatados de la tierra. Estos son los que no se mancillaron con mujeres, porque son vírgenes. Éstos siguen al Cordero doquiera que vaya. Estos han sido rescatados de entre los hombres como primicias para Dios y para el Cordero, ni se ha hallado mentira en su boca, porque están sin mancha ante el trono de Dios.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nWe were rescued like a bird from the fowlers’ snare.<br>\n<span class=\"marker\"><em>℣.</em></span> Broken was the snare, and we were freed. Our help is in the name of the Lord, Who made heaven and earth. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 112:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Praise the Lord, you children, praise the name of the Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 123:7-8</em></span><br>\nNuestra alma escapó, como pájaro, del lazo de los cazadores.<br>\n<span class=\"marker\"><em>℣.</em></span> Rompióse el lazo, y quedamos libres. Nuestra ayuda está en el nombre del Señor, que hizo cielos y tierra. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 112:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Alabad, niños, al Señor, alabad su santo nombre. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 2:13-18</em></span><br>\nAt that time, an angel of the Lord appeared in a dream to Joseph, saying, Arise, and take the Child and His mother, and flee into Egypt, and remain there until I tell you. For Herod will seek the Child to destroy Him. So he arose, and took the Child and His mother by night, and withdrew into Egypt, and remained there until the death of Herod; that what was spoken by the Lord through the prophet might be fulfilled, Out of Egypt I called My Son. Then Herod, seeing that he had been tricked by the Magi, was exceedingly angry; and he sent and slew all the boys in Bethlehem and all its neighborhood who were two years old or under, according to the time that he had carefully ascertained from the Magi. Then was fulfilled what was spoken through Jeremias the prophet. A voice was heard in Rama, weeping and loud lamentation; Rachel weeping for her children, and she would not be comforted, because they are no more.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 2:13-18</em></span><br>\nEn aquel tiempo: Apareció en sueños el ángel del Señor a José y le dijo: Levántate, toma al Niño y a su Madre, y huye a Egipto, y estate allí hasta que yo te avise. Porque ha de suceder que Herodes busque al Niño para matarlo. Levantándose él de noche, tomó al Niño y a su Madre, y se retiró a Egipto; y allí estuvo hasta la muerte de Herodes, para que se cumpliese lo que dijo el Señor por el Profeta: De Egipto llamé a mi Hijo. Herodes, viéndose burlado de los magos, se irritó sobremanera, y mandó matar a todos los niños que había en Belén, y en todas sus cercanías, de dos años abajo, conforme al tiempo de la aparición de la estrella, que había averiguado de los magos. Viose cumplido entonces lo que predijo el profeta Jeremías, diciendo: En Ramá se oyen voces y muchos lloros y alaridos. Es Raquel que llora a sus hijos, sin querer consolarse, porque ya no existen.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 123:7</em></span><br>\nWe were rescued like a bird from the fowlers’ snare. Broken was the snare and we were freed."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 123:7</em></span><br>\nNuestra alma escapó, como pájaro, del lazo de los cazadores; rompióse el lazo, y quedamos libres."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Let not the gracious prayer of Your saints fail us, O Lord, but may it make our offerings acceptable to You and obtain for us Your mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nThrough Your mercy, O Lord, and by the intercession of blessed Mary, ever Virgin, the Mother of Your only-begotten Son, may this offering profit us for prosperity and peace, now and forevermore.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nProtect us, O Lord, who celebrate thy mysteries, that holding fast to divine things, we may serve thee with body and soul.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Que no nos falte, Señor, la piadosa oración de tus santos, la cual te haga gratos nuestros dones y nos consiga siempre tu perdón.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>de S. Maria tempore post partum</em></span><br>\nAprovéchenos, Señor, esta oblación, para que por vuestra gracia y por la intercesión de la bienaventurada siempre Virgen María logremos la dicha y la paz así en esta vida, como en la eterna.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nProtégenos, Señor, a quienes celebramos tus misterios, para que, apegados a las cosas divinas, te sirvamos en cuerpo y alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -125,7 +161,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Throne and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Navidad</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, pues que por el misterio de la Encarnación del Verbo habéis iluminado los ojos de nuestras almas con un nuevo destello de vuestro resplandor, para que, conociendo a Dios visiblemente, seamos atraídos por él al amor de las cosas invisibles. Por tanto, con los Ángeles, Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 2:18</em></span><br>\nA voice was heard in Rama, weeping and loud lamentation; Rachel weeping for her children, and she would not be comforted, because they are no more."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 2:18</em></span><br>\nEn Ramá se oyen voces y muchos lloros y alaridos. Es Raquel que llora a sus hijos, sin querer consolarse, porque ya no existen."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe have partaken, O Lord, of the dedicated gifts: may they, we beseech You, help us through the intercession of Your saints both for this life and life eternal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>of the Blessed Virgin Mary</em></span><br>\nMay this Communion, O Lord, cleanse us from sin and, through the intercession of the Blessed Virgin Mary, Mother of God, make us sharers of Your heavenly healing.<br>\n<br>\n<span class=\"rubric\"><em>for the Church</em></span><br>\nWe beseech thee, O Lord, our God, that thou permit not those, to whom thou hast given a participation of divine things to be subjected to human dangers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRecibidos los dones que te hemos ofrecido, haz, Señor, que, por intercesión de estos santos, nos confieran auxilios para la vida presente y la eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>De la Santísima Virgen María</em></span><br>\nLímpienos de pecado esta Comunión, Señor, y por intercesión de la Santísima Virgen María, Madre de Dios, háganos partícipes de tu curación celestial.<br>\n<br>\n<span class=\"rubric\"><em>Por la Iglesia</em></span><br>\nTe rogamos, Señor, Dios nuestro, que no permitas que quienes han recibido la participación de las cosas divinas queden sometidos a peligros humanos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

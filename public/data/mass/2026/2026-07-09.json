@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria quinta infra Hebdomadam VI post Octavam Pentecostes",
-  "rank": "IV. classis",
-  "note": "",
+  "rank": "",
+  "note": "IV. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps. 27:8-9.</em></span><br>\nThe Lord is the strength of His people, the saving refuge of His anointed. Save Your people, O Lord, and bless Your inheritance; and rule them forever!<br>\n<span class=\"rubric\"><em>Ps 27:1</em></span><br>\nTo You, O Lord, I call; O my God, be not deaf to me, lest, if You heed me not, I become one of those going down into the pit.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord is the strength of His people, the saving refuge of His anointed. Save Your people, O Lord, and bless Your inheritance; and rule them forever!"
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 27:8-9</em></span><br>\nEl Señor es la fortaleza de su pueblo; es un castillo de salvación para su ungido. Salva, Señor, a tu pueblo, y bendice a tu heredad, y rígelos siempre.<br>\n<span class=\"rubric\"><em>Ps 27:1</em></span><br>\nA ti, Señor, clamo; no te hagas sordo a mis ruegos, Dios mío. No calles, no sea que me asemeje a los que bajan al sepulcro.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor es la fortaleza de su pueblo; es un castillo de salvación para su ungido. Salva, Señor, a tu pueblo, y bendice a tu heredad, y rígelos siempre."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God of the heavenly powers, creator of all good things, implant in our hearts the love of Your Name, and bestow upon us an increase of godliness, fostering what is good, and, by Your loving care, guarding what You have fostered.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios todopoderoso, de quien procede todo don perfecto; infunde en nuestros corazones el amor de tu nombre, para que, haciendo más religiosa nuestra vida, aumentes el bien en nosotros y con solicitud amorosa lo conserves.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Romans<br>\n<span class=\"rubric\"><em>Rom 6:3-11.</em></span><br>\nBrethren: All we who have been baptized into Christ Jesus have been baptized into His death. For we were buried with Him by means of Baptism into death, in order that, just as Christ has arisen from the dead through the glory of the Father, so we also may walk in newness of life. For if we have been united with Him in the likeness of His death, we shall be so in the likeness of His resurrection also. For we know that our old self has been crucified with Him, in order that the body of sin may be destroyed, that we may no longer be slaves to sin; for he who is dead is acquitted of sin. But if we have died with Christ, we believe that we shall also live together with Christ; for we know that Christ, having risen from the dead, dies now no more, death shall no longer have dominion over Him. For the death that He died, He died to sin once for all, but the life that He lives, He lives unto God. Thus do you consider yourselves also as dead to sin, but alive to God in Christ Jesus our Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pablo a los Romanos<br>\n<span class=\"rubric\"><em>Rom 6:3-11.</em></span><br>\nHermanos: Cuantos fuimos bautizados en Cristo Jesús fuimos bautizados en su muerte. Por el bautismo fuimos sepultados con él en la muerte, para que, lo mismo que Cristo resucitó de entre los muertos por la gloria del Padre, así también nosotros andemos en una vida nueva. Pues si hemos sido incorporados a él en una muerte como la suya, lo seremos también en una resurrección como la suya; sabiendo que nuestro hombre viejo fue crucificado con Cristo, para que fuera destruido el cuerpo de pecado, y, de este modo, nosotros dejáramos de servir al pecado; porque quien muere ha quedado libre del pecado. Si hemos muerto con Cristo, creemos que también viviremos con él; pues sabemos que Cristo, una vez resucitado de entre los muertos, ya no muere más; la muerte ya no tiene dominio sobre él. Porque quien ha muerto, ha muerto al pecado de una vez para siempre; y quien vive, vive para Dios. Lo mismo vosotros, consideraos muertos al pecado y vivos para Dios en Cristo Jesús, Señor Nuestro.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps. 89:13, 1</em></span><br>\nReturn, O Lord! How long? Have pity on Your servants!<br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, You have been our refuge through all generations. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 30:2-3.</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> In You, O Lord, I take refuge; let me never be put to shame. In Your justice rescue me and release me, incline Your ear to me, make haste to deliver me! Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 89:13, 1</em></span><br>\nVuélvete, Señor, un poco, y atiende a los ruegos de tus siervos.<br>\n<span class=\"marker\"><em>℣.</em></span> Tú has sido, Señor, nuestro refugio de generación en generación. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 30:2-3.</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> En ti, Señor, busco amparo, no sea confundido para siempre. Líbrame por tu justicia, y sálvame; inclina a mí tu oído, corre a librarme. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Mark<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Mark 8:1-9</em></span><br>\nAt that time, when there was a great crowd with Jesus, and they had nothing to eat, He called His disciples together and said to them, I have compassion on the crowd, for behold, they have now been with Me three days, and have nothing to eat; and if I send them away to their homes fasting, they will faint on the way, for some of them have come from a distance. And His disciples answered Him, How will anyone be able to satisfy these with bread, here in a desert? And He asked them, How many loaves have you? And they said, Seven. And He bade the crowd recline on the ground. Then taking the seven loaves, He gave thanks, broke them and gave them to His disciples to distribute; and they set them before the crowd. And they had a few little fishes; and He blessed them, and ordered them to be distributed. And they ate and were satisfied; and they took up what was left of the fragments, seven baskets. Now those who had eaten were about four thousand. And He dismissed them.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del santo Evangelio según San Marcos<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mc 8:1-9</em></span><br>\nEn aquel tiempo: Como de nuevo se había reunido mucha gente y no tenían qué comer, Jesús llamó a sus discípulos y les dijo: «Siento compasión de la gente, porque llevan ya tres días conmigo y no tienen qué comer, y si los despido a sus casas en ayunas, van a desfallecer por el camino. Además, algunos han venido desde lejos». Le replicaron sus discípulos: «¿Y de dónde se puede sacar pan, aquí, en despoblado, para saciar a tantos?». Él les preguntó: «¿Cuántos panes tenéis?». Ellos contestaron: «Siete». Mandó que la gente se sentara en el suelo y tomando los siete panes, dijo la acción de gracias, los partió y los fue dando a sus discípulos para que los sirvieran. Ellos los sirvieron a la gente. Tenían también unos cuantos peces; y Jesús pronunció sobre ellos la bendición, y mandó que los sirvieran también. La gente comió hasta quedar saciada y de los trozos que sobraron llenaron siete canastas; eran unos cuatro mil y los despidió.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps. 16:5-7</em></span><br>\nMake my steps steadfast in Your paths, that my feet may not falter. Incline Your ear to me; hear my word. Show Your wondrous kindness, O Lord, O Saviour of those who trust in You."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 16:5-7</em></span><br>\nAfianza mis pasos en tus sendas, para que no vacilen mis pies. Préstame atención y oye mis palabras; haz que brillen en mí tus misericordias, pues salvas a los que esperan en ti, Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Mercifully hear our humble prayers, O Lord, and graciously accept these offerings of Your people, and grant that no prayer may be without effect, no petition in vain, so that what we ask in faith, we may really obtain.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Muéstrare, Señor, propicio a nuestros ruegos, y acepta benigno estas ofrendas de tu pueblo; y para que ningún anhelo sea fallido y ninguna oración desatendida, haz que consigamos eficazmente lo que con fe pedimos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps. 26:6</em></span><br>\nI will go round, and offer in His tent, sacrifices with shouts of gladness; I will sing and chant praise to the Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps. 26:6</em></span><br>\nRodearé tu altar e inmolaré en tu santo templo víctimas de júbilo; cantaré y, entonaré un salmo al Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe have been filled with Your gifts, O Lord; grant, we beseech You, that we may be cleansed and strengthened by their effect.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nYa que hemos sido colmados de tus dones, haz, Señor, que quedemos limpios mediante su virtud y fortalecidos con su auxilio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

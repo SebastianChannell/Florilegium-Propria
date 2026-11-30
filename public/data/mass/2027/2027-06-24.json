@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "In Nativitate S. Joannis Baptistæ",
-  "rank": "I. classis",
-  "note": "",
+  "rank": "",
+  "note": "I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Isa 49:1-2</em></span><br>\nFrom my mother’s womb the Lord called me by my name, and made of me a sharp-edged sword; He concealed me in the shadow of His arm, and made me a polished arrow.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nIt is good to give thanks to the Lord, to sing praise to Your name, Most High.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nFrom my mother’s womb the Lord called me by my name, and made of me a sharp-edged sword; He concealed me in the shadow of His arm, and made me a polished arrow."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Isa 49:1-2</em></span><br>\nDesde el seno de mi madre me ha llamado el Señor por mi nombre y ha hecho de mi boca cortante espada; bajo la sombra de su mano me ha ocultado y me ha hecho como flecha acerada.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nBueno es alabar al Señor y cantar tu nombre, oh Altísimo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nDesde el seno de mi madre me ha llamado el Señor por mi nombre y ha hecho de mi boca cortante espada; bajo la sombra de su mano me ha ocultado y me ha hecho como flecha acerada."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who made this a day most worthy of our celebration because of blessed John; grant Your people the grace of spiritual joys and direct the minds of all the faithful into the path of eternal salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios! Que nos haces honrar este día con el nacimiento de san Juan; concede a tus pueblos la gracia de los goces espirituales, y guía las almas de todos los fieles por el camino de la salvación eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Isaias<br>\n<span class=\"rubric\"><em>Isa 49:1-3, 5-7.</em></span><br>\nHear me, O coastlands, listen, O distant peoples. The Lord called me from birth, from my mother’s womb He gave me my name. He made of me a sharp-edged sword and concealed me in the shadow of His arm. He made me a polished arrow, in His quiver He hid me. You are My servant, He said to me, Israel, through whom I show My glory. And now says the Lord Who formed me as His servant from the womb, I will make you a light to the nations, that My salvation may reach to the ends of the earth. When kings shall see you, they shall stand up, and princes shall prostrate themselves because of the Lord, the Holy One of Israel Who has chosen you.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del Profeta Isaías<br>\n<span class=\"rubric\"><em>Isa 49:1-3, 5-7</em></span><br>\nOíd, islas y estad atentos, pueblos lejanos. El Señor me ha llamado desde el seno de mi madre; desde las entrañas maternas ha pronunciado mi nombre. Ha hecho de mi boca una cortante espada, me ha cobijado en la sombra de su mano, me ha hecho flecha acerada y me ha escondido en su aljaba. Me ha dicho: Israel, tú eres mi siervo, en ti me glorificaré. Y ahora, el Señor que me ha formado para siervo suyo desde el seno de mi madre, dice: Yo haré de ti la luz de las naciones, para que mi salvación llegue a los confines de la tierra. Al verte, se levantarán los reyes y se postrarán los príncipes, a causa del Señor, del Santo de Israel que te ha elegido.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Jer 1:5, 9</em></span><br>\nBefore I formed you in the womb, I knew you; and before you were born, I dedicated you.<br>\n<span class=\"marker\"><em>℣.</em></span> The Lord put forth His hand, and touched my mouth, and said to me. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Luke 1:76</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> You, child, shall be called the prophet of the Most High; you shall go before the Lord to prepare His ways. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Jer 1:5, 9</em></span><br>\nAntes de formarte en el seno materno, te he conocido; y antes de que nacieras, te he consagrado.<br>\n<span class=\"marker\"><em>℣.</em></span> Alargó el Señor su mano, y tocó mis labios y me dijo. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Lc 1:76</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Tú, niño serás llamado Profeta del Altísimo, porque precederás al Señor para preparar sus caminos. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 1:57-68</em></span><br>\nElizabeth’s time was fulfilled that she should be delivered, and she brought forth a son. And her neighbors and kinsfolk heard that the Lord had magnified His mercy toward her, and they rejoiced with her. And it came to pass on the eighth day, that they came to circumcise the child, and they were going to call him by his father’s name, Zachary. And his mother answered and said, Not so, but he shall be called John. And they said to her, There is none of your kindred that is called by this name. And they kept inquiring by signs of his father what he would have him called. And asking for a writing-tablet he wrote the words, John is his name. And they all marveled. And immediately his mouth was opened and his tongue loosed, and he began to speak, blessing God. And fear came on all their neighbors; and all these things were spoken abroad in all the hill country of Judea. And all who heard them laid them up in their heart, saying, What then will this child be? For the hand of the Lord was with him. And Zachary his father was filled with the Holy Spirit, and prophesied, saying, Blessed be the Lord, the God of Israel, because He has visited and wrought redemption for His people.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 1:57-68</em></span><br>\nLe llegó a Isabel el tiempo de su alumbramiento, y dio a luz un hijo. Supieron sus vecinos y parientes que Dios había usado con ella de gran misericordia y se congratulaban con ella. El día octavo vinieron a circuncidar al niño, y le llamaban con el nombre de su padre, Zacarías. Mas intervino su madre y dijo: No, sino que ha de llamarse Juan. Le dijeron: Nadie hay en tu familia que tenga ese nombre. Preguntaban por señas al padre del niño, cómo quería que se llamase. Y él, pidiendo la tablilla, escribió así: Juan es su nombre. Y todos se llenaron de admiración. Al instante se abrió su boca y su lengua se soltó y hablaba bendiciendo a Dios. Y se espantaron todos los que vivían en la vecindad, y en toda la montaña de Judea se divulgaban todas estas cosas. Y cuantos las oían, las guardaban en su corazón y se decían: ¿Qué será, pues,  este niño? Porque, a la verdad, la mano del Señor estaba con él. Zacarías, su padre, quedó lleno del Espíritu Santo, y profetizó diciendo: Bendito sea el Señor Dios de Israel, porque ha visitado y rescatado a su pueblo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 91:13</em></span><br>\nThe just man shall flourish like the palm tree; like a cedar of Lebanon shall he grow."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 91:13</em></span><br>\nEl justo crece como la palma y eleva sus ramas cual cedro del Líbano."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We heap Your altar with gifts, O Lord, celebrating the birth of him who announced the coming of the Saviour of the world, our Lord Jesus Christ, Your Son, and made His presence known.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Cubrimos, oh Señor, de ofrendas tus altares, para solemnizar con el honor debido la natividad de aquél que nos predijo la venida y nos mostró la presencia del Salvador del mundo, Jesucristo nuestro Señor, tu hijo.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>St. John the Baptist</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times and in all places give thanks unto Thee, O holy Lord, almighty Father, eternal God. And to praise Thy magnificence also in blessed John the Baptist, the Precursor, who, yet unborn, felt the voice of the Mother of the Lord, and, yet enclosed in the womb, foreshadowed with prophetic exultation the advent of human salvation: Whose conception removed the sterility of his mother and whose birth loosed the tongue of his father: who alone among all the prophets pointed to the Redeemer of the world, Whom he foretold: and, that the nature of water might take on the effect of sacred purification for those to be sanctified in the flow of the Jordan, washed in baptism the Author of Baptism Himself. And therefore with the Angels and Archangels, with the Thrones and Dominions, and with all the hosts of the heavenly army, we sing a hymn to Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>San Juan Bautista</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable darte gracias siempre y en todo lugar, Señor Santo, Padre omnipotente y eterno Dios. Y alabar tu magnificencia también en el bienaventurado Juan el Bautista, el Precursor, quien, aún no nacido, oyó la voz de la Madre del Señor y, todavía en el seno materno, anunció con profética exultación el advenimiento de la salvación de los hombres: Cuya concepción removió la esterilidad de su madre, y cuyo nacimiento desató la lengua de su padre: quien entre todos los profetas fue el único que señaló al Redentor del mundo, al cual anunció: y, para que la naturaleza del agua pudiese tener el efecto de sagrada purificación para los que serán santificados en la corriente del Jordán, lavó en el bautismo al mismo Autor del Bautismo. Y por eso, con los Ángeles y los Arcángeles, con los Tronos y las Dominaciones, y con toda la milicia del ejército celestial, cantamos un himno a tu gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 1:76</em></span><br>\nYou, child, shall be called the prophet of the Most High; for you shall go before the face of the Lord to prepare His ways."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 1:76</em></span><br>\nTú, niño, serás llamado profeta del Altísimo, porque precederás al Señor para prepararle sus caminos."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay Your Church, O God, rejoice at the birth of blessed John the Baptist, through whom she knew the author of her own rebirth, Your Son, our Lord Jesus Christ.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nRegocíjese tu Iglesia, Señor, con el nacimiento de san Juan Bautista, por quien ella misma conoció al autor de su propio nacimiento a la vida sobrenatural, a Jesucristo nuestro Señor, Hijo tuyo,<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

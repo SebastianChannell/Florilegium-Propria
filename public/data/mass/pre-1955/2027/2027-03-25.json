@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Feria Quinta in Cœna Domini",
-  "rank": "Feria privilegiata",
-  "note": "Transfer: In Annuntiatione Beatæ Mariæ Virginis",
+  "rank": "",
+  "note": "Feria privilegiata Transfer: In Annuntiatione Beatæ Mariæ Virginis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Gal 6:14</em></span><br>\nBut it behooves us to glory in the cross of Our Lord Jesus Christ: in Whom is our salvation, life, and resurrection; by whom we are saved and delivered.<br>\n<span class=\"rubric\"><em>Ps. 66:2</em></span><br>\nMay God have mercy on us, and bless us: may He cause the light of His countenance to shine upon us; and may He have mercy on us.<br>\nBut it behooves us to glory in the cross of Our Lord Jesus Christ: in Whom is our salvation, life, and resurrection; by whom we are saved and delivered."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Gál. 6:14</em></span><br>\nNosotros debemos gloriarnos en la cruz de Nuestro Señor Jesucristo: en quien está nuestra salvación, vida y resurrección; por quien hemos sido salvados y liberados.<br>\n<span class=\"rubric\"><em>Sal. 66:2</em></span><br>\nApiádese Dios de nosotros y bendíganos: haga resplandecer sobre nosotros la luz de su rostro; y apiádese de nosotros.<br>\nNosotros debemos gloriarnos en la cruz de Nuestro Señor Jesucristo: en quien está nuestra salvación, vida y resurrección; por quien hemos sido salvados y liberados."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, from whom Judas received the punishment of his guilt, and the thief the reward of his confession: grant unto us the full fruit of Thy clemency; that even as in His Passion, our Lord Jesus Christ gave to each a retribution according to his merits, so having taken away our old sins, He may bestow upon us the grace of His Resurrection. Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, de quien Judas recibió el castigo de su culpa, y el ladrón el premio de su confesión: haznos sentir el efecto de tu misericordia; para que, así como en su Pasión Nuestro Señor Jesucristo dio a entrambos su merecido, así, destruido en nosotros el error del hombre viejo, nos conceda la gracia de resucitar gloriosamente con él. Que contigo vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of blessed Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>1 Cor 11: 20-32.</em></span><br>\nBrethren, When you come therefore into one place, it is not now to eat the Lord's supper. For every one taketh before his own supper to eat. And one indeed is hungry and another is drunk. What, have you not houses to eat and to drink in? Or despise ye the church of God and put them to shame that have not? What shall I say to you? Do I praise you? In this I praise you not. For I have received of the Lord that which I also delivered unto you, that the Lord Jesus, the same night in which He was betrayed, took bread, and giving thanks, broke and said: Take ye and eat: This is My Body, which shall be delivered for you. This do for the commemoration of Me. In like manner also the chalice, after He had supped, saying: This chalice is the new testament in My Blood. This do ye, as often as you shall drink, for the commemoration of Me. For as often as you shall eat this bread and drink the chalice, you shall show the death of the Lord, until He come. Therefore, whosoever shall eat this bread, or drink the chalice of the Lord unworthily, shall be guilty of the Body and the Blood of the Lord. But let a man prove himself; and so let him eat of that bread and drink of the chalice. For he that eateth and drinketh unworthily eateth and drinketh judgment to himself, not discerning the Body of the Lord. Therefore are there many infirm and weak among you: and many sleep. But if we would judge ourselves, we should not be judged. But whilst we are judged, we are chastised by the Lord, that we be not condemned with this world.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la Carta de San Pablo Apóstol a los Corintios<br>\n<span class=\"rubric\"><em>1 Cor 11:20-32</em></span><br>\nHermanos: Cuando os reunís en un lugar, ya no es para comer la Cena del Señor. Porque cada uno toma antes su propia cena para comer. Y uno pasa hambre y otro se embriaga. ¿Acaso no tenéis casas para comer y beber? ¿O despreciáis la iglesia de Dios y avergonzáis a los que no tienen? ¿Qué os diré? ¿Os alabaré? En esto no os alabo. Porque yo recibí del Señor lo que también os entregué: que el Señor Jesús, la noche en que fue entregado, tomó pan, y dando gracias, lo partió y dijo: Tomad y comed: esto es mi Cuerpo, que será entregado por vosotros; haced esto en memoria mía. Del mismo modo también el cáliz, después de haber cenado, diciendo: Este cáliz es el nuevo Testamento en mi Sangre; haced esto, cuantas veces bebiereis, en memoria mía. Pues cuantas veces comiereis este pan y bebiereis este cáliz, anunciaréis la muerte del Señor hasta que venga. Por tanto, quien comiere este pan o bebiere el cáliz del Señor indignamente, será reo del Cuerpo y de la Sangre del Señor. Examínese, pues, el hombre a sí mismo; y coma así de aquel pan y beba del cáliz. Porque quien come y bebe indignamente, come y bebe su propia condenación, no discerniendo el Cuerpo del Señor. Por eso hay entre vosotros muchos enfermos y débiles, y muchos han muerto. Si nos examinásemos a nosotros mismos, no seríamos juzgados. Mas cuando somos juzgados, somos corregidos por el Señor, para no ser condenados con este mundo.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Phil 2: 8-9</em></span><br>\nChrist became obedient for us unto death, even to the death of the cross.<br>\n<span class=\"marker\"><em>℣.</em></span> For which cause God also exalted Him and hath given Him a Name which is above all names."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Fil 2:8-9</em></span><br>\nCristo se hizo obediente por nosotros hasta la muerte, y muerte de cruz.<br>\n<span class=\"marker\"><em>℣.</em></span> Por lo cual Dios también le exaltó y le dio un Nombre que está sobre todo nombre."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Joann 13:1-15</em></span><br>\nBefore the festival-day of the Pasch, Jesus knowing that His hour was come, that He should pass out of this world to the Father, having loved His own who were in the world. He loved them unto the end. And when supper was done the devil having now put into the heart of Judas, the son of Simon the Iscariot, to betray Him, knowing that the Father had given Him all things into His hands and that He came from God and goeth to God: He riseth from supper and layeth aside His garments and, having taken a towel, girded Himself. After that, He putteth water into a basin and began to wash the feet of the disciples and to wipe them with the towel wherewith He was girded. He cometh therefore to Simon Peter. And Peter saith to Him: Lord, dost Thou wash my feet? Jesus answered and said to him: What I do, thou knowest not now: but thou shalt know hereafter. Peter saith to Him: Thou shalt never wash my feet. Jesus answered him: If I wash thee not, thou shalt have no part with Me. Simon Peter saith to Him: Lord, not only my feet, but also my hands and my head. Jesus saith to him: He that is washed needeth not but to wash his feet, but is clean wholly. And you are clean, but not all. For He knew who he was that would betray Him; therefore He said: You are not all clean. Then after He had washed their feet and taken His garments, being set down again, He said to them: Know you what I have done to you? You call Me Master and Lord. And you say well; for so I am. If then I being your Lord and Master, have washed your feet, you also ought to wash one another's feet. For I have given you an example, that as I have done to you, so you do also.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span></em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn 13:1-15</em></span><br>\nAntes del día festivo de la Pascua, sabiendo Jesús que había llegado su hora de pasar de este mundo al Padre, habiendo amado a los suyos que estaban en el mundo, los amó hasta el fin. Y acabada la cena, habiendo puesto ya el diablo en el corazón de Judas, hijo de Simón Iscariote, que le entregase, sabiendo que el Padre le había dado todas las cosas en sus manos y que había salido de Dios y a Dios volvía, se levanta de la cena, se quita sus vestiduras y, tomando una toalla, se la ciñó. Después echa agua en una jofaina y comenzó a lavar los pies de los discípulos y a enjugarlos con la toalla con que estaba ceñido. Llega, pues, a Simón Pedro. Y Pedro le dice: Señor, ¿tú me lavas los pies? Respondió Jesús y le dijo: Lo que yo hago, tú no lo sabes ahora; lo sabrás después. Pedro le dice: No me lavarás los pies jamás. Jesús le respondió: Si no te lavare, no tendrás parte conmigo. Simón Pedro le dice: Señor, no solo mis pies, sino también las manos y la cabeza. Jesús le dice: El que está lavado no necesita sino lavarse los pies, pues está todo limpio. Y vosotros estáis limpios, aunque no todos. Porque sabía quién le había de entregar; por eso dijo: No todos estáis limpios. Así que, después de haberles lavado los pies y tomado sus vestiduras, volviéndose a sentar a la mesa, les dijo: ¿Sabéis lo que os he hecho? Vosotros me llamáis Maestro y Señor, y decís bien, porque lo soy. Pues si yo, el Señor y el Maestro, os he lavado los pies, también vosotros debéis lavaros los pies unos a otros. Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em><span class=\"rubric\"><em>S.</em></span></em></span></em></span></em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 117: 16, 17</em></span><br>\nThe right hand of the Lord hath wrought strength: the right hand of the Lord hath exalted me. I shall not die, but live, and shall declare the works of the Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 117:16-17</em></span><br>\nLa diestra del Señor hizo proezas: la diestra del Señor me exaltó. No moriré, sino que viviré, y contaré las obras del Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We beseech Thee, O holy Lord, Father almighty, everlasting God, that He Himself may render our Sacrifice acceptable to Thee, Who, by the tradition of today, taught His disciples to do this in remembrance of Him, Jesus Christ, Thy Son, our Lord,<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, santo Señor, Padre omnipotente, Dios eterno, que Él mismo haga aceptable a ti nuestro sacrificio, el cual, por la tradición de hoy, enseñó a sus discípulos a ofrecerlo en memoria suya, Jesucristo, tu Hijo, Señor nuestro.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Pange Lingua",
         "html": "Communicating and celebrating the most sacred day in which our Lord Jesus Christ was betrayed for us: and also honoring in the first place the memory of the glorious and ever Virgin Mary Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed and of the blessed Apostles and Martyrs Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon, and Thaddeus; Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints, through whose merits and prayers, grant that we may in all things be defended by the help of Thy protection.   Through the same Christ our Lord. Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em> Tenens manus expansas super Oblata, dicit:</em></span><br>\nWe therefore beseech Thee, O Lord, graciously to accept this offering of our service, and that of Thy whole family, which we make to Thee in memory of the day on which our Lord Jesus Christ gave to His disciples the Mysteries of His Body and Blood to be celebrated; and to dispose our day in Thy peace preserve us from eternal damnation, and rank us in the number of Thine Elect.   Through the same Christ our Lord. Amen.<br>\n<br>\n<br>\nWhich oblation do Thou, O God, vouchsafe in all respects,   to bless, <span class=\"rubric-symbol\">✠</span> approve, <span class=\"rubric-symbol\">✠</span> ratify, <span class=\"rubric-symbol\">✠</span> make worthy and acceptable;   that it may be made for us the Body <span class=\"rubric-symbol\">✠</span> and Blood <span class=\"rubric-symbol\">✠</span> of Thy most beloved Son Jesus Christ our Lord.<br>\n<br>\n<br>\nWho, the day before He suffered for our salvation and that of all men, that is, on this day, took bread into His most sacred and venerable hands   and with His eyes lifted up towards heaven unto Thee, God, His almighty Father, giving thanks to Thee,   He blessed <span class=\"rubric-symbol\">✠</span> it, broke it and gave it to His disciples saying: Take and eat ye all of this,<br>\n\n<br>\nSing, my tongue, the Saviour's glory:<br>\nOf His Flesh the mystery sing;<br>\nOf His Blood all price exceeding.<br>\nShed by our immortal King.<br>\nDestined for the world's redemption<br>\nFrom a noble womb to spring.<br>\nOf a pure and spotless Virgin,<br>\nBorn for us on earth below,<br>\nHe, as Man with man conversing,<br>\nStayed the seeds of truth to sow,<br>\nThen He closed in solemn order<br>\nWondrously His life of woe.<br>\nOn the night of His last supper,<br>\nSeated with His chosen band,<br>\nHe, the paschal victim eating,<br>\nFirst fulfills the Law's command;<br>\nThen as food to all His brethren<br>\nGives himself with His own hand.<br>\nWord made Flesh, the bread of nature,<br>\nBy His words to Flesh He turns;<br>\nWine into His Blood He changes:<br>\nWhat though sense no change discerns,<br>\nOnly be the heart in earnest,<br>\nFaith her lesson quickly learns.<br>\nDown in adoration falling,<br>\nLo, the Sacred Host we hail,<br>\nLo, o'er ancient forms departing<br>\nNewer rites of grace prevail;<br>\nFaith for all defects supplying,<br>\nWhere the feeble senses fail.<br>\nTo the everlasting Father<br>\nAnd the Son who reigns on high<br>\nWith the Holy Ghost proceeding<br>\nForth from each eternally,<br>\nBe salvation, honor, blessing,<br>\nMight and endless majesty.<br>\nAmen."
+      },
+      "spanish": {
+        "label": "Pange Lingua",
+        "html": "En comunión y celebrando el día sacratísimo en que Nuestro Señor Jesucristo fue entregado por nosotros; y honrando en primer lugar la memoria de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la de los bienaventurados Apóstoles y Mártires Pedro y Pablo, Andrés, Santiago, Juan, Tomás, Santiago, Felipe, Bartolomé, Mateo, Simón y Tadeo; Lino, Cleto, Clemente, Sixto, Cornelio, Cipriano, Lorenzo, Crisógono, Juan y Pablo, Cosme y Damián, y de todos tus Santos, por cuyos méritos y oraciones concede que en todo seamos defendidos con el auxilio de tu protección.   Por el mismo Cristo Señor nuestro. Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Con las manos extendidas sobre las ofrendas, dice:</em></span><br>\nTe rogamos, pues, Señor, que aceptes benignamente esta ofrenda de nuestra servidumbre, y la de toda tu familia, que te ofrecemos en memoria del día en que Nuestro Señor Jesucristo dio a sus discípulos los Misterios de su Cuerpo y Sangre para ser celebrados; y dispon nuestros días en tu paz, líbranos de la condenación eterna y cuéntanos en el número de tus elegidos.   Por el mismo Cristo Señor nuestro. Amén.<br>\n\n<br>\nCanta, lengua, la gloria del Cuerpo, y de la Sangre preciosa que, como rescate del mundo, derramó el Rey de las naciones, fruto de un vientre generoso.<br>\nNos fue dado, nos nació de una Virgen sin mancilla, y conversando en el mundo, sembrada la semilla de la palabra, terminó el tiempo de su destierro.<br>\nEn la noche de la última Cena, recostado con sus hermanos, cumplida plenamente la ley con los manjares legales, se da con sus propias manos como manjar a los doce.<br>\nEl Verbo hecho carne convierte con su palabra el pan verdadero en su carne, y el vino en la Sangre de Cristo: y si el sentido desfallece, basta la sola fe para afirmar el corazón sincero.<br>\nVeneremos, pues, inclinados tan grande Sacramento; y la antigua figura ceda al nuevo rito: preste la fe su auxilio a la flaqueza de los sentidos.<br>\nAl Padre y al Hijo sea alabanza y júbilo, salud, honor, virtud y bendición; y al que procede de ambos sea igual alabanza. Amén."
       }
     },
     {
@@ -150,6 +194,10 @@
       "english": {
         "label": "Stripping the altar",
         "html": "<span class=\"rubric\"><em>  When Vespers are not recited, the celebrant proceeds to strip the altars, reciting alternately the following psalm:</em></span><br>\n<span class=\"rubric\"><em>Antiphon</em></span><br>\n<span class=\"rubric\"><em>Ps 21:19</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>They parted my garments amongst them; and upon my vesture they cast lots.<br>\n(21:2) O God my God, look upon me: why hast thou forsaken me? * Far from my salvation are the words of my sins.<br>\n(21:3) O my God, I shall cry by day, and thou wilt not hear: * and by night, and it shall not be reputed as folly in me.<br>\n(21:4) But thou dwellest in the holy place, * the praise of Israel.<br>\n(21:5) In thee have our fathers hoped: * they have hoped, and thou hast delivered them.<br>\n(21:6) They cried to thee, and they were saved: * they trusted in thee, and were not confounded.<br>\n(21:7) But I am a worm, and no man: * the reproach of men, and the outcast of the people.<br>\n(21:8) All they that saw me have laughed me to scorn: * they have spoken with the lips, and wagged the head.<br>\n(21:9) He hoped in the Lord, let him deliver him: * let him save him, seeing he delighteth in him.<br>\n(21:10) For thou art he that hast drawn me out of the womb: * my hope from the breasts of my mother. I was cast upon thee from the womb.<br>\n(21:11) From my mothers womb thou art my God, * depart not from me.<br>\n(21:12) For tribulation is very near: * for there is none to help me.<br>\n(21:13) Many calves have surrounded me: * fat bulls have besieged me.<br>\n(21:14) They have opened their mouths against me, * as a lion ravening and roaring.<br>\n(21:15) I am poured out like water; * and all my bones are scattered.<br>\n(21:15) My heart is become like wax melting * in the midst of my bowels.<br>\n(21:16) My strength is dried up like a potsherd, and my tongue hath cleaved to my jaws: * and thou hast brought me down into the dust of death.<br>\n(21:17) For many dogs have encompassed me: * the council of the malignant hath besieged me.<br>\n(21:18) They have dug my hands and feet. * They have numbered all my bones.<br>\n(21:19) And they have looked and stared upon me. * They parted my garments amongst them; and upon my vesture they cast lots.<br>\n(21:20) But thou, O Lord, remove not thy help to a distance from me; * look towards my defence.<br>\n(21:21) Deliver, O God, my soul from the sword: * my only one from the hand of the dog.<br>\n(21:22) Save me from the lions mouth; * and my lowness from the horns of the unicorns.<br>\n(21:23) I will declare thy name to my brethren: * in the midst of the church will I praise thee.<br>\n(21:24) Ye that fear the Lord, praise him: * all ye the seed of Jacob, glorify him.<br>\n(21:25) Let all the seed of Israel fear him: * because he hath not slighted nor despised the supplication of the poor man.<br>\n(21:25) Neither hath he turned away his face from me: * and when I cried to him he heard me.<br>\n(21:26) With thee is my praise in a great church: * I will pay my vows in the sight of them that fear him.<br>\n(21:27) The poor shall eat and shall be filled: and they shall praise the Lord that seek him: * their hearts shall live for ever and ever.<br>\n(21:28) All the ends of the earth * shall remember, and shall be converted to the Lord:<br>\n(21:28) And all the kindreds of the Gentiles * shall adore in his sight.<br>\n(21:29) For the kingdom is the Lords; * and he shall have dominion over the nations.<br>\n(21:30) All the fat ones of the earth have eaten and have adored: * all they that go down to the earth shall fall before him.<br>\n(21:31) And to him my soul shall live: * and my seed shall serve him.<br>\n(21:32) There shall be declared to the Lord a generation to come: * and the heavens shall shew forth his justice to a people that shall be born, which the Lord hath made.<br>\n<span class=\"rubric\"><em>Ant. </em></span>They parted my garments amongst them; and upon my vesture they cast lots."
+      },
+      "spanish": {
+        "label": "Desnudación del altar",
+        "html": "<span class=\"rubric\"><em> Hoy se prepara un lugar apto en alguna capilla de la iglesia o en un altar, y se adorna decentemente, en cuanto sea posible, con velos y luces, donde se reserve el cáliz con la Hostia guardada como arriba. Terminada la Misa, se encienden los cirios y se hace la procesión como de costumbre. El celebrante, revestido de capa pluvial blanca, de pie ante el altar, pone incienso en dos turíbulos sin bendición; luego, arrodillado en medio, inciensa tres veces el Sacramento con uno de ellos; y tomando el cáliz con el Sacramento de manos del diácono, cubierto con los extremos del velo que cubre sus hombros, avanza en medio del diácono a la derecha y del subdiácono a la izquierda, bajo palio, incensando continuamente el Sacramento dos acólitos, hasta el lugar preparado donde ha de guardarse para el día siguiente. Entretanto, durante la procesión, se canta el himno Pange lingua. Al llegar al lugar preparado, el diácono, arrodillado, recibe del sacerdote el cáliz con el Sacramento y lo coloca primero sobre el altar, donde, arrodillado el sacerdote, lo inciensa como arriba; luego lo guarda en la urna. Después se dicen en el coro las Vísperas sin canto. Terminadas, el sacerdote, revestido de alba y estola morada, con los ministros, desnuda los altares, leyendo la antífona:</em></span>"
       }
     },
     {
@@ -167,7 +215,12 @@
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

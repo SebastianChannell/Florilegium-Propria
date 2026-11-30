@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Wenceslai Ducis et Martyris",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria Secunda infra Hebdomadam XVIII post Octavam Pentecostes IV. Septembris",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 20:2-3</em></span><br>\nIn thy strength, O Lord, the king shall joy; and in thy salvation he shall rejoice exceedingly. Thou hast given him his heart's desire.<br>\n<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nFor thou hast prevented him with blessings of sweetness: thou hast set on his head a crown of precious stones.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nIn thy strength, O Lord, the king shall joy; and in thy salvation he shall rejoice exceedingly. Thou hast given him his heart's desire."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 20:2-3</em></span><br>\nEn tu poder, Señor, se alegra el justo, y cuánto se alboroza por tu auxilio: tú le has concedido el deseo de su corazón.<br>\n<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nLe has prevenido con venturosas bendiciones; has puesto sobre su cabeza una corona de piedras preciosas.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEn tu poder, Señor, se alegra el justo, y cuánto se alboroza por tu auxilio: tú le has concedido el deseo de su corazón."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who through the palm of martyrdom transported blessed Wenceslaus from an earthly dominion unto heavenly glory, keep us, by his prayers, from all harm and grant us to rejoice in his fellowship.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que por medio de la palma del martirio trasladaste a S. Wenceslao del reino terreno a la gloria celestial, líbranos por sus plegarias de toda adversidad, y haz que gocemos de la compañía del mismo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Wisdom<br>\n<span class=\"rubric\"><em>Wis 10:10-14</em></span><br>\nShe conducted the just, when he fled from his brother's wrath, through the right ways, and shewed him the kingdom of God, and gave him the knowledge of the holy things, made him honourable in his labours, and accomplished his labours. In the deceit of them that overreached him, she stood by him, and made him honourable. She kept him safe from his enemies, and she defended him from seducers, and gave him a strong conflict, that he might overcome, and know that wisdom is mightier than all. She forsook not the just when he was sold, but delivered him from sinners: she went down with him into the pit. And in bands she left him not, till she brought him the sceptre of the kingdom, and power against those that oppressed him: and shewed them to be liars that had accused him, and gave him everlasting glory.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de la Sabiduría<br>\n<span class=\"rubric\"><em>Sab 10:10-14</em></span><br>\nCondujo el Señor al justo por caminos derechos, su sabiduría le mostró el reino de Dios, y le dio la ciencia de las cosas santas; le hizo salir con bien de sus duros trabajos e hizo fructificar sus labores. Le protegió contra la avaricia de sus opresores y le proporcionó riquezas. Le guardó de sus enemigos y lo resguardó de los que le ponían asechanzas y tras dura lucha le otorgó el galardón, para que conociese que la piedad es más fuerte que todo. No abandonó al justo vendido, antes lo libró del pecado, descendió con él al calabozo y no le desamparó en las cadenas, hasta que le proporcionó el cetro real y señorío sobre sus tiranos, hasta que sacó mentirosos a los que le denigraban y que el Señor nuestro Dios le dio una gloria eterna.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 111:1-2</em></span><br>\nBlessed is the man that feareth the Lord: he shall delight exceedingly in his commandments. His seed shall be mighty upon earth: the generation of the righteous shall be blessed. Allelúja, allelúja.<br>\n<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nFor thou hast prevented him with blessings of sweetness: thou hast set on his head a crown of precious stones. Allelúja."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 111:1-2</em></span><br>\nDichoso el hombre que teme al Señor, y se deleita en sus mandatos.<br>\n<span class=\"marker\"><em>℣.</em></span> Poderosa será en la tierra su prole; la raza de los justos será bendita. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nHas puesto, Señor, sobre su cabeza una corona de piedras preciosas. Aleluya."
       }
     },
     {
@@ -77,7 +97,11 @@
       },
       "english": {
         "label": "Gospel",
-        "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:34-42</em></span><br>\nIn that time: Jesus said to his disciples: Do not think that I came to send peace upon earth: I came not to send peace, but the sword. For I came to set a man at variance against his father, and the daughter against her mother, and the daughter in law against her mother in law. And as a man's enemies shall be they of his own household. He that loveth father or mother more than me, is not worthy of me; and he that loveth son or daughter more than me, is not worthy of me. And he that taketh not up his cross, and followeth me, is not worthy of me. He that findeth his life, shall lose it: and he that shall lose his life for me, shall find it. He that receiveth you, receiveth me: and he that receiveth me, receiveth him that sent me. He that receiveth a prophet in the name of a prophet, shall receive the reward of a prophet: and he that receiveth a just man in the name of a just man, shall receive the reward of a just man. And whosoever shall give to drink to one of these little ones a cup of cold water only in the name of a disciple, amen I say to you, he shall not lose his reward.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+        "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 10:34-42</em></span><br>\nIn that time: Jesus said to his disciples: Do not think that I came to send peace upon earth: I came not to send peace, but the sword. For I came to set a man at variance against his father, and the daughter against her mother, and the daughter in law against her mother in law. And a man's enemies shall be they of his own household. He that loveth father or mother more than me, is not worthy of me; and he that loveth son or daughter more than me, is not worthy of me. And he that taketh not up his cross, and followeth me, is not worthy of me. He that findeth his life, shall lose it: and he that shall lose his life for me, shall find it. He that receiveth you, receiveth me: and he that receiveth me, receiveth him that sent me. He that receiveth a prophet in the name of a prophet, shall receive the reward of a prophet: and he that receiveth a just man in the name of a just man, shall receive the reward of a just man. And whosoever shall give to drink to one of these little ones a cup of cold water only in the name of a disciple, amen I say to you, he shall not lose his reward.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 10:34-42</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: No penséis que he venido a traer la paz a la tierra; no he venido a traer la paz, sino la espada. He venido a separar al hombre contra su padre, y a la hija contra su madre, y a la nuera contra su suegra, y los enemigos del hombre serán los de su misma casa. Quien ama al padre o a la madre más que a mí, no es digno de mí; y quien ama al hijo o a la hija más que a mí, no es digno de mí. Y quien no toma su cruz y me sigue, no es digno de mí. Quien haya hallado su vida, la perderá; y quien haya perdido su vida por mí, la hallará. Quien a vosotros recibe, a mí me recibe; y quien a mí recibe, recibe al que me ha enviado. El que recibe a un profeta a título de profeta, recibirá premio de profeta; y el que recibe a un justo a título de justo, tendrá galardón de justo. Y quien dé a beber a uno de estos pequeñuelos un solo vaso de agua fresca, por ser discípulo mío, en verdad os digo, no perderá su recompensa.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 8:6-7</em></span><br>\nThou hast made him a little less than the angels, thou hast crowned him with glory and honour: and hast set him over the works of thy hands."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 8:6-7</em></span><br>\nLe has coronado de gloria y de esplendor, y le has constituido sobre las obras de tus manos, Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "As thou hast received our gifts and prayers, O Lord, cleanse us, we ask by thy heavenly mysteries, and graciously hear us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Os suplicamos, Señor por nuestras ofrendas y preces, nos purifiquéis con los celestiales misterios y nos oigas benignamente.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 16:24</em></span><br>\nHe who wishes to come after Me, let him deny himself, and take up his cross, and follow Me."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 16:24</em></span><br>\nQuien quiera venir en pos de mí, niéguese a sí mismo, tome su cruz a cuestas, y sígame."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech thee, O our God, that we who in time render joyful service in memory of thy saints, may be gladdened by their company in eternity.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe rogamos, Señor, y Dios nuestro, que, así como nos congratulamos en la conmemoración de los santos en el tiempo, así nos alegremos al verlos en la eternidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

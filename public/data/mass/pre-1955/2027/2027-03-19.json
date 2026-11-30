@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Joseph Sponsi B.M.V. Confessoris",
-  "rank": "Duplex I. classis",
-  "note": "Commemoratio: Septem Dolorum Beatæ Mariæ Virginis",
+  "rank": "",
+  "note": "Duplex I. classis Commemoratio: Septem Dolorum Beatæ Mariæ Virginis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 91:13-14</em></span><br>\nThe just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow: planted in the house of the Lord, in the courts of the house of our God.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nIt is good to give thanks to the Lord, to sing praise to Your name, Most High.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow: planted in the house of the Lord, in the courts of the house of our God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 91:13-14</em></span><br>\nEl justo crece como la palma, se eleva como el cedro del Líbano, plantado en la casa del Señor, en los atrios de la casa de nuestro Dios.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nBueno es alabar al Señor, y cantar tu nombre, ¡oh Altísimo!<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl justo crece como la palma, se eleva como el cedro del Líbano, plantado en la casa del Señor, en los atrios de la casa de nuestro Dios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nMay the merits of Your most holy Mother’s spouse help us, we beseech You, O Lord, that through his intercession we may receive what we cannot obtain by our own efforts.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Seven Sorrows of the Blessed Virgin Mary</em></span><br>\nO God, in Whose Passion the sword, according to the prophecy of blessed Simeon, pierced through the soul of Mary, the glorious Virgin and Mother, mercifully grant that we, who reverently commemorate her piercing through and her suffering, may, by the interceding glorious merits of all the saints faithfully standing by the Cross, obtain the abundant fruit of Your passion.<br>\n<span class=\"rubric\"><em>For the Feria</em></span><br>\nGraciously pour forth Your grace into our hearts, we beseech You, O Lord, that, keeping our sinful inclinations under control by self-denial, we may suffer for a brief while rather than be condemned to everlasting punishment.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nRogámoste, oh Señor, que nos ayuden los méritos del Esposo de tu Madre Santísima: para que, por su intercesión, se nos conceda lo que no alcanzamos por nuestros méritos.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Siete Dolores de la Bienaventurada Virgen María</em></span><br>\nOh Dios, en cuya pasión fue traspasada de dolor el alma dulcísima de la gloriosa Virgen y Madre María, según se lo había profetizado ya Simeón; concédenos propicio, que cuantos venerando sus Dolores, recordamos su transfixión y Pasión, consigamos el feliz efecto de tu Pasión por los gloriosos méritos y oraciones de todos los Santos que fielmente estuvieron junto a la Cruz.<br>\n<span class=\"rubric\"><em>Del día</em></span><br>\nTe suplicamos, Señor, que infundas benignamente tu gracia en nuestros corazones; a fin de que, refrenando nuestros pecados con asperezas voluntarias, prefiramos mortificarnos en esta vida para librarnos de los eternos castigos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Ecclus 45:1-6</em></span><br>\nBeloved of God and men, whose memory is held in benediction. He made him like the Saints in glory, and magnified him in the fear of his enemies, and with his words He made prodigies to cease. He glorified him in the sight of kings, and gave him Commandments in the sight of his people, and revealed to him His glory. He sanctified him in his faith and meekness, and chose him out of all flesh. For He heard him and his voice, and brought him into a cloud. And, face to face, He gave him the Commandments, the law of life and understanding.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 45:1-6</em></span><br>\nEs amado de Dios y de los hombres, y su memoria vive en bendición. Diole el Señor una gloria semejante a la de los santos y le hizo grande y terrible a sus enemigos&nbsp;; hizo cesar los prodigios. Glorificóle ante los reyes; diole sus órdenes para su pueblo, y le mostró su gloria. Por su lealtad y su dulzura lo consagró y lo escogió entre todos los hombres. Hizole oír su voz y lo introdujo en la nube. Y diole cara a cara los mandamientos, la ley de vida y de inteligencia.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 20:4-5</em></span><br>\nO Lord, You welcomed him with goodly blessings, You placed on his head a crown of pure gold.<br>\n<span class=\"marker\"><em>℣.</em></span> He asked life of You: You gave him length of days forever and ever.<br>\n<span class=\"rubric\"><em>Ps 111:1-3</em></span><br>\nHappy the man who fears the Lord, who greatly delights in His commands.<br>\n<span class=\"marker\"><em>℣.</em></span> His posterity shall be mighty upon the earth; the upright generation shall be blessed.<br>\n<span class=\"marker\"><em>℣.</em></span> Wealth and riches shall be in his house; his generosity shall endure forever."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 20:4-5</em></span><br>\nOh Señor, le has prevenido con dulces bendiciones; pusiste sobre su cabeza una corona de piedras preciosas.<br>\n<span class=\"marker\"><em>℣.</em></span> Te pidió vida, y Tú le has concedido alargar sus días por los siglos de los siglos.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 111:1-3</em></span><br>\nBienaventurado el hombre que teme al Señor, y que pone sus delicias en cumplir sus Mandamientos.<br>\n<span class=\"marker\"><em>℣.</em></span> Poderosa será sobre la tierra su descendencia; bendecida será la generación de los justos.<br>\n<span class=\"marker\"><em>℣.</em></span> Habrá en su casa gloria y riquezas, y su justicia durará eternamente."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 1:18-21</em></span><br>\nWhen Mary the Mother of Jesus had been betrothed to Joseph, before they came together, she was found to be with child by the Holy Spirit. But Joseph her husband, being a just man, and not wishing to expose her to reproach, was minded to put her away privately. But while he thought on these things, behold, an angel of the Lord appeared to him in a dream, saying, Do not be afraid, Joseph, son of David, to take to you Mary your wife, for that which is begotten in her is of the Holy Spirit. And she shall bring forth a Son, and you shall call His name Jesus; for He shall save His people from their sins.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 1:18-21</em></span><br>\nEstando desposada la madre de Jesús, María, con José, antes de cohabitar, se halló que había concebido en su seno por obra del Espíritu Santo. Mas José, su esposo, como era justo, y no quería delatarla, deliberó dejarla secretamente. Estando él en este pensamiento, he aquí que un ángel del Señor le apareció en sueños diciéndole: José, hijo de David, no temas recibir a María tu esposa: porque lo que en ella se ha engendrado es obra del Espíritu Santo. Y dará a luz un hijo y le pondrás por nombre Jesús, porque El salvará a su pueblo de los pecados de ellos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMy faithfulness and My kindness shall be with him, and through My name shall his horn be exalted."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:25</em></span><br>\nMi lealtad y mi gracia son con el justo; y en mi nombre se hará grande su poderío."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, we dutifully worship You, humbly entreating You by the prayers of blessed Joseph, Spouse of the Mother of Jesus Christ, our Lord, in whose honor we offer these sacrifices of praise, that You protect Your gifts within us.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Seven Sorrows of the Blessed Virgin Mary</em></span><br>\nO Lord Jesus Christ, we offer You prayers and sacrificial gifts, humbly beseeching You that, as we prayerfully recall the piercing of the most sweet soul of Your blessed Mother Mary, so through the merits of Your death and the manifold intercession of her and her holy friends at the foot of the Cross, we may have our reward with the blessed.<br>\n<span class=\"rubric\"><em>For FERIA</em></span><br>\nGrant us, O merciful God, that we may ever have the grace to serve Your altars worthily, and may we be saved by constantly partaking of the sacrifice.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te presentamos, oh Señor, el tributo de nuestra servidumbre, rogándote suplicantes que por los méritos de San José, Esposo de la Madre de tu Hijo, Nuestro Señor Jesucristo, en cuya veneranda festividad te ofrecemos esta hostia de alabanza, conserves en nosotros tus dones.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Siete Dolores de la Bienaventurada Virgen María</em></span><br>\nTe ofrecemos, Señor nuestro Jesucristo, estas hostias y oraciones, suplicándote humildemente que los que en nuestras oraciones recordamos la transfixión del dulcísimo espíritu de tu Santa Madre María, consigamos la recompensa de los bienaventurados, por los méritos de tu muerte y por piadosísima y múltiple intercesión de tu Madre y la de todos santos que al pie de la cruz le acompañaron.<br>\n<span class=\"rubric\"><em>Del día</em></span><br>\nConcédenos, oh Dios misericordioso, que merezcamos servir siempre dignamente a tus altares y salvarnos con la continua participación en el sacrificio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>St. Joseph</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should magnify with due praises, bless and proclaim Thee on the solemnity of blessed Joseph; who, being a just man, was given by Thee as a Spouse to the Virgin Mother of God, and, as a faithful and prudent servant was set over Thy Family, that, with fatherly care, he might guard Thine only-begotten Son, conceived by the overshadowing of the Holy Ghost, even Jesus Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with them we entreat Thee that Thou mayest bid our voices also to be admitted, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>San José</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar, Señor, Padre Santo, Todopoderoso Eterno Dios, os glorifiquemos, bendigamos y ensalcemos con las debidas alabanzas en la festividad del glorioso San José. Al cual, como varón justo, lo disteis por esposo a la Virgen Madre de Dios; y como servidor fiel y prudente le pusisteis sobre vuestra familia, para que como un padre guardara vuestro Unigénito, nuestro Señor Jesucristo, concebido por obra del Espíritu Santo. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 1:20</em></span><br>\nDo not be afraid, Joseph, son of David, to take to you Mary your wife, for that which is begotten in her is of the Holy Spirit."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 1:20</em></span><br>\nJosé, hijo de David, no temas recibir a María tu esposa: porque lo que en ella se ha engendrado es obra del Espíritu Santo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nBe with us, we beseech You, O merciful God, and by the intercession of blessed Joseph, Your Confessor, graciously keep safe the gifts You have given us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Seven Sorrows of the Blessed Virgin Mary</em></span><br>\nO Lord Jesus Christ, may the sacrifices of which we have partaken, while devoutly celebrating the piercing of Your Virgin Mother’s soul, obtain for us, through Your kindness, the good effect of salvation.<br>\n<span class=\"rubric\"><em>For FERIA</em></span><br>\nMay the abiding protection of the sacrament we have received, O Lord, never forsake us, and always keep us from all things harmful.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAsístenos, por favor oh Dios misericordioso: e intercediendo por nosotros San José, Confesor, guarda bondadosamente tus dones en nosotros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Siete Dolores de la Bienaventurada Virgen María</em></span><br>\nHaz, Señor, que los sacramentos que acabamos de recibir celebrando devotamente la transfixión de tu Madre la Virgen María, nos alcancen de tu bondad todo linaje de saludable efectos.<br>\n<span class=\"rubric\"><em>Del día</em></span><br>\nNo nos abandone, oh Señor, la continua protección del sacrificio recibido, y aparte siempre de nosotros todos los males.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

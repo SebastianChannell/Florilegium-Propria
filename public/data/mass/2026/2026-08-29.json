@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "In Decollatione S. Joannis Baptistæ",
-  "rank": "III. classis",
-  "note": "Commemoratio ad Laudes tantum: S. Sabinæ Martyris",
+  "rank": "",
+  "note": "III. classis Commemoratio ad Laudes tantum: S. Sabinæ Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 118:46-47</em></span><br>\nI will speak of Your decrees before kings without being ashamed. And I will delight in Your commands, which I love exceedingly.<br>\n<span class=\"rubric\"><em>Ps 91:2</em></span><br>\nIt is good to give thanks to the Lord, to sing to Your name, Most High.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI will speak of Your decrees before kings without being ashamed. And I will delight in Your commands, which I love exceedingly."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 118:46-47</em></span><br>\nHablé de tus mandamientos a los mismos reyes, sin sentir por ello vergüenza; y he meditado tus mandamientos, que mucho he amado.<br>\n<span class=\"rubric\"><em>Sal. 91:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Es bueno alabar al Señor, y cantar a tu nombre, oh Altísimo.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nHablé de tus mandamientos a los mismos reyes, sin sentir por ello vergüenza; y he meditado tus mandamientos, que mucho he amado."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nMay the great festival of St. John the Baptist, Your Precursor and Martyr, we beseech You, O Lord, assure for us the results of Your saving help.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Sabina, Martyr</em></span><br>\nO God, Who, amidst the wondrous work of thy divine power, dost make even weak women to be more than conquerors in the uplifting of their testimony, mercifully grant unto all us which do keep the birthday of thy blessed witness Sabina, grace to follow her steps toward thee.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe rogamos, Señor, que de la venerable festividad de tu Precursor y Mártir S. Juan, nos procure los efectos de tu saludable asistencia.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Sabina, Mártir</em></span><br>\nEs una maravilla de tu poder, Señor, el triunfo por el martirio de la mujer indefensa; concédenos, a quienes celebramos la victoria de Santa Sabina, mártir, caminar hacia ti, siguiendo sus ejemplos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Jeremias<br>\n<span class=\"rubric\"><em>Jer 1:17-19</em></span><br>\nIn those days, the word of the Lord came to me, saying: Gird your loins; stand up and tell Juda all that I command you. Be not crushed on their account, as though I would leave you crushed before them; for it is I this day Who have made you a fortified city, a pillar of iron, a wall of brass, against the whole land; against Juda’s kings and princes, against its priests and people. They will fight against you, but not prevail over you, for I am with you to deliver you, says the Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Jeremías<br>\n<span class=\"rubric\"><em>Jer. 1:17-19</em></span><br>\nEn aquellos días: Me habló el Señor, diciendo: Ciñe tus muslos, y di a Judá todas las cosas que yo te mando. No te arredes por temor a ellos; porque yo haré que no temas su presencia. Puesto que en este día yo te constituyo como ciudad fuerte, y como columna de hierro, y muro de bronce contra toda la tierra, contra los reyes de Judá, y sus príncipes, contra los sacerdotes, y la gente del pueblo. Los cuales te harán guerra, mas no prevalecerán; pues contigo estoy yo para librarte: lo dice el Señor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 91:13-14</em></span><br>\nThe just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow in the house of the Lord.<br>\n<span class=\"rubric\"><em>Ps 91:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> To proclaim Your kindness at dawn and Your faithfulness throughout the night. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Osee 14:6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> The just shall blossom like the lily; and flourish forever before the Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 91:13-14</em></span><br>\nFlorecerá como la palma el varón justo, y cual cedro del Líbano se multiplicará en la casa del Señor.<br>\n<span class=\"rubric\"><em>Sal. 91:3</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Para anunciar por la mañana tu misericordia, oh Señor, y tu verdad por la noche. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Oseas 14:6</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> El justo brotará como el lirio, y florecerá eternamente ante el Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Mark<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Mark 6:17-29</em></span><br>\nAt that time, Herod had sent and taken John, and bound him in prison, because of Herodias, his brother Philip’s wife, whom he had married. For John had said to Herod, It is not lawful for you to have your brother’s wife. But Herodias laid snares for him, and would have liked to put him to death, but she could not. For Herod feared John, knowing that he was a just and holy man, and protected him; and when he heard him talk, he did many things, and he liked to hear him. And a favorable day came when Herod on his birthday gave a banquet to the officials, tribunes and chief men of Galilee. And Herodias’ own daughter having come in and danced, she pleased Herod and his guests. And the king said to the girl, Ask of me what you will, and I will give it to you. And he swore to her, Whatever you ask, I will give you, even though it be the half of my kingdom. Then she went out and said to her mother, What am I to ask for? And she said, The head of John the Baptist. And she came in at once with haste to the king, and asked, saying, I want you right away to give me on a dish the head of John the Baptist. And grieved as he was, the king because of his oath and his guests, was unwilling to displease her. But sending an executioner, he commanded that his head be brought on a dish. Then he beheaded him in the prison, and brought his head on a dish, and gave it to the girl, and the girl gave it to her mother. His disciples, hearing of it, came and took away his body, and laid it in a tomb.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Marcos<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mc. 6:17-29</em></span><br>\nEn aquel tiempo: Herodes envió a prender a Juan, y metióle en la cárcel por condescender a Herodías, mujer de su hermano Filipo, con la cual se había juntado. Decía Juan a Herodes: No te es lícito tener por mujer a la que lo es de tu hermano. Por eso Herodías le acechaba y ansiaba quitarle la vida; pero no podía conseguirlo. Porque Herodes, sabiendo que Juan era un varón justo y santo, le temía y miraba con respeto, y hacía muchas cosas por su consejo, y oíale con gusto. Mas, en fin, llegó un día favorable, en que por la fiesta del nacimiento de Herodes, convidó éste a cenar a los grandes de su corte, y a los primeros capitanes de sus tropas, y a la gente principal de Galilea. Entró la hija de Herodías, bailó, y agradó tanto a Herodes y a los comensales, que dijo el rey a la muchacha: Pídeme cuanto quisieres, que te lo daré. Y le añadió con juramento: Sí; te daré todo cuanto me pidas, aunque sea la mitad de mi reino. Y habiendo ella salido, dijo a su madre: ¿Qué pediré? Respondióle: La cabeza de Juan Bautista. Y volviendo al instante a toda prisa adonde el rey estaba, le hizo esta demanda: Quiero que me des la cabeza de Juan Bautista. Contrarió esto al rey; más en atención a su juramento, y a los que estaban con él a la mesa, no quiso disgustarla. Sino que enviando un lancero, mandó traer la cabeza de Juan en un plato. El lancero, pues, le cortó la cabeza en la cárcel. Y trájola en un plato, y se la entregó a la muchacha, la cual se la dió a su madre. Sabido esto por sus discípulos vinieron, y cogieron su cuerpo y le dieron sepultura.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 20:2-3</em></span><br>\nO Lord, in Your strength the just man is glad; in Your victory how greatly he rejoices! You have granted him his heart’s desire."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Salm. 20:2-3</em></span><br>\nEl justo, Señor, se regocija en tu fuerza y se alegra grandemente de tu protección; tú le has colmado los deseos de su corazón."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We pray, O Lord, that the offerings we bring You in memory of the agonizing death of Your holy Martyr, John the Baptist, may, by his help, be of profit for our salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Sabina, Martyr</em></span><br>\nGraciously accept the sacrificial gifts offered You, O Lord, through the merits of blessed Sabina, Your Martyr, and grant they may prove an unfailing aid for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor que los dones ofrecidos, para honrar la pasión de tu santo Mártir Juan Bautista, gracias a su mediación, nos aprovechen para la salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Sabina, Mártir</em></span><br>\nRecibe, Señor, benigno, este sacrificio consagrado por los méritos de tu santa mártir Sabina, y concédenos nos ayude a conseguir la vida eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 20:4</em></span><br>\nYou placed on his head, O Lord, a crown of pure gold."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal. 20:4</em></span><br>\nPusiste, Señor, sobre su cabeza una corona de piedras preciosas."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the solemn festival of St. John the Baptist bring us the grace, O Lord, both to venerate the foreshadowing of the wondrous sacrament we have received and to rejoice because it has been fulfilled in us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Sabina, Martyr</em></span><br>\nWe who have been refreshed by the richness of Your divine sacrament beseech You, O Lord our God, that through the intercession of blessed Sabina, Your Martyr, we may forevermore abide in its participation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSeñor, que la solemnidad de San Juan Bautista nos alcance que veneremos en los magníficos sacramentos que hemos recibido lo que ellos significan; y que aún más nos gocemos de verlos realizados en nosotros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sta. Sabina, Mártir</em></span><br>\nSaciados con la abundancia del don divino, te rogamos, ¡oh Señor Dios nuestro!, que por la intercesión de tu santa mártir Sabina hallemos siempre la vida recibiéndolo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

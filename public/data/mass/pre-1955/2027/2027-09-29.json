@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "In Dedicatione S. Michaëlis Archangelis",
-  "rank": "Duplex I. classis",
-  "note": "Scriptura: Feria Quarta infra Hebdomadam XIX post Octavam Pentecostes V. Septembris",
+  "rank": "",
+  "note": "Duplex I. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 102:20</em></span><br>\nBless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word.<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBless the Lord, O my soul; and, all my being, bless His holy name.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 102:20</em></span><br>\nBendecid al Señor todos vosotros sus ángeles, poderosos guerreros que ejecutáis sus órdenes y dóciles a la voz de su palabra.<br>\n<span class=\"rubric\"><em>Ps 102:1</em></span><br>\nBendice, alma mía, al Señor; y todo mi ser bendiga su santo nombre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nBendecid al Señor todos vosotros sus ángeles, poderosos guerreros que ejecutáis sus órdenes y dóciles a la voz de su palabra."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who assign according to a wondrous order the duties of Angels and men, mercifully grant that our life on earth be guarded by those who continually stand in Your presence and minister to You in heaven.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que con maravilloso orden dispones el servicio de los Ángeles y los hombres: concede propicio que por medio de aquellos que siempre te sirven en el cielo, defiendan nuestra vida en la tierra.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Revelation<br>\n<span class=\"rubric\"><em>Apoc 1:1-5</em></span><br>\nIn those days, God signified those things which must shortly come to pass, sending through His Angel to His servant John; who bore witness to the word of God and to the testimony of Jesus Christ, to whatever he saw. Blessed is he who reads and those who hear the words of this prophecy, and keep the things that are written therein; for the time is at hand. John to the seven churches that are in Asia: grace be to you and peace from Him Who is and Who was and Who is coming, and from the seven spirits who are before His throne, and from Jesus Christ, Who is the faithful witness, the firstborn of the dead, and the ruler of the kings of the earth. To Him Who has loved us, and washed us from our sins in His own Blood.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Apocalipsis del Apóstol San Juan<br>\n<span class=\"rubric\"><em>Apoc 1:1-5</em></span><br>\nEn aquellos días: Dios manifestó lo que ha de ocurrir en breve, enviando su ángel a su siervo Juan, el cual testifica, como palabra de Dios y testimonio de Jesucristo, todo lo que ha visto. Dichoso el que lee, y los que oyen las palabras de esta profecía y guardan las cosas en ella escritas, porque cerca está el tiempo: Juan a las siete Iglesias de Asia: gracia a vosotros y paz de parte del que es, que era y que viene, de los siete espíritus que están delante de su trono, y de Jesucristo, el testigo fiel, y primogénito de entre los muertos, el soberano de los reyes de la tierra, que nos ha amado y nos ha lavado nuestros pecados con su sangre.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 102:20; 102:1</em></span><br>\nBless the Lord, all you His Angels, you mighty in strength, who do His bidding.<br>\n<span class=\"marker\"><em>℣.</em></span> Bless the Lord, O my soul; and, all my being, bless His holy name. Alleluia, alleluia.<br>\n<span class=\"marker\"><em>℣.</em></span> St. Michael the Archangel, defend us in battle, that we may not perish in the dreadful judgment. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 102:20; 102:1</em></span><br>\nBendecid al Señor todos vosotros sus ángeles, poderosos guerreros que ejecutáis sus órdenes.<br>\n<span class=\"marker\"><em>℣.</em></span> Bendice, alma mía, al Señor; y todo mi ser bendiga su santo nombre. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Santo Arcángel Miguel, defiéndenos en la batalla, para que no perezcamos en el tremendo juicio. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 18:1-10</em></span><br>\nAt that time, the disciples came to Jesus, saying, Who then is greatest in the kingdom of heaven? And Jesus called a little child to Him, set him in their midst, and said, Amen I say to you, unless you turn and become like little children, you will not enter into the kingdom of heaven. Whoever, therefore, humbles himself as this little child, he is the greatest in the kingdom of heaven. And whoever receives one such little child for My sake, receives Me. But whoever causes one of these little ones who believe in Me to sin, it were better for him to have a great millstone hung around his neck, and to be drowned in the depths of the sea. Woe to the world because of scandals! For it must needs be that scandals come, but woe to the man through whom scandal does come! And if your hand or your foot is an occasion of sin to you, cut it off and cast it from you! It is better for you to enter life maimed or lame, than, having two hands or two feet, to be cast into the everlasting fire. And if your eye is an occasion of sin to you, pluck it out and cast it from you! It is better for you to enter into life with one eye, than, having two eyes, to be cast into hell-fire. See that you do not despise one of these little ones; for I tell you, their Angels in heaven always behold the face of My Father in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 18:1-10</em></span><br>\nEn aquel tiempo, acercáronse los discipulos a Jesús y le dijeron: ¿Quién, pues, es el mayor en el reino de los cielos? Y llamando a sí a un niño, lo puso en medio de ellos, y dijo: En verdad os digo que, si no cambiáis y os hacéis semejantes a los niños, no entraréis en el reino de los cielos. Cualquiera, pues, que se haga pequeño como este niño, ése es el mayor en el reino de los cielos. Y el que reciba a uno de esos niños en mi nombre, a mi me recibe. Pero quien escandaliza a uno de estos niños que creen en mí, más le valiera que le colgaran alrededor del cuello una muela de tahona y lo arrojaran a lo profundo del mar. ¡Ay del mundo a causa de sus escándalos! Fuerza es que ocurran escándalos; mas, ¡ay del hombre por quien viene el escándalo! Si, pues, tu mano o pie te escandaliza, córtatelo y échalo lejos de ti; más te vale entrar en la vida manco o cojo, que ser arrojado con tus dos manos o tus dos pies al fuego eterno. Y si tu ojo te escandaliza, arráncatelo y échalo lejos de ti; más te vale entrar con un solo ojo en la vida, que ser arrojado con tus dos ojos en la gehena del fuego. Cuidado con menospreciar a uno de estos niños, porque os digo que sus ángeles, en los cielos, ven sin cesar el rostro de mi Padre que está en los cielos.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Apoc 8:3-4</em></span><br>\nAn Angel stood near the altar of the temple, having a golden censer in his hand, and there was given to him much incense; and the smoke of the perfumes ascended before God. Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Apoc 8:3; 8:4</em></span><br>\nPúsose el ángel junto al ara del templo, con un incensario de oro en su mano; y diéronsele muchos perfumes; y subió el humo de estos aromas hasta Dios, aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We offer You sacrifices of praise, O Lord, humbly praying You to accept them graciously and to grant that they may be helpful for our salvation through the intercession of the Angels who intercede for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, este sacrificio de alabanza, suplicándote humildemente lo admitas propicio por la intercesión de los ángeles, y nos concedas que favorezca nuestra salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Dan 3:58</em></span><br>\nAll you Angels of the Lord, bless the Lord: sing a hymn, and exalt Him above all forever."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Dan 3:58</em></span><br>\nTodos los Ángeles del Señor, bendecid al Señor: cantadle un himno y exaltadlo por siempre, aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRelying upon the intercession of blessed Michael, Your Archangel, O Lord, we humbly pray You, that what we have received by our mouth may give grace to our mind.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nApoyados, Señor, en la intercesión de tu bienaventurado arcángel san Miguel, humildemente te suplicamos que lo que ha gustado nuestra boca penetre también en nuestra alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

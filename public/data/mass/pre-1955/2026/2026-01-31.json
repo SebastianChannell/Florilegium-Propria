@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Dominica IV Post Epiphaniam",
-  "rank": "Semiduplex Dominica anticipata",
-  "note": "Commemoratio: S. Joannis Bosco Confessoris",
+  "rank": "",
+  "note": "Semiduplex Dominica anticipata Commemoratio: S. Joannis Bosco Confessoris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 96:7-8</em></span><br>\nAdore God, all you His angels: Sion hears and is glad, and the cities of Juda rejoice.<br>\n<span class=\"rubric\"><em>Ps 96:1</em></span><br>\nThe Lord is King; let the earth rejoice; let the many isles be glad.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAdore God, all you His angels: Sion hears and is glad, and the cities of Juda rejoice."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 96:7-8</em></span><br>\nAdorad a Dios, todos sus Ángeles: lo oyó y se alborozó Sión, y se regocijaron las hijas de Judá.<br>\n<span class=\"rubric\"><em>Ps 96:1</em></span><br>\nEl Señor reina, exulte la tierra: llénense de júbilo todas las islas.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nAdorad a Dios, todos sus Ángeles: lo oyó y se alborozó Sión, y se regocijaron las hijas de Judá."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, You Who know that our human frailty cannot stand fast against the great dangers that beset us, grant us health of mind and body, that with your help we may overcome what we suffer on account of our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. John Bosco, Confessor</em></span><br>\nO God, Who in Your Confessor, blessed John, raised up a father and teacher of youth, and willed that through him, with the help of the Virgin Mary, new religious families should bloom in the Church, grant, we beseech You, that, inflamed by the same fire of love, we may seek to win souls and to serve You alone.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que conoces nuestra fragilidad y sabes que no podemos resistir entre tantos peligros como nos cercan; concédenos la salud de alma y cuerpo, para que venzamos, con tu asistencia, los males que padecemos por nuestros pecados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Bosco, Confesor</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios, que suscitaste a San Juan Bosco para que la juventud tuviese un maestro y un padre, y quisiste que, con los auxilios de la Virgen María, fundase en tu Iglesia, nuevas congregaciones religiosas!; concédenos que, inflamados con el mismo fuego de caridad, busquemos la salvación de las almas y te sirvamos a ti solo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul the Apostle to the Romans<br>\n<span class=\"rubric\"><em>Rom 13:8-10</em></span><br>\nBrethren: Owe no man anything except to love one another; for he who loves his neighbor has fulfilled the Law. For You shall not commit adultery. You shall not kill. You shall not steal. You shall not bear false witness. You shall not covet; and if there is any other commandment, it is summed up in this saying, You shall love your neighbor as yourself. Love does no evil to a neighbor. Love therefore is the fulfillment of the Law.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pablo a los Romanos<br>\n<span class=\"rubric\"><em>Rom 13:8-10</em></span><br>\nHermanos: A nadie le debáis nada, más que el amor mutuo; porque el que ama ha cumplido el resto de la ley. De hecho, el no cometerás adulterio, no matarás, no robarás, no codiciarás, y cualquiera de los otros mandamientos, se resume en esto: Amarás a tu prójimo como a ti mismo. El amor no hace mal a su prójimo; por eso la plenitud de la ley es el amor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 101:16-17</em></span><br>\nThe nations shall revere Your name, O Lord, and all the kings of the earth Your glory.<br>\n<span class=\"marker\"><em>℣.</em></span> For the Lord has rebuilt Sion, and He shall appear in His glory. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 96:1</em></span><br>\nThe Lord is King; let the earth rejoice; let the many isles be glad.  Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 101:16-17</em></span><br>\nTemerán las naciones tu nombre, oh Señor y todos los reyes de la tierra tu gloria.<br>\n<span class=\"marker\"><em>℣.</em></span> Porque el Señor edificó Sión, y allí será visto en su majestad. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 96:1</em></span><br>\nEl Señor reina, se regocija la tierra: llénense de júbilo todas las islas. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to St. Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 8:23-27</em></span><br>\nAt that time, Jesus got into a boat, and His disciples followed Him. And behold, there arose a great storm on the sea, so that the boat was covered by the waves; but He was asleep. So they came and woke Him, saying, Lord, save us! we are perishing! But He said to them, Why are you fearful, O you of little faith? Then He arose and rebuked the wind and the sea, and there came a great calm. And the men marvelled, saying, What manner of Man is this, that even the wind and the sea obey Him?<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 8:23-27</em></span><br>\nEn aquel tiempo: Subió Jesús a la barca, y sus discípulos lo siguieron. En esto se produjo una tempestad tan fuerte, que la barca desaparecía entre las olas; él dormía. Se acercaron y lo despertaron gritándole: «¡Señor, sálvanos, que perecemos!». Él les dice: «¿Por qué tenéis miedo, hombres de poca fe?». Se puso en pie, increpó a los vientos y al mar y vino una gran calma. Los hombres se decían asombrados: «¿Quién es este, que hasta el viento y el mar lo obedecen?».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 117:16-17</em></span><br>\nThe right hand of the Lord has struck with power: the right hand of the Lord has exalted me; I shall not die, but live, and declare the works of the Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 117:16-17</em></span><br>\nLa diestra del Señor ha hecho maravillas: la diestra del Señor me ha ensalzado; ya no moriré, sino que viviré y publicaré las obras del Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Grant, we beseech You, almighty God, that the offering of this sacrifice may always cleanse and strengthen the weakness of our nature.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. John Bosco, Confessor</em></span><br>\nAccept, O Lord, this pure offering of the saving Host, and grant, that loving You in all and above all, we may be found worthy to live for the praise of Your glory.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Oh Dios omnipotente, te rogamos nos concedas que el don de este sacrificio que te presentamos, nos purifique siempre de toda mancha y proteja nuestra debilidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Bosco, Confesor</em></span><br>\nRecibe, Señor, la oblación pura de la víctima que otorga la salvación y haz que, amándote en todo y sobre todo, merezcamos vivir para alabanza de tu gloria.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 4:22</em></span><br>\nAll marvelled at the words that came from the mouth of God."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 4:22</em></span><br>\nSe maravillaban todos de las palabras que salían de la boca de Dios."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay Your gifts, O God, free us from the attraction of earthly pleasures and give us new strength through Your heavenly nourishment.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. John Bosco, Confessor</em></span><br>\nNourished with the mystery of Your Body and Blood, grant, we beseech You, O Lord, through the intercession of Saint John, Your Confessor, that we may continue to be thankful.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTus dones, Señor, nos despeguen de los placeres terrenos, y nos refuercen siempre con el manjar divino.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Juan Bosco, Confesor</em></span><br>\nSaciados, Señor, con el sacramento de tu cuerpo y de tu sangre, te pedimos nos concedas, por intercesión de tu santo confesor Juan, vivir en perpetua acción de gracias.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

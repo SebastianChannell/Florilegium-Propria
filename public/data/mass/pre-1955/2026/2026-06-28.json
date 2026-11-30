@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Dominica V Post Pentecosten",
-  "rank": "Semiduplex Dominica minor",
-  "note": "Commemoratio: S. Irenæi Episcopi et Martyris",
+  "rank": "",
+  "note": "Semiduplex Dominica minor Commemoratio: S. Irenæi Episcopi et Martyris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps. 26:7, 9</em></span><br>\nHear, O Lord, the sound of my call; be my helper: forsake me not: despise me not, O God my Saviour.<br>\n<span class=\"rubric\"><em>Ps 26:1</em></span><br>\nThe Lord is my light and my salvation; whom should I fear?<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nHear, O Lord, the sound of my call; be my helper: forsake me not: despise me not, O God my Saviour."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 26:7, 9</em></span><br>\nEscucha mi voz, que te llama, Señor; tú eres mi ayudador; no me abandones ni me desprecies, oh Dios de mi salvación.<br>\n<span class=\"rubric\"><em>Ps 26:1</em></span><br>\nEl Señor es mi luz y mi salvación, ¿a quién habré de temer?<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEscucha mi voz, que te llama, Señor; tú eres mi ayudador; no me abandones ni me desprecies, oh Dios de mi salvación."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, You Who have prepared good things as yet unseen for those who love You, pour a burning love into our hearts, so that we, loving You in and above all things, may obtain Your promises which surpass all desire.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Irenaeus, Bishop and Martyr</em></span><br>\nO God, Who enabled blessed Irenaeus, Your Martyr and Bishop, to overcome heresy with true doctrine and to establish peace happily in the Church, grant, we beseech You, that Your people may be steadfast in holy religion, and give us Your peace in our times.<br>\n<span class=\"rubric\"><em>Commemoration Fifth Day of the Octave of the Nativity of St. John the Baptist</em></span><br>\nO God, Who made this a day most worthy of our celebration because of blessed John; grant Your people the grace of spiritual joys and direct the minds of all the faithful into the path of eternal salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, que tienes preparados bienes invisibles a los que te aman, infunde en nuestros corazones el afecto de tu amor; para que, amándote en todo y sobre todo, consigamos esas tus promesas, que exceden a todo deseo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Ireneo, Obispo y Mártir</em></span><br>\nOh Dios, que concediste al bienaventurado Ireneo, tu Mártir y Pontífice, la gracia de impugnar la herejía por medio de la verdadera doctrina, y de confirmar eficazmente la paz de la Iglesia: te rogamos que concedas a tu pueblo la constancia en la santa religión, otorgando tu paz a nuestros tiempos.<br>\n<span class=\"rubric\"><em>Conmemoración Quinto día dentro de la Octava de la Natividad de San Juan Bautista</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios! Que nos haces honrar este día con el nacimiento de san Juan; concede a tus pueblos la gracia de los goces espirituales, y guía las almas de todos los fieles por el camino de la salvación eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Peter the Apostle<br>\n<span class=\"rubric\"><em>1 Pet 3:8-15.</em></span><br>\nBeloved: Be all like-minded in prayer, compassionate, lovers of the brethren, merciful, reserved, humble; not rendering evil for evil, or abuse for abuse, but contrariwise, blessing; for unto this were you called that you might inherit a blessing. For, 'He who would love life, and see good days, let him refrain his tongue from evil, and his lips that they speak no deceit. Let him turn away from evil and do good, let him seek after peace and pursue it. For the eyes of the Lord are upon the just, and His ears unto their prayers; but the face of the Lord is against those who do evil.' And who is there to harm you, if you are zealous for what is good? But even if you suffer anything for justice’ sake, blessed are you. So have no fear of their fear and do not be troubled. But hallow the Lord Christ in your hearts.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de la carta del Apóstol San Pedro.<br>\n<span class=\"rubric\"><em>1 Pe 3:8-15</em></span><br>\nCarísimos: Tened todos el mismo sentir, sed solidarios en el sufrimiento, quereos como hermanos, tened un corazón compasivo y sed humildes. No devolváis mal por mal, ni insulto por insulto, sino al contrario, responded con una bendición, porque para esto habéis sido llamados, para heredar una bendición. Pues quien desee amar la vida y ver días buenos, refrene su lengua del mal y sus labios de pronunciar falsedad; apártese del mal y haga el bien, busque la paz y corra tras ella, pues los ojos del Señor se fijan en los justos y sus oídos atienden a sus ruegos; pero el Señor hace frente a los que practican el mal. ¿Quién os va a tratar mal si vuestro empeño es el bien? Pero si, además, tuvierais que sufrir por causa de la justicia, bienaventurados vosotros. Ahora bien, no les tengáis miedo ni os amedrentéis. Más bien, glorificad a Cristo el Señor en vuestros corazones.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps. 83:10, 9</em></span><br>\nBehold, O God, our protector, and look on Your servants.<br>\n<span class=\"marker\"><em>℣.</em></span> O Lord God of Hosts, hear the prayers of Your servants. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps. 20:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O Lord, in Your strength the king is glad; in Your victory how greatly he rejoices! Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 83:10, 9</em></span><br>\nMira ¡oh Dios!, protector nuestro, a estos tus siervos.<br>\n<span class=\"marker\"><em>℣.</em></span> Oh Señor de los ejércitos, escucha las oraciones de tus siervos. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 20:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> ¡Oh Señor!, el rey se alegra de tu fuerza y tu ayuda le alegra grandemente. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 5:20-24.</em></span><br>\nAt that time, Jesus said to His disciples: Unless your justice exceeds that of the Scribes and Pharisees, you shall not enter the kingdom of heaven. You have heard that it was said to the ancients, ‘You shall not kill’; and that whoever shall kill shall be liable to judgment. But I say to you that everyone who is angry with his brother shall be liable to judgment; and whoever says to his brother, ‘Raca,’ shall be liable to the Sanhedrin; and whoever says, ‘You fool!’, shall be liable to the fire of Gehenna. Therefore, if you are offering your gift at the altar, and there remember that your brother has anything against you, leave your gift before the altar and go first to be reconciled to your brother; and then come and offer your gift.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 5:20-24</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discípulos: Os digo que si vuestra justicia no es mayor que la de los escribas y fariseos, no entraréis en el reino de los cielos. Habéis oído que se dijo a los antiguos: «No matarás», y el que mate será reo de juicio. Pero yo os digo: todo el que se deja llevar de la cólera contra su hermano será procesado. Y si uno llama a su hermano «imbécil», tendrá que comparecer ante el Sanedrín, y si lo llama «necio», merece la condena de la gehenna del fuego. Por tanto, si cuando vas a presentar tu ofrenda sobre el altar, te acuerdas allí mismo de que tu hermano tiene quejas contra ti, deja allí tu ofrenda ante el altar y vete primero a reconciliarte con tu hermano, y entonces vuelve a presentar tu ofrenda.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps. 15:7-8.</em></span><br>\nI bless the Lord Who counsels me; I set God ever before me; with Him at my right hand I shall not be disturbed."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 15:7-8</em></span><br>\nAlabaré al Señor, que se ha hecho mi consejero. Yo tengo al Señor constantemente ante mis ojos; él está a mi diestra y yo no he de vacilar."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Be propitious to our supplications, O Lord, and graciously receive these oblations of Your servants and handmaids, that what each one offered to the glory of Your name, may profit all to salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration St. Irenaeus, Bishop and Martyr</em></span><br>\nO God, Who do not allow the nations that believe in You to be troubled by any distress, graciously accept the prayers and sacrificial gifts Your people dedicate to You, so that the peace bestowed by Your love may make Christian lands safe from every foe.<br>\n<span class=\"rubric\"><em>Commemoration Fifth Day of the Octave of the Nativity of St. John the Baptist</em></span><br>\nWe heap Your altar with gifts, O Lord, celebrating the birth of him who announced the coming of the Saviour of the world, our Lord Jesus Christ, Your Son, and made His presence known.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Atiende propicio, Señor, a nuestros ruegos y recibe benigno estas ofrendas de tus siervos y siervas; para que lo que cada cual ha ofrecido en honor de tu nombre, les aproveche para su salvación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración S. Ireneo, Obispo y Mártir</em></span><br>\nOh Dios, que no permites que las naciones que creen en Ti sean turbadas por angustia alguna, acepta propicio las oraciones y ofrendas que tu pueblo te dedica, para que la paz otorgada por tu amor ponga a salvo de todo enemigo a los países cristianos.<br>\n<span class=\"rubric\"><em>Conmemoración Quinto día dentro de la Octava de la Natividad de San Juan Bautista</em></span><br>\nCubrimos, oh Señor, de ofrendas tus altares, para solemnizar con el honor debido la natividad de aquél que nos predijo la venida y nos mostró la presencia del Salvador del mundo, Jesucristo nuestro Señor, tu hijo.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps. 26:4.</em></span><br>\nOne thing I ask of the Lord; this I seek: to dwell in the house of the Lord all the days of my life."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 26:4</em></span><br>\nUna sola cosa pido al Señor, y la deseo ardientemente: Habitar en la casa del Señor todos los días de mi vida."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant us, we beseech You, O Lord, that we whom You have filled with the heavenly gift may be cleansed of our hidden sins and delivered from the snares of our enemies.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration St. Irenaeus, Bishop and Martyr</em></span><br>\nO God, author and lover of peace, to know You is to live, and to serve You is to rule; protect from all assaults those who humbly implore You, that, trusting in Your protection, by the intercession of St. Irenaeus, Your Martyr and Bishop, we may not fear the power of any foe.<br>\n<span class=\"rubric\"><em>Commemoration Fifth Day of the Octave of the Nativity of St. John the Baptist</em></span><br>\nMay Your Church, O God, rejoice at the birth of blessed John the Baptist, through whom she knew the author of her own rebirth, Your Son, our Lord Jesus Christ.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nConcede, Señor, a los que has alimentado con el don celestial vernos limpios de nuestras culpas ocultas, y libres de los lazos del enemigo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración S. Ireneo, Obispo y Mártir</em></span><br>\nOh Dios, autor y amante de la paz, conocerte es vivir y servirte es reinar; protege de todo asalto a los que humildemente te imploran, para que, confiando en tu protección, por la intercesión de San Ireneo, tu Mártir y Obispo, no temamos el poder de enemigo alguno.<br>\n<span class=\"rubric\"><em>Conmemoración Quinto día dentro de la Octava de la Natividad de San Juan Bautista</em></span><br>\nRegocíjese tu Iglesia, Señor, con el nacimiento de san Juan Bautista, por quien ella misma conoció al autor de su propio nacimiento a la vida sobrenatural, a Jesucristo nuestro Señor, Hijo tuyo,<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

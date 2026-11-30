@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Quinta infra Hebdomadam IV in Quadragesima",
-  "rank": "III. classis",
-  "note": "",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 104:3-4</em></span><br>\nRejoice, O hearts that seek the Lord! Look to the Lord, and be strengthened; seek His face evermore.<br>\n<span class=\"rubric\"><em>Ps 104:1</em></span><br>\nGive thanks to the Lord, invoke His Name; make known among the nations His deeds.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nRejoice, O hearts that seek the Lord! Look to the Lord, and be strengthened; seek His face evermore."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 104:3-4</em></span><br>\nAlégrese el corazón de los que van en busca del Señor; buscad al Señor y permaneced firmes, buscad incesantemente su rostro.<br>\n<span class=\"rubric\"><em>Ps 104:1</em></span><br>\nAlabad al Señor, e invocad de Nombre; predicad entre las naciones sus admirables obras.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nAlégrese el corazón de los que van en busca del Señor; buscad al Señor y permaneced firmes, buscad incesantemente su rostro."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that we who are chastising the flesh by fasting, may rejoice in this holy practice and thus, with earthly passions subdued, we may the more readily direct our thoughts to heavenly things.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, Dios todopoderoso, nos concedas que alcancemos el santo gozo de la devoción, los que castigamos nuestra carne con los ayunos; para que refrenando los afectos terrenales, estemos más dispuestos a recibir los bienes celestiales.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Kings<br>\n<span class=\"rubric\"><em>4 Kings 4:25-38</em></span><br>\nIn those days, a Sunamite woman came to Eliseus to Mount Carmel: and when the man of God saw her coming toward him, he said to Giezi his servant, Behold that Sunamitess. Go therefore to meet her, and say to her: Is it well with you, and with your husband, and with your son? And she answered, Well. And when she came to the man of God to the mount, she caught hold on his feet: and Giezi came to remove her. And the man of God said, Let her alone: for her soul is in anguish, and the Lord has hid it from me and has not told me. And she said to him, Did I ask a son of my lord? Did I not say to you: Do not deceive me? Then he said to Giezi, Gird up your loins, and take my staff in your hand and go. If any man meet you, salute him not: and if any man salute you, answer him not: and lay my staff upon the face of the child. But the mother of the child said, As the Lord lives, and as your soul lives, I will not leave you. He arose therefore, and followed her. But Giezi was gone before them, and laid the staff upon the face of the child, and there was not voice nor sense: and he returned to meet him, and told him, saying, The child is not risen. Eliseus therefore went into the house, and behold, the child lay dead on his bed: and going in he shut the door upon him, and upon the child: and prayed to the Lord. And he went up and lay upon the child: and he put his mouth upon his mouth, and his eyes upon his eyes, and his hands upon his hands, and he bowed himself upon him: and the child’s flesh grew warm. Then he returned, and walked in the house, once to and fro: and he went up and lay upon him: and the child gaped seven times, and opened his eyes. And he called Giezi, and said to him, Call this Sunamitess. And she being called, went in to him. And he said, Take up your son. She came and fell at his feet, and worshipped upon the ground: and took up her son, and went out, and Eliseus returned to Galgal.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección del libro de los Reyes.<br>\n<span class=\"rubric\"><em>4 Reyes 4:25-38</em></span><br>\nEn aquellos días la mujer sunamita hizo camino hasta llegar donde el hombre de Dios en el monte Carmelo. Cuando el hombre de Dios la vio a lo lejos, dijo a su criado Guejazí: «Ahí viene aquella mujer sunamita. Corre a su encuentro y pregúntale: ¿Estás bien? ¿Está bien tu marido? ¿Está bien el niño?» Ella respondió: «Bien.» Pero cuando llegó junto al hombre de Dios, a lo alto del monte, se abrazó a sus pies. Guejazí se acercó para apartarla, pero el hombre de Dios dijo: «Déjala, porque está pasando una amargura y el Señor me lo ha ocultado, no me lo ha manifestado.» Ella dijo: «¿Pedí yo acaso a mi señor un hijo? ¿No te dije: “No me engañes”?» Él dijo a Guejazí: «Ciñe tu cintura y toma mi bastón en tu mano. Si encuentras a alguien no le saludes, y si alguien te saluda no le respondas. Ve y coloca mi bastón sobre la cara del niño.» Pero la madre del niño dijo: «Por el Dios vivo y por tu vida que no te dejaré.» Entonces él se alzó y marchó tras ella. Guejazí había pasado antes que ellos y había colocado el bastón sobre la cara del niño, pero no se escuchó voz ni respuesta alguna. Se volvió al encuentro de Eliseo y le comunicó: «El niño no ha despertado.» Eliseo entró en la casa; allí estaba el niño, muerto, acostado en su lecho. Entró, cerró la puerta con ellos dos dentro, y oró al Señor. Se subió <span class=\"rubric\">a la cama</span> y se tumbó sobre el niño, boca con boca, ojos con ojos, manos con manos. Se mantuvo recostado sobre él y la carne del niño iba entrando en calor. Se bajó y se puso a caminar por la casa de acá para allá. Se subió y se recostó insuflando sobre él hasta siete veces. El niño estornudó y abrió sus ojos. Llamó a Guejazí y le dijo: «Llama a la sunamita.» Y la llamó. Cuando llegó, él le dijo: «Toma tu hijo.» Ella entró y se echó a sus pies postrada en tierra. Luego tomó a su hijo y salió. Eliseo regresó a Guilgal.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 73:20, 19, 22</em></span><br>\nLook, O Lord, to Your covenant; be not forever unmindful of the lives of Your afflicted ones.<br>\n<span class=\"marker\"><em>℣.</em></span> Arise, O Lord; defend Your cause; remember the reproaches of Your servants."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 73:20, 19, 22</em></span><br>\nVuelve, oh Señor, los ojos a tu alianza: y no olvides para siempre las almas de tus pobres.<br>\n<span class=\"marker\"><em>℣.</em></span> Levántate, oh Señor, y juzga tu causa; ten presentes los ultrajes que ha sufrido tus siervos."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 7:11-16</em></span><br>\nAt that time, Jesus went into a city called Naim; and His disciples and a large crowd went with Him. And as He drew near the gate of the town, behold, a dead man was being carried out, the only son of his mother, and she was a widow; and a large gathering from the town was with her. And the Lord, seeing her, had compassion on her, and said to her, Do not weep. And He went up and touched the stretcher; and the bearers stood still. And He said, Young man, I say to you, arise. And he who was dead, sat up, and began to speak. And He gave him to his mother. But fear seized upon all, and they began to glorify God, saying, A great prophet has risen among us, and God has visited His people.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del santo Evangelio según san Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 7:11-16</em></span><br>\nSucedió después que iba Jesús camino de la ciudad llamada Naím, y con él iban sus discípulos y mucho gentío. Y cuando estaba cerca de la puerta de la ciudad, he aquí que sacaban a enterrar a un difunto, hijo único de su madre, la cual era viuda; e iba con ella gran acompañamiento de personas de la ciudad. Así que la vio el Señor, movido a compasión, le dijo: No llores. Y se arrimó y tocó el féretro. <span class=\"rubric\">Y los que lo llevaban, se pararon</span>. Dijo entonces: Mancebo, yo te lo mando, levántate. Y luego se incorporó el difunto, y comenzó a hablar. Y Jesús lo entregó a su madre. Con esto quedaron todos penetrados de temor, y glorificaban a Dios, diciendo: Un gran profeta ha aparecido entre nosotros, y Dios ha visitado a su pueblo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 69:2-4</em></span><br>\nO Lord, make haste to help me. Let all those be put to shame who desire the ruin of Your servants."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 69:2-4</em></span><br>\nSeñor, corre a ayudarme, sean confundidos todos los que maquinan males contra tus siervos."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Cleanse us, O merciful God, so that the prayers of Your Church, which we bring You as a pleasing gift, may be even more pleasing to You, once our hearts are purified.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Purifícanos, oh Dios misericordioso, para que las oraciones de tu Iglesia siempre agradables a ti, lo sean aún más por estos piadosos dones que  presentamos estando purificadas nuestras almas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 70:16-18</em></span><br>\nO Lord, I will tell of Your singular justice. O God, You have taught me from my youth; and now that I am old and gray, O God, forsake me not."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 70:16-18</em></span><br>\nSeñor, me acordare de tu sola justicia. ¡Oh Dios mío! Tú me has instruido desde mi juventud; no me abandones, Dios mío, en el tiempo de la vejez."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO Lord, we beseech you, do not allow the heavenly gifts, which You have given for healing Your faithful people, to become a reason for condemning those who receive them.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nO God, teacher and ruler of Your people, drive out the sins that assail them, so that they may ever be pleasing to You and secure under Your protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHabiendo recibido los dones celestiales, te rogamos, Señor, que no permitas nos sirvan de perjuicio, habiéndolos instituido para remedio de tus fieles.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad vuestras cabezas ante Dios.<br>\nOh Dios, maestro y guía de tu pueblo, aleja de él los pecados que le asaltan; para que siempre sea grato y viva seguro con tu protección.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Aloisii Gonzagæ Confessoris",
-  "rank": "Duplex",
-  "note": "Scriptura: Feria secunda infra Hebdomadam V post Octavam Pentecostes",
+  "rank": "",
+  "note": "Duplex",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 8:6</em></span><br>\nYou have made him little less than the angels, and crowned him with glory and honor.<br>\n<span class=\"rubric\"><em>Ps 148:2</em></span><br>\nPraise the Lord, all you His angels, praise Him, all you His hosts.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nYou have made him little less than the angels, and crowned him with glory and honor."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 8:6</em></span><br>\nLo has hecho un poco inferior a los ángeles; lo has coronado de gloria y de honor.<br>\n<span class=\"rubric\"><em>Ps 148:2</em></span><br>\nAlabad al Señor, todos sus ángeles; alabadle, todas sus milicias.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLo has hecho un poco inferior a los ángeles; lo has coronado de gloria y de honor."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, bestower of heavenly gifts, Who in the angelic youth Aloysius joined wondrous innocence of life to an equally wondrous love of penance; grant, by his merits and prayers, that we who have not followed him in his innocence may imitate him in his penance.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\n¡Oh Dios!, distribuidor de los dones celestiales, que has asociado en el angelical Luis una admirable inocencia de vida con una igual penitencia; concédenos, por sus méritos e intercesión, que no habiéndole seguido en la inocencia, le imitemos en la penitencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 31:8-11</em></span><br>\nHappy the man found without fault, who turns not aside after gain, nor puts his trust in money nor in treasures! Who is he, that we may praise him? For he has done wonders in his life. He has been tested by gold and come off safe, and this remains his glory forever; he could have sinned but did not, could have done evil but would not, so that his possessions are secure in the Lord, and the assembly of the Saints shall recount his alms.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 31:8-11</em></span><br>\nDichoso el hombre que es hallado sin tacha, que no ha andado tras el oro, ni ha puesto su esperanza en el dinero y en los tesoros. ¿Quién es éste, para que le felicitemos? Porque ha obrado maravillas en su vida. Ha sido tentado por el oro y ha permanecido íntegro; ello será su honor eterno; pudo transgredir la ley y no la transgredió; hacer el mal, y no lo hizo; por eso sus biens serán asegurados en el Señor, y toda la asamblea de los santos publicará sus limosnas.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 70:5-6</em></span><br>\nMy trust, O Lord, from my youth; on You I depend from birth; from my mother’s womb You are my strength.<br>\n<span class=\"rubric\"><em>Ps 40:13</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> But because of my integrity You sustain me and let me stand before You forever. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 64:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Happy the man You choose, and bring to dwell in Your courts. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 70:5-6</em></span><br>\nTú, Señor, eres mi esperanza desde mi juventud; en ti me he apoyado desde mi nacimiento; desde el seno de mi madre, tú has sido mi protector.<br>\n<span class=\"rubric\"><em>Ps 40:13</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Tú me protegerás por mi inocencia; tú me establecerás por siempre ante tu faz. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 64:5</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Dichoso el que tú eliges y atraes hacia ti, para que habite en tus atrios. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 22:29-40</em></span><br>\nAt that time, Jesus answered and said to the Sadducees, You err because you know neither the Scriptures nor the power of God. For at the Resurrection they will neither marry nor be given in marriage, but will be as angels of God in heaven. But as to the resurrection of the dead, have you not read what was spoken to you by God, saying, ‘I am the God of Abraham, and the God of Isaac, and the God of Jacob’? He is not the God of the dead, but of the living. And when the crowds heard this, they marveled at His teaching. But the Pharisees, hearing that He had silenced the Sadducees, gathered together. And one of them, a doctor of the Law, putting Him to the test, asked Him, Master, which is the great commandment in the Law? Jesus said to him, You shall love the Lord your God with your whole heart, and with your whole soul, and with your whole mind.’ This is the greatest and the first commandment. And the second is like it, ‘You shall love your neighbor as yourself.’ On these two commandments depend the whole Law and the Prophets.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según san Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 22:29-40</em></span><br>\nEn aquel tiempo, dijo Jesús a los saduceos: Errados andáis y no entendéis las Escrituras, ni el poder de Dios. Porque, en la resurrección, no se tomará mujer ni marido, serán como ángeles de Dios en el cielo. Y tocante a la resurrección de los muertos, ¿no habéis leído lo que Dios os dijo: Yo soy el Dios de Abraham, el Dios de Isaac y el Dios de Jacob? No es el Dios de los muertos, sino de los vivos. Al oír esto, el pueblo estaba asombrado de su doctrina. Los fariseos, informados de que había hecho callar a los saduceos, se reunieron a su alrededor; y uno de ellos, doctor de la ley, le preguntó para tentarle: Maestro, ¿cuál es el mandamiento principal de la ley? Le contestó Jesús: Amarás al Señor, tu Dios, de todo corazón, con toda tu alma y con toda tu mente. Éste es el mayor y primero de los mandamientos. El segundo es semejante a éste: Amarás a tu prójimo como a ti mismo. En estos dos mandamientos estriba toda la Ley y los Profetas.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 23:3-4</em></span><br>\nWho can ascend the mountain of the Lord? or who may stand in His holy place? He whose hands are sinless, whose heart is clean."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 23:3-4</em></span><br>\n¿Quién subirá al monte del Señor, quién podrá mantenerse en su santuario? El que tiene puras las manos y limpio el corazón."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Make us take our place, O Lord, at Your heavenly banquet clothed in the wedding-garment which the loving preparation and constant tears of blessed Aloysius adorned with precious pearls.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, Señor, que nos sentemos en el celeste banquete con aquella vestidura nupcial, que la fervorosa preparación y las continuas lágrimas de san Luis hermoseaban con perlas inestimables.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 77:24-25</em></span><br>\nHe gave them heavenly bread; the bread of the angels was eaten by men."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 77:24-25</em></span><br>\nLes dio el pan del cielo, y pan de ángeles comió el hombre."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, O Lord, that we who have been fed with the food of angels may also live angelic lives, and, following the example of him whom we honor today, may we spend our days in unceasing thanksgiving.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAlimentados con manjar de ángeles, haz también, Señor, que vivamos con costumbres angelicales, y permanezcamos, a ejemplo de aquél a quien hoy veneramos, en perpetua acción de gracias.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

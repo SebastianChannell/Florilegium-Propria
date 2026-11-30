@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Dominica II Passionis seu in Palmis",
-  "rank": "I. classis",
-  "note": "",
+  "rank": "",
+  "note": "I. classis",
   "sections": [
     {
       "id": "benedictio-palmorum",
@@ -18,6 +18,10 @@
       "english": {
         "label": "The Blessing of the Palms,",
         "html": "<span class=\"rubric\"><em> The priest in red cope, with his ministers also vested in red, proceeds to the blessing of palms, or of branches of olive or other trees which are placed in front or on the epistle side of the altar.</em></span><br>\n<span class=\"rubric\"><em>Matt 21:9</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Hosanna to the Son of David Blessed is He that cometh in the Name of the Lord. O King of Israel: Hosanna in the highest<br>\n<span class=\"rubric\"><em> Then the priest, standing on the epistle side, his hands joined, turning towards the faithful, sings:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> The Lord be with you.<br>\n<span class=\"marker\"><em>℟.</em></span> And with thy spirit.<br>\nLet us pray.<br>\nBless, <span class=\"rubric-symbol\">✠</span> we beseech Thee, O Lord, these branches of palm - or olive or other trees: - and grant that what Thy people today bodily perform for Thy honor, they may perfect spiritually with the utmost devotion, by gaining the victory over the enemy, and ardently loving every work of mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "La bendición de los ramos",
+        "html": "<span class=\"rubric\"><em> El sacerdote con capa pluvial roja, y sus ministros también revestidos de rojo, procede a la bendición de los ramos de palma, o de olivo u otros árboles, que se colocan delante o al lado de la epístola del altar.</em></span><br>\n<span class=\"rubric\"><em>Mt 21:9</em></span><br>\n<span class=\"rubric\"><em>Ant. </em></span>Hosanna al Hijo de David: bendito el que viene en nombre del Señor. Oh Rey de Israel: Hosanna en las alturas.<br>\n<span class=\"rubric\"><em> Luego el sacerdote, de pie al lado de la epístola, con las manos juntas, vuelto hacia los fieles, canta:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> El Señor esté con vosotros.<br>\n<span class=\"marker\"><em>℟.</em></span> Y con tu espíritu.<br>\nOremos.<br>\nBendice, <span class=\"rubric-symbol\">✠</span> te rogamos, Señor, estos ramos de palma —o de olivo u otros árboles—: y concede que lo que hoy tu pueblo realiza corporalmente en tu honor, lo perfeccione espiritualmente con suma devoción, alcanzando victoria sobre el enemigo y amando ardientemente toda obra de misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Distribution of the branches",
         "html": "<span class=\"rubric\"><em>Ant. </em></span>The Hebrew children bearing olive branches, went forth to meet the Lord, crying out and saying, Hosanna in the highest.<br>\n<span class=\"rubric\"><em>Ps 23:1-2; 23:7-10</em></span><br>\nThe earth is the Lord's and the fullness thereof: the world and all they that dwell therein. For He hath founded it upon the seas: and hath prepared it upon the rivers.<br>\n<span class=\"rubric\"><em>Ant. </em></span>The Hebrew children bearing olive branches, went forth to meet the Lord, crying out and saying, Hosanna in the highest.<br>\nLift up your gates, O ye princes, and be ye lifted up, O eternal gates: and the King of Glory shall enter in. Who is this King of Glory? The Lord who is strong and mighty: the Lord mighty in battle.<br>\n<span class=\"rubric\"><em>Ant. </em></span>The Hebrew children bearing olive branches, went forth to meet the Lord, crying out and saying, Hosanna in the highest.<br>\nLift up your gates, O ye princes, and be ye lifted up, O eternal gates: and the King of Glory shall enter in.<br>\nWho is this King of Glory? The Lord of hosts, he is the King of Glory.<br>\n<span class=\"rubric\"><em>Ant. </em></span>The Hebrew children bearing olive branches, went forth to meet the Lord, crying out and saying, Hosanna in the highest.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\n<span class=\"rubric\"><em>Ant. </em></span>The Hebrew children bearing olive branches, went forth to meet the Lord, crying out and saying, Hosanna in the highest."
+      },
+      "spanish": {
+        "label": "Distribución de los ramos",
+        "html": "<span class=\"rubric\"><em>Ant. </em></span>Los niños hebreos, llevando ramos de olivo, salieron al encuentro del Señor, clamando y diciendo: Hosanna en las alturas.<br>\n<span class=\"rubric\"><em>Sal. 23:1-2; 23:7-10</em></span><br>\nDel Señor es la tierra y cuanto la llena: el orbe y todos los que habitan en él. Porque Él la fundó sobre los mares, y la afirmó sobre los ríos.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Los niños hebreos, llevando ramos de olivo, salieron al encuentro del Señor, clamando y diciendo: Hosanna en las alturas.<br>\nAlzad, príncipes, vuestras puertas, y elevaos, puertas eternales: y entrará el Rey de la gloria. ¿Quién es este Rey de la gloria? El Señor fuerte y poderoso: el Señor poderoso en la batalla.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Los niños hebreos, llevando ramos de olivo, salieron al encuentro del Señor, clamando y diciendo: Hosanna en las alturas.<br>\nAlzad, príncipes, vuestras puertas, y elevaos, puertas eternales: y entrará el Rey de la gloria. ¿Quién es este Rey de la gloria? El Señor de los ejércitos, Él es el Rey de la gloria.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Los niños hebreos, llevando ramos de olivo, salieron al encuentro del Señor, clamando y diciendo: Hosanna en las alturas.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Los niños hebreos, llevando ramos de olivo, salieron al encuentro del Señor, clamando y diciendo: Hosanna en las alturas."
       }
     },
     {
@@ -54,6 +62,10 @@
       "english": {
         "label": "The Procession of Palms",
         "html": "<span class=\"rubric\"><em> The procession now takes place.  When the priest places incense in the thurible, the deacon, turning toward the people, sings, the choir responding:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Let us go forth in peace.<br>\n<span class=\"marker\"><em>℟.</em></span> In the name of Christ. Amen.<br>\n<span class=\"rubric\"><em> The thurifer precedes with the smoking censer, followed by the subdeacon, bearing the processional cross between two acolytes carrying lighted candles.  Then follow the clergy in order of rank, then the celebrant with the deacon on his left.  Where it is custom for the people to join the procession, they follow the celebrant.  All carry palms, and all or some of them sing the following anthems, hymns, and Psalms, during the whole time the procession lasts.</em></span><br>\nThe multitude goeth forth to meet our Redeemer with flowers and palms, and payeth the homage due to a triumphant Conqueror: the Gentiles proclaim the Son of God; and their voices thunder through the skies in praise of Christ: Hosanna in the highest!<br>\nLet the faithful join with the Angels and children singing to the Conqueror of death: Hosanna in the highest!<br>\nA great multitude that was met together at the festival cried out to the Lord: Blessed is He that cometh in the Name of the Lord: Hosanna in the highest!<br>\nNear the descent the whole multitude began with joy to praise God with a loud voice for all the mighty works they had seen, saying: Blessed be the King who cometh in the name of the Lord; peace on earth and glory on high."
+      },
+      "spanish": {
+        "label": "La procesión de los ramos",
+        "html": "<span class=\"rubric\"><em> Ahora tiene lugar la procesión. Cuando el sacerdote pone incienso en el turíbulo, el diácono, vuelto hacia el pueblo, canta, respondiendo el coro:</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Procedamos en paz.<br>\n<span class=\"marker\"><em>℟.</em></span> En nombre de Cristo. Amén.<br>\n<span class=\"rubric\"><em> El turiferario precede con el incensario humeante, seguido del subdiácono, llevando la cruz procesional entre dos acólitos con cirios encendidos. Siguen el clero por orden, luego el celebrante con el diácono a su izquierda. Donde sea costumbre que el pueblo se una a la procesión, sigue al celebrante. Todos llevan ramos, y todos o algunos cantan las siguientes antífonas, himnos y salmos durante todo el tiempo que dura la procesión.</em></span><br>\nLa multitud sale al encuentro de nuestro Redentor con flores y palmas, y tributa el homenaje debido a un triunfador vencedor: las naciones proclaman al Hijo de Dios; y sus voces truenan por los cielos en alabanza de Cristo: Hosanna en las alturas.<br>\nÚnanse los fieles con los Ángeles y niños cantando al Vencedor de la muerte: Hosanna en las alturas.<br>\nUna gran multitud que se había reunido para la fiesta clamaba al Señor: Bendito el que viene en nombre del Señor: Hosanna en las alturas.<br>\nAl acercarse a la bajada, toda la multitud comenzó con gozo a alabar a Dios en alta voz por todas las maravillas que habían visto, diciendo: Bendito el Rey que viene en nombre del Señor; paz en la tierra y gloria en las alturas."
       }
     },
     {
@@ -66,6 +78,10 @@
       "english": {
         "label": "HYMN TO CHRIST THE KING",
         "html": "Glory, praise and honor to Thee, O King Christ, the Redeemer: to whom children poured their glad and sweet hosanna's song.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory, praise and honor to Thee, O King Christ, the Redeemer: to whom children poured their glad and sweet hosanna's song.<br>\nHail, King of Israel! David's Son of royal fame! Who comest in the Name of the Lord, O blessed King.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory, praise and honor to Thee, O King Christ, the Redeemer: to whom children poured their glad and sweet hosanna's song.<br>\nThe Angel host laud Thee on high, On earth mankind, with all created things.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory, praise and honor to Thee, O King Christ, the Redeemer: to whom children poured their glad and sweet hosanna's song.<br>\nWith palms the Jews went forth to meet Thee. We greet Thee now with prayers and hymns.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory, praise and honor to Thee, O King Christ, the Redeemer: to whom children poured their glad and sweet hosanna's song.<br>\nOn Thy way to die, they crowned Thee with praise. We raise our song to Thee, now King on high.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory, praise and honor to Thee, O King Christ, the Redeemer: to whom children poured their glad and sweet hosanna's song.<br>\nTheir poor homage pleased Thee, O gracious King! O clement King, accept too ours, the best we can bring.<br>\n<span class=\"marker\"><em>℟.</em></span> Glory, praise and honor to Thee, O King Christ, the Redeemer: to whom children poured their glad and sweet hosanna's song."
+      },
+      "spanish": {
+        "label": "Himno a Cristo Rey",
+        "html": "Gloria, alabanza y honor a ti, oh Rey Cristo Redentor: a quien los niños ofrecieron su piadoso hosanna.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria, alabanza y honor a ti, oh Rey Cristo Redentor: a quien los niños ofrecieron su piadoso hosanna.<br>\nTú eres el Rey de Israel, ínclita prole de David: que vienes en nombre del Señor, oh Rey bendito.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria, alabanza y honor a ti, oh Rey Cristo Redentor: a quien los niños ofrecieron su piadoso hosanna.<br>\nLa hueste angélica te alaba en las alturas, en la tierra los hombres con todas las criaturas.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria, alabanza y honor a ti, oh Rey Cristo Redentor: a quien los niños ofrecieron su piadoso hosanna.<br>\nCon palmas los judíos salieron a tu encuentro. Nosotros te saludamos ahora con oraciones e himnos.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria, alabanza y honor a ti, oh Rey Cristo Redentor: a quien los niños ofrecieron su piadoso hosanna.<br>\nEn tu camino a morir, te coronaron de alabanzas. Elevamos nuestro canto a ti, ahora Rey en las alturas.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria, alabanza y honor a ti, oh Rey Cristo Redentor: a quien los niños ofrecieron su piadoso hosanna.<br>\nSu pobre homenaje te agradó, oh Rey benigno. Oh Rey clemente, acepta también el nuestro, lo mejor que podemos ofrecer.<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria, alabanza y honor a ti, oh Rey Cristo Redentor: a quien los niños ofrecieron su piadoso hosanna."
       }
     },
     {
@@ -78,6 +94,10 @@
       "english": {
         "label": "PSALM 147",
         "html": "<span class=\"rubric\"><em>Ant. </em></span>All praise Thy name highly and say: Blessed is He who cometh in the name of the Lord: Hosanna in the highest.<br>\n\n<br>\nPraise the Lord, O Jerusalem: * praise thy God, O Sion.<br>\nBecause He hath strengthened the bolts of thy gates: * He hath blessed thy children within thee.<br>\nWho hath placed peace in thy borders: * and filleth thee with the fat of corn.<br>\nWho sendeth forth His speech to the earth: * His word runneth swiftly.<br>\nWho giveth snow like wool: * scattereth mists like ashes.<br>\nHe sendeth His crystal like morsels: * Who shall stand before the face of His cold?<br>\nHe shall send out His Word and shall melt them: * His wind shall blow and the waters shall run.<br>\nWho declareth His word to Jacob: * His justice and His judgements to Israel.<br>\nHe hath not done in like manner to every nation: * and His judgements He hath not made manifest to them.<br>\n<span class=\"rubric\"><em>Ant. </em></span>All praise Thy name highly and say: Blessed is He who cometh in the name of the Lord: Hosanna in the highest."
+      },
+      "spanish": {
+        "label": "Salmo 147",
+        "html": "<span class=\"rubric\"><em>Ant. </em></span>Todos alaban altamente tu nombre y dicen: Bendito el que viene en nombre del Señor: Hosanna en las alturas.<br>\n\n<br>\nAlaba, Jerusalén, al Señor: alaba a tu Dios, Sión.<br>\nPorque fortaleció los cerrojos de tus puertas: bendijo a tus hijos dentro de ti.<br>\nPuso paz en tus confines: y te sacia con flor de harina.<br>\nEnvía su palabra a la tierra: su palabra corre velozmente.<br>\nDa la nieve como lana: esparce la escarcha como ceniza.<br>\nEnvía su hielo como migajas: ¿quién resistirá ante su frío?<br>\nEnviará su palabra y los derretirá: soplará su viento y correrán las aguas.<br>\nAnuncia su palabra a Jacob: sus justicias y juicios a Israel.<br>\nNo hizo lo mismo con todas las naciones: ni les manifestó sus juicios.<br>\n<span class=\"rubric\"><em>Ant. </em></span>Todos alaban altamente tu nombre y dicen: Bendito el que viene en nombre del Señor: Hosanna en las alturas."
       }
     },
     {
@@ -89,7 +109,11 @@
       },
       "english": {
         "label": "Introitus",
-        "html": "<span class=\"rubric\"><em>Ps 21:20, 22</em></span><br>\nO Lord, be not far from me; O my help, hasten to aid me. Save me from the lions mouth; form the horns of the wild bulls, my wretched life.<br>\n<span class=\"rubric\"><em>Ps 21:2</em></span><br>\nMy God, my God, look upon me, why have You forsaken me? Far from my salvation are the words of my sins.<br>\nO Lord, be not far from me; O my help, hasten to aid me. Save me from the lions mouth; form the horns of the wild bulls, my wretched life."
+        "html": "<span class=\"rubric\"><em>Ps 21:20, 22</em></span><br>\nO Lord, be not far from me; O my help, hasten to aid me. Save me from the lions mouth; from the horns of the wild bulls, my wretched life.<br>\n<span class=\"rubric\"><em>Ps 21:2</em></span><br>\nMy God, my God, look upon me, why have You forsaken me? Far from my salvation are the words of my sins.<br>\nO Lord, be not far from me; O my help, hasten to aid me. Save me from the lions mouth; from the horns of the wild bulls, my wretched life."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 21:20, 22</em></span><br>\nSeñor, no te alejes de mí; auxilio mío, acude pronto en mi ayuda. Sálvame de la boca del león; y mi pobre vida de los cuernos de los búfalos.<br>\n<span class=\"rubric\"><em>Sal. 21:2</em></span><br>\nDios mío, Dios mío, mírame, ¿por qué me has abandonado? Lejos de mi salvación están las palabras de mis pecados.<br>\nSeñor, no te alejes de mí; auxilio mío, acude pronto en mi ayuda. Sálvame de la boca del león; y mi pobre vida de los cuernos de los búfalos."
       }
     },
     {
@@ -102,6 +126,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -114,6 +142,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nAlmighty, eternal God, Who, to provide mankind an example of humility for it to imitate, willed that the Saviour should assume our flesh and suffer death upon the Cross, mercifully grant that we may be found worthy of the lesson of His endurance and the fellowship of His resurrection.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nDios omnipotente y eterno, que, para dar a los hombres ejemplo de humildad que imitar, quisiste que nuestro Salvador tomase nuestra carne y padeciese muerte de cruz, concédenos benignamente que merezcamos aprender la lección de su paciencia y participar de su resurrección.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +158,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the letter of St. Paul to the Philippians<br>\n<span class=\"rubric\"><em>Phil 2:5-11</em></span><br>\nBrethren: Have this in mind in you which was also in Christ Jesus, Who, though He was by nature God, did not consider being equal to God a thing to be clung to, but emptied Himself, taking the nature of a slave and being made like unto men. And appearing in the form of man, He humbled Himself, becoming obedient to death, even to death on a cross. Therefore God also has exalted Him and has bestowed upon Him the Name that is above every name, <span class=\"rubric\">Kneel</span> so that at the Name of Jesus every knee should bend of those in heaven, on earth and under the earth and every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la Carta del Apóstol San Pablo a los Filipenses<br>\n<span class=\"rubric\"><em>Fil 2:5-11</em></span><br>\nHermanos: Tened en vosotros los sentimientos que tuvo Cristo Jesús, el cual, siendo por naturaleza Dios, no consideró como presa el ser igual a Dios, sino que se anonadó a sí mismo, tomando la naturaleza de siervo y haciéndose semejante a los hombres. Y apareciendo en forma de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz. Por lo cual Dios también le exaltó y le otorgó el Nombre que está sobre todo nombre, <span class=\"rubric\">de rodillas</span> para que al Nombre de Jesús doble la rodilla todo lo que hay en el cielo, en la tierra y en los abismos, y toda lengua confiese que el Señor Jesucristo está en la gloria de Dios Padre.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -138,6 +174,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 72:24, 1-3</em></span><br>\nYou have hold of my right hand; with Your counsel You guide me; and in the end You will receive me in glory.<br>\n<span class=\"marker\"><em>℣.</em></span> How good God is to Israel, to those who are clean of heart! But, as for me, I almost lost my balance; my feet all but slipped, because I was envious of sinners when I saw them prosper though they were wicked.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 21:2-9, 18-19, 22, 24, 32</em></span><br>\nMy God, my God, look upon me: why have You forsaken me?<br>\n<span class=\"marker\"><em>℣.</em></span> Far from my salvation, are the words of my sins.<br>\n<span class=\"marker\"><em>℣.</em></span> O my God, I cry out by day and You answer not; by night, and there is no relief.<br>\n<span class=\"marker\"><em>℣.</em></span> But You are enthroned in the holy place, O glory of Israel!<br>\n<span class=\"marker\"><em>℣.</em></span> In You our fathers trusted; they trusted and You delivered them.<br>\n<span class=\"marker\"><em>℣.</em></span> To You they cried, and they escaped; in You they trusted, and they were not put to shame.<br>\n<span class=\"marker\"><em>℣.</em></span> But I am a worm, not a man; the scorn of men, despised by the people.<br>\n<span class=\"marker\"><em>℣.</em></span> All who see me, scoff at me; they mock me with parted lips, they wag their heads.<br>\n<span class=\"marker\"><em>℣.</em></span> He relied on the Lord; let Him deliver him, let Him rescue him, if He loves him.<br>\n<span class=\"marker\"><em>℣.</em></span> But they look on and gloat over me; they divide my garments among them, and for my vesture they cast lots.<br>\n<span class=\"marker\"><em>℣.</em></span> Save me from the lions mouth; from the horns of the wild bulls, my wretched life.<br>\n<span class=\"marker\"><em>℣.</em></span> You who fear the Lord, praise Him: all you descendants of Jacob, give glory to Him.<br>\n<span class=\"marker\"><em>℣.</em></span> There shall be declared to the Lord a generation to come: and the heavens shall show forth His justice.<br>\n<span class=\"marker\"><em>℣.</em></span> To a people that shall be born, which the Lord has made."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 72:24, 1-3</em></span><br>\nMe tomaste de mi mano derecha; me guiaste con tu consejo; y al fin me recibirás en la gloria.<br>\n<span class=\"marker\"><em>℣.</em></span> ¡Qué bueno es Dios con Israel, con los limpios de corazón! Mas yo, casi perdí el equilibrio; por poco resbalaron mis pies, porque tuve envidia de los pecadores al ver la prosperidad de los malvados.<br>\n<br>\n<span class=\"rubric\"><em>Tracto</em></span><br>\n<span class=\"rubric\"><em>Sal. 21:2-9, 18-19, 22, 24, 32</em></span><br>\nDios mío, Dios mío, mírame: ¿por qué me has abandonado?<br>\n<span class=\"marker\"><em>℣.</em></span> Lejos de mi salvación están las palabras de mis pecados.<br>\n<span class=\"marker\"><em>℣.</em></span> Dios mío, clamo de día y no respondes; de noche, y no hay alivio.<br>\n<span class=\"marker\"><em>℣.</em></span> Mas tú habitas en el lugar santo, ¡oh gloria de Israel!<br>\n<span class=\"marker\"><em>℣.</em></span> En ti confiaron nuestros padres; confiaron y los libraste.<br>\n<span class=\"marker\"><em>℣.</em></span> A ti clamaron, y se salvaron; en ti confiaron, y no quedaron confundidos.<br>\n<span class=\"marker\"><em>℣.</em></span> Mas yo soy gusano, no hombre; oprobio de los hombres, desprecio del pueblo.<br>\n<span class=\"marker\"><em>℣.</em></span> Todos los que me ven se burlan de mí; me escarnecen con los labios, menean la cabeza.<br>\n<span class=\"marker\"><em>℣.</em></span> Confió en el Señor; líbrele Él, sálvele, si le ama.<br>\n<span class=\"marker\"><em>℣.</em></span> Me miran y se regodean conmigo; se reparten mis vestiduras, y sobre mi túnica echan suertes.<br>\n<span class=\"marker\"><em>℣.</em></span> Sálvame de la boca del león; y mi pobre vida de los cuernos de los búfalos.<br>\n<span class=\"marker\"><em>℣.</em></span> Los que teméis al Señor, alabadle: toda la estirpe de Jacob, dadle gloria.<br>\n<span class=\"marker\"><em>℣.</em></span> A la generación venidera se la contará al Señor: y los cielos anunciarán su justicia.<br>\n<span class=\"marker\"><em>℣.</em></span> A un pueblo que nacerá, al que hizo el Señor."
       }
     },
     {
@@ -162,6 +202,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -174,6 +218,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 68:21-22</em></span><br>\nInsult has broken my heart, and I am weak; I looked for sympathy, but there was none; for comforters, and I found none. Rather they put gall in My food and in My thirst they gave Me vinegar to drink."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 68:21-22</em></span><br>\nEl oprobio quebrantó mi corazón, y desfallezco; esperé compasión, y no la hubo; consoladores, y no los hallé. Antes pusieron hiel en mi comida, y en mi sed me dieron a beber vinagre."
       }
     },
     {
@@ -186,6 +234,10 @@
       "english": {
         "label": "Secreta",
         "html": "Grant, we beseech You, almighty God, that the gift offered in the sight of Your majesty may obtain for us the grace of reverent devotion and assure us eternal happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Concédenos, te rogamos, Dios omnipotente, que el don ofrecido ante tu majestad nos obtenga la gracia de la devoción y nos asegure la felicidad eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -198,6 +250,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Cross</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who didst establish the salvation of mankind on the tree of the Cross; that whence death came, thence also life might arise again, and that he, who overcame by the tree, by the tree also might be overcome: Through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santa Cruz</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Que pusisteis la salvaciión del género humano en el árbol de la Cruz, para que de donde salió la muerte, de allí renaciese la vida; y el que en un árbol venció, también en un árbol fuese vencido por Cristo nuestro Señor. Por quien alaban vuestra Majestad los ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces que cantan en humilde confesión:"
       }
     },
     {
@@ -210,6 +266,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 26:42</em></span><br>\nFather, if this cup cannot pass away, unless I drink it, Your will be done."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 26:42</em></span><br>\nPadre, si este cáliz no puede pasar sin que yo lo beba, hágase tu voluntad."
       }
     },
     {
@@ -222,12 +282,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nBy the working of this sacred rite, O Lord, may our sins be erased and our just desires fulfilled.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nPor la eficacia de este sagrado rito, Señor, sean borrados nuestros pecados y cumplidos nuestros justos deseos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "S. Agathæ Virginis et Martyris",
-  "rank": "III. classis",
-  "note": "Scriptura: Feria VI infra Hebdomadam Sexagesimæ",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "Let us all rejoice in the Lord, celebrating the feast in honor of blessed Agatha, Virgin and Martyr, for whose passion the angels rejoice and praise with one accord the Son of God.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nMy heart overflows with a goodly theme; as I sing my ode to the King.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet us all rejoice in the Lord, celebrating the feast in honor of blessed Agatha, Virgin and Martyr, for whose passion the angels rejoice and praise with one accord the Son of God."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "Gocémonos todos en el Señor, celebrando la fiesta en honor de santa Águeda, virgen y mártir; por cuyo martirio se alegran los ángeles y alaban al Hijo de Dios.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nRebosa mi corazón en un bello discurso; es a un rey a quien digo mi poema.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nGocémonos todos en el Señor, celebrando la fiesta en honor de santa Águeda, virgen y mártir; por cuyo martirio se alegran los ángeles y alaban al Hijo de Dios."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who among the other miracles of thy power have bestowed the victory of martyrdom even upon the weaker sex, graciously grant that we who commemorate the anniversary of the death of blessed Agatha, thy Virgin and Martyr, may come to thee by the path of her example.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nEs una maravilla de tu poder, Señor, el triunfo por el martirio de la mujer indefensa; concédenos, a quienes celebramos la victoria de Santa Águeda, virgen y mártir, caminar hacia ti, siguiendo sus ejemplos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>1 Cor. 1:26-31</em></span><br>\nBrethren: Consider your own call, that there were not many wise according to the flesh, not many mighty, not many noble. But the foolish things of the world has God chosen to put to shame the wise, and the weak things of the world has God chosen to put to shame the strong, and the base things of the world and the despised has God chosen, and the things that are not, to bring to naught the things that are; lest any flesh should pride itself before Him. From Him you are in Christ Jesus, Who has become for us God-given wisdom, and justice, and sanctification, and redemption; so that, just as it is written, Let him who takes pride, take pride in the Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera carta del Apóstol San Pablo a los Corintios<br>\n<span class=\"rubric\"><em>1 Cor 1:26-31</em></span><br>\nHermanos: Mirad quiénes habéis sido llamados. No hay entre vosotros muchos sabios según la carne, ni muchos poderosos, ni muchos nobles, sino que Dios ha escogido lo necio del mundo, para confundir a los sabios; y ha escogido Dios lo débil del mundo para confundir la fuerza; lo vil del mundo y lo que en nada se tiene ha escogido Dios, y lo que no es, para destruir lo que es, para que ningún mortal se gloríe ante Dios. Porque por él estáis en Cristo Jesús, quien fue hecho por Dios para nosotros sabiduría y justicia, santificación y redención, para que, como está escrito, el que se gloría, se gloríe en el Señor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 45:6, 5</em></span><br>\nGod will help her with His countenance. God is in her midst; she shall not be disturbed.<br>\n<span class=\"marker\"><em>℣.</em></span> There is a stream whose runlets gladden the city of God; the Most High has sanctified His dwelling.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 125:5-6</em></span><br>\nThose that sow in tears shall reap rejoicing.<br>\n<span class=\"marker\"><em>℣.</em></span> Although they go forth weeping, carrying the seed to be sown.<br>\n<span class=\"marker\"><em>℣.</em></span> They shall come back rejoicing, carrying their sheaves."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 45:6 et 5</em></span><br>\nCon una mirada viene Dios en su ayuda; Dios está en ella y no se conmoverá.<br>\n<span class=\"marker\"><em>℣.</em></span> Las corrientes de un río alegran la ciudad de Dios, el santuario donde habita el Altísimo.<br>\n<br>\n<span class=\"rubric\"><em>Tractus</em></span><br>\n<span class=\"rubric\"><em>Ps 125:5-6</em></span><br>\nLos que siembran con lágrimas, cosecharán con alegría.<br>\n<span class=\"marker\"><em>℣.</em></span> Irá, es cierto, llorando, el que lleva el zurrón de la semilla.<br>\n<span class=\"marker\"><em>℣.</em></span> Mas volverá radiante de contento, trayendo sus gavillas."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 19:3-12.</em></span><br>\nAt that time, there came to Jesus some Pharisees, testing Him, and saying, Is it lawful for a man to put away his wife for any cause? But He answered and said to them, Have you not read that the Creator, from the beginning, made them male and female, and said, ‘For this cause a man shall leave his father and mother, and cleave to his wife, and the two shall become one flesh’? Therefore now they are no longer two, but one flesh. What therefore God has joined together, let no man put asunder. They said to Him, Why then did Moses command to give a written notice of dismissal, and to put her away? He said to them, Because Moses, by reason of the hardness of your heart, permitted you to put away your wives; but it was not so from the beginning. And I say to you, that whoever puts away his wife, except for immorality, and marries another, commits adultery; and he who marries a woman who has been put away commits adultery. His disciples said to Him, If the case of a man with his wife is so, it is not expedient to marry. And He said, Not all can accept this teaching; but those to whom it has been given. For there are eunuchs who were born so from their mother’s womb; and there are eunuchs who were made so by men; and there are eunuchs who have made themselves so for the sake of the kingdom of heaven. Let him accept it who can.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 19:3-12</em></span><br>\nEn aquel tiempo: Se llegaron a Jesús unos fariseos, tentándole y diciendo: ¿Es lícito repudiar a su mujer por cualquier causa? Él respondió: ¿No habéis leído que el Creador, al principio, los hizo varón y hembra, y dijo: Por esto dejará el hombre padre y madre, y se unirá con su mujer, y serán los dos uno solo? Ya no son pues dos, sino uno solo. Por tanto, lo que Dios juntó, no lo separe el hombre. Respóndenle: Pues, ¿por qué mandó Moisés dar libelo de divorcio y repudiar? Contestóles: Moisés, por la dureza de vuestro corazón, os permitió repudiar a vuestras mujeres; mas al principio no fue así. Os digo, pues, que quien repudia a su mujer, si no es por fornicación, y toma otra, comete adulterio; y el que se casa con la repudiada, comete también adulterio. Dijéronle sus discípulos: Si tal es la situación del hombre respecto de la mujer, más vale no casarse. Díjoles él: No todos comprenden esta palabra, sino sólo aquellos a quienes es dado. Porque hay eunucos que nacieron ya tales del seno de su madre; y hay eunucos que lo son por obra de los hombres, y hay eunucos que a sí mismos se hicieron tales por razón del reino de los cielos. Compréndalo quien pueda.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:15</em></span><br>\nBehind her the virgins of her train are brought to the King. They are borne in to You."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 44:15.</em></span><br>\nTras ella serán llevadas al Rey las vírgenes; sus compañeras te serán traídas."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Accept, O Lord, the gifts we bring on the festival of blessed Agatha, Your Virgin and Martyr, through whose patronage we hope to be delivered.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Recibe, Señor, los dones que te ofrecemos en la solemnidad de tu santa virgen y mártir Águeda, con cuyo patrocinio confiamos vernos libres de todo mal.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "I invoke Him, the living God, Who deigned to cure me of every wound, and to restore my breast to my body."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "Al que se ha dignado curarme de todas mis llagas y restituir mi pecho a mi seno, a Él, Dios vivo, invoco."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the sacrament we have received, aid us, O Lord, and by the intercession of blessed Agatha, Your Virgin and Martyr, may it keep us forevermore under Your everlasting protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nAyúdenos, Señor, el sacramento que hemos recibido; y por la intercesión de tu santa virgen y mártir Águeda, haga que gocemos de la protección eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

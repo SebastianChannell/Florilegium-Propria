@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Petri ad Vincula",
-  "rank": "Duplex majus",
-  "note": "Commemoratio: Ss. Martyrum Machabæorum",
+  "rank": "",
+  "note": "Duplex majus Commemoratio: Ss. Martyrum Machabæorum",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Acts 12:11</em></span><br>\nNow I know for certain that the Lord has sent His angel, and rescued me from the power of Herod, and from all that the Jewish people were expecting.<br>\n<span class=\"rubric\"><em>Ps 138:1-2</em></span><br>\nO Lord, You have probed me and You know me; You know when I sit and when I stand.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nNow I know for certain that the Lord has sent His angel, and rescued me from the power of Herod, and from all that the Jewish people were expecting."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Acts 12:11</em></span><br>\nAhora entiendo verdaderamente que el Señor ha enviado su Ángel, y me ha librado de las manos de Herodes y burlado la expectación del pueblo de los judíos.<br>\n<span class=\"rubric\"><em>Ps 138:1-2</em></span><br>\nMe probaste, Señor y me  conociste: Tú sabes cuándo me siento y cuando me levanto.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nAhora entiendop verdaderamente que el Señor ha enviado su Ángel, y me ha librado de las manos de Herodes y burlado la expectación del pueblo de los judíos."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, who didst loose the blessed Apostle, Peter, from his chains and didst make him go forth unharmed, loose, we pray, the chains of our sins, and in thy mercy ward off from us every evil.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Commemoration of St. Paul</em></span><br>\nLet us pray.<br>\nO God, Who, through the preaching of the Blessed Apostle Paul, hast caused the light of the Gospel to shine throughout the world, grant, we beseech thee, that we, who do keep his memorial, may continually be helped by his intercession with thee.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration The Holy Maccabean Martyrs</em></span><br>\nMay the brotherly crown of Your Martyrs, O Lord, give us joy and may it afford to our faith an increase of virtues and console us with many prayers.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que liberaste al bienaventurado apóstol Pedro de sus cadenas y le hiciste salir ileso, te rogamos que liberes las cadenas de nuestros pecados y, por tu misericordia, aleja de nosotros todo mal.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\nOh Dios, que por la predicación del bienaventurado apóstol Pablo hiciste brillar en todo el mundo la luz del Evangelio, te rogamos que a los que guardamos su memoria seamos continuamente ayudados por su intercesión ante ti.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Mártires Macabeos</em></span><br>\n<span class=\"rubric\"><strong><em>!</em></strong></span>Por los santos Macabeos<br>\nQue la victoria de estos hermanos n1ártires, nos llene, Señor, de alegría, fortalezca nuestra fe y nos aporte el consuelo de su abundante intercesión.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 12:1-11</em></span><br>\nIn those days, Herod the king set hands on certain members of the Church to persecute them. He killed James the brother of John with the sword, and seeing that it pleased the Jews, he proceeded to arrest Peter also, during the days of the Unleavened Bread. After arresting him he cast him into prison, committing the custody of him to four guards of soldiers, four in each guard, intending to bring him forth to the people after the Passover. So Peter was being kept in the prison; but prayer was being made to God for him by the Church without ceasing. Now when Herod was about to bring him forth, that same night Peter was sleeping between two soldiers, bound with two chains, and outside the door sentries guarded the prison. And behold, an angel of the Lord stood beside him, and a light shone in the room; and he struck Peter on the side and woke him, saying, Get up quickly. The chains dropped from his hands. And the angel said to him, Gird yourself and put on your sandals. And he did so; and he said to him, Wrap your cloak about you and follow me. And he followed him out, without knowing that what was being done by the angel was real, for he thought he was having a vision. They passed through the first and second guard and came to the iron gate that leads into the city; and this opened to them of its own accord. And they went out, and passed on through one street, and straightway the angel left him. Then Peter came to himself, and he said, Now I know for certain that the Lord has sent His angel and rescued me from the power of Herod and from all that the Jewish people were expecting.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de los Hechos de los Apóstoles<br>\n<span class=\"rubric\"><em>Hch 12:1-11</em></span><br>\nEn aquellos días, el rey Herodes decidió arrestar a algunos miembros de la Iglesia para maltratarlos. Hizo pasar a cuchillo a Santiago, hermano de Juan. Al ver que esto agradaba a los judíos, decidió detener también a Pedro. Eran los días de los Ácimos. Después de prenderlo, lo metió en la cárcel, entregándolo a la custodia de cuatro piquetes de cuatro soldados cada uno; tenía intención de presentarlo al pueblo pasadas las fiestas de Pascua. Mientras Pedro estaba en la cárcel bien custodiado, la Iglesia oraba insistentemente a Dios por él. Cuando Herodes iba a conducirlo al tribunal, aquella misma noche, estaba Pedro durmiendo entre dos soldados, atado con cadenas. Los centinelas hacían guardia a la puerta de la cárcel. De repente, se presentó el ángel del Señor, y se iluminó la celda. Tocando a Pedro en el costado, lo despertó y le dijo: «Date prisa, levántate». Las cadenas se le cayeron de las manos, y el ángel añadió: «Ponte el cinturón y las sandalias». Así lo hizo, y el ángel le dijo: «Envuélvete en el manto y sígueme». Salió y lo seguía, sin acabar de creerse que era realidad lo que hacía el ángel, pues se figuraba que estaba viendo una visión. Después de atravesar la primera y la segunda guardia, llegaron al portón de hierro que daba a la ciudad, que se abrió solo ante ellos. Salieron y anduvieron una calle y de pronto se marchó el ángel. Pedro volvió en sí y dijo: «Ahora sé realmente que el Señor ha enviado a su ángel para librarme de las manos de Herodes y de toda la expectación del pueblo de los judíos».<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 44:17-18</em></span><br>\nThou shalt make them princes over all the earth. They shall remember thy name throughout all generations. Therefore shall people praise thee for ever; yea, for ever and ever. Allelúja, allelúja.<br>\n<span class=\"marker\"><em>℣.</em></span> Loose, O Peter, by God's command, all our earthly chains; thou who keepest open the kingdom of heaven to the blessed. Allelúja."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 44:17-18</em></span><br>\nLos constituirás príncipes sobre toda la tierra; conservarán la memoria de tu nombre, oh Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> En lugar de tus padres, te nacerán hijos; por eso los pueblos te ensalzarán. Aleluya, aleluya.<br>\n<span class=\"marker\"><em>℣.</em></span> Desata, oh Pedro, por mandato de Dios, todas nuestras cadenas terrenas; tú que mantienes abierto a los bienaventurados el reino de los cielos. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">+</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 16:13-19</em></span><br>\nIn that time: Jesus came into the quarters of Caesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is? But they said: Some John the Baptist, and other some Elias, and others Jeremias, or one of the prophets. Jesus saith to them: But whom do you say that I am? Simon Peter answered and said: Thou art Christ, the Son of the living God. And Jesus answering, said to him: Blessed art thou, Simon Bar-Jona: because flesh and blood hath not revealed it to thee, but my Father who is in heaven. And I say to thee: That thou art Peter; and upon this rock I will build My Church, and the gates of hell shall not prevail against it. And I will give to thee the keys of the kingdom of heaven. And whatsoever thou shalt bind upon earth, it shall be bound also in heaven: and whatsoever thou shalt loose upon earth, it shall be loosed also in heaven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 16:13-19</em></span><br>\nEn aquel tiempo, llegado Jesús a la región de Cesarea de Filipo, hizo esta pregunta a sus discípulos: «¿Quién dicen los hombres que es el Hijo del hombre?» Ellos dijeron: «Unos, que Juan el Bautista; otros, que Elías; otros, que Jeremías o uno de los profetas.» Les dice él: «Y vosotros ¿quién decís que soy yo?» Simón Pedro contestó: «Tú eres el Cristo, el Hijo de Dios vivo.» Replicando Jesús le dijo: «Bienaventurado eres Simón, hijo de Jonás, porque no te ha revelado esto la carne ni la sangre, sino mi Padre que está en los cielos. Y yo a mi vez te digo que tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y las puertas del Hades no prevalecerán contra ella. A ti te daré las llaves del Reino de los Cielos; y lo que ates en la tierra quedará atado en los cielos, y lo que desates en la tierra quedará desatado en los cielos.»<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 44:17-18</em></span><br>\nYou shall make them princes through all the land; they shall remember Your name, O Lord, through all generations."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 44:17-18</em></span><br>\nLos constituirás principes sobre toda la tierra; ellos recordarán, Señor, tu nombre de generación en generación."
       }
     },
     {
@@ -113,7 +145,11 @@
       },
       "english": {
         "label": "Secreta",
-        "html": "May the sacrifice offered to thee, O Lord, through the intercession of thy blessed Apostle, Peter, enliven us always.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Commemoration of St. Paul</em></span><br>\n<br>\nLet us pray.<br>\nHallow, O Lord, the gifts of thy people through the prayers of Paul, thy apostle: that this sacrifice, which is pleasing to thee as thine own institution, may became yet more pleasing through his patronage and intercession.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration The Holy Maccabean Martyrs</em></span><br>\nMay we perform with pious mind the sacramental rite, O Lord, in honor of Your holy Martyrs, and by them may both protection and joy increase for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+        "html": "May the sacrifice offered to thee, O Lord, through the intercession of thy blessed Apostle, Peter, enliven us always.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Commemoration of St. Paul</em></span><br>\n<br>\nLet us pray.<br>\nHallow, O Lord, the gifts of thy people through the prayers of Paul, thy apostle: that this sacrifice, which is pleasing to thee as thine own institution, may become yet more pleasing through his patronage and intercession.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration The Holy Maccabean Martyrs</em></span><br>\nMay we perform with pious mind the sacramental rite, O Lord, in honor of Your holy Martyrs, and by them may both protection and joy increase for us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "El sacrificio ofrecido a ti, Señor, por intercesión de tu bendito apóstol Pedro, nos vivifique siempre.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>Conmemoracion de San Pablo</em></span><br>\nOremos.<br>\nSantifica, oh Señor, los dones de tu pueblo por las oraciones de Pablo, tu apóstol, para que este sacrificio, que te es agradable como institución tuya, sea aún más agradable por su patrocinio e intercesión.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Mártires Macabeos</em></span><br>\n<span class=\"rubric\"><strong><em>!</em></strong></span>Por los santos Macabeos<br>\nQue podamos, Señor, celebrar con fervorosos corazones tus misterios, en esta festividad de tus santos mártires, para que por ellos crezca nuestra fortaleza y nuestro gozo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 16:18</em></span><br>\nThou art Peter; and upon this rock I will build My Church, and the gates of hell shall not prevail against it."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 16:18</em></span><br>\nTú eres Pedro, y sobre esta piedra edificaré mi Iglesia."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nFilled with the offering of Your sacred Body and Your precious Blood, we beseech You, O Lord, our God, that what we have done in holy devotion may become an assurance of our redemption.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<span class=\"rubric\"><em>Commemoration of St. Paul</em></span><br>\nLet us pray.<br>\nHaving received thy sacrament, O Lord, we ask that through the intercession of blessed Paul, thy Apostle, the mysteries we celebrate to his glory may be a healing remedy to us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration The Holy Maccabean Martyrs</em></span><br>\nGrant, we beseech You, almighty God, that we may follow more and more the faith of those whose memory we venerate in receiving the sacrament.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nLlenos de la ofrenda de tu sagrado Cuerpo y de tu preciosa Sangre, te suplicamos, oh Señor, Dios nuestro, que lo que hemos hecho en santa devoción se convierta en garantía de nuestra redención.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<span class=\"rubric\"><em>Conmemoracion de San Pablo</em></span><br>\nOremos.<br>\nHabiendo recibido tu sacramento, oh Señor, te pedimos que por intercesión de bienaventurado Pablo, tu Apóstol, los misterios que celebramos para su gloria sean para nosotros un remedio curativo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Mártires Macabeos</em></span><br>\n<span class=\"rubric\"><strong><em>!</em></strong></span>Por los Santos Macabeos<br>\nConcédenos, Dios omnipotente, que al renovar la memoria de tus santos, participando del sacramento, sigamos también su fe con verdadero provecho.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

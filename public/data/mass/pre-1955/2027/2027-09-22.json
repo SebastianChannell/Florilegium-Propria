@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Thomæ de Villanova Episcopi et Confessoris",
-  "rank": "Duplex",
-  "note": "Commemoratio: Ss. Mauritii et Sociorum Martyrum",
+  "rank": "",
+  "note": "Duplex Commemoratio: Ss. Mauritii et Sociorum Martyrum",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever.<br>\n<span class=\"rubric\"><em>Ps. 131:1</em></span><br>\nRemember, O Lord, David and all his meekness.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sir 45:30</em></span><br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos.<br>\n<span class=\"rubric\"><em>Ps 131:1</em></span><br>\nAcuérdate, Señor, de David y de su gran mansedumbre.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl Señor celebró con él un pacto de paz y le constituyó príncipe para que tenga la dignidad sacerdotal por todos los siglos."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who endowed blessed Bishop Thomas with the virtue of special pity for the poor, we beseech You, through his intercession, generously to pour forth the riches of Your mercy upon all those who pray to You.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Ss. Maurice and companions, Martyrs</em></span><br>\nBe merciful, almighty God, we beseech You, that the solemn feast of Your martyrs, Mauritius and his Companions, may gladden us, so that we who rely on their patronage may joyfully celebrate the anniversary of their martyrdom.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que adornaste al santo Pontífice Tomás con la virtud de una insigne misericordia para con los pobres: suplicámoste que por su intercesión, derrames benigno entre los que te lo suplican, las riquezas de tu misericordia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Mauricio y sus compañeros, Mártires</em></span><br>\nSuplicámoste, oh Dios omnipotente, hagas que la solemnidad anual de tus Santos Mártires Mauricio y sus Compañeros nos acarree gozo: a fin de que nos gloriemos en el natalicio de aquellos en cuyo valimiento nos apoyamos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 44:16-27; 45:3-20</em></span><br>\nBehold, a great priest, who in his days pleased God, and was found just;  and in the time of wrath he was made a reconciliation.  There was not  found the like to him, who kept the law of the Most High. Therefore, by an oath, the Lord made him to increase among his people. He gave him the blessing of all nations, and confirmed His covenant upon his head. He acknowledged him in His blessings; He preserved for him His mercy; and he found grace before the eyes of the Lord. He glorified him in the sight of kings, and gave him a crown of glory. He made an everlasting covenant with him, and gave him a great priesthood; and made him blessed in glory. To execute the office of the priesthood, and to have praise in His name, and to offer Him a worthy incense for an odor of sweetness.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 44:16-27; 45:3-20</em></span><br>\nHe aqui al gran sacerdote que agradé a Dios en los dias de su vida; fue hallado justo, y en el tiempo de la ira vino a ser nuestra reconciliación. No tuvo semejante en la observancia de la ley del Altisimo. Por eso juró el Señor engrandecerle a la cabeza de su pueblo. Ha bendecido en él a todas las naciones y ha confirmado su alianza con él. Ha derramado sobre él sus bendiciones, ha conservado para él su misericordia y ha hallado gracia a los ojos del Señor. Lo ha glorificado ante los reyes y le ha dado una corona de gloria. Ha cerrado con él una alianza eterna, le ha dado el sacerdocio supremo y le ha llenado de felicidad y de gloria. Lo ha escogido para ejercer las funciones del sacerdocio, para cantar sus alabanzas y ofrecerle dignamente un incienso de agradable olor.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Sir 44:16</em></span><br>\nBehold, a great priest, who in his days pleased God.<br>\n<span class=\"rubric\"><em>Sir 44:20</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> There was not found the like to him, who kept the law of the Most High.  Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nYou are a priest forever, according to the order of Melchisedec. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sir 44:16</em></span><br>\nHe aquí el gran sacerdote que agradó a Dios en los días de su vida.<br>\n<span class=\"rubric\"><em>Sir 44:20</em></span><br>\nNo tuvo semejante en la observancia de la ley del Altísimo. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 109:4</em></span><br>\nTú eres sacerdote por siempre a la manera de Melquisedec. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 25:14-23</em></span><br>\nAt that time, Jesus spoke this parable to His disciples: A man going abroad, called his servants and handed over his goods to them. And to one he gave five talents, to another two, and to another one, to each according to his particular ability, and then he went on his journey. And he who had received the five talents went and traded with them, and gained five more. In like manner, he who had received the two gained two more. But he who had received the one went away and dug in the earth and hid his master’s money. Then after a long time the master of those servants came and settled accounts with them. And he who had received the five talents came and brought five other talents, saying, ‘Master, you handed over to me five talents; behold, I have gained five others in addition.’ His master said to him, ‘Well done, good and faithful servant; because you have been faithful over a few things, I will set you over many; enter into the joy of your master.’ And he also who had received the two talents came, and said, ‘Master, you handed over to me two talents; behold, I have gained two more.’ His master said to him, ‘Well done, good and faithful servant; because you have been faithful over a few things, I will set you over many; enter into the joy of your master.’<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 25:14-23</em></span><br>\nEn aquel tiempo: Dijo Jesús a sus discipulos esta parábola: Un hombre que partió para lejanas tierras hizo llamar a sus criados, y les entregó sus bienes, y a uno le entregó cinco talentos, a otro dos, y a otro uno, a cada cual según su capacidad, y emprendió el viaje. En seguida, el que había recibido cinco talentos se fue, y negociando con ellos, ganó otros cinco. De la misma suerte, aquél que había recibido dos ganó otros dos. Mas el que recibió uno fue, hizo un hoyo en la tierra y en él escondió el dinero de su Señor. Pasado mucho tiempo vuelve et amo de estos criados y ajusta cuentas con ellos. Llegándose el que habia recibido cinco talentos, presentóle otros cinco, diciendo: Señor, cinco talentos me habias entregado, he aquí otros cinco que con ellos he ganado. Respondióle su amo: Bien, siervo bueno y leal; has sido fiel en cosa de poca importancia, te confiaré lo mucho; entra en el gozo de tu Señor. Llegándose también el que había recibido dos talentos, dijo: Señor, dos talentos me habías confiado  he aqui otros dos, que he granjeado con ellos. Díjole su amo: Bien, siervo bueno, has sido fiel en lo poco, yo te confiaré lo mucho; entra en el gozo de tu Señor.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nI have found David, My servant; with My holy oil I have anointed him, that My hand may be always with him, and that My arm may make him strong."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 88:21-22</em></span><br>\nHe hallado a David, mi siervo, lo he ungido con mi óleo santo; mí mano le protegerá y mi brazo le confortará."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the annual festival of blessed Thomas, Your Confessor and Bishop, we beseech You, O Lord, render us pleasing to Your loving kindness, so that this service of sacred propitiation may be a blessed recompense for him and secure for us the gifts of Your grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Ss. Maurice and companions, Martyrs</em></span><br>\nLook graciously, we beseech You, O Lord, upon the offerings we bring in commemoration of Your holy Martyrs, Mauritius and his Companions, and grant that through the intercession of those in whose honor we offer them and who make them pleasing unto You, they may forever benefit us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te suplicamos, Señor, que nos haga aceptos a tu majestad la solemnidad anual de tu santo Confesor y Obispo Tomás, para que, por este culto de piadosa expiación, reciba él aumento de gloria y a nosotros nos concilie los dones de tu gracia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Mauricio y sus compañeros, Mártires</em></span><br>\nRogámoste, Señor, que mires a los presentes ofrecidos en memoria de tus santos Mártires Mauricio y sus Compañeros, y haz que siéndote gratos por estar ofrecidos en honor de ellos, gocemos eternamente de su intercesión.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Luke 12:42</em></span><br>\nThe faithful and prudent servant whom the master will set over his household to give them their ration of grain in due time."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Lc 12:42</em></span><br>\nFue siervo fiel y prudente, puesto por su amo sobre su familia, para distribuir a  cada uno, a su tiempo, la ración de trigo."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nO God, Who rewards faithful souls, grant that, through the prayers of blessed Thomas, Your Confessor and Bishop, whose hallowed feast we are keeping, we may obtain pardon for our sins.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Ss. Maurice and companions, Martyrs</em></span><br>\nRefreshed and made joyful by the heavenly sacrament, we humbly beseech You, O Lord, to protect us by the help of those in whose triumph we glory.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios, remunerador de las almas fieles: haz que consigamos el perdón de nuestros pecados por la intercesión de tu santo Confesor y Obispo Tomás, cuya venerable festividad celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Mauricio y sus compañeros, Mártires</em></span><br>\nAlimentados con los sacramentos y las delicias celestiales: humildemente te rogamos, Señor, que seamos protegidos por el auxilio de aquellos Santos con cuyos triunfos nos gloriamos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

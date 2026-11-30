@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Immaculati Cordis Beatæ Mariæ Virginis",
-  "rank": "Duplex II. classis",
-  "note": "Commemoratio: Dominica XIV Post Pentecosten IV. Augusti",
+  "rank": "",
+  "note": "Duplex II. classis Commemoratio: Dominica XIV Post Pentecosten IV. Augusti",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Heb 4:16</em></span><br>\nLet us draw near with confidence to the throne of grace, that we may obtain mercy and find grace to help in time of need.<br>\n<span class=\"rubric\"><em>Ps 44:2</em></span><br>\nMy Heart overflows with a goodly theme; as I sing my ode to the King.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nLet us draw near with confidence to the throne of grace, that we may obtain mercy and find grace to help in time of need."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Hebr. 4:16</em></span><br>\nLleguémonos confiados al trono de la gracia, a fin de alcanzar la misericordia y hallar la ayuda de una oportuna protección.<br>\n<span class=\"rubric\"><em>Sal. 44:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Hirviendo está el pecho mío en sublimes pensamientos: al Rey consagro esta mi obra.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nLleguémonos confiados al trono de la gracia, a fin de alcanzar la misericordia y hallar la ayuda de una oportuna protección."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nAlmighty, everlasting God, Who in the Heart of the Blessed Virgin Mary prepared a dwelling place worthy of the Holy Spirit; graciously grant that we, who are devoutly keeping the feast of her Immaculate Heart, may be able to live according to Your Heart.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Fourteenth Sunday after Pentecost IV. of August</em></span><br>\nProtect Your Church by Your abiding mercy, we beseech You, O Lord, and since all mortals fall without You, may Your help keep them from danger and guide them to salvation.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Timothy, Hippolytus and Symphorianus, Martyrs</em></span><br>\nBestow upon us, we beseech Thee, O Lord, Thy merciful aid: and through the intercession of Thy blessed Martyrs, Timothy Hippolytus and Symphorian, extend to us the right hand of Thy mercy.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios omnipotente y eterno, que has preparado en el Corazón de la bienaventurada Virgen María una morada digna del Espítiru Santo; concédenos en tu bondad que, celebrando devotamente la fiesta de su inmaculado Corazón, podamos vivir según el tuyo.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Domingo XIV después de Pentecostés IV. of August</em></span><br>\nRogámoste, Señor, guardes siempre misericordiosamente a tu Iglesia: y pues que sin ti no puede sostenerse la humana naturaleza que es mortal, haz que tus auxilios la preserven siempre de lo nocivo, y la dirijan a lo que es saludable.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Timoteo, Hipólito y Sinforiano, Mártires</em></span><br>\nSuplicámoste, Señor, que aplacado nos concedas tu auxilio; y por la intercesión de tus Santos Mártires Timoteo, Hipólito y Sinforiano extiendas sobre nosotros tu mano propicia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Ecclesiasticus<br>\n<span class=\"rubric\"><em>Sir 24:23-31</em></span><br>\nI bud forth delights like the vine, my blossoms become fruit fair and rich. I am the mother of fair love, and of fear, and of knowledge, and of holy hope. In me is all grace of the way and of the truth, in me is all hope of life and of virtue. Come to me, all you that yearn for me, and be filled with my fruits; for my spirit is sweeter than honey, and my inheritance better to have than honey and the honeycomb. My memory is to everlasting generations. They who eat of me will hunger still, and they who drink of me will thirst for more. He who obeys me will not be put to shame, they who serve me will never fail. They who explain me shall have life everlasting.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro del Eclesiástico<br>\n<span class=\"rubric\"><em>Eccli 24:23-31</em></span><br>\nHe dado, como la vid, graciosos retoños y mis flores han dado frutos de gloria y de riqueza. Yo soy la madre del amor puro, del temor, de la ciencia y de la santa esperanza. En mí se halla toda la gracia de la doctrina y de la verdad, toda la esperanza de la vida y de la virtud. Venid a mí los que deseáis y hartaos de mis frutos, porque pensar en mí es más dulce que la miel y poseerme, más que el panal de miel. Mi memoria vivirá de generación en generación. Los que me coman tendrán aún hambre, y quienes me beban tendrán aún sed. El que me escucha no sufrirá decepción y los que obran por mí, no pecarán. Los que me dan a conocer, tendrán la vida eterna.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 12:6</em></span><br>\nLet my Heart rejoice in Your salvation; let me sing of the Lord, He has been good to me. Yes, I will sing to the name of the Lord, Most High.<br>\n<span class=\"rubric\"><em>Ps 44:18</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> They shall remember Your name throughout all generations; therefore shall nations praise You forever and ever. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Luke 1:46-47</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> My soul magnifies the Lord, and my spirit rejoices in God my Saviour. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 12:6</em></span><br>\nSe regocijará mi corazón a causa de tu protección; cantaré al Señor por los bienes que me ha conferido y alabaré el nombre del Altísimo.<br>\n<span class=\"rubric\"><em>Sal. 44:18</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Recordarán tu nombre de generación en generación; te alabarán eternamente los pueblos. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Lc. 1:46-47</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Mi alma glorifica al Señor, y mi espíritu se regocija en Dios, mi Salvador. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to John<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>John 19:25-27</em></span><br>\nAt that time, there were standing by the Cross of Jesus, His Mother, and His Mother’s sister, Mary of Cleophas, and Mary Magdalen. When Jesus, therefore, saw His Mother and the disciple standing by, whom He loved, He said to His Mother, Woman, behold your son. Then He said to the disciple, Behold, your mother. And from that hour the disciple took her into his home.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Juan<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Jn. 19:25-27</em></span><br>\nEn aquel tiempo: Estaban junto a la cruz de Jesús su Madre y la hermana de su Madre, María, mujer de Cleofás, y María Magdalena. Viendo, pues, Jesús a su madre y junto a ella al discípulo amado, dice a su madre: «Mujer, ahí tienes a tu hijo». Luego dice al discípulo: «Ahí tienes a tu madre». Y desde aquella hora recibióla el discípulo en su casa.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Luke 1:47, 49</em></span><br>\nMy spirit rejoices in God my Saviour; because He Who is mighty has done great things for me, and holy is His name."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Lc. 1:46; 1:49</em></span><br>\nMi espíritu se regocija en Dios, mi Salvador, porque ha hecho por mí grandes cosas el Poderoso: Santo es su nombre."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "Offering the spotless Lamb to Your Majesty, O Lord, we pray that our hearts may be set aflame by the fire that burned so wondrously in the Heart of the Blessed Virgin Mary.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Fourteenth Sunday after Pentecost IV. of August</em></span><br>\nGrant us, Lord, we beseech You, that this salutary sacrifice may be not only a cleansing from our sins but also a propitiation of Your divine power.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Timothy, Hippolytus and Symphorianus, Martyrs</em></span><br>\nMay the service of thy holy people be acceptable to Thee, O Lord, and honorable to thy saints, through whose merits we know that we have received help in trouble.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Al ofrecer, Señor, a tu divina majestad el Cordero inmaculado, te pedimos que inflame nuestro corazón aquel divino amor que abrasó de un modo inefable el Corazón de la santísima Virgen.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Domingo XIV después de Pentecostés IV. of August</em></span><br>\nRogámoste, Señor, nos concedas que esta hostia saludable nos purifique de nuestros pecados y atraiga sobre nosotros el favor de tu potestad.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Timoteo, Hipólito y Sinforiano, Mártires</em></span><br>\nSéate acepta, Señor, la ofrenda que para honrar a tus santos te hace el pueblo fiel, a sabiendas de que debe a sus méritos el auxilio recibido en las pruebas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Blessed Virgin</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God: and that we should praise and bless, and proclaim Thee, in the Feastday of the Blessed Mary, ever-Virgin: Who also conceived Thine only-begotten Son by the overshadowing of the Holy Ghost, and the glory of her virginity still abiding, gave forth to the world the everlasting Light, Jesus Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, and the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Bienaventurada Virgen</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios. Y que os alabemos, bendigamos y aclamemos en la Feastday de la bienaventurada siempre Virgen María. La cual concibió a vuestro Unigénito por obra del Espíritu Santo y, permaneciendo intacta la gloria de su virginidad, dio al mundo la luz eterna, Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 19:27</em></span><br>\nJesus said to His Mother, Woman, behold your son. Then He said to the disciple, Behold your mother. And from that hour the disciple took her into his home."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn. 19:27</em></span><br>\nDijo Jesús a su madre: «Mujer, he ahí a tu hijo». Luego dijo al discípulo: «He ahí a tu Madre»."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRefreshed by divine gifts, we humbly beseech You, O Lord, that by the intercession of the Blessed Virgin Mary, the solemn feast of whose Immaculate Heart we have celebrated, we may be freed from present dangers and reach the happiness of life eternal.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Fourteenth Sunday after Pentecost IV. of August</em></span><br>\nMay Your sacrament, O God, ever cleanse and strengthen us, and bring us to everlasting salvation.<br>\n<span class=\"rubric\"><em>Commemoration Sts. Timothy, Hippolytus and Symphorianus, Martyrs</em></span><br>\nFilled with the abundance of the divine sacrament, we beseech You, O Lord our God, that, by the prayers of Your holy Martyrs, Timothy, Hippolytus and Symphorian, we may ever partake of this gift during life.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nConfortados con tus divinos dones te suplicamos, Señor, encarecidamente que, por la intercesión de la bienaventurada Virgen María, de cuyo inmaculado Corazón hemos celebrado piadosamente la festividad, libres de los peligros de la vida presente, consigamos los gozos de la eterna.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Domingo XIV después de Pentecostés IV. of August</em></span><br>\n<span class=\"rubric\"><strong><em>¡</em></strong></span>Oh Dios!, que tus Sacramentos nos purifiquen y defiendan siempre; a fin de que produzcan en nosotros el efecto de la salvación eterna.<br>\n<span class=\"rubric\"><em>Conmemoración Ss. Timoteo, Hipólito y Sinforiano, Mártires</em></span><br>\nRogámoste, Señor y Dios nuestro, después de haber sido saciados con la largueza del don divino; que por la intercesión de tus santos Mártires Timoteo, Hipólito y Sinforiano, vivamos de tu continua participación.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "S. Josephi de Cupertino Confessoris",
-  "rank": "Duplex",
-  "note": "Commemoratio ad Laudes tantum: Sabbato Quattuor Temporum Septembris",
+  "rank": "",
+  "note": "Duplex Commemoratio ad Laudes tantum: Sabbato Quattuor Temporum Septembris",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ecclus 1:14-15</em></span><br>\nThe love of God is honorable wisdom; and they to whom she shall show herself, love her by the sight, and by the knowledge of her great works.<br>\n<span class=\"rubric\"><em>Ps 83:2</em></span><br>\nHow lovely is Your dwelling place, O Lord of Hosts! My soul yearns and pines for the courts of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nThe love of God is honorable wisdom; and they to whom she shall show herself, love her by the sight, and by the knowledge of her great works."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ecles. 1:14-15</em></span><br>\nEl amor de Dios es sabiduría digna de ser honrada; aquellos a quienes ella se manifiesta, ámanla luego que la ven, y que reconocen sus grandes obras.<br>\n<span class=\"rubric\"><em>Sal. 83:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Cuán dignas de amor son tus moradas, Señor de los ejércitos. Mi alma suspira y desfallece por los atrios del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nEl amor de Dios es sabiduría digna de ser honrada; aquellos a quienes ella se manifiesta, ámanla luego que la ven, y que reconocen sus grandes obras."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, Who willed that all things be drawn unto Your Son when He was raised above the earth, mercifully grant, by the merits and example of Your seraphic Confessor Joseph, that, having been raised above all earthly desires, we may be found worthy to come unto Him.<br>\nWho livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Ember Saturday of September</em></span><br>\nAlmighty, everlasting God, You Who cure body and soul through healing self-denial, we humbly entreat Your majesty to hear favorably the devout prayer of those who fast, and to grant us help for the present and the future.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que dispusiste atraer todas las cosas a tu unigénito Hijo al ser elevado en cruz sobre la tierra: concédenos propicio que por los méritos y ejemplos de tu seráfico Confesor José, sobreponiéndonos a todas las terrenales conscupiscencias, merezcamos llegarnos a Él.<br>\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sábado de Témporas de septiembre</em></span><br>\nOmnipotente y sempiterno Dios, que por medio de una abstinencia saludable curas las dolencias del cuerpo y del alma: rogamos humildemente a tu majestad que, aplacado con la piadosa suplica de los que ayunamos, nos concedas los auxilios presentes y venideros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the first letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>1 Cor 13:1-8</em></span><br>\nBrethren: If I should speak with tongues of men and of angels, but do not have charity, I have become as sounding brass or a tinkling cymbal. And if I have prophecy and know all mysteries and all knowledge, and if I have all faith so as to remove mountains, yet do not have charity, I am nothing. And if I distribute all my goods to feed the poor, and if I deliver my body to be burned, yet do not have charity, it profits me nothing. Charity is patient, is kind; charity does not envy, is not pretentious, is not puffed up, is not ambitious, is not self-seeking, is not provoked; thinks no evil, does not rejoice over wickedness, but rejoices with the truth; bears with all things, believes all things, hopes all things, endures all things. Charity never fails, whereas prophecies will disappear, and tongues will cease, and knowledge will be destroyed.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la primera carta de San Pablo Apóstol a los Corintios<br>\n<span class=\"rubric\"><em>1 Cor. 13:1-8</em></span><br>\nHermanos: Si yo hablara todas las lenguas de hombres y de los Ángeles, y no tuviese caridad, sería como metal que suena, o campana que retañe. Y si tuviera el don de profecía y penetrase los misterios, y poseyese todas las ciencias: y si tuviese toda la fe de manera que trasladase los montes de una parte a otra, y con todo no tuvire caridad, nada sería. Y si distribuyese todos mis bienes para dar de comer a los pobres: y entregase el cuerpo a las llamas no teniendo caridad, nada me aprovecharía. La caridad es paciente, es benigna. La caridad no es envidiosa, no obra precipitadamente, no se ensoberbece, no es ambiciosa, no busca sus provechos, no se irrita, no piensa mal, no le agrada la iniquidad, mas se complace en la verdad: todo lo sobrelleva, todo lo cree, todo lo espera, todo lo soporta. La caridad nunca fenece: aunque se terminen las profecías, y cesen las lenguas, y se acabe la ciencia.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 20:4-5</em></span><br>\nO Lord, You welcomed him with goodly blessings, You placed on his head a crown of pure gold.<br>\n<span class=\"marker\"><em>℣.</em></span> He asked life of You: You gave him length of days forever and ever. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ecclus 11:13</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> The eye of God looks favorably upon him; He raises him free of the vile dust, and lifts up his head. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 20:4-5</em></span><br>\nSeñor, te has anticipado a él con bendiciones amorosas; pusístele sobre la cabeza una corona de piedras preciosas.<br>\n<span class=\"marker\"><em>℣.</em></span> Te pidió vida, y tú le concediste alargar sus días por los siglos de los siglos. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ecles. 11:13</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> El ojo de Dios le miró con benignidad, y le alzó del abatimiento, e hízole levantar la cabeza. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 22:1-14</em></span><br>\nAt that time, Jesus spoke to the chief priests and the Pharisees in parables, saying, The kingdom of heaven is like a king who made a marriage feast for his son. And he sent his servants to call in those invited to the marriage feast, but they would not come. Again he sent out other servants, saying, ‘Tell those who are invited, behold, I have prepared my dinner; my oxen and fatlings are killed, and everything is ready; come to the marriage feast.’ But they made light of it, and went off, one to his farm, and another to his business; and the rest laid hold of his servants, treated them shamefully, and killed them. But when the king heard of it, he was angry; and he sent his armies, destroyed those murderers, and burnt their city. Then he said to his servants, ‘The marriage feast indeed is ready, but those who were invited were not worthy; go therefore to the crossroads, and invite to the marriage feast whomever you shall find.’ And his servants went out into the roads, and gathered all whom they found, both good and bad; and the marriage feast was filled with guests. Now the king went in to see the guests, and he saw there a man who had not on a wedding garment. And he said to him, ‘Friend, how did you come in here without a wedding garment?’ But he was speechless. Then the king said to the attendants, ‘Bind his hands and feet and cast him forth into the darkness outside, where there will be the weeping and the gnashing of teeth.’ For many are called, but few are chosen.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 22:1-14</em></span><br>\nEn aquel tiempo: Volvió a hablarles Jesús en parábolas, a los príncipes de los sacerdotes y fariseos, diciendo: «El reino de los cielos se parece a un rey que celebraba la boda de su hijo; mandó a sus criados para que llamaran a los convidados, pero no quisieron ir. Volvió a mandar otros criados encargándoles que dijeran a los convidados: “Tengo preparado el banquete, he matado terneros y reses cebadas y todo está a punto. Venid a la boda”. Pero ellos no hicieron caso; uno se marchó a sus tierras, otro a sus negocios, los demás agarraron a los criados y los maltrataron y los mataron. El rey montó en cólera, envió sus tropas, que acabaron con aquellos asesinos y prendieron fuego a la ciudad. Luego dijo a sus criados: “La boda está preparada, pero los convidados no se la merecían. Id ahora a los cruces de los caminos y a todos los que encontréis, llamadlos a la boda”. Los criados salieron a los caminos y reunieron a todos los que encontraron, malos y buenos. La sala del banquete se llenó de comensales. Cuando el rey entró a saludar a los comensales, reparó en uno que no llevaba traje de fiesta y le dijo: “Amigo, ¿cómo has entrado aquí sin el vestido de boda?”. El otro no abrió la boca. Entonces el rey dijo a los servidores: “Atadlo de pies y manos y arrojadlo fuera, a las tinieblas. Allí será el llanto y el rechinar de dientes”. Porque muchos son los llamados, pero pocos los elegidos».<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 34:13</em></span><br>\nBut as for me, when they were troublesome to me, I was clothed with haircloth, and I humbled my soul with fasting, and poured forth prayers within my bosom."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Sal. 34:13</em></span><br>\nYo, al atormentarme ellos, vestíame cilicio; humillaba con el ayuno de mi alma, y mi oración volvía a mi seno."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "We offer You sacrifices of praise, O Lord, in memory of Your Saints; trusting that by them we may be delivered from both present and future evils.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Ember Saturday of September</em></span><br>\nGrant, we beseech You, almighty God, that the gift in the sight of Your majesty may obtain for us the grace of reverent devotion and secure eternal happiness.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te ofrecemos, Señor, este sacrificio de alabanza en memoria de tus santos, por cuya intercesión confiamos vernos libres de los males presentes y futuros.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración Sábado de Témporas de septiembre</em></span><br>\nConcédenos, te rogamos, oh Dios todopoderoso, que el don ofrecido ante tu majestad, nos alcance la gracia de una sincera devoción y la posesión de la eterna felicidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Common</em></span><br>\nIt is truly meet and just, and profitable unto salvation, that we should at all times, and in all places, give thanks to Thee, O Holy Lord, Father Almighty, eternal God, through Christ, our Lord. Through whom the Angels praise Thy Majesty, the Dominions adore it, the Powers are in awe. Which the heavens and the hosts of heaven together with the blessed Seraphim joyfully do magnify. And do Thou command that it be permitted us to join with them in confessing Thee, while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Común</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno, por Jesucristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los cielos y las Virtudes de los cielos y los gloriosos Serafines la celebran con común exultación. Con los cuales os rogamos sean admitidas también nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 68:30-31</em></span><br>\nI am afflicted and in pain; let Your saving help, O God, protect me. I will praise the name of God in song, and I will glorify Him with thanksgiving."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal. 68:30-31</em></span><br>\nYo soy un miserable y afligido: líbrame, oh Dios, con tu auxilio. Alabaré el nombre de Dios con un himno: y lo glorificaré con alabanzas."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nRefreshed with heavenly food and drink, we humbly pray You, our God, that we also may be helped by his prayers in memory of whom we have partaken of these gifts.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Ember Saturday of September</em></span><br>\nMay Your sacrament, we beseech You, O Lord, produce in us what it contains, and may we share in reality what we now perform as a sacramental rite.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSaciados de alimento y bebida celestial, humildes te rogamos, Señor nuestro, que nos asistan las oraciones de aquélla en cuya memoria hemos recibido Tu sacramento.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración Sábado de Témporas de septiembre</em></span><br>\nTe suplicamos, oh Señor, estos sacramentos obren en nosotros lo que representan: para que en realidad poseamos lo que ahora simbólicamente celebramos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

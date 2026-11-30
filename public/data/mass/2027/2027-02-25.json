@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Quinta infra Hebdomadam II in Quadragesima",
-  "rank": "III. classis",
-  "note": "",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 69:2-3</em></span><br>\nDeign, O God, to rescue me; O Lord, make haste to help me; let my enemies be put to shame and confounded who seek my life.<br>\n<span class=\"rubric\"><em>Ps 69:4</em></span><br>\nLet them be turned back in disgrace who desire my ruin.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nDeign, O God, to rescue me; O Lord, make haste to help me; let my enemies be put to shame and confounded who seek my life."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 69:2-3</em></span><br>\nOh Dios, atiende a mi socorro; acude, Señor, luego a ayudarme; corridos y avergonzados queden los que me persiguen de muerte.<br>\n<span class=\"rubric\"><em>Ps 69:4</em></span><br>\nArrédrense y confúndanse los que se complacen en mis males.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nOh Dios, atiende a mi socorro; acude, Señor, luego a ayudarme; corridos y avergonzados queden los que me persiguen de muerte."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nGrant, we beseech You, O Lord, the help of Your grace, that, being intent, as we ought, upon fasting and prayer, we may be delivered from the enemies of soul and of body.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, nos concedas el auxilio de tu gracia, para que, entregándonos con asiduidad a los ayunos y oraciones, quedemos libres de los enemigos del cuerpo y del alma.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Prophecy of Jeremias<br>\n<span class=\"rubric\"><em>Jer 17:5-10</em></span><br>\nThus says the Lord God: Cursed is the man who trusts in man, who seeks his strength in flesh, whose heart turns away from the Lord. He is like a barren bush in the desert that enjoys no change of season, but stands in a lava waste, a salt and empty earth. Blessed is the man who trusts in the Lord, whose hope is the Lord. He is like a tree planted beside the waters that stretches out its roots to the stream: it fears not the heat when it comes, its leaves stay green; in the year of drought it shows no distress, but still bears fruit. More tortuous than all else is the human heart, beyond remedy; who can understand it? I, the Lord, alone probe the mind and test the heart, to reward everyone according to his ways, according to the merit of his deeds, says the Lord almighty.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Jeremías<br>\n<span class=\"rubric\"><em>Jer 17:5-10</em></span><br>\nEsto dice el Señor: Maldito sea el hombre que confía en otro hombre, y no en Dios, y se apoya en un brazo de carne miserable, y aparta del Señor su corazón. Porque será semejante a los tamariscos o retama del árido desierto, y no se aprovechará del bien cuando venga, sino que permanecerá en la sequedad del desierto, en un terreno salobre e inhabitable. Al contrario, bienaventurado el varón que tiene puesta en el Señor su confianza, y cuya esperanza es el Señor. Porque será como el árbol transplantado junto a las corrientes de las aguas, el cual extiende hacia la humedad sus raíces, y así no temerá la sequedad cuando venga el estío. Y estarán siempre verdes sus hojas, y no le hará mella la sequía, y jamás dejará de producir fruto. Pero ¡ah!, perverso y falaz es el corazón de todos los hombres, e impenetrable: ¿quién podrá conocerlo? Yo el Señor soy el que escudriña los corazones, y el que examina los afectos de ellos, y doy a cada uno la paga según su proceder y conforme al mérito de sus obras.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 78:9-10</em></span><br>\nPardon our sins, O Lord; why should the nations say, Where is their God?<br>\n<span class=\"marker\"><em>℣.</em></span> Help us, O God, our Saviour; because of the glory of Your Name, O Lord, deliver us."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 78:9-10</em></span><br>\nPerdónanos, Señor, nuestros pecados por amor de tu nombre; no sea que se diga entre los gentiles: ¿Dónde está el Dios de estos?<br>\n<span class=\"marker\"><em>℣.</em></span> Ayúdanos, oh Dios Salvador nuestro, y por la gloria de tu nombre, líbranos Señor."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 16:19-31</em></span><br>\nAt that time, Jesus said to the Pharisees, There was a certain rich man who used to clothe himself in purple and fine linen, and who feasted every day in splendid fashion. And there was a certain poor man, named Lazarus, who lay at his gate, covered with sores, and longing to be filled with the crumbs that fell from the rich man’s table; even the dogs would come and lick his sores. And it came to pass that the poor man died and was borne away by the angels into Abraham’s bosom; but the rich man also died and was buried in hell. And lifting up his eyes, being in torments, he saw Abraham afar off and Lazarus in his bosom. And he cried out and said, ‘Father Abraham, have pity on me, and send Lazarus to dip the tip of his finger in water and cool my tongue, for I am tormented in this flame.’ But Abraham said to him, ‘Son, remember that you in your lifetime have received good things, and Lazarus in like manner evil things; but now here he is comforted whereas you are tormented. And besides all that, between us and you a great gulf is fixed, so that they who wish to pass over from this side to you cannot, and they cannot pass from your side to us.’ And he said, ‘Then, father, I beseech you to send him to my father’s house, for I have five brothers, that he may testify to them, lest they too come into this place of torments.’ And Abraham said to him, ‘They have Moses and the Prophets: let them hearken to them.’ But he answered, ‘No, father Abraham, but if someone from the dead goes to them, they will repent.’ But he said to him, ‘If they do not hearken to Moses and the Prophets, they will not believe even if someone rises from the dead.’<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 16:19-31</em></span><br>\nHubo cierto hombre rico, que se vestía de púrpura y de lino finísimo: y tenía cada día espléndidos banquetes. Al mismo tiempo vivía un mendigo llamado Lázaro, el cual, cubierto de llagas, yacía a la puerta de éste, deseando saciarse con las migajas que caían de la mesa del rico; mas nadie se las daba; pero los perros venían y le lamían las llagas. Sucedió, pues, que murió dicho mendigo, y fue llevado por los ángeles al seno de Abrahán. Murió también el rico, y fue sepultado en el infierno. Y cuando estaba en los tormentos, levantando los ojos vio a lo lejos a Abrahán y a Lázaro en su seno, y exclamó diciendo: ¡Padre mío Abrahán!, compadécete de mí y envíame a Lázaro, para que mojando la punta de su dedo en agua, me refresque la lengua, pues me abraso en estas llamas. Le respondió Abrahán: Hijo, acuérdate que recibiste bienes durante tu vida, y Lázaro al contrario males; y así éste ahora es consolado, y tú atormentado; fuera de que, entre nosotros y vosotros, está de por medio un abismo insondable: de suerte que los que de aquí quisieran pasar a vosotros, no podrían, ni tampoco de ahí pasar acá. Ruégote, pues, ¡oh padre!, replicó el rico, que lo envíes a casa de mi padre, donde tengo cinco hermanos, a fin de que los advierta, y no les suceda a ellos, por seguir mi mal ejemplo, venir también a este lugar de tormentos. Le replicó Abrahán: Tienen a Moisés y a los profetas: escúchenlos. No basta esto, dijo él, ¡oh padre Abrahán!, pero si alguno de los muertos fuere a ellos, harán penitencia. Le respondió Abrahán: Si a Moisés y a los profetas no los escuchan, aun cuando uno de los muertos resucite, tampoco le darán crédito.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ex 32:11, 13-14.</em></span><br>\nMoses prayed in the sight of the Lord his God, and said, Why, O Lord, are You angry with Your people? Let the anger of Your soul be appeased: remember Abraham, Isaac and Jacob, to whom You swore that You would give the land flowing with milk and honey. So the Lord relented in the punishment He had threatened to inflict on His people."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ex 32:11, 13-14</em></span><br>\nMoisés rogaba al Señor Dios suyo, diciendo: ¿por qué, oh Señor, se enardece tu furor contra tu pueblo? Apláquese tu ira; acuérdate de Abrahán, de Isaac y de Jacob, tus siervos, a los cuales juraste que su posteridad poseería una tierra que mana leche y miel. Con esto se aplaco el Señor y dejo de ejecutar  contra su pueblo, el castigo que había dicho."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May the fasting dedicated to Your Name, O Lord, make us holy for the present sacrifice, that what our Lenten observance outwardly shows may work within us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Haz, Señor, que nos santifiquen estos ayunos que con el presente sacrificio dedicamos a tu nombre; para que nuestra abstinencia obre en lo interior lo que exteriormente profesa.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>John 6:57</em></span><br>\nHe who eats My Flesh, and drinks My Blood, abides in Me, and I in him, says the Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Jn 6:57</em></span><br>\nQuien come mi carne, y bebe mi sangre, permanece en mí, y yo en él, dice el Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay Your grace, we beseech You, O Lord, never forsake us, but make us devoted to Your holy service and ever obtain for us Your aid.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nHelp Your servants, O Lord, and grant them the lasting kindness they entreat, so that, to those who glory in You, their Creator and Ruler, You may restore the blessings they once possessed, and preserve what You restore.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nTe suplicamos, Señor, que no nos abandone tu gracia; la cual nos haga adictos a tu sagrada servidumbre y obtenga siempre tu auxilio.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nEscucha, Señor, a tus siervos y concédeles la perpetua misericordia que te piden; para que, gloriándose ellos en tenerte por su creador y gobernador, tu les restaures los bienes de que les has colmado y restaurados se los conserves.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

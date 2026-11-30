@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Dominica XII Post Pentecosten II. Augusti",
-  "rank": "II. classis",
-  "note": "",
+  "rank": "",
+  "note": "II. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 69:2-3</em></span><br>\nDeign, O God, to rescue me; O Lord, make haste to help me. Let them be put to shame and confounded who seek my life.<br>\n<span class=\"rubric\"><em>Ps 69:4</em></span><br>\nLet them be turned back in disgrace, who desire my ruin.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nDeign, O God, to rescue me; O Lord, make haste to help me. Let them be put to shame and confounded who seek my life."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Sal. 69:2-3</em></span><br>\nOh Dios, ven a mi socorro; Señor, corre a ayudarme; confusos y avergonzados queden mis enemigos, que me persiguen a muerte.<br>\n<span class=\"rubric\"><em>Sal. 69:4</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Arrédrense y sean confundidos los que planean males contra mí.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nOh Dios, ven a mi socorro; Señor, corre a ayudarme; confusos y avergonzados queden mis enemigos, que me persiguen a muerte."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nAlmighty and merciful God, by Whose grace Your faithful people serve You worthily and righteously, grant, we beseech You, that we may hasten without stumbling to those things You have promised us.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOmnipotente y misericordioso Dios, de quien reciben los fieles la gracia de ofrecerte un culto sincero y digno de ti; concédenos, te suplicamos, que corramos sin tropiezo a la consecución de tus promesas.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the second letter of St. Paul the Apostle to the Corinthians<br>\n<span class=\"rubric\"><em>2 Cor. 3:4-9</em></span><br>\nBrethren: Such is the assurance I have through Christ toward God. Not that we are sufficient of ourselves to think anything, as from ourselves, but our sufficiency is from God. He also it is Who has made us fit ministers of the new covenant, not of the letter but of the spirit; for the letter kills, but the spirit gives life. Now if the ministration of death, which was engraved in letters upon stones, was inaugurated in such glory that the children of Israel could not look steadfastly upon the face of Moses on account of the transient glory that shone upon it, shall not the ministration of the spirit be still more glorious? For if there is glory in the ministration that condemned, much more does the ministration that justifies abound in glory.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura de la segunda carta del Apóstol San Pablo a los Corintios<br>\n<span class=\"rubric\"><em>2 Cor. 3:4-9</em></span><br>\nHermanos: Tal confianza tenemos en Dios por Cristo, no porque valgamos por nosotros mismos para concebir pensamiento alguno como propio nuestro, sino que nuestra suficiencia nos viene de Dios; y Dios es asimismo el que nos ha hecho idóneos para ser ministros del Nuevo Testamento; no de la letra, sino del espíritu; porque la letra mata, mas el espíritu vivifica. Que si el ministerio de la muerte, grabado con letras sobre piedras, fue tan glorioso, que no podían los hijos de Israel fijar la vista en el rostro de Moisés por el resplandor de su cara, que no era duradero, ¿cómo no ha de ser sin comparación más glorioso el ministerio del Espíritu? Porque si el ministerio de la ley de condenación, fue acompañado de tanta gloria, mucho más glorioso es el ministerio de la justicia.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 33:2-3</em></span><br>\nI will bless the Lord at all times; His praise shall be ever in my mouth.<br>\n<span class=\"marker\"><em>℣.</em></span> Let my soul glory in the Lord; the lowly will hear and be glad. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 87:2</em></span><br>\nO Lord, the God of my salvation, by day I cry out, at night I clamor in Your presence. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Sal. 33:2-3</em></span><br>\nAlabaré al Señor en todo tiempo; no cesarán mis labios de alabarle.<br>\n<span class=\"marker\"><em>℣.</em></span> En el Señor mi alma recibirá su elogio. Los mansos escuchen y se alegren. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Sal. 87:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Señor Dios de mi salvación: de día y de noche estoy clamando en tu presencia. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 10:23-37</em></span><br>\nAt that time, Jesus said to His disciples: Blessed are the eyes that see what you see! For I say to you, many prophets and kings have desired to see what you see, and they have not seen it; and to hear what you hear, and they have not heard it. And behold, a certain lawyer got up to test Him, saying, Master, what must I do to gain eternal life? But He said to him, What is written in the Law? How do you read? He answered and said, You shall love the Lord your God with your whole heart, and with your whole soul, and with your whole strength, and with your whole mind; and your neighbor as yourself. And He said to him, You have answered rightly; do this and you shall live. But he, wishing to justify himself, said to Jesus, And who is my neighbor? Jesus answered and said, A certain man was going down from Jerusalem to Jericho, and he fell in with robbers, who after both stripping him and beating him went their way, leaving him half-dead. But, as it happened, a certain priest was going down the same way; and when he saw him, he passed by. And likewise a Levite also, when he was near the place and saw him, passed by. But a certain Samaritan as he journeyed came upon him, and seeing him, was moved with compassion. And he went up to him and bound up his wounds, pouring on oil and wine. And setting him on his own beast, he brought him to an inn and took care of him. And the next day he took out two denarii and gave them to the innkeeper and said, ‘Take care of him; and whatever more you spend, I, on my way back, will repay you.’ Which of these three, in your opinion, proved himself neighbor to him who fell among the robbers? And he said, He who took pity on him. And Jesus said to him, Go and do also in like manner.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Lectura <span class=\"rubric-symbol\">+</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc. 10:23-37</em></span><br>\nEn aquel tiempo, dijo Jesús a sus discípulos: dichosos los ojos que ven lo que vosotros veis. Porque os digo, que muchos Profetas y Reyes quisieron ver lo que vosotros veis, y no lo oyeron. Levantóse en esto un doctor de la ley, y le dijo por tentarle: Maestro, ¿qué haré para poseer la vida eterna? Y él le dijo: En la ley, ¿qué hay escrito? ¿cómo lees? Respondió él: «Amarás al Señor tu Dios con todo tu corazón, y toda tu alma, y todas tus fuerzas, y todo tu entendimiento: y a tu prójimo como a ti mismo». Bien has respondido: haz eso y vivirás. Mas él queriendo echárselas de justo, dijo a Jesús: Y ¿quién es mi prójimo? Entonces Jesús, tomando la palabra, dijo: Un hombre bajaba de Jerusalén a Jericío, y cayó en manos de unos ladrones, los cuales le despojaron, y después de haberlo herido, lo dejaron medio muerto y se fueron. Aconteció, pues, que pasaba por el mismo camino un sacerdote: y, aunque le vió, pasó de largo. Así mismo un levita, y llegando cerca de aquel lugar, viéndole, pasó también de largo. Mas un viajero samaritano se llegó cerca de él; y cuando le vió movióse a compasión. Y acercándose, le vendó las heridas, echando en ellas aceite y vino: y subiéndole en su cabalgadura, lo llevó a una venta, y tuvo cuidado de él. Y al día siguiente sacó dos denarios, y los dió al posadero, diciéndole: Cuídamele, y cuanto gastares de más, yo te lo abonaré cuando vuelva. ¿Cuál de estos tres te parece que fué el prójimo de aquel, que cayó en manos de los ladrones? Aquel, -respondió el doctor,- que usó con él de misericordia. Pues anda, le dijo entonces Jesús, y haz tú lo mismo.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ex 32:11, 13-14.</em></span><br>\nMoses prayed in the sight of the Lord his God and said, Why, O Lord, is Your indignation enkindled against Your people? Let the anger of Your mind cease; remember Abraham, Isaac, and Jacob, to whom You swore to give a land flowing with milk and honey. And the Lord was appeased from doing the evil which He had spoken of doing against His people."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ex. 32:11, 13-14</em></span><br>\nOró Moisés en presencia del Señor su Dios, y dijo: ¿Por qué, Señor, se enardece así tu furor contra tu pueblo? Apláquese tu ira: acuérdate de Abrahán, de Isaac y de Jacob, a los cuales juraste darías la tierra que fluye leche y miel: y se aplacó el Señor, y no dejó ejecutar contra su pueblo el castigo con que le había amenazado."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, we beseech You, graciously look upon the offerings which we lay upon Your sacred altar; so that they may bring us plentiful forgiveness while they give honor to Your name.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Rogámoste, Señor, mires propicio los presentes que ofrecemos en los sagrados altares, para que consiguiéndonos el perdón, rindan a tu santo nombre el honor que te es debido.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Holy Trinity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who, together with Thine only-begotten Son, and the Holy Ghost, art one God, one Lord: not in the oneness of a single Person, but in the Trinity of one substance. For what we believe by Thy revelation of Thy glory, the same do we believe of Thy Son, the same of the Holy Ghost, without difference or separation. So that in confessing the true and everlasting Godhead, distinction in persons, unity in essence, and equality in majesty may be adored. Which the Angels and Archangels, the Cherubim also and Seraphim do praise: who cease not daily to cry out, with one voice saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Santísima Trinidad</em></span><br>\nVerdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 103:13-15</em></span><br>\nThe earth is replete with the fruit of Your works, O Lord; You produce bread from the earth, and wine to gladden men’s hearts, so that their faces gleam with oil, and bread fortifies the hearts of men."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Sal. 103:13-15</em></span><br>\nDel fruto de tus obras, Señor, se saciará la tierra; nuestra alma. Tú haces producir Pan a la tierra y el Vino que alegra el corazón del hombre; el óleo que pone lustrosa la cara, y el pan que fortalece el corazón del hombre."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nMay the holy reception of this sacrament, we beseech You, O Lord, restore us to life, and bestow upon us forgiveness and protection.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nSuplicámoste, Señor, que la participación de este santo misterio nos dé una nueva vida, y que nos sirva de expiación al propio tiempo que de fortaleza.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

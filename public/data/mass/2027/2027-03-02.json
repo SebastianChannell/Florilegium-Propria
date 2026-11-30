@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Feria Tertia infra Hebdomadam III in Quadragesima",
-  "rank": "III. classis",
-  "note": "",
+  "rank": "",
+  "note": "III. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Ps 16:6-8</em></span><br>\nI call upon You, for You will answer me, O God; incline Your ear to me; hear my word. Keep me, O Lord, as the apple of Your eye; hide me in the shadow of Your wings.<br>\n<span class=\"rubric\"><em>Ps 61:1</em></span><br>\nHear, O Lord, a just suit; attend to my outcry.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nI call upon You, for You will answer me, O God; incline Your ear to me; hear my word. Keep me, O Lord, as the apple of Your eye; hide me in the shadow of Your wings."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Ps 16:6-8</em></span><br>\nYo he clamado a ti, Dios mío, porque siempre me has oído benignamente; inclina, pues, hacia mi tus oídos y escucha mis palabras; guárdame, Señor, como a la niña de tus ojos; a la sombra de tus alas protégeme.<br>\n<span class=\"rubric\"><em>Ps 61:1</em></span><br>\nAtiende, oh Señor, a mi justa causa: acoge mis plegarias.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nYo he clamado a ti, Dios mío, porque siempre me has oído benignamente; inclina, pues, hacia mi tus oídos y escucha mis palabras; guárdame, Señor, como a la niña de tus ojos; a la sombra de tus alas protégeme."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nHear us, almighty and merciful God, and in Your kindness grant us the graces of self-denial that lead to salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nÓyenos, oh Dios omnipotente y misericordioso, y concédenos propicio los dones de una saludable penitencia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -53,7 +65,11 @@
       },
       "english": {
         "label": "Lesson",
-        "html": "Lesson from the book of Kings<br>\n<span class=\"rubric\"><em>4 Kings 4:1-7</em></span><br>\nIn those days, a certain woman cried to the Prophet Eliseus, saying, Your servant, my husband, is dead, and you know that your servant was one who feared God: and behold the creditor is come to take away my two sons to serve him. And Eliseus said to her, What will you have me to do for you? Tell me, what have you in your house? And she answered, I your handmaid have nothing in my house but a little oil, to anoint me. And he said to her, Go, borrow of all your neighbors empty vessels not a few. And go in, and shut your door, when you are within, and your sons; and pour out thereof into all those vessels: and when they are full take them away. So the woman went, and shut the door upon her, and upon her sons: they brought her the vessels, and she poured in. And when the vessels were full, and she said to her son, Bring me yet a vessel. And he answered, I have no more. And the oil stood. And she came, and told the man of God. And he said, Go, sell the oil, and pay your creditor; and you and your sons live off the rest.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+        "html": "Lesson from the book of Kings<br>\n<span class=\"rubric\"><em>4 Kings 4:1-7</em></span><br>\nIn those days, a certain woman cried to the Prophet Eliseus, saying, Your servant, my husband, is dead, and you know that your servant was one who feared God: and behold the creditor is come to take away my two sons to serve him. And Eliseus said to her, What will you have me to do for you? Tell me, what have you in your house? And she answered, I your handmaid have nothing in my house but a little oil, to anoint me. And he said to her, Go, borrow of all your neighbors empty vessels not a few. And go in, and shut your door, when you are within, and your sons; and pour out thereof into all those vessels: and when they are full take them away. So the woman went, and shut the door upon her, and upon her sons: they brought her the vessels, and she poured in. And when the vessels were full, she said to her son, Bring me yet a vessel. And he answered, I have no more. And the oil stood. And she came, and told the man of God. And he said, Go, sell the oil, and pay your creditor; and you and your sons live off the rest.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del libro de los Reyes<br>\n<span class=\"rubric\"><em>4 Reyes 4:1-7</em></span><br>\nVino a clamar a Eliseo la mujer de uno de los profetas, diciendo: Mi marido, siervo tuyo, ha muerto; y bien sabes que tu siervo era temeroso de Dios. Pero ahora viene su acreedor para llevarse mis dos hijos y hacerlos esclavos suyos. Le dijo Eliseo: ¿Qué quieres que yo haga por ti? Dime: ¿qué tienes en tu casa? Ella respondió: No tiene tu esclava otra cosa en su casa sino un poco de aceite para ungirse. A la cual dijo: Anda y pide prestadas a todos tus vecinos vasijas vacías en abundancia. Entra después en tu casa, y cierra la puerta, estando dentro tú y tus hijos, y echa de aquel aceite en todas estas vasijas, y cuando estuvieren llenas las pondrás aparte. Se fue pues, la mujer, y se encerró en casa con sus hijos; le presentaban éstos las vasijas y ella las llenaba. Llenas ya las vasijas, dijo a uno de los hijos: Tráeme todavía otra vasija. Y respondió él: No tengo más. Entonces cesó de multiplicarse el aceite. Fue luego ella, y se lo contó todo al varón de Dios, el cual dijo: Anda, vende el aceite y paga a tu acreedor; y de lo restante sustentaos tú y tus hijos.<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 18:13-14</em></span><br>\nCleanse me from my unknown faults, O Lord! From wanton sin especially, restrain Your servant.<br>\n<span class=\"marker\"><em>℣.</em></span> Let it not rule over me. Then shall I be blameless and innocent of serious sin."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 18:13-14</em></span><br>\nPurifícame de mis yerros ocultos y perdona a tu siervo los ajenos.<br>\n<span class=\"marker\"><em>℣.</em></span> Sino dominaren sobre mí, entonces estaré limpio de toda mancha y purificado de los delitos más graves."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 18:15-22</em></span><br>\nAt that time, Jesus said to His disciples: If your brother sin against you, go and show him his fault, between you and him alone. If he listen to you, you have won your brother. But if he do not listen to you, take with you one or two more so that on the word of two or three witnesses every word may be confirmed. And if he refuse to hear them, appeal to the Church, but if he refuse to hear even the Church, let him be to you as the heathen and the publican. Amen I say to you, whatever you bind on earth shall be bound also in heaven; and whatever you loose on earth shall be loosed also in heaven. I say to you further, that if two of you shall agree on earth about anything at all for which they ask, it shall be done for them by My Father in heaven. For where two or three are gathered together for My sake, there am I in the midst of them. Then Peter came up to Him and said, Lord, how often shall my brother sin against me, and I forgive him? Up to seven times? Jesus said to him, I do not say to you seven times, but seventy times seven.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación del Santo Evangelio según san Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 18:15-22</em></span><br>\nQue si tu hermano pecare contra ti, o cayere en alguna culpa, ve y corrígele estando a solas con él. Si te escucha, habrás ganado a tu hermano. Si no hiciere caso de ti, todavía válete de una o dos personas, a fin de que todo sea confirmado con la autoridad de dos o tres testigos. Y si no los escuchare, díselo a la comunidad; pero si ni a la misma comunidad oyere, tenlo por gentil y publicano. Os empeño mi palabra, que todo lo que atareis sobre la tierra, será eso mismo atado en el cielo; y todo lo que desatareis sobre la tierra, será eso mismo desatado en el cielo. Os digo más: Que si dos de vosotros se unieren entre sí sobre la tierra para pedir algo, sea lo que fuere, les será otorgado por mi Padre que está en los cielos. Porque donde dos o tres se hallan congregados en mi nombre, allí me hallo yo en medio de ellos. En esta sazón, arrimándosele Pedro, le dijo: Señor, ¿cuántas veces deberé perdonar a mi hermano cuando pecare contra mí?, ¿hasta siete veces? Le respondió Jesús: No te digo yo hasta siete veces, sino hasta setenta veces siete, o cuantas te ofendiere.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 117:16-17</em></span><br>\nThe right hand of the Lord has struck with power: the right hand of the Lord has exalted me; I shall not die, but live, and declare the works of the Lord."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 117:16-17</em></span><br>\nLa mano del Señor ha mostrado su poder; la mano del Señor me ha hecho triunfar: no moriré, sino que viviré y publicare las obras del Señor."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, may this sacrament result in our redemption; keep us always from the sins of our human nature, and bring us the gift of salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te suplicamos, Señor, que por medio de estos sacramentos participemos del efecto de nuestra redención: el cual nos retraiga siempre de los excesos humanos y nos alcance los dones saludables.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Lent</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God; Who by this bodily fast, dost curb our vices, dost lift up our minds and bestow on us strength and rewards; through Christ our Lord. Through whom the Angels praise Thy Majesty, the Dominations worship it, the Powers stand in awe. The Heavens and the heavenly hosts together with the blessed Seraphim in triumphant chorus unite to celebrate it. Together with these we entreat Thee that Thou mayest bid our voices also to be admitted while we say with lowly praise:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Cuaresma</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 14:1-2</em></span><br>\nLord, who shall sojourn in Your tent? Who shall dwell on Your holy mountain? He who walks blamelessly and does justice."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 14:1-2</em></span><br>\nSeñor, ¿quién morará en tu celestial tabernáculo? ¿O quien descansará en tu santo monte? Aquel que vive sin mancha y obra rectamente."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nWe beseech You, O Lord, that, purified by this holy sacrament, we may obtain both forgiveness and grace.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Prayer over the people</em></span><br>\nLet us pray.<br>\nBow your heads to God.<br>\nDefend us, O Lord, with Your protection, and forever safeguard us from all evil.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nPurificados, Señor, con estos sagrados misterios, haz que consigamos, como te pedimos, el perdón y la gracia.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\n<br>\n<span class=\"rubric\"><em>Oración sobre el pueblo</em></span><br>\nOremos.<br>\nHumillad ante Dios vuestras cabezas.<br>\nDefiéndenos, Señor, con tu protección, y guárdanos siempre de toda iniquidad.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

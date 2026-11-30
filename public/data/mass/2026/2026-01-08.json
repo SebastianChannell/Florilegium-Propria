@@ -5,8 +5,8 @@
   "rubrics": "Rubrics 1960 - 1960",
   "missal": "1962 Roman Missal",
   "title": "Die Octava Januarii",
-  "rank": "IV. classis",
-  "note": "Scriptura: Ad Romános, cap. 12",
+  "rank": "",
+  "note": "IV. classis",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Mal 3:1; 1 Par. 29:12</em></span><br>\nBehold, the Lord and Ruler is come; and the kingdom is in His hand, and power, and dominion.<br>\n<span class=\"rubric\"><em>Ps 71:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> O God, with Your judgment endow the King, and with Your justice, the King’s Son.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nBehold, the Lord and Ruler is come; and the kingdom is in His hand, and power, and dominion."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Mal 3:1; 1 Par 29:12</em></span><br>\nYa viene el Señor, el Dominador, y en su mano están el reino, y la potestad, y el imperio.<br>\n<span class=\"rubric\"><em>Ps 71:1</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> ¡Oh Dios!, da al Rey tu juicio, y al Hijo del Rey tu justicia.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nYa viene el Señor, el Dominador, y en su mano están el reino, y la potestad, y el imperio."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, You Who by the guidance of a star this day revealed Your only-begotten Son to the Gentiles; mercifully grant that we who know You now by faith, may come to behold You in glory.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que en este día revelaste tu Unigénito a los gentiles por medio de una estrella, concede propicio que los que ya te conocemos por la fe, seamos conducidos hasta contemplar tu hermosura y tu grandeza.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the book of Isaias<br>\n<span class=\"rubric\"><em>Isa 60:1-6</em></span><br>\nRise up in splendor, O Jerusalem! Your light has come, the glory of the Lord shines upon you. See, darkness covers the earth, and thick clouds cover the peoples; but upon you the Lord shines, and over you appears His glory. Nations shall walk by your light, and kings by your shining radiance. Raise your eyes and look about; they all gather and come to you: your sons come from afar, and your daughters in the arms of their nurses. Then you shall be radiant at what you see, your heart shall throb and overflow, for the riches of the sea shall be emptied out before you, the wealth of nations shall be brought to you. Caravans of camels shall fill you, dromedaries from Madian and Epha; all from Saba shall come bearing gold and frankincense, and proclaiming the praises of the Lord.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lectura del profeta Isaías<br>\n<span class=\"rubric\"><em>Isa 60:1-6</em></span><br>\n¡Levántate y resplandece, Jerusalén, porque llega tu luz; la gloria del Señor amanece sobre ti! Las tinieblas cubren la tierra, la oscuridad los pueblos, pero sobre ti amanecerá el Señor y su gloria se verá sobre ti. Caminarán los pueblos a tu luz, los reyes al resplandor de tu aurora. Levanta la vista en torno, mira: todos esos se han reunido, vienen hacia ti; llegan tus hijos desde lejos, a tus hijas las traen en brazos. Entonces lo verás y estarás radiante; tu corazón se asombrará, se ensanchará, porque la opulencia del mar se vuelca sobre ti, y a ti llegan las riquezas de los pueblos. Te cubrirá una multitud de camellos, dromedarios de Madián y de Efá. Todos los de Saba llegan trayendo oro e incienso, y proclaman las alabanzas del Señor<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Isa 60:6, 1</em></span><br>\nAll they from Saba shall come, bringing gold and frankincense, and proclaiming the praises of the Lord.<br>\n<span class=\"marker\"><em>℣.</em></span> Rise up in splendor, O Jerusalem, for the glory of the Lord shines upon you. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Matt 2:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> We have seen His star in the East: and have come with gifts to worship the Lord. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Isa 60:6, 1</em></span><br>\nDe Sabá vendrán todos trayendo oro e incienso y cantando los loores del Señor.<br>\n<span class=\"marker\"><em>℣.</em></span> ¡Levántate, Jerusalén, resplandece!, porque se levanta sobre ti la gloria del Señor. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Mt 2:2</em></span><br>\n<span class=\"marker\"><em>℣.</em></span> Vimos su estrella en el oriente, y venimos con presentes a adorar al Señor. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Matthew<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Matt 2:1-12</em></span><br>\nWhen Jesus was born in Bethlehem of Judea, in the days of King Herod, behold, Magi came from the East to Jerusalem, saying, Where is He that is born King of the Jews? For we have seen His star in the east and have come to worship Him. But when King Herod heard this, he was troubled, and so was all Jerusalem with him. And gathering together all the chief priests and Scribes of the people, he inquired of them where the Christ was to be born. And they said to him, In Bethlehem of Judea; for thus it is written by the prophet, ‘And you, Bethlehem, of the land of Juda, are by no means least among the princes of Juda; for from you shall come forth a leader who shall rule My people Israel.’ Then Herod summoned the Magi secretly, and carefully ascertained from them the time when the star had appeared to them. And sending them to Bethlehem, he said, Go and make careful inquiry concerning the Child, and when you have found Him, bring me word, that I too may go and worship Him. Now they, having heard the king, went their way. And behold, the star that they had seen in the East went before them, until it came and stood over the place where the Child was. And when they saw the star they rejoiced exceedingly. And entering the house, they found the Child with Mary His Mother, <span class=\"rubric\">genuflect</span> and falling down they worshipped Him. And opening their treasures they offered Him gifts of gold, frankincense and myrrh. And being warned in a dream not to return to Herod, they went back to their own country by another way.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del santo Evangelio según San Mateo<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Mt 2:1-12</em></span><br>\nHabiendo nacido Jesús en Belén de Judea en tiempos del rey Herodes, unos magos de Oriente se presentaron en Jerusalén preguntando: «¿Dónde está el Rey de los judíos que ha nacido? Porque hemos visto salir su estrella y venimos a adorarlo». Al enterarse el rey Herodes, se sobresaltó y toda Jerusalén con él; 4convocó a los sumos sacerdotes y a los escribas del país, y les preguntó dónde tenía que nacer el Mesías. Ellos le contestaron: «En Belén de Judea, porque así lo ha escrito el profeta: “Y tú, Belén, tierra de Judá, no eres ni mucho menos la última de las poblaciones de Judá, pues de ti saldrá un jefe que pastoreará a mi pueblo Israel”». Entonces Herodes llamó en secreto a los magos para que le precisaran el tiempo en que había aparecido la estrella, y los mandó a Belén, diciéndoles: «Id y averiguad cuidadosamente qué hay del niño y, cuando lo encontréis, avisadme, para ir yo también a adorarlo». Ellos, después de oír al rey, se pusieron en camino y, de pronto, la estrella que habían visto salir comenzó a guiarlos hasta que vino a pararse encima de donde estaba el niño. Al ver la estrella, se llenaron de inmensa alegría. Entraron en la casa, vieron al niño con María, su madre, <span class=\"rubric\">arrodillarse</span> y cayendo de rodillas lo adoraron; después, abriendo sus cofres, le ofrecieron regalos: oro, incienso y mirra. Y habiendo recibido en sueños un oráculo, para que no volvieran a Herodes, se retiraron a su tierra por otro camino.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>omit.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se omite.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 71:10-11</em></span><br>\nThe kings of Tharsis and the Isles shall offer gifts; the kings of Arabia and Saba shall bring tribute. All kings shall pay Him homage, all nations shall serve Him."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 71:10-11</em></span><br>\nLos reyes de Tarsis y de las islas le pagarán el tributo; los reyes de Arabia y de Sabá le traerán presentes. Le adorarán todos los reyes de tierra, todos los pueblos servirán."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "O Lord, look favorably upon the gifts of Your Church, which are no longer gifts of gold, frankincense and myrrh, but, as these gifts signify, our offering is Jesus Christ Your Son, our Lord, Who is now sacrifice and food.<br>\nWho livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen"
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Te rogamos, Señor, mires propicio los dones de tu Iglesia, en los que ya no se ofrece oro, incienso, ni mirra, sino lo que con estos mismos dones se significa, se inmola y se recibe, Jesucristo, tu Hijo y Señor nuestro.<br>\nQue vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -126,6 +162,10 @@
       "english": {
         "label": "Prefatio",
         "html": "<span class=\"rubric\"><em>Epiphany</em></span><br>\nIt is truly meet and just, right and availing unto salvation, that we should in all times and in all places give thanks unto Thee, O holy Lord, Father almighty and everlasting God. For when Thine only begotten Son showed Himself in the substance of our mortal nature, He restored us by the new light of His own immortality. And therefore with angels and archangels, with thrones and dominions, and with all the heavenly hosts, we sing a hymn to Thy glory, saying without ceasing:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Epifanía</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Omnipotente Eterno dios, porque al aparecer vuestro Unigénito Hijo revestido de nuestra carne mortal, nos ha recobrado el derecho a participar algún día de la luz y resplandor de su inmortalidad. Por tanto, con los Ángeles y Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantemos el himno de vuestra gloria, diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Matt 2:2</em></span><br>\nWe have seen His star in the East and have come with gifts to worship the Lord."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Mt 2:2</em></span><br>\nHemos visto su estrella en el Oriente, y venimos con presentes a adorar al Señor."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nGrant, we beseech You, almighty God, that, by the understanding of our minds made pure, we may grasp what we celebrate by these solemn rites.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nHaz, te rogamos, ¡oh Dios omnipotente!, que, purificado nuestro espíritu, comprenda el misterio que celebramos con estos solemnes oficios.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }

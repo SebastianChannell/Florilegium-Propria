@@ -5,8 +5,8 @@
   "rubrics": "Divino Afflatu - 1954",
   "missal": "Roman Missal · Divino Afflatu 1954",
   "title": "Sanctissimi Nominis Jesu",
-  "rank": "Duplex II. classis",
-  "note": "Commemoratio ad Laudes & Matutinum: In Octava S. Joannis Apostoli et Evangelistæ",
+  "rank": "",
+  "note": "Duplex II. classis Commemoratio ad Laudes & Matutinum: In Octava S. Joannis Apostoli et Evangelistæ",
   "sections": [
     {
       "id": "introit",
@@ -18,6 +18,10 @@
       "english": {
         "label": "Introitus",
         "html": "<span class=\"rubric\"><em>Phil 2:10-11</em></span><br>\nAt the Name of Jesus every knee should bend of those in heaven, on earth, and under the earth, and every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.<br>\n<span class=\"rubric\"><em>Ps 8:2</em></span><br>\nO Lord, our Lord, how glorious is Your Name over all the earth.<br>\n<span class=\"marker\"><em>℣.</em></span> Glory be to the Father, and to the Son, and to the Holy Ghost.<br>\n<span class=\"marker\"><em>℟.</em></span> As it was in the beginning, is now, and ever shall be, world without end. Amen.<br>\nAt the Name of Jesus every knee should bend of those in heaven, on earth, and under the earth, and every tongue should confess that the Lord Jesus Christ is in the glory of God the Father."
+      },
+      "spanish": {
+        "label": "Introitus",
+        "html": "<span class=\"rubric\"><em>Fil 2:10-11</em></span><br>\nAl nombre de Jesús se doblan todas las criaturas del cielo, tierra e infierno; y toda lengua confiesa que nuestro Señor Jesucristo está en la gloria de Dios Padre.<br>\n<span class=\"rubric\"><em>Ps 8:2</em></span><br>\nOh Señor y Dios nuestro, cuán  glorioso es tu nombre en toda la tierra.<br>\n<span class=\"marker\"><em>℣.</em></span> Gloria al Padre, al Hijo, y al Espíritu Santo.<br>\n<span class=\"marker\"><em>℟.</em></span> Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.<br>\nAl nombre de Jesús se doblan todas las criaturas del cielo, tierra e infierno; y toda lengua confiesa que nuestro Señor Jesucristo está en la gloria de Dios Padre."
       }
     },
     {
@@ -30,6 +34,10 @@
       "english": {
         "label": "Gloria",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Gloria",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -42,6 +50,10 @@
       "english": {
         "label": "Collect",
         "html": "Let us pray.<br>\nO God, You Who appointed Your only-begotten Son to be the Saviour of the human race, and commanded that He be called Jesus, mercifully grant that we may enjoy in heaven the vision of Him Whose holy Name we venerate on earth.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Octave Day of St. John the Evangelist</em></span><br>\nO Lord, graciously shed light upon Your Church, so that, enlightened by the teachings of blessed John, Your Apostle and Evangelist, she may gain Your everlasting rewards.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Colecta",
+        "html": "Oremos.<br>\nOh Dios, que dispusiste que tu unigénito Hijo fuese el Salvador del mundo y se llamase Jesús; concédenos propicio gozar en los cielos de la vista de aquel cuyo santo nombre veneramos en la tierra.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración En la Octava de San Juan Apóstol y Evangelista</em></span><br>\nIlumina benignamente a tu Iglesia, Señor; para que, ilustrada con la doctrina de San Juan, tu apóstol y evangelista, alcance los premios eternos.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -54,6 +66,10 @@
       "english": {
         "label": "Lesson",
         "html": "Lesson from the Acts of Apostles<br>\n<span class=\"rubric\"><em>Acts 4:8-12</em></span><br>\nIn those days, Peter, filled with the Holy Spirit, said, Rulers of the people and elders, if we are on trial today about a good work done to a cripple, as to how this man has been cured, be it known to all of you and to all the people of Israel that in the Name of Jesus Christ of Nazareth, Whom you crucified, Whom God has raised from the dead, even in this Name does he stand here before you, sound. This is ‘The stone that was rejected by you, the builders, which has become the cornerstone.’ Neither is there salvation in any other. For there is no other name under heaven given to men by which we must be saved.<br>\n<span class=\"marker\"><em>℟.</em></span> Thanks be to God."
+      },
+      "spanish": {
+        "label": "Lectura",
+        "html": "Lección de los Hechos de los Apóstoles<br>\n<span class=\"rubric\"><em>Act 4:8-12</em></span><br>\nEn aquellos días, Pedro, lleno de Espíritu Santo, dijo: «Jefes del pueblo y ancianos: Porque le hemos hecho un favor a un enfermo, nos interrogáis hoy para averiguar qué poder ha curado a ese hombre; quede bien claro a todos vosotros y a todo Israel que ha sido el Nombre de Jesucristo el Nazareno, a quien vosotros crucificasteis y a quien Dios resucitó de entre los muertos; por este Nombre, se presenta este sano ante vosotros. Él es la piedra que desechasteis vosotros, los arquitectos, y que se ha convertido en piedra angular; no hay salvación en ningún otro, pues bajo el cielo no se ha dado a los hombres otro nombre por el que debamos salvarnos».<br>\n<span class=\"marker\"><em>℟.</em></span> Demos gracias a Dios."
       }
     },
     {
@@ -66,6 +82,10 @@
       "english": {
         "label": "Gradual",
         "html": "<span class=\"rubric\"><em>Ps 105:47</em></span><br>\nSave us, O Lord, our God, and gather us from among the nations, that we may give thanks to Your holy Name and glory in praising You.<br>\n<span class=\"rubric\"><em>Isa. 63:16</em></span><br>\nYou, O Lord, are our Father and our Redeemer, from everlasting is Your Name. Alleluia, alleluia.<br>\n<span class=\"rubric\"><em>Ps 144:21</em></span><br>\nMay my mouth speak the praise of the Lord, and may all flesh bless His holy Name. Alleluia."
+      },
+      "spanish": {
+        "label": "Gradual",
+        "html": "<span class=\"rubric\"><em>Ps 105:47</em></span><br>\nSálvanos, Señor Dios nuestro, y recógenos entre las naciones, para que confesemos tu santo nombre y nos gloriemos en tus alabanzas.<br>\n<span class=\"rubric\"><em>Is 63:16</em></span><br>\nTú, Señor, eres nuestro Padre y nuestro Redentor; tal es tu nombre desde siempre. Aleluya, aleluya.<br>\n<span class=\"rubric\"><em>Ps 144:21</em></span><br>\nCante mi boca las alabanzas del Señor; bendigan todos los mortales su santo nombre. Aleluya."
       }
     },
     {
@@ -78,6 +98,10 @@
       "english": {
         "label": "Gospel",
         "html": "Continuation <span class=\"rubric-symbol\">✠</span> of the Holy Gospel according to Luke<br>\n<span class=\"marker\"><em>℟.</em></span> Glory be to Thee, O Lord.<br>\n<span class=\"rubric\"><em>Luke 2:21</em></span><br>\nAt that time, when eight days were fulfilled for the circumcision of the Child, His name was called Jesus, the name given Him by the angel before He was conceived in the womb.<br>\n<span class=\"marker\"><em>℟.</em></span> Praise be to Thee, O Christ.<br>\n<span class=\"rubric\"><em>S.</em></span> By the words of the Gospel may our sins be blotted out."
+      },
+      "spanish": {
+        "label": "Evangelio",
+        "html": "Continuación <span class=\"rubric-symbol\">✠</span> del Santo Evangelio según San Lucas<br>\n<span class=\"marker\"><em>℟.</em></span> Gloria a Ti, Señor.<br>\n<span class=\"rubric\"><em>Lc 2:21</em></span><br>\nEn aquel tiempo: Cuando se cumplieron los ocho días para circuncidar al niño, le pusieron por nombre Jesús, como lo había llamado el ángel antes de su concepción.<br>\n<span class=\"marker\"><em>℟.</em></span> Alabanza a Ti, oh Cristo.<br>\n<span class=\"rubric\"><em>S.</em></span> Por las palabras de este Evangelio, sean borrados nuestros pecados."
       }
     },
     {
@@ -90,6 +114,10 @@
       "english": {
         "label": "Credo",
         "html": "<span class=\"rubric\"><em>Said.</em></span>"
+      },
+      "spanish": {
+        "label": "Credo",
+        "html": "<span class=\"rubric\"><em>Se dice.</em></span>"
       }
     },
     {
@@ -102,6 +130,10 @@
       "english": {
         "label": "Offertorium",
         "html": "<span class=\"rubric\"><em>Ps 85:12, 5</em></span><br>\nI will give thanks to You, O Lord my God, with all my heart, and I will glorify Your Name forever. For You, O Lord, are good and forgiving, abounding in kindness to all who call upon You. Alleluia."
+      },
+      "spanish": {
+        "label": "Offertorium",
+        "html": "<span class=\"rubric\"><em>Ps 85:12, 5</em></span><br>\nTe alabaré Señor Dios mío con todo mi corazón, y glorificaré eternamente tu santo nombre, porque eres Señor suave y clemente, porque eres rico en misericordia, para todos los que te invocan. Aleluya."
       }
     },
     {
@@ -114,6 +146,10 @@
       "english": {
         "label": "Secreta",
         "html": "May Your blessing, O most merciful God, which makes all creation flourish, sanctify this our sacrifice, which we offer You to the glory of the Name of Your Son, our Lord Jesus Christ, and may it be pleasing to Your majesty as an act of praise and be profitable to us for our salvation.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<span class=\"rubric\"><em>Commemoration Octave Day of St. John the Evangelist</em></span><br>\nAccept, O Lord, the gifts we bring You on the feast of him upon whose patronage we trust for our salvation.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Secreta",
+        "html": "Santifique tu bendición, oh clementísimo Dios, que sustenta a todas la criaturas, este nuestro sacrificio, que te ofrecemos a honra y gloria del nombre de tu Hijo, nuestro Señor Jesucristo; a fin de que redunde en alabanza agradable a tu majestad, y nos aproveche para nuestra salvación.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<span class=\"rubric\"><em>Conmemoración En la Octava de San Juan Apóstol y Evangelista</em></span><br>\nRecibe, Señor, los dones que te ofrecemos en la solemnidad de aquél con cuyo patrocinio esperamos ser libertados.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     },
     {
@@ -125,7 +161,11 @@
       },
       "english": {
         "label": "Prefatio",
-        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Throne and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+        "html": "<span class=\"rubric\"><em>Nativity</em></span><br>\nIt is truly meet and just, right and for our salvation, that we should at all times, and in all places, give thanks unto Thee, O holy Lord, Father almighty, everlasting God, for through the Mystery of the Word made flesh, the new light of Thy glory hath shone upon the eyes of our mind, so that while we acknowledge God in visible form, we may through Him be drawn to the love of things invisible. And therefore with Angels and Archangels, with Thrones and Dominations, and with all the hosts of the heavenly army, we sing the hymn of Thy glory, evermore saying:"
+      },
+      "spanish": {
+        "label": "Prefatio",
+        "html": "<span class=\"rubric\"><em>Navidad</em></span><br>\nVerdaderamente es digno y justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor, Padre Santo, Omnipotente Eterno Dios, pues que por el misterio de la Encarnación del Verbo habéis iluminado los ojos de nuestras almas con un nuevo destello de vuestro resplandor, para que, conociendo a Dios visiblemente, seamos atraídos por él al amor de las cosas invisibles. Por tanto, con los Ángeles, Arcángeles, con los Tronos y Dominaciones y con toda la milicia del ejército celestial, cantamos el himno de vuestra gloria diciendo sin cesar:"
       }
     },
     {
@@ -138,6 +178,10 @@
       "english": {
         "label": "Communio",
         "html": "<span class=\"rubric\"><em>Ps 85:9-10</em></span><br>\nAll the nations You have made shall come and worship You, O Lord, and glorify Your Name. For You are great, and do wondrous deeds; You alone are God. Alleluia."
+      },
+      "spanish": {
+        "label": "Communio",
+        "html": "<span class=\"rubric\"><em>Ps 85:9-10</em></span><br>\nTodas las gentes que has creado, vendrán y se postrarán delante de ti, y glorificarán tu nombre Señor; porque eres grande y hacedor de maravillas. Tú eres el único Dios. Aleluya."
       }
     },
     {
@@ -150,12 +194,21 @@
       "english": {
         "label": "Postcommunio",
         "html": "Let us pray.<br>\nAlmighty, eternal God, You Who have created and redeemed us, graciously look upon our needs, and deign to receive with kind and favorable countenance the sacrifice of the Saving Victim, which we have offered to Your majesty, in honor of the Name of Your Son, our Lord Jesus Christ, that, Your grace being poured out upon us, we may have the joy of seeing our names written in heaven, under the glorious Name of Jesus, the sign of eternal predestination.<br>\nThrough the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen.<br>\n<br>\nLet us pray.<br>\n<span class=\"rubric\"><em>Commemoration Octave Day of St. John the Evangelist</em></span><br>\nRefreshed with heavenly food and drink, we humbly pray You, our God, that we also may be helped by his prayers in memory of whom we have partaken of these gifts.<br>\nThrough Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.<br>\n<span class=\"marker\"><em>℟.</em></span> Amen."
+      },
+      "spanish": {
+        "label": "Postcommunio",
+        "html": "Oremos.<br>\nOh Dios omnipotente y eterno, que nos has creado y redimido, atiende propicio a nuestros votos y dígnate recibir benignamente el sacrificio de la hostia saludable que hemos ofrecido a tu majestad, en honor del nombre de tu Hijo, nuestro Señor Jesucristo, para que, por tu gracia en nosotros infundida y por virtud del glorioso nombre de Jesús, merezcamos,  a título de la eterna predestinación, que estén nuestros nombres inscritos en los cielos.<br>\nPor el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén.<br>\n<br>\nOremos.<br>\n<span class=\"rubric\"><em>Conmemoración En la Octava de San Juan Apóstol y Evangelista</em></span><br>\nSaciados de alimento y bebida celestial, humildes te rogamos, Señor nuestro, que nos asistan las oraciones de aquélla en cuya memoria hemos recibido Tu sacramento.<br>\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.<br>\n<span class=\"marker\"><em>℟.</em></span> Amén."
       }
     }
   ],
   "source": {
     "repository": "https://github.com/DivinumOfficium/divinum-officium",
-    "commit": "212cb622c4237140363a13f16760c3c75f69b520",
-    "commitDate": "2026-10-31T20:05:09-04:00"
-  }
+    "commit": "d9f4df677db08703c7dd356ab617ba7ddb525001",
+    "commitDate": "2026-11-30T00:02:21+01:00"
+  },
+  "languages": [
+    "la",
+    "en",
+    "es"
+  ]
 }
