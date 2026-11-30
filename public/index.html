@@ -7,7 +7,7 @@
     <meta name="color-scheme" content="dark">
     <meta
       name="description"
-      content="Daily Roman Mass propers under the pre-1955 and 1960 rubrics in parallel Latin and English."
+      content="Daily Roman Mass propers under the pre-1955 and 1960 rubrics in parallel Latin and English or Spanish."
     >
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -15,7 +15,7 @@
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
     <link rel="manifest" href="./manifest.webmanifest">
     <link rel="stylesheet" href="./styles.css?v=5">
-    <script type="module" src="./app.js?v=3"></script>
+    <script type="module" src="./app.js?v=4"></script>
   </head>
   <body>
     <a class="skip-link" href="#mass-content">Skip to the propers</a>
@@ -73,6 +73,14 @@
           </div>
         </div>
 
+        <div class="rubrics-control" role="group" aria-label="Translation language">
+          <span>Language</span>
+          <div class="rubrics-options">
+            <button type="button" data-language="en" aria-pressed="true">English</button>
+            <button type="button" data-language="es" lang="es" aria-pressed="false">Español</button>
+          </div>
+        </div>
+
         <article id="mass-content" class="mass" aria-labelledby="mass-title" aria-busy="true">
           <header class="mass-header">
             <p id="mass-edition" class="edition">Missale Romanum · 1962</p>
@@ -92,7 +100,7 @@
 
           <div id="language-row" class="language-row" aria-hidden="true">
             <span lang="la">Latine</span>
-            <span lang="en">English</span>
+            <span id="translation-label" lang="en">English</span>
           </div>
 
           <div id="propers" class="propers"></div>
