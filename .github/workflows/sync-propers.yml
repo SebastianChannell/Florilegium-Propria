@@ -1,6 +1,12 @@
 name: Sync Mass propers
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/generate-propers.mjs'
+      - 'scripts/lib/divinum-parser.mjs'
+      - '.github/workflows/sync-propers.yml'
   workflow_dispatch:
     inputs:
       year:
@@ -20,7 +26,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
 
     steps:
       - name: Check out Propria
@@ -67,6 +73,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No liturgical data changes to commit."
           else
-            git commit -m "Refresh 1954 and 1960 Mass propers"
+            git commit -m "Refresh Latin, English and Spanish Mass propers"
             git push
           fi
